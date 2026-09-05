@@ -1,5 +1,5 @@
 % =====================================================================
-%  LaTeX preamble for the Farsi MRI book (PDF output via XeLaTeX)
+%  LaTeX preamble for the Farsi MRI book (PDF output via LuaLaTeX)
 %  Injected by Quarto as `include-in-header` for the PDF format.
 %
 %  Bidi strategy: babel + bidi=basic
@@ -36,6 +36,16 @@
 \usepackage[bidi=basic]{babel}
 \babelprovide[import]{english}
 \babelprovide[main, import]{persian}
+
+% --- Copy/paste-able Persian text (see theme/pdf-copytext.lua) ------------------
+% Plain LuaLaTeX output copies Persian text REVERSED in PDFium/Acrobat-based
+% viewers and as legacy "presentation form" code points instead of real letters.
+% The Lua module (a) rewrites the fonts' ToUnicode maps to the typed letters and
+% (b) re-emits every RTL line in visual order at shipout. Must be loaded BEFORE
+% the \babelfont lines so its font hook sees the fonts being loaded. Rendering is
+% pixel-identical; only what a viewer reads back changes.
+\directlua{dofile("theme/pdf-copytext.lua")}
+
 % Body font (Vazirmatn) loaded by file — no system font install needed.
 % Set BOTH roman and sans to Vazirmatn: KOMA renders the title and headings
 % in the sans family, so the sans face must also cover Persian glyphs
@@ -43,8 +53,29 @@
 % Renderer=Node forces luaotfload's stable node shaper instead of HarfBuzz.
 % (LuaHBTeX defaults to HarfBuzz, which has an assertion bug on some Persian
 % glyph sequences in the content; the node renderer shapes Persian correctly.)
-\babelfont{rm}[Renderer=Node, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
-\babelfont{sf}[Renderer=Node, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
+% invisible=8204: luaotfload normally replaces ZWNJ (U+200C) — which Persian uses
+% in every "می‌شود" — by a space glyph + negative kern, so copied text lost it.
+% 8204 (=U+200C) makes it keep the font's own zero-width ZWNJ glyph instead;
+% Vazirmatn has one, so the copied text keeps the ZWNJ. Same layout either way.
+\babelfont{rm}[Renderer=Node, RawFeature={invisible=8204}, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
+\babelfont{sf}[Renderer=Node, RawFeature={invisible=8204}, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
+
+% Pandoc's LaTeX template makes U+200C active and expands it to
+% \zerowidthnonjoiner = \discretionary{-}{}{\kern.03em}: the join is broken by
+% a tiny kern and NO ZWNJ glyph ever reaches the font, so the copied text lost
+% every ZWNJ regardless of the font feature above. Same macro, but the unbroken
+% branch also typesets the (zero-width) U+200C glyph: identical layout and
+% line-break behaviour, and the copied text keeps "می‌شود". Bookmarks still drop
+% it (\texorpdfstring), as before. Overrides the template's \def (this file is
+% included after it).
+\makeatletter
+\def\zerowidthnonjoiner{%
+  \texorpdfstring{%
+    \TextOrMath{\nobreak\discretionary{-}{}{\char"200C\kern.03em}%
+      \ifvmode\else\nobreak\hskip\z@skip\fi}{}%
+  }{}%
+}
+\makeatother
 
 % Monospace (code) font WITH a Persian-glyph fallback, so Persian text inside
 % code blocks renders in the PDF. Latin Modern Mono keeps code monospaced; any

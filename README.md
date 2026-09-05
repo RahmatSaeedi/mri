@@ -31,8 +31,9 @@
 | ۱۱ | پزشکی، مقررات (FDA/CE/ایران) و تجاری‌سازی |
 
 **زبان و قالب:** بدنهٔ فارسیِ راست‌به‌چپ با «جزیره‌های چپ‌به‌راست» (LTR) برای ریاضی، کد و
-نمودارها. **خروجی‌ها:** وب‌سایت (HTML روی GitHub Pages) و PDF آمادهٔ چاپ به‌عنوان هدف اصلی؛
-EPUB در حدِ تلاشِ بهینه.
+نمودارها. **خروجی‌ها:** وب‌سایت (HTML روی GitHub Pages)، PDF آمادهٔ چاپ، و **EPUB** — یک
+کتابِ الکترونیکیِ بازجریان‌پذیرِ (reflowable) راست‌به‌چپ با فونتِ Vazirmatnِ نهفته، ریاضیِ
+MathML و نمودارهای برداریِ SVG.
 
 ---
 
@@ -53,7 +54,7 @@ EPUB در حدِ تلاشِ بهینه.
 ├── templates/               # قالب‌های فصل/آزمون/ایمنی/تعمیرات
 ├── diagrams/                # منابع TikZ → SVG (وب) + PDF (چاپ)  + Makefile
 ├── references/refs.bib      # کتاب‌نامهٔ BibTeX
-├── theme/                   # preamble.tex (babel/Vazirmatn) + ltr.lua + custom.scss
+├── theme/                   # preamble.tex (babel/Vazirmatn) + ltr.lua + custom.scss (HTML) + epub.css (EPUB)
 ├── fonts/                   # فونت Vazirmatn (.ttf، درون مخزن، هنگام ساخت با مسیر بار می‌شود)
 ├── cover/                   # طرح جلد (png برای وب، pdf/tex برای چاپ)
 ├── smoke-test.qmd           # سندِ اعتبارسنجیِ زنجیرهٔ ابزار (فارسی+ریاضی+کد+TikZ)
@@ -147,8 +148,16 @@ powershell -ExecutionPolicy Bypass -File tools/build_diagrams.ps1
 # ۳) رِندرِ کتاب (خروجی در _book/)
 quarto render --to html     # وب‌سایت (روی GitHub Pages مستقر می‌شود)
 quarto render --to pdf      # چاپ (LuaLaTeX + babel bidi=basic)
-quarto render               # همهٔ قالب‌های پیکربندی‌شده
+quarto render --to epub     # کتابِ الکترونیکی (EPUB3: راست‌به‌چپ، MathML، Vazirmatnِ نهفته، SVG)
+quarto render               # همهٔ قالب‌های پیکربندی‌شده (HTML + PDF + EPUB)
 ```
+
+> **EPUB:** خروجیِ `_book/*.epub` یک کتابِ الکترونیکیِ EPUB3 است. راست‌به‌چپی از دو راه تأمین
+> می‌شود: `page-progression-direction: rtl` در ستونِ فقراتِ (spine) فایل (ورق‌خوردنِ صفحات از
+> راست) و قواعدِ `direction: rtl` در [`theme/epub.css`](theme/epub.css) (که فونتِ نهفتهٔ Vazirmatn
+> را هم با `@font-face` به‌کار می‌گیرد و جزیره‌های LTRِ کد/ریاضی/اصطلاحات را ایزوله می‌کند).
+> ریاضی به‌صورتِ **MathML** (معنایی، بدونِ جاوااسکریپت) و نمودارها همان **SVG**های وب‌اند —
+> چون Quarto در شاخهٔ `when-format="html"` خروجیِ EPUB را هم می‌سازد، نیازی به تغییرِ فصل‌ها نبود.
 
 ### آزمونِ دود (نخست این را اجرا کنید)
 پیش از سرمایه‌گذاری روی محتوا، `smoke-test.qmd` را به **هر دو** قالبِ PDF و HTML رِندر کنید و
@@ -188,6 +197,25 @@ quarto render smoke-test.qmd --to html
   بسازید).
 - **عمقِ فهرست:** در `_quarto.yml` از `toc-depth: 2` استفاده شده (Quarto آن را به `tocdepth 1`
   نگاشت می‌کند) تا فهرستِ PDF فشرده بماند.
+- **کپی/جست‌وجوی متنِ فارسی در PDF** توسطِ [`theme/pdf-copytext.lua`](theme/pdf-copytext.lua)
+  (که از `theme/preamble.tex` بار می‌شود) درست شده است. خروجیِ خامِ LuaLaTeX سه عیب داشت: (۱) هر
+  سطرِ راست‌به‌چپ به ترتیبِ *منطقی* و با قلمِ رو‌به‌چپ در جریانِ محتوا نوشته می‌شد، ولی نمایشگرها
+  (PDFium/Chrome/Edge، Acrobat) ترتیبِ *دیداری* را فرض می‌کنند و حروفِ کپی‌شده وارونه درمی‌آمدند؛
+  (۲) فونتِ Vazirmatn گلیف‌های شکل‌گرفته را به کدهای «Presentation Forms» (مثلاً U+FBFE به جای ی)
+  نگاشت می‌کند و همان به ToUnicode می‌رفت، پس متنِ کپی‌شده «عربی/غیراستاندارد» به نظر می‌رسید و با
+  جست‌وجو یافت نمی‌شد؛ (۳) نیم‌فاصله (ZWNJ) هرگز به PDF نمی‌رسید: قالبِ LaTeXِ Pandoc آن را به
+  `\discretionary{-}{}{\kern.03em}` (بدونِ گلیف) تبدیل می‌کند و luaotfload هم گلیفِ ZWNJ را با
+  گلیفِ فاصله + kern جایگزین می‌کرد؛ «می‌شود» به «میشود» کپی می‌شد. مازول هنگامِ shipout هر hlistِ
+  راست‌به‌چپ را به ترتیبِ دیداری بازمی‌سازد (با حفظِ دقیقِ پیوندها، رنگ‌ها، علائمِ ترکیبی و عرضِ
+  جعبه‌ها) و ToUnicode را به حروفِ واقعی برمی‌گرداند؛ `theme/preamble.tex` هم `\zerowidthnonjoiner`
+  را بازتعریف می‌کند تا گلیفِ واقعیِ U+200C درونِ همان discretionary بنشیند (چیدمان و شکستِ سطر
+  یکسان) و با `RawFeature={invisible=8204}` در `\babelfont` آن گلیف را نگه می‌دارد.
+  **چیدمانِ صفحه تغییر نمی‌کند** (تنها ترتیبِ نوشتنِ گلیف‌ها در جریانِ PDF؛ استثنا: نقطه‌چینِ فهرست
+  که فاصله و هم‌ترازیِ عمودی‌اش یکسان می‌ماند ولی شبکهٔ نقطه‌ها می‌تواند کمتر از یک فاصلهٔ نقطه جابه‌جا شود)؛ با
+  `python tools/pdf_text_check.py قبل.pdf بعد.pdf --geometry` می‌توان یکسانیِ هندسیِ دو PDF را و با
+  `python tools/pdf_text_check.py کتاب.pdf --page N` کیفیتِ متنِ استخراج‌شده را سنجید. سطرهایی که
+  یک پیوند/رنگِ آن‌ها به سطرِ بعد ادامه دارد به همان شکلِ پیشین (منطقی) می‌مانند و شمارشان در
+  پایانِ لاگِ LaTeX گزارش می‌شود (`pdf-copytext: … left as is`).
 
 ---
 

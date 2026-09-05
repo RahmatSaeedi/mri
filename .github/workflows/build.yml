@@ -135,7 +135,13 @@ jobs:
       - name: Build vector diagrams (LuaLaTeX -> PyMuPDF -> PDF + SVG)
         run: make -C diagrams PYTHON="$(which python)"
 
-      - name: Render book (HTML + PDF)
+      # `quarto render` (no --to) builds every configured format: HTML + PDF +
+      # EPUB. EPUB is pandoc-only (no LaTeX): RTL via theme/epub.css +
+      # page-progression-direction, MathML math, Vazirmatn embedded, and the SVG
+      # figures built above. It needs no extra tlmgr packages. The resulting
+      # .epub lands in _book/ and is uploaded with the site, so Quarto's book
+      # navbar exposes it as a download.
+      - name: Render book (HTML + PDF + EPUB)
         run: |
           if ! quarto render; then
             echo "::group::index.log (LaTeX error context)"
@@ -149,6 +155,14 @@ jobs:
             echo "::endgroup::"
             exit 1
           fi
+
+      # Fail loudly if the EPUB silently went missing (e.g. format dropped from
+      # _quarto.yml): it must ship with the site, not just HTML + PDF.
+      - name: Verify the EPUB was produced
+        run: |
+          epub="$(find _book -maxdepth 1 -name '*.epub' | head -n1)"
+          if [ -z "$epub" ]; then echo "::error:: no .epub in _book/"; ls -la _book; exit 1; fi
+          echo "EPUB OK: $epub ($(du -h "$epub" | cut -f1))"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

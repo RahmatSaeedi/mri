@@ -118,10 +118,14 @@ QUARTO_HEAD = """# =============================================================
 #  the chapter list by hand. Edit the outline and re-run the generator.
 #
 #  Validated Persian/RTL toolchain:
-#    * PDF : LuaLaTeX + babel (bidi=basic), fonts/Vazirmatn via theme/preamble.tex
+#    * PDF : LuaLaTeX + babel (bidi=basic), fonts/Vazirmatn via theme/preamble.tex;
+#            theme/pdf-copytext.lua makes the Persian text copy/search correctly
+#            (visual-order glyph streams, real letters in ToUnicode, ZWNJ kept)
 #    * HTML: cosmo + theme/custom.scss, dir=rtl/lang=fa, LTR islands via ltr.lua
+#    * EPUB: pandoc EPUB3 — RTL via theme/epub.css + page-progression-direction,
+#            MathML math, Vazirmatn embedded (epub-fonts + @font-face), SVG figures
 #  NOTE: do NOT set a global `lang:` — it makes Pandoc load babel/polyglossia
-#  for PDF and clashes with our preamble. `lang`/`dir` are set on html only.
+#  for PDF and clashes with our preamble. `lang`/`dir` are set on html/epub only.
 # =====================================================================
 project:
   type: book
@@ -142,6 +146,7 @@ bibliography: references/refs.bib
 
 filters:
   - theme/ltr.lua
+  - theme/epub-math.lua   # EPUB-only: rewrite the few math commands texmath can't convert to MathML
 
 format:
   html:
@@ -158,6 +163,13 @@ format:
     code-overflow: wrap
   pdf:
     pdf-engine: lualatex
+    # All LaTeX packages are pre-installed (locally per README; on CI by the
+    # workflow), so Quarto's auto-install is pure liability: babel's Persian locale
+    # requests a hyphenation file, and Quarto maps it to the obsolete package name
+    # `hyphen-persian`, which does not exist in current TeX Live -> tlmgr errors and
+    # the whole render fails even though the PDF compiled fine (Persian does not
+    # hyphenate, so the missing file is irrelevant). Turn auto-install off.
+    latex-auto-install: false
     documentclass: scrreport
     include-in-header: theme/preamble.tex
     toc: true
@@ -167,6 +179,31 @@ format:
     number-sections: true
     colorlinks: true
     code-overflow: wrap
+  epub:
+    # Persian RTL e-book (EPUB3). lang/dir live on THIS format only — a global
+    # lang: makes Pandoc load babel/polyglossia for the PDF and clashes with
+    # theme/preamble.tex. page-progression-direction makes readers turn pages
+    # right-to-left (Pandoc 3.8 does NOT derive it from dir:, so it is explicit).
+    # Vazirmatn is embedded via epub-fonts and *used* via @font-face in
+    # theme/epub.css (epub-fonts alone only copies the .ttf into the container).
+    # Math is MathML (semantic, self-contained, no JS — best for an EPUB3 reader;
+    # Persian \\text{...} survives as <mtext>). Figures: the SVG branch of each
+    # ::: {.content-visible when-format="html"} block is emitted for EPUB too
+    # (Quarto treats epub as html-family), so the crisp text-as-path SVGs are used.
+    lang: fa
+    dir: rtl
+    page-progression-direction: rtl
+    toc: true
+    toc-title: "فهرست"
+    number-sections: true
+    css: theme/epub.css
+    epub-cover-image: cover/cover.png
+    epub-fonts:
+      - fonts/Vazirmatn-Regular.ttf
+      - fonts/Vazirmatn-Bold.ttf
+    html-math-method: mathml
+    ibooks:
+      specified-fonts: true
 """
 
 
