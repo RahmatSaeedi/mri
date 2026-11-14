@@ -115,6 +115,7 @@ tested Linux version of this recipe; the clean-room test above was on Windows.
 ```bash
 # Quarto: https://quarto.org/docs/get-started/  (macOS: brew install --cask quarto)
 quarto install tinytex --update-path            # then open a new terminal
+tlmgr update --self                             # a fresh TinyTeX may refuse installs until this
 tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
 OSFONTDIR="$PWD/fonts" luaotfload-tool --update --force
 python3 -m venv .venv && . .venv/bin/activate   # .venv/ is git-ignored

@@ -80,8 +80,13 @@ jobs:
       # The list itself lives in tools/tex-packages.txt (first column), shared
       # with tools/setup_windows.ps1 and tools/check_env.py so a new computer and
       # CI install exactly the same set.
+      # `tlmgr update --self` first: quarto-actions installs a prebuilt TinyTeX
+      # bundle, and once the TeX Live repository has moved on, tlmgr refuses
+      # every install ("tlmgr itself needs to be updated", exit 255) until the
+      # package manager itself is updated. Same order as tools/setup_windows.ps1.
       - name: Install LaTeX packages
         run: |
+          tlmgr update --self
           tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
 
       # The book loads several fonts BY NAME (Latin Modern Mono/Math, FontAwesome5)

@@ -111,6 +111,7 @@ git push
 ```bash
 # Quarto: https://quarto.org/docs/get-started/  (macOS: brew install --cask quarto)
 quarto install tinytex --update-path            # سپس یک ترمینالِ تازه باز کنید
+tlmgr update --self                             # TinyTeXِ تازه ممکن است تا این اجرا نشود، نصب را رد کند
 tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
 OSFONTDIR="$PWD/fonts" luaotfload-tool --update --force
 python3 -m venv .venv && . .venv/bin/activate   # .venv/ در گیت نادیده گرفته می‌شود
