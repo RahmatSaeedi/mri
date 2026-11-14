@@ -115,6 +115,14 @@
 % without disturbing the framed/verbatim internals. Inline `code` is wrapped
 % in \babelsublr there as well.
 
+% --- Page numbers are always set left-to-right. -----------------------------
+% When a page breaks INSIDE a code block, the output routine runs while the
+% language is `english`: babel then adds no direction nodes to the footer, the
+% footer box is still right-to-left, and the digits come out mirrored ("321"
+% on page 123; one page in eleven of the book). An explicit TLT box makes the
+% number independent of whatever language the page happened to break in.
+\renewcommand*{\pagemark}{{\usekomafont{pagenumber}\hbox dir TLT{\thepage}}}
+
 % --- Mathematics stays left-to-right automatically inside math mode. --------
 % unicode-math is optional; enable only if a specific math font is required.
 % \usepackage{unicode-math}

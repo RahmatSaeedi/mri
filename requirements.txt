@@ -1,7 +1,8 @@
 # Build tooling
 PyYAML>=6.0          # outline parsing for tools/gen_stubs.py
-pymupdf>=1.24        # crops LuaLaTeX figure PDFs to content + emits SVG (tools/build_diagrams.py)
+pymupdf>=1.24.3        # crops LuaLaTeX figure PDFs to content + emits SVG (tools/build_diagrams.py)
 pypdfium2>=4         # PDFium (Chrome/Edge engine): tools/pdf_to_png.py + text-extraction check in tools/pdf_text_check.py
+Pillow>=10           # image handling: tools/build_kindle_epub.py, verify_epub.py, make_kindle_cover.py
 
 # Computational labs (used inside chapters/code; install as needed)
 numpy>=1.24

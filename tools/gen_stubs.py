@@ -130,6 +130,14 @@ QUARTO_HEAD = """# =============================================================
 project:
   type: book
   output-dir: _book
+  # Pandoc's EPUB writer leaves two EPUB3 conformance errors that epubcheck (and
+  # therefore Apple Books ingestion) rejects, and neither is reachable from a
+  # template or a Lua filter: the nav item's missing `mathml` property, and the
+  # <mo>-only sizing attributes texmath puts on the <mi> it makes for `\\big/`.
+  # tools/fix_epub.py repairs the built container in place; it is a no-op when
+  # the render produced no EPUB, so `--to html`/`--to pdf` are unaffected.
+  post-render:
+    - python tools/fix_epub.py
 
 book:
   title: "{title_fa}"
@@ -143,6 +151,13 @@ book:
 
 QUARTO_TAIL = """
 bibliography: references/refs.bib
+
+# Highlighting for the three languages Pandoc does not know (chapter 28):
+# ```gmsh, ```elmer and ```getdp. KDE syntax files, used by every format.
+syntax-definitions:
+  - theme/syntax/gmsh.xml
+  - theme/syntax/elmer.xml
+  - theme/syntax/getdp.xml
 
 filters:
   - theme/ltr.lua

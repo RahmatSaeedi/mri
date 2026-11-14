@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE language>
+<!-- GetDP problem definitions (.pro), for the listings marked ```getdp.
+     Loaded by Pandoc through `syntax-definitions:` in _quarto.yml. -->
+<language name="GetDP" section="Scientific" version="1" kateversion="5.0"
+          extensions="*.pro" casesensitive="1" author="MRI book" license="MIT">
+  <highlighting>
+    <list name="objects">
+      <item>Group</item><item>Function</item><item>Constraint</item>
+      <item>FunctionSpace</item><item>Jacobian</item><item>Integration</item>
+      <item>Formulation</item><item>Resolution</item><item>PostProcessing</item>
+      <item>PostOperation</item><item>Quantity</item><item>Equation</item>
+      <item>BasisFunction</item><item>System</item><item>Operation</item>
+      <item>Case</item><item>Include</item><item>DefineConstant</item>
+      <item>DefineGroup</item><item>DefineFunction</item>
+    </list>
+    <list name="fields">
+      <item>Name</item><item>Type</item><item>NameOfSpace</item><item>NameOfCoef</item>
+      <item>NameOfFormulation</item><item>NameOfSystem</item><item>NameOfConstraint</item>
+      <item>NameOfPostProcessing</item><item>In</item><item>Support</item>
+      <item>Entity</item><item>Region</item><item>Value</item><item>Term</item>
+      <item>Integral</item><item>Galerkin</item><item>deRham</item>
+      <item>GeoElement</item><item>NumberOfPoints</item><item>File</item>
+      <item>Format</item><item>OnElementsOf</item><item>Print</item>
+    </list>
+    <list name="values">
+      <item>FemEquation</item><item>Local</item><item>Global</item>
+      <item>Form0</item><item>Form1</item><item>Form1P</item><item>Form2</item>
+      <item>Form3</item><item>Vol</item><item>Sur</item><item>Lin</item>
+      <item>VolAxi</item><item>SurAxi</item><item>VolAxiSqu</item>
+      <item>Gauss</item><item>Assign</item><item>Init</item>
+    </list>
+    <list name="operators">
+      <item>Dof</item><item>Dt</item><item>DtDt</item><item>DtDof</item>
+      <item>JacNL</item><item>Generate</item><item>Solve</item>
+      <item>SaveSolution</item><item>InitSolution</item><item>Vector</item>
+      <item>Norm</item><item>Sqrt</item><item>Exp</item><item>Log</item>
+      <item>Sin</item><item>Cos</item><item>Pi</item>
+    </list>
+    <contexts>
+      <context name="Normal" attribute="Normal Text" lineEndContext="#stay">
+        <DetectSpaces/>
+        <Detect2Chars char="/" char1="/" attribute="Comment" context="LineComment"/>
+        <Detect2Chars char="/" char1="*" attribute="Comment" context="BlockComment"/>
+        <DetectChar char="&quot;" attribute="String" context="String"/>
+        <keyword String="objects" attribute="Object"/>
+        <keyword String="fields" attribute="Field"/>
+        <keyword String="values" attribute="Value"/>
+        <keyword String="operators" attribute="Function"/>
+        <Float attribute="Float"/>
+        <Int attribute="Decimal"/>
+        <!-- a user function call such as nu[] or Js[] -->
+        <RegExpr String="[A-Za-z_][A-Za-z0-9_]*(?=\[)" attribute="Function"/>
+        <DetectIdentifier/>
+        <AnyChar String="=+-*/^%&lt;&gt;!|&amp;?:#" attribute="Operator"/>
+      </context>
+      <context name="LineComment" attribute="Comment" lineEndContext="#pop"/>
+      <context name="BlockComment" attribute="Comment" lineEndContext="#stay">
+        <Detect2Chars char="*" char1="/" attribute="Comment" context="#pop"/>
+      </context>
+      <context name="String" attribute="String" lineEndContext="#pop">
+        <DetectChar char="&quot;" attribute="String" context="#pop"/>
+      </context>
+    </contexts>
+    <itemDatas>
+      <itemData name="Normal Text" defStyleNum="dsNormal"/>
+      <itemData name="Object" defStyleNum="dsKeyword"/>
+      <itemData name="Field" defStyleNum="dsAttribute"/>
+      <itemData name="Value" defStyleNum="dsDataType"/>
+      <itemData name="Function" defStyleNum="dsFunction"/>
+      <itemData name="Float" defStyleNum="dsFloat"/>
+      <itemData name="Decimal" defStyleNum="dsDecVal"/>
+      <itemData name="String" defStyleNum="dsString"/>
+      <itemData name="Comment" defStyleNum="dsComment"/>
+      <itemData name="Operator" defStyleNum="dsOperator"/>
+    </itemDatas>
+  </highlighting>
+  <general>
+    <comments>
+      <comment name="singleLine" start="//"/>
+      <comment name="multiLine" start="/*" end="*/"/>
+    </comments>
+    <keywords casesensitive="1"/>
+  </general>
+</language>

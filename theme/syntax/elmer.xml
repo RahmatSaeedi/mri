@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE language>
+<!-- Elmer solver input files (.sif), for the listings marked ```elmer.
+     Loaded by Pandoc through `syntax-definitions:` in _quarto.yml.
+     A SIF is a list of sections ("Material 1" ... "End") holding
+     "Keyword Name = value" lines; `!` starts a comment. -->
+<language name="Elmer" section="Scientific" version="1" kateversion="5.0"
+          extensions="*.sif" casesensitive="0" author="MRI book" license="MIT">
+  <highlighting>
+    <list name="types">
+      <item>Real</item><item>Integer</item><item>Logical</item><item>String</item>
+      <item>File</item><item>Variable</item><item>MATC</item><item>Procedure</item>
+      <item>Size</item><item>Equals</item><item>Opposes</item>
+    </list>
+    <list name="constants">
+      <item>True</item><item>False</item>
+    </list>
+    <contexts>
+      <context name="Normal" attribute="Normal Text" lineEndContext="#stay">
+        <DetectSpaces/>
+        <DetectChar char="!" attribute="Comment" context="Comment"/>
+        <!-- section opener / closer: alone on its line, optionally numbered -->
+        <RegExpr String="(Header|Simulation|Constants|Body Force|Body|Material|Initial Condition|Equation|Solver|Boundary Condition|Component|Run Control|End)(?=\s*[0-9]*\s*(!.*)?$)"
+                 insensitive="true" firstNonSpace="true" attribute="Section" context="SectionNumber"/>
+        <!-- "Keyword Name(n) =" -->
+        <RegExpr String="[A-Za-z][A-Za-z0-9 _\-]*(\([0-9, ]*\))?(?=\s*=)"
+                 firstNonSpace="true" attribute="Key" context="Value"/>
+        <!-- "Mesh DB ..." and other keyword lines written without '=' -->
+        <RegExpr String="(Mesh DB|Include Path|Results Directory|Check Keywords|Include)\b"
+                 insensitive="true" firstNonSpace="true" attribute="Key" context="Value"/>
+        <DetectChar char="&quot;" attribute="String" context="String"/>
+      </context>
+      <context name="SectionNumber" attribute="Normal Text" lineEndContext="#pop">
+        <DetectSpaces/>
+        <Int attribute="Decimal"/>
+        <DetectChar char="!" attribute="Comment" context="Comment"/>
+      </context>
+      <context name="Value" attribute="Normal Text" lineEndContext="#pop">
+        <DetectSpaces/>
+        <DetectChar char="!" attribute="Comment" context="Comment"/>
+        <DetectChar char="=" attribute="Operator"/>
+        <DetectChar char="&quot;" attribute="String" context="String"/>
+        <keyword String="types" attribute="Type"/>
+        <keyword String="constants" attribute="Constant"/>
+        <RegExpr String="[0-9]+(?![eEdD][-+0-9])[A-Za-z_][A-Za-z0-9_]*" attribute="Normal Text"/>
+        <Float attribute="Float"/>
+        <Int attribute="Decimal"/>
+        <DetectIdentifier/>
+      </context>
+      <context name="Comment" attribute="Comment" lineEndContext="#pop"/>
+      <context name="String" attribute="String" lineEndContext="#pop">
+        <DetectChar char="&quot;" attribute="String" context="#pop"/>
+      </context>
+    </contexts>
+    <itemDatas>
+      <itemData name="Normal Text" defStyleNum="dsNormal"/>
+      <itemData name="Section" defStyleNum="dsKeyword"/>
+      <itemData name="Key" defStyleNum="dsAttribute"/>
+      <itemData name="Type" defStyleNum="dsDataType"/>
+      <itemData name="Constant" defStyleNum="dsConstant"/>
+      <itemData name="Float" defStyleNum="dsFloat"/>
+      <itemData name="Decimal" defStyleNum="dsDecVal"/>
+      <itemData name="String" defStyleNum="dsString"/>
+      <itemData name="Comment" defStyleNum="dsComment"/>
+      <itemData name="Operator" defStyleNum="dsOperator"/>
+    </itemDatas>
+  </highlighting>
+  <general>
+    <comments>
+      <comment name="singleLine" start="!"/>
+    </comments>
+    <keywords casesensitive="0"/>
+  </general>
+</language>

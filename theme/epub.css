@@ -29,9 +29,13 @@
   src: url("../fonts/Vazirmatn-Bold.ttf");
 }
 
-/* ---- base: Persian body flows right-to-left, set in Vazirmatn --------------- */
+/* ---- base: Persian body flows right-to-left, set in Vazirmatn ---------------
+ * NOTE: no `direction`/`unicode-bidi` anywhere in this file. The EPUB 3 CSS
+ * profile PROHIBITS both properties in a style sheet (epubcheck CSS-001), and
+ * the spec's remedy is the `dir` attribute on the content instead. Pandoc does
+ * not put dir on <html>, so tools/fix_epub.py adds dir="rtl" there and
+ * dir="ltr" on the LTR islands (code, math) after every render. */
 html, body {
-  direction: rtl;
   text-align: right;
   font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
   line-height: 1.85;
@@ -55,16 +59,12 @@ ul, ol { text-align: right; }
  * English terms / symbols / numbers wrapped as [..]{.ltr} (ltr.lua gives them
  * dir="ltr"), plus anything explicitly marked dir="ltr". */
 [dir="ltr"], .ltr {
-  direction: ltr;
-  unicode-bidi: isolate;
   text-align: left;
 }
 
 /* Code is ASCII and must read left-to-right and left-align inside the RTL page. */
 code, kbd, samp, pre,
 .sourceCode, div.sourceCode, pre.sourceCode, code.sourceCode {
-  direction: ltr;
-  unicode-bidi: isolate;
   text-align: left;
   font-family: "DejaVu Sans Mono", "Consolas", "Liberation Mono", "Courier New", monospace;
 }
@@ -76,11 +76,8 @@ pre, pre code, code.sourceCode, pre.sourceCode {
   word-break: break-word;
 }
 
-/* Math (MathML) stays LTR and isolated; Persian \text{...} inside uses Vazirmatn. */
-math, .math {
-  direction: ltr;
-  unicode-bidi: isolate;
-}
+/* Math stays LTR via dir="ltr" (added by tools/fix_epub.py, since `direction`
+ * is prohibited here); Persian \text{...} inside it uses Vazirmatn. */
 math mtext { font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif; }
 
 /* ---- figures & tables ------------------------------------------------------ */
@@ -92,13 +89,11 @@ figure img, .quarto-figure img, p img {
 }
 figcaption { font-size: 0.9em; }
 
-/* Tables read right-to-left like the body. */
-table { direction: rtl; }
+/* Tables read right-to-left like the body, inherited from <html dir="rtl">. */
 th, td { text-align: right; }
 
 /* Callouts (Quarto note/important/...) keep RTL text with a clear left border
  * flipped to the right for an RTL reader. */
 div.callout, .callout {
-  direction: rtl;
   text-align: right;
 }

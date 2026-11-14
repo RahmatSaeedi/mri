@@ -7,7 +7,7 @@
 -- glyphs, positions or line breaks. It only changes what a viewer *reads back*.
 -- Verify with tools that rasterise both PDFs and diff them (see README).
 --
--- Three defects of the plain LuaLaTeX + babel(bidi=basic) + Vazirmatn output are
+-- Six defects of the plain LuaLaTeX + babel(bidi=basic) + Vazirmatn output are
 -- fixed (the third one is a font-feature switch in preamble.tex):
 --
 -- 1. ToUnicode: presentation forms -> real letters.
@@ -47,9 +47,32 @@
 --    HAS such a glyph), so the ZWNJ reaches the PDF with ToUnicode U+200C.
 --    Nothing to do here.
 --
--- Copy/search still depends on the viewer's own bidi handling, like for any
--- Word/XeTeX-produced Persian PDF; with these fixes MuPDF, PDFium, pdf.js, Xpdf
--- and pdfminer all return the typed text (letters, order and ZWNJ) in tests.
+-- 4. Combining marks (the kasra of every ezafe, tanvin, shadda, hamza above).
+--    A mark is drawn with an x/y offset, hence as a text chunk of its own, and
+--    viewers answered with a space or a line break at every one of them: a line
+--    came out in fragments, in the wrong order, and no phrase with an ezafe in
+--    it could be found. The text of a mark is now carried by a blank zero-width
+--    glyph inside the run and its ink is drawn separately (CARRIERS, part 1).
+--
+-- 5. Spaces. TeX has none (interword glue is just a gap); each viewer guessed
+--    them from the geometry, differently. Every interword glue of a rebuilt
+--    line is now a real space glyph plus a kern (real_spaces, part 2).
+--
+-- 6. Mathematical alphanumerics (U+1D400...) read back as the plain letter, so
+--    that a formula's "k" or "FOV" can be found and pasted (MATH_RUNS, part 1).
+--
+-- What a viewer returns still depends on its own bidi handling, as for any
+-- Word/Chrome-made Persian PDF, and the engines disagree with each other. The
+-- output is tuned on the three that matter on the desktop, measured in the real
+-- applications: PDFium (Chrome, Android), the Edge viewer and pdf.js (Firefox).
+-- Known limits that cannot be fixed from the PDF side without breaking another
+-- engine (visual glyph order is what Edge, pdf.js and MuPDF require):
+--   * PDFium has no real bidi algorithm: inside a Persian line it reverses the
+--     order of Latin words and of letter/digit groups ("T2" -> "2T", "k-space"
+--     -> "space-k", "A B" -> "B A") and breaks the line at super/subscripts;
+--   * pdf.js drops ZWNJ (it discards all format characters), puts a space
+--     before a word-final mark, and does not mirror brackets (neither does Edge);
+--   * pdfminer-style extractors apply no bidi at all and return visual order.
 
 if not (luatexbase and node and font) then return end   -- LuaTeX only
 
@@ -191,6 +214,45 @@ local PRESFORMS = {
 -- text equals the source.
 local CANONICAL = { ["06C0"] = "06470654" }
 
+-- Mathematical alphanumerics -> the plain letter (NFKC). A math font names the
+-- italic k of a formula U+1D458 "MATHEMATICAL ITALIC SMALL K", a character
+-- outside the BMP: copied text is then unsearchable ("FOV" typed on a keyboard
+-- never matches the styled letters), many programs cannot display it, and
+-- PDFium (Chrome) tears its two UTF-16 halves apart when the formula sits in a
+-- right-to-left line, pasting U+FFFD boxes. { first, count, first target }.
+local MATH_RUNS = {
+  {0x1D400,26,0x41}, {0x1D41A,26,0x61}, {0x1D434,26,0x41}, {0x1D44E,7,0x61}, {0x1D456,18,0x69},
+  {0x1D468,26,0x41}, {0x1D482,26,0x61}, {0x1D49C,1,0x41}, {0x1D49E,2,0x43}, {0x1D4A2,1,0x47},
+  {0x1D4A5,2,0x4A}, {0x1D4A9,4,0x4E}, {0x1D4AE,8,0x53}, {0x1D4B6,4,0x61}, {0x1D4BB,1,0x66},
+  {0x1D4BD,7,0x68}, {0x1D4C5,11,0x70}, {0x1D4D0,26,0x41}, {0x1D4EA,26,0x61}, {0x1D504,2,0x41},
+  {0x1D507,4,0x44}, {0x1D50D,8,0x4A}, {0x1D516,7,0x53}, {0x1D51E,26,0x61}, {0x1D538,2,0x41},
+  {0x1D53B,4,0x44}, {0x1D540,5,0x49}, {0x1D546,1,0x4F}, {0x1D54A,7,0x53}, {0x1D552,26,0x61},
+  {0x1D56C,26,0x41}, {0x1D586,26,0x61}, {0x1D5A0,26,0x41}, {0x1D5BA,26,0x61}, {0x1D5D4,26,0x41},
+  {0x1D5EE,26,0x61}, {0x1D608,26,0x41}, {0x1D622,26,0x61}, {0x1D63C,26,0x41}, {0x1D656,26,0x61},
+  {0x1D670,26,0x41}, {0x1D68A,26,0x61}, {0x1D6A4,1,0x131}, {0x1D6A5,1,0x237}, {0x1D6A8,17,0x391},
+  {0x1D6B9,1,0x398}, {0x1D6BA,7,0x3A3}, {0x1D6C1,1,0x2207}, {0x1D6C2,25,0x3B1}, {0x1D6DB,1,0x2202},
+  {0x1D6DC,1,0x3B5}, {0x1D6DD,1,0x3B8}, {0x1D6DE,1,0x3BA}, {0x1D6DF,1,0x3C6}, {0x1D6E0,1,0x3C1},
+  {0x1D6E1,1,0x3C0}, {0x1D6E2,17,0x391}, {0x1D6F3,1,0x398}, {0x1D6F4,7,0x3A3}, {0x1D6FB,1,0x2207},
+  {0x1D6FC,25,0x3B1}, {0x1D715,1,0x2202}, {0x1D716,1,0x3B5}, {0x1D717,1,0x3B8}, {0x1D718,1,0x3BA},
+  {0x1D719,1,0x3C6}, {0x1D71A,1,0x3C1}, {0x1D71B,1,0x3C0}, {0x1D71C,17,0x391}, {0x1D72D,1,0x398},
+  {0x1D72E,7,0x3A3}, {0x1D735,1,0x2207}, {0x1D736,25,0x3B1}, {0x1D74F,1,0x2202}, {0x1D750,1,0x3B5},
+  {0x1D751,1,0x3B8}, {0x1D752,1,0x3BA}, {0x1D753,1,0x3C6}, {0x1D754,1,0x3C1}, {0x1D755,1,0x3C0},
+  {0x1D756,17,0x391}, {0x1D767,1,0x398}, {0x1D768,7,0x3A3}, {0x1D76F,1,0x2207}, {0x1D770,25,0x3B1},
+  {0x1D789,1,0x2202}, {0x1D78A,1,0x3B5}, {0x1D78B,1,0x3B8}, {0x1D78C,1,0x3BA}, {0x1D78D,1,0x3C6},
+  {0x1D78E,1,0x3C1}, {0x1D78F,1,0x3C0}, {0x1D790,17,0x391}, {0x1D7A1,1,0x398}, {0x1D7A2,7,0x3A3},
+  {0x1D7A9,1,0x2207}, {0x1D7AA,25,0x3B1}, {0x1D7C3,1,0x2202}, {0x1D7C4,1,0x3B5}, {0x1D7C5,1,0x3B8},
+  {0x1D7C6,1,0x3BA}, {0x1D7C7,1,0x3C6}, {0x1D7C8,1,0x3C1}, {0x1D7C9,1,0x3C0}, {0x1D7CA,2,0x3DC},
+  {0x1D7CE,10,0x30}, {0x1D7D8,10,0x30}, {0x1D7E2,10,0x30}, {0x1D7EC,10,0x30}, {0x1D7F6,10,0x30},
+}
+local function math_plain(cp)
+  if cp == 0x210E then return 0x68 end            -- PLANCK CONSTANT = the italic h
+  if cp < 0x1D400 or cp > 0x1D7FF then return nil end
+  for _, r in ipairs(MATH_RUNS) do
+    if cp >= r[1] and cp < r[1] + r[2] then return r[3] + (cp - r[1]) end
+  end
+  return nil
+end
+
 -- Arabic-script code points (the blocks Vazirmatn's Persian glyphs live in).
 local function is_arabic(cp)
   return (cp >= 0x0600 and cp <= 0x06FF) or (cp >= 0x0750 and cp <= 0x077F)
@@ -218,9 +280,18 @@ local function normalize_tounicode(hex)
   local out = {}
   for _, unit in ipairs(units(hex)) do
     unit = unit:upper()
-    local rep = PRESFORMS[tonumber(unit, 16)] or unit
-    for _, u in ipairs(units(rep)) do
-      for _, v in ipairs(units(CANONICAL[u] or u)) do out[#out + 1] = v end
+    local cp = tonumber(unit:sub(1, 4), 16)
+    if #unit == 8 then
+      cp = 0x10000 + (cp - 0xD800) * 0x400 + (tonumber(unit:sub(5, 8), 16) - 0xDC00)
+    end
+    local plain = math_plain(cp)
+    if plain then
+      out[#out + 1] = string.format("%04X", plain)
+    else
+      local rep = PRESFORMS[cp] or unit
+      for _, u in ipairs(units(rep)) do
+        for _, v in ipairs(units(CANONICAL[u] or u)) do out[#out + 1] = v end
+      end
     end
   end
   -- A glyph standing for SEVERAL characters (lam-alef, heh+hamza, fatha+shadda)
@@ -244,7 +315,12 @@ local function patch_font(tfmdata)
       -- no explicit map: the backend would use the slot number itself
       if type(slot) == "number" and slot < 0x10000 then
         local hex = string.format("%04X", slot)
-        if PRESFORMS[slot] or CANONICAL[hex] then chr.tounicode = normalize_tounicode(hex) end
+        if PRESFORMS[slot] or CANONICAL[hex] or math_plain(slot) then
+          chr.tounicode = normalize_tounicode(hex)
+        end
+      elseif type(slot) == "number" then
+        local plain = math_plain(slot)
+        if plain then chr.tounicode = string.format("%04X", plain) end
       end
     else
       -- also covers ligature glyphs whose expansion luaotfload derived itself
@@ -254,7 +330,61 @@ local function patch_font(tfmdata)
   end
 end
 
-luatexbase.add_to_callback("luaotfload.patch_font", patch_font, "pdf-copytext.tounicode")
+-- Combining marks (kasra of the ezafe, tanvin, shadda, hamza above...) are the
+-- one thing a viewer cannot read back reliably: the shaper places each of them
+-- with an x/y offset, the backend therefore writes it as a text chunk of its own
+-- at a shifted origin, and every extractor then applies its geometry heuristics
+-- to that chunk ("far from the previous glyph: insert a space", "other
+-- baseline: start a new line"). Copied text came out with a space before every
+-- kasra or with a line break in the middle of the line, and no phrase
+-- containing an ezafe could be found.
+-- So the *text* of a mark and its *ink* are separated (part 2 below):
+--   * the text is carried by a blank zero-width glyph of the same font, put in
+--     the run right next to the base with no offset at all. CARRIERS pairs each
+--     mark with such a glyph (format controls the book never typesets) and the
+--     glyph's ToUnicode is set to the mark;
+--   * the ink is the real mark glyph, drawn exactly where it always was, but
+--     moved to the START of its line in stream order, where no word can be
+--     disturbed by it. Its ToUnicode becomes INK, a ZERO WIDTH SPACE: pdf.js
+--     (Firefox) drops such format characters, and Edge, which would attach a
+--     real space to the neighbouring line and push the last letter of that
+--     line onto a line of its own, leaves the text alone. For PDFium the marks
+--     are wrapped in a marked-content span it skips (MARK_OPEN below).
+-- LRM/RLM (U+200E/F) are left alone. A mark without a carrier (the font's
+-- stacked forms, the rarer marks) is written before its base, as in part 2.
+local CARRIERS = {
+  { 0x0650, 0x200B },   -- kasra (every ezafe)
+  { 0x064E, 0x200D },   -- fatha
+  { 0x064F, 0x202A },   -- damma
+  { 0x064B, 0x202B },   -- fathatan (tanvin)
+  { 0x0651, 0x202C },   -- shadda
+  { 0x0654, 0x202D },   -- hamza above
+  { 0x0652, 0x202E },   -- sukun
+  { 0x064D, 0xFEFF },   -- kasratan
+}
+local INK = "200B"
+
+local function add_carriers(tfmdata)
+  local chars = tfmdata and tfmdata.characters
+  if not chars then return end
+  local map
+  for _, pair in ipairs(CARRIERS) do
+    local mark, blank = chars[pair[1]], chars[pair[2]]
+    if mark and blank and (mark.width or 0) == 0 and (blank.width or 0) == 0
+       and (blank.height or 0) == 0 and (blank.depth or 0) == 0 then
+      blank.tounicode = string.format("%04X", pair[1])
+      mark.tounicode = INK
+      map = map or {}
+      map[pair[1]] = pair[2]
+    end
+  end
+  tfmdata.pdfcopytext_carriers = map
+end
+
+luatexbase.add_to_callback("luaotfload.patch_font", function(tfmdata)
+  patch_font(tfmdata)
+  add_carriers(tfmdata)
+end, "pdf-copytext.tounicode")
 
 -- ---------------------------------------------------------------------------
 -- 2. Visual-order glyph streams
@@ -276,7 +406,22 @@ for _, name in ipairs { "pdf_literal", "pdf_late_literal", "special", "late_spec
   if W[name] then POSITIONAL[W[name]] = true end
 end
 
-local stats = { boxes = 0, reordered = 0, literal = 0, unbalanced = 0 }
+local stats = { boxes = 0, reordered = 0, literal = 0, unbalanced = 0, carried = 0, spaces = 0 }
+-- The deferred mark glyphs (see CARRIERS) are wrapped in a marked-content
+-- span whose replacement text is a lone TAB: PDFium (Chrome, Android) then
+-- skips them altogether instead of reading each as a stray character on a
+-- line of its own (it honours /ActualText, and drops a span whose text has
+-- nothing printable).
+local MARK_OPEN, MARK_CLOSE
+if W.pdf_literal then
+  local function literal(data)
+    local n = node.new(WHATSIT, W.pdf_literal)
+    n.mode, n.data = 1, data      -- 1 = "page": outside any text object
+    return n
+  end
+  MARK_OPEN = literal("/Span<</ActualText<FEFF0009>>>BDC")
+  MARK_CLOSE = literal("EMC")
+end
 local DEBUG = os.getenv("PDFCOPYTEXT_DEBUG") ~= nil   -- log every skipped box
 
 -- item:       occupies width (glyph, rule, box, glue, kern, math, annot): reordered
@@ -552,10 +697,52 @@ local function parse(head)
   return root, has_dir
 end
 
+-- font id -> { [mark slot] = carrier slot } (false: none)
+local carrier_cache = {}
+local function carriers_of(fid)
+  local c = carrier_cache[fid]
+  if c == nil then
+    local tf = font.getfont(fid)
+    c = (tf and tf.pdfcopytext_carriers) or false
+    carrier_cache[fid] = c
+  end
+  return c
+end
+
+-- Visible marks waiting to be drawn: { anchor = node at whose position the
+-- pen is at the base's left edge, mark = the glyph }. A "stretch" is a part of
+-- the line with one graphics state: it ends at anything that changes the state
+-- (colour, link, any whatsit). The marks of a stretch are drawn at its START
+-- (a { flush = list } entry put into `out` there), so a mark keeps its colour,
+-- stays inside its link and never sits between two words of the text.
+local deferred = {}
+local stretch_start = 1          -- index in `out` where the current stretch began
+local function flush_deferred(out)
+  if #deferred > 0 then
+    table.insert(out, stretch_start, { flush = deferred })
+    deferred = {}
+  end
+end
+-- call right after a state-changing node has been appended to `out`
+local function new_stretch(out) stretch_start = #out + 1 end
+
 local emit_group
 
+local function has_whatsit(list)
+  for _, m in ipairs(list) do
+    if m.id == WHATSIT then return true end
+  end
+  return false
+end
+
 local function emit_entry(e, rtl, out, drop)
-  for _, m in ipairs(e.pre) do out[#out + 1] = m end
+  if has_whatsit(e.pre) then
+    flush_deferred(out)
+    for _, m in ipairs(e.pre) do out[#out + 1] = m end
+    new_stretch(out)
+  else
+    for _, m in ipairs(e.pre) do out[#out + 1] = m end
+  end
   if e.n then
     local n = e.n
     -- LuaTeX's backend MIRRORS a glyph's xoffset in a right-to-left run
@@ -563,15 +750,33 @@ local function emit_entry(e, rtl, out, drop)
     -- with that in mind. The run is emitted left-to-right from now on, so
     -- flip the offset to keep every mark where it was.
     if rtl and n.id == GLYPH and n.xoffset ~= 0 then n.xoffset = -n.xoffset end
-    out[#out + 1] = n
-    if e.marks then
-      -- In the RTL box the mark followed its base and was placed at
-      -- (base's left edge - xoffset). Emitted after the base in a TLT box the
-      -- pen is at the base's RIGHT edge, so shift back by the base width too.
-      -- Extractors expect "base then mark", which this order preserves.
-      for _, m in ipairs(e.marks) do
-        if rtl then m.xoffset = -m.xoffset - n.width end
-        out[#out + 1] = m
+    if e.marks and rtl then
+      -- Visual order means the WHOLE run is mirrored, marks included: a mark
+      -- comes BEFORE its base in the stream (what HarfBuzz/Skia/Word emit), so
+      -- that an extractor reversing the run gets "base, mark" again. In the RTL
+      -- box the mark sat at (base's left edge - xoffset); the pen of the TLT box
+      -- is at the base's left edge when the mark is emitted, so just flip it.
+      -- With a carrier (see CARRIERS) the text goes here and the ink is deferred.
+      local cmap = carriers_of(n.font)
+      for i = #e.marks, 1, -1 do
+        local m = e.marks[i]
+        m.xoffset = -m.xoffset
+        local slot = cmap and m.font == n.font and cmap[m.char]
+        if slot then
+          local c = node.copy(m)            -- the text: blank, zero width, no offset
+          c.char, c.xoffset, c.yoffset = slot, 0, 0
+          out[#out + 1] = c
+          deferred[#deferred + 1] = { anchor = c, mark = m }   -- the ink: later
+          stats.carried = stats.carried + 1
+        else
+          out[#out + 1] = m
+        end
+      end
+      out[#out + 1] = n
+    else
+      out[#out + 1] = n
+      if e.marks then
+        for _, m in ipairs(e.marks) do out[#out + 1] = m end
       end
     end
   elseif e.dirgroup then
@@ -582,9 +787,13 @@ local function emit_entry(e, rtl, out, drop)
     emit_group(e, e.rtl, out, drop)
   else
     if not e.open then e.open = copy_open(e.open_src) end   -- continuation of a split span
+    flush_deferred(out)
     out[#out + 1] = e.open
+    new_stretch(out)
     emit_group(e, rtl, out, drop)
+    flush_deferred(out)
     if e.close then out[#out + 1] = e.close end            -- nil: closed in a later box
+    new_stretch(out)
   end
 end
 
@@ -595,7 +804,143 @@ function emit_group(g, rtl, out, drop)
   else
     for i = 1, #items do emit_entry(items[i], rtl, out, drop) end
   end
-  if g.post then for _, m in ipairs(g.post) do out[#out + 1] = m end end
+  if g.post and #g.post > 0 then
+    local state = has_whatsit(g.post)
+    if state then flush_deferred(out) end
+    for _, m in ipairs(g.post) do out[#out + 1] = m end
+    if state then new_stretch(out) end
+  end
+end
+
+-- TeX has no space characters: the gap between two words is glue, and a viewer
+-- has to guess from the size of the gap whether a space was meant (too tight a
+-- line: words run together; a zero-width glyph next to the gap: the space lands
+-- on the wrong side of it). So every interword glue of a rebuilt line is
+-- replaced by a real space glyph of the neighbouring font plus a kern for the
+-- rest of the gap: same width to the scaled point, but the space is now text.
+local SPACESKIP, XSPACESKIP = 13, 14
+local space_cache = {}
+local function space_width(fid)
+  local w = space_cache[fid]
+  if w == nil then
+    local tf = font.getfont(fid)
+    local c = tf and tf.characters and tf.characters[32]
+    -- only a real glyph of an OpenType font (TeX's 8-bit fonts have no space)
+    w = (c and c.index and c.width and c.width > 0 and tf.format ~= "type1" and c.width) or false
+    space_cache[fid] = w
+  end
+  return w
+end
+
+local function round(x) return math.floor(x + 0.5) end
+
+local function real_spaces(out, box)
+  local gs, sign, order = box.glue_set, box.glue_sign, box.glue_order
+  -- font of the nearest glyph: the one before in the stream, else the one after
+  local nextfont, f = {}, nil
+  for i = #out, 1, -1 do
+    local n = out[i]
+    if type(n) ~= "table" and n.id == GLYPH then f = n.font end
+    nextfont[i] = f
+  end
+  local res, prevfont = {}, nil
+  for i = 1, #out do
+    local n = out[i]
+    if type(n) == "table" then
+      res[#res + 1] = n
+    elseif n.id == GLYPH then
+      prevfont = n.font
+      res[#res + 1] = n
+    elseif n.id == GLUE and (n.subtype == SPACESKIP or n.subtype == XSPACESKIP) and not n.leader then
+      local fid = prevfont or nextfont[i]
+      local sw = fid and space_width(fid)
+      if sw then
+        local w = n.width
+        if sign == 1 and n.stretch_order == order then
+          w = w + round(n.stretch * gs)
+        elseif sign == 2 and n.shrink_order == order then
+          w = w - round(n.shrink * gs)
+        end
+        if w ~= sw then
+          local k = node.new(KERN)
+          k.kern = w - sw
+          res[#res + 1] = k
+        end
+        local g = node.new(GLYPH)
+        g.subtype, g.font, g.char = 256, fid, 32
+        g.attr = n.attr
+        res[#res + 1] = g
+        node.free(n)
+        stats.spaces = stats.spaces + 1
+      else
+        res[#res + 1] = n
+      end
+    else
+      res[#res + 1] = n
+    end
+  end
+  return res
+end
+
+-- Replace the { flush = ... } entries of `out` by the marks they hold. Each
+-- mark is reached with a kern from wherever the pen is, drawn at the place it
+-- had next to its base, and the pen is put back: nothing moves on the page.
+local function place_deferred(out, box)
+  local nodes, flushes = {}, {}
+  for i = 1, #out do
+    local o = out[i]
+    if type(o) == "table" then
+      flushes[#flushes + 1] = { at = #nodes + 1, list = o.flush }   -- before nodes[at]
+    else
+      nodes[#nodes + 1] = o
+    end
+  end
+  if #flushes == 0 then return out end
+  for i = 1, #nodes do
+    nodes[i].prev = nodes[i - 1]
+    nodes[i].next = nodes[i + 1]
+  end
+  -- x position (from the start of the list) of every node we need
+  local want = {}
+  for _, f in ipairs(flushes) do
+    for _, d in ipairs(f.list) do want[d.anchor] = true end
+    if nodes[f.at] then want[nodes[f.at]] = true end
+  end
+  local gs, sign, order = box.glue_set, box.glue_sign, box.glue_order
+  local xpos, x, from = {}, 0, nodes[1]
+  for i = 1, #nodes do
+    local n = nodes[i]
+    if want[n] then
+      if n ~= from then x = x + node.dimensions(gs, sign, order, from, n) end
+      xpos[n], from = x, n
+    end
+  end
+  local xend = x + node.dimensions(gs, sign, order, from)
+  local final, fi = {}, 1
+  for i = 1, #nodes + 1 do
+    while flushes[fi] and flushes[fi].at == i do
+      local pen = nodes[i] and xpos[nodes[i]] or xend
+      local cur = pen
+      local function move(to)
+        if to ~= cur then
+          local k = node.new(KERN)
+          k.kern = to - cur
+          final[#final + 1] = k
+          cur = to
+        end
+      end
+      if MARK_OPEN then final[#final + 1] = node.copy(MARK_OPEN) end
+      for _, d in ipairs(flushes[fi].list) do
+        move(xpos[d.anchor])
+        final[#final + 1] = d.mark
+      end
+      move(pen)
+      if MARK_CLOSE then final[#final + 1] = node.copy(MARK_CLOSE) end
+      fi = fi + 1
+    end
+    if nodes[i] then final[#final + 1] = nodes[i] end
+  end
+  return final
 end
 
 local flatten = node.flatten_discretionaries
@@ -638,7 +983,9 @@ local function process_hlist(box)
   if not rtl and not info then return end   -- plain LTR box: nothing to do
   root.rtl = rtl
   local out, drop = {}, {}
+  deferred, stretch_start = {}, 1
   emit_group(root, rtl, out, drop)
+  flush_deferred(out)
   if root.trailing then for _, t in ipairs(root.trailing) do out[#out + 1] = t end end
   if #out == 0 then return end
   if rtl then
@@ -669,6 +1016,8 @@ local function process_hlist(box)
       end
     end
   end
+  out = real_spaces(out, box)
+  out = place_deferred(out, box)
   for i = 1, #out do
     local n = out[i]
     n.prev = out[i - 1]
@@ -707,6 +1056,8 @@ luatexbase.add_to_callback("finish_pdffile", function()
   texio.write_nl("log", string.format(
     "pdf-copytext: %d hlists seen, %d rebuilt in visual order, %d left as is "
     .. "(%d with position-dependent literals, %d with a link/colour span continuing "
-    .. "on another line).",
-    stats.boxes, stats.reordered, stats.literal + stats.unbalanced, stats.literal, stats.unbalanced))
+    .. "on another line); %d combining marks carried inline, %d interword spaces "
+    .. "written as space glyphs.",
+    stats.boxes, stats.reordered, stats.literal + stats.unbalanced, stats.literal, stats.unbalanced,
+    stats.carried, stats.spaces))
 end, "pdf-copytext.report")

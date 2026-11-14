@@ -24,7 +24,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
@@ -51,9 +51,9 @@ jobs:
           echo "$BIN_DIR" >> "$GITHUB_PATH"
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: '3.14'
 
       - name: Install Python deps (PyMuPDF crops figures to SVG/PDF)
         run: pip install -r requirements.txt
@@ -77,13 +77,12 @@ jobs:
       # and gives up before a minimal TinyTeX catches up (that was the render failure).
       # The full set was derived from a local render's index.log. No `|| true`, so a
       # genuine failure surfaces instead of being masked. tlmgr also pulls any deps.
+      # The list itself lives in tools/tex-packages.txt (first column), shared
+      # with tools/setup_windows.ps1 and tools/check_env.py so a new computer and
+      # CI install exactly the same set.
       - name: Install LaTeX packages
         run: |
-          tlmgr install \
-            fontspec babel luatexbase ctablestack luaotfload unicode-math geometry pgf pgfplots \
-            xcolor amsmath amsfonts mathtools fancyvrb fvextra framed pdfpages koma-script lm lm-math \
-            bookmark booktabs caption environ eso-pic float fontawesome5 intcalc lineno lualatex-math \
-            mdwtools microtype pdfcol pdflscape tcolorbox tikzfill trimspaces upquote
+          tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
 
       # The book loads several fonts BY NAME (Latin Modern Mono/Math, FontAwesome5)
       # plus a luaotfload fallback for Persian-in-code. On a fresh CI TinyTeX the
@@ -164,8 +163,37 @@ jobs:
           if [ -z "$epub" ]; then echo "::error:: no .epub in _book/"; ls -la _book; exit 1; fi
           echo "EPUB OK: $epub ($(du -h "$epub" | cut -f1))"
 
+      # The Kindle edition. Kindle cannot render this book's MathML (Enhanced
+      # Typesetting has no Persian) or its 227 SVGs, so tools/build_kindle_epub.py
+      # derives a second EPUB with the math as Unicode text + PNG and the figures
+      # as PNG. It reuses the LaTeX toolchain and PyMuPDF already installed above,
+      # and lands in _book/ so the site offers it alongside the other formats.
+      - name: Build the Kindle EPUB
+        run: python tools/build_kindle_epub.py
+
+      # Validate the containers the way Apple Books' and KDP's ingestion do.
+      # `quarto render` has already run tools/fix_epub.py (project post-render),
+      # which repairs what Pandoc's EPUB writer leaves behind; epubcheck is the
+      # independent proof. Both books currently pass with 0 errors and 0 warnings,
+      # so this is a real gate, not advisory — a store-rejecting defect should stop
+      # the pipeline. The full report goes to the job summary either way.
+      - name: Validate the EPUBs (epubcheck)
+        run: |
+          set -euo pipefail
+          # Same script developers run locally (it fetches epubcheck into .tools/
+          # and copies each book to an ASCII name first — the JVM cannot open the
+          # Persian file name). Kindle Previewer is Windows-only, so CI gets the
+          # epubcheck half; run the full thing locally before uploading to KDP.
+          {
+            echo '### epubcheck'
+            echo '```'
+            python tools/verify_epub.py --epubcheck-only 2>&1 | tee report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          grep -q "all checks passed" report.txt
+
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _book
 
@@ -178,4 +206,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

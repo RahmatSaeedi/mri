@@ -16,6 +16,12 @@ ToUnicode, ZWNJ kept). Two modes:
      prints the first characters so the reading order can be judged. Good output:
      presentation-forms=0, zwnj>0 for a Persian page, text reads in logical order.
 
+     NOTE: these libraries are only a first approximation of what a *viewer*
+     copies. The applications differ from them and from each other (Chrome's
+     PDFium build, Edge's own engine, Firefox's pdf.js): after a change to the
+     text pipeline, open the PDF in the browsers and paste a few lines with
+     ezafe marks, Latin words and inline math.
+
   2) Geometry equivalence of two renders of the same source (before/after a
      change that is only supposed to alter the content stream, not the layout):
 
@@ -40,7 +46,7 @@ import sys
 import unicodedata
 
 try:
-    import fitz  # PyMuPDF
+    import pymupdf as fitz  # PyMuPDF
 except ImportError:  # pragma: no cover
     sys.exit("pip install pymupdf")
 
@@ -75,7 +81,10 @@ def glyph_rows(page):
             for sp in ln["spans"]:
                 for ch in sp["chars"]:
                     c = ch["c"]
-                    if c.strip() == "" or ord(c) in (0x200C, 0x200D):
+                    # U+200B: the *ink* of a combining mark (theme/pdf-copytext.lua maps
+                    # it to ZERO WIDTH SPACE; its text is carried by a blank glyph next
+                    # to the base, which is reported under the mark's own code point).
+                    if c.strip() == "" or ord(c) in (0x200B, 0x200C, 0x200D):
                         continue
                     rows[(sp["font"], round(sp["size"], 1), round(ch["origin"][1], 1))].append((ch["origin"][0], c))
     for k in rows:

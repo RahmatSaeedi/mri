@@ -1,7 +1,32 @@
-# Quarto build outputs
+# Everything listed here is generated or personal and is rebuilt by the tools;
+# docs/BUILD.md section 7 lists what recreates each entry.
+
+# Quarto build outputs. Never commit these: _book/ is ~400 MB (the Kindle
+# Previewer .kpf alone is ~260 MB, over GitHub's 100 MB per-file limit, so a
+# push containing it is rejected), and CI rebuilds and deploys them anyway.
+/_book/kindle-preview/
 /_site/
-/_book/
 /.quarto/
+# left behind only if tools/build_all.py / check_env.py is interrupted mid-probe
+/_book.locktest/
+# a failed PDF render can leave the intermediate LaTeX in the project root
+/index.tex
+# per-document Quarto resource folders (render scratch)
+/chapters/*_files/
+/appendices/*_files/
+/index_files/
+
+# Claude Code: personal, machine-specific settings (permission rules,
+# absolute paths), never shared. To share project settings with others later,
+# replace /.claude/ by /.claude/settings.local.json and commit .claude/settings.json.
+/.claude/
+CLAUDE.local.md
+
+# LaTeX intermediates for the Kindle edition's rasterised math
+/.kindle-build/
+# Portable Java + epubcheck, fetched by `python tools/verify_epub.py --install-tools`
+/.tools/
+
 *.html
 !_extensions/**/*.html
 # theme/*.html are source includes (e.g. mathjax-config.html), not rendered output:
@@ -27,6 +52,7 @@
 *.toc
 *.out
 *.synctex.gz
+*.synctex(busy)
 *.fls
 *.fdb_latexmk
 *.bbl
@@ -55,6 +81,7 @@ venv/
 # OS / editor
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
 
