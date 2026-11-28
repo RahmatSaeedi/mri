@@ -29,6 +29,7 @@ build_book:
     - .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt
   script:
     - set -euo pipefail
+    - set -euo pipefail
     - DEB_URL="$(curl -fsSL https://api.github.com/repos/quarto-dev/quarto-cli/releases/latest | python3 -c 'import sys, json; data = json.load(sys.stdin); print(next(a["browser_download_url"] for a in data["assets"] if a["name"].endswith("-linux-amd64.deb")))')"
     - curl -fSL -o quarto.deb "$DEB_URL"
     - dpkg-deb --info quarto.deb >/dev/null
