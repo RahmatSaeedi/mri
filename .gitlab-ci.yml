@@ -13,9 +13,12 @@ build_book:
     paths:
       - .cache/pip/
   before_script:
-    - apt-get update && apt-get install -y --no-install-recommends
+    - |
+      set -euo pipefail
+      apt-get update && apt-get install -y --no-install-recommends
         curl ca-certificates git make python3 python3-pip python3-venv
-        fontconfig perl default-jre-headless
+        fontconfig perl default-jre-headless xz-utils
+      rm -rf /var/lib/apt/lists/*
     - |
       set -euo pipefail
       DEB_URL="$(curl -fsSL https://api.github.com/repos/quarto-dev/quarto-cli/releases/latest | python3 -c 'import sys, json; data = json.load(sys.stdin); print(next(a["browser_download_url"] for a in data["assets"] if a["name"].endswith("-linux-amd64.deb")))')"
@@ -29,11 +32,17 @@ build_book:
       TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
       export PATH="$(dirname "$TLMGR"):$PATH"
       tlmgr update --self
-      tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
+      PKGS="$(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')"
+      if [ -n "$PKGS" ]; then
+        tlmgr install $PKGS
+      fi
       export OSFONTDIR="$PWD/fonts"
       luaotfload-tool --update --force
-    - python3 -m venv .venv
-    - .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt
+    - |
+      set -euo pipefail
+      python3 -m venv .venv
+      .venv/bin/pip install --upgrade pip
+      .venv/bin/pip install -r requirements.txt
   script:
     - |
       set -euo pipefail
