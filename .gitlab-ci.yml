@@ -1,0 +1,58 @@
+stages:
+  - build
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+build_book:
+  stage: build
+  image: debian:bookworm-slim
+  cache:
+    key: "${CI_COMMIT_REF_SLUG}-pip"
+    paths:
+      - .cache/pip/
+  before_script:
+    - apt-get update && apt-get install -y --no-install-recommends
+        curl ca-certificates git make python3 python3-pip python3-venv
+        fontconfig perl default-jre-headless
+    - curl -sSL -o quarto.deb "https://github.com/quarto-dev/quarto-cli/releases/latest/download/quarto-linux-amd64.deb"
+    - apt-get install -y --no-install-recommends ./quarto.deb && rm -f quarto.deb
+    - quarto install tinytex --no-prompt
+    - TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
+    - export PATH="$(dirname "$TLMGR"):$PATH"
+    - tlmgr update --self
+    - tlmgr install $(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')
+    - export OSFONTDIR="$PWD/fonts"
+    - luaotfload-tool --update --force
+    - python3 -m venv .venv
+    - .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt
+  script:
+    - set -euo pipefail
+    - make -C diagrams PYTHON="$PWD/.venv/bin/python"
+    - quarto render
+    - test -n "$(find _book -maxdepth 1 -name '*.epub' | head -n1)"
+    - .venv/bin/python tools/build_kindle_epub.py
+    - .venv/bin/python tools/verify_epub.py --epubcheck-only
+    - rm -rf public && mkdir -p public
+    - cp -r _book/* public/
+    - test -f public/index.html
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 day
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+pages:
+  stage: deploy
+  image: alpine:latest
+  dependencies:
+    - build_book
+  script:
+    - echo "Deploying public/ to GitLab Pages"
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
