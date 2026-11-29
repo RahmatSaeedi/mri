@@ -15,8 +15,8 @@ build_book:
   before_script:
     - |
       set -euo pipefail
-      apt-get update && apt-get install -y --no-install-recommends
-        curl ca-certificates git make python3 python3-pip python3-venv
+      apt-get update && apt-get install -y --no-install-recommends \
+        curl ca-certificates git make python3 python3-pip python3-venv \
         fontconfig perl default-jre-headless xz-utils
       rm -rf /var/lib/apt/lists/*
     - |
