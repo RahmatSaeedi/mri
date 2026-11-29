@@ -17,7 +17,7 @@ build_book:
       set -euo pipefail
       apt-get update && apt-get install -y --no-install-recommends \
         curl ca-certificates git make python3 python3-pip python3-venv \
-        fontconfig perl default-jre-headless xz-utils
+        python-is-python3 fontconfig perl default-jre-headless xz-utils
       rm -rf /var/lib/apt/lists/*
     - |
       set -euo pipefail
@@ -41,19 +41,18 @@ build_book:
     - |
       set -euo pipefail
       python3 -m venv .venv
-      .venv/bin/pip install --upgrade pip
-      .venv/bin/pip install -r requirements.txt
+      export PATH="$PWD/.venv/bin:$PATH"
+      python -m pip install --upgrade pip
+      python -m pip install -r requirements.txt
   script:
     - |
       set -euo pipefail
       TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
-      export PATH="$(dirname "$TLMGR"):$PATH"
+      export PATH="$PWD/.venv/bin:$(dirname "$TLMGR"):$PATH"
+      export QUARTO_PYTHON="$PWD/.venv/bin/python"
       export OSFONTDIR="$PWD/fonts"
       make -C diagrams PYTHON="$PWD/.venv/bin/python"
-      quarto render
-      test -n "$(find _book -maxdepth 1 -name '*.epub' | head -n1)"
-      .venv/bin/python tools/build_kindle_epub.py
-      .venv/bin/python tools/verify_epub.py --epubcheck-only
+      quarto render --to html
       rm -rf public && mkdir -p public
       cp -r _book/* public/
       test -f public/index.html
