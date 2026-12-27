@@ -167,7 +167,8 @@ def main():
     for name in ("Vazirmatn-Regular.ttf", "Vazirmatn-Bold.ttf"):
         os.makedirs(os.path.join(out, "fonts"), exist_ok=True)
         shutil.copy2(os.path.join(ROOT, "fonts", name), os.path.join(out, "fonts", name))
-    placed = {name: place_files(name, folder, a.volumes, a.release, out)
+    # with --downloads nothing is placed: git tracks old files of the first book in `_book`
+    placed = {name: 0 if a.downloads else place_files(name, folder, a.volumes, a.release, out)
               for name, folder in (("first", a.first), ("companion", a.companion))}
     linked = (add_home(os.path.join(out, "first"), "companion", "کتاب همراه"),
               add_home(os.path.join(out, "companion"), "first", "کتاب نخست"))
