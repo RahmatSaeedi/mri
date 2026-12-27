@@ -1,0 +1,14 @@
+% Chapter 65: tree
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, minimum width=46mm] (t) at (60mm,0) {کسی در هوای کم‌اکسیژن};
+  \node[blkD, minimum width=16mm, minimum height=8mm] (and) at (60mm,-15mm) {و};
+  \node[blkWarn, minimum width=42mm] (g) at (92mm,-31mm) {گاز وارد اتاق می‌شود}; \node[blkWarn, minimum width=42mm] (p) at (16mm,-31mm) {شخص هنوز در اتاق است};
+  \node[blkD, minimum width=16mm, minimum height=8mm] (a2) at (92mm,-46mm) {و}; \node[blkD, minimum width=16mm, minimum height=8mm] (o) at (16mm,-46mm) {یا};
+  \node[blk, minimum width=27mm, align=center] (q) at (110mm,-63mm) {کوئنچ، خودبه‌خود\\یا با دکمه}; \node[blk, minimum width=27mm, align=center] (l) at (79mm,-63mm) {لوله روزنه دارد\\یا گرفته است};
+  \node[blk, minimum width=27mm, align=center] (m) at (46mm,-63mm) {منتظر هشدار\\مانده است}; \node[blk, minimum width=27mm, align=center] (d) at (-14mm,-63mm) {نمی‌تواند\\بیرون برود}; \node[blk, minimum width=27mm, align=center] (h) at (16mm,-63mm) {برای کمک\\وارد شده است};
+  \draw[flow] (and) -- (t); \draw[flow] (g) |- (and); \draw[flow] (p) |- (and); \draw[flow] (a2) -- (g); \draw[flow] (o) -- (p);
+  \draw[flow] (q) |- (a2); \draw[flow] (l) |- (a2); \draw[flow] (m) |- (o); \draw[flow] (d) |- (o); \draw[flow] (h) -- (o);
+\end{tikzpicture}}
+\end{document}

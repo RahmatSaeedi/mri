@@ -1,0 +1,33 @@
+normal wire 41.1 mV/m; zone grows 11.4 m/s: 467 mV after 1 s per second, one
+    turn wide only
+  model: 10.0 V after 0.20 s
+  model: 100.0 V after 0.71 s
+  one wire only: 0.1 V after 0.21 s; ramp 10 V on the magnet, half on each
+    side: imbalance 1 % = 50 mV
+switch 20 ohm, 62 m of 1 mm2, 500 A: 10 kV, 5 MW, 4 to 300 K after about 9 ms
+    at 720 MJ/m3 (copper)
+  with diodes, 12 V across it: 0.60 A in the switch, 7.2 W; diodes 6 kW at
+    first
+  diodes at 1 V each, 3 in series, decay of case passive 2: 13 kJ
+  healthy coils, only the diodes: 3 V over L gives 0.034 A/s, 4.1 h, 1.5 kW at
+    first; switch at 3 V: 0.45 W
+largest dB/dt at the centre: button 0.33 T/s, passive 2 0.32 T/s
+  field lag of the steel tube 0.39 mT
+  aluminium tube 0.48 m, 3 mm, uncut, passive 0: 116 kPa outwards at 5.5 s, 50
+    kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, passive 1: 116 kPa outwards at 4.7 s, 50
+    kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, passive 2: 116 kPa outwards at 5.2 s, 50
+    kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, passive 3: 116 kPa outwards at 5.4 s, 50
+    kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, one dead 2: 117 kPa outwards at 5.4 s,
+    50 kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, button: 118 kPa outwards at 3.6 s, 50
+    kA/m, field 2.3 T, 54 K, hoop stress 19 MPa
+  aluminium tube 0.48 m, 3 mm, uncut, closed 2: 91 kPa outwards at 8.0 s, 41
+    kA/m, field 2.2 T, 54 K, hoop stress 15 MPa
+  ring of 0.2 m radius: 41 mV; field in the body 33 mV/m; share of 20 T/s:
+    0.016
+REBCO tape 4 mm, 40 um copper, 100 A, 3 cm/s: 100 mV after 0.5 s, middle then
+    218 K; 300 K after 0.6 s; NbTi is 190 times faster

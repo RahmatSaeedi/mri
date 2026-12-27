@@ -1,0 +1,5 @@
+32 loops, one loop of 4.71 cm: emf 31486.9 uV peak, R 6.76 ohm, available
+    -17.4 dBm; at 50 ohm 85630 uV open
+noise in 200 kHz -120.5 dBm; signal over noise 103.1 dB; after 28.0 dB 10.6
+    dBm
+0.5 V peak to peak in 50 ohm = -2.0 dBm

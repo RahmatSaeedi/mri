@@ -1,0 +1,74 @@
+{
+  "loop_resistance_thick_bench": {
+    "value": 0.008824,
+    "unit": "ohm",
+    "note": "loop radius 5 cm, tube 6 mm, with capacitors of Q 1000, 2.129 MHz, nothing near",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "loop_resistance_thick_clinical": {
+    "value": 0.2584,
+    "unit": "ohm",
+    "note": "the same at 127.7 MHz, with radiation",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "load_resistance_bench": {
+    "value": 0.005005,
+    "unit": "ohm",
+    "note": "salt water 0.7 S/m, 1 cm from a loop of radius 5 cm, 2.129 MHz",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "load_resistance_clinical": {
+    "value": 12.968,
+    "unit": "ohm",
+    "note": "the same at 127.7 MHz, full wave",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_gain_thick_bench": {
+    "value": 1.877,
+    "unit": "",
+    "note": "tube 6 mm against wire 1 mm, radius 5 cm, point 5 cm from the loop plane",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_gain_thick_clinical": {
+    "value": 1.013,
+    "unit": "",
+    "note": "the same at 127.7 MHz",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "best_radius_bench": {
+    "value": 0.0398,
+    "unit": "m",
+    "note": "point 5 cm from the loop plane, tube 6 mm, load 1 cm away",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "best_radius_clinical": {
+    "value": 0.0176,
+    "unit": "m",
+    "note": "the same at 127.7 MHz",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  },
+  "loop_field_per_root_watt_clinical": {
+    "value": 9.65e-07,
+    "unit": "T/W^0.5",
+    "note": "rotating part, thick loop, radius 5 cm, 5 cm from its plane, loaded",
+    "tag": "computed",
+    "source": "companion/ch32/coil.py",
+    "retrieved": "2026-12-24"
+  }
+}

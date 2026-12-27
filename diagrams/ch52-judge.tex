@@ -1,0 +1,22 @@
+% Layout C for the reader to judge, 50 x 40 mm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=1.85mm, y=1.85mm]
+  \draw[draw=cInkB, line width=0.8pt, fill=cFill] (0,0) rectangle (50,40);
+  \draw[draw=c2, line width=1.85mm] (4.5,26.5) -- (40.5,26.5);
+  \draw[draw=c4, line width=1.85mm] (4.5,20.5) -- (44.5,20.5);
+  \draw[draw=c4, line width=1mm] (44.5,20.5) -- (44.5,6.5);
+  \draw[draw=c5, line width=1pt, densely dashed] (24,8) rectangle (25,32);
+  \node[blkB, minimum width=9mm, minimum height=8mm] at (4.5,26.5) {۱};
+  \node[blkB, minimum width=9mm, minimum height=8mm] at (40.5,26.5) {۲};
+  \node[blkD, minimum width=9mm, minimum height=8mm] at (4.5,20.5) {۳};
+  \node[blkD, minimum width=9mm, minimum height=8mm] at (44.5,20.5) {۴};
+  \node[blkD, minimum width=9mm, minimum height=8mm] at (44.5,6.5) {۵};
+  \node[anchor=west] at (25.6,31.5) {شیار صفحه زمین (پشت برد)};
+  \node[anchor=south] at (14,28) {ورودی}; \node[anchor=north] at (14,19) {تغذیه ۱۲ ولت};
+  \draw[dimline] (50.8,20.5) -- node[right] {۱۴ میلی‌متر} (50.8,6.5);
+  \draw[flowinfo] (-1.5,12) -- node[above, note] {سیم‌پیچ} (-9,12);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

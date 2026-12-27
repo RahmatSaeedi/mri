@@ -1,0 +1,11 @@
+- {id: ch32-b1, kind: bullet, text: "Develop resonance, B1 fields, reciprocity, and the coil noise/SNR picture.", sections: [sec-ch32-a-resonance, sec-ch32-c-field, sec-ch32-d-signal, sec-ch32-e-rotating, sec-ch32-f-noise, sec-ch32-h-frequency]}
+- {id: ch32-b2, kind: bullet, text: "Set up the design framework for transmit/receive coils.", sections: [sec-ch32-b-match, sec-ch32-g-measure, sec-ch32-i-radius, sec-ch32-j-choice]}
+- {id: ch32-x1, kind: audit, text: "Old chapter: RLC resonance, Q, bandwidth, ring-down", sections: [sec-ch32-a-resonance, sec-ch32-exercises]}
+- {id: ch32-x2, kind: audit, text: "Old chapter: tuning and matching network", sections: [sec-ch32-b-match]}
+- {id: ch32-x3, kind: audit, text: "Old chapter: field of a loop, off-axis field", sections: [sec-ch32-c-field, sec-ch32-e-rotating]}
+- {id: ch32-x4, kind: audit, text: "Old chapter: rotating components, linear against quadrature", sections: [sec-ch32-e-rotating, sec-ch32-l-quadrature]}
+- {id: ch32-x5, kind: audit, text: "Old chapter: reciprocity with the general proof", sections: [sec-ch32-d-signal, sec-ch32-derivations]}
+- {id: ch32-x6, kind: audit, text: "Old chapter: coil and sample resistance, crossover, loaded and unloaded Q", sections: [sec-ch32-f-noise, sec-ch32-g-measure, sec-ch32-h-frequency]}
+- {id: ch32-x7, kind: audit, text: "Old chapter: size of a surface coil", sections: [sec-ch32-i-radius]}
+- {id: ch32-x8, kind: audit, text: "Old chapter: distributed capacitors", sections: [sec-ch32-j-choice]}
+- {id: ch32-x9, kind: audit, text: "Old chapter: coupled loops", sections: [sec-ch32-k-pair]}

@@ -1,0 +1,10 @@
+measured SNR / true SNR (mean of 400 trials; spread of one trial)
+case      ROI std        background std  background mean  difference
+plain   1.00 +- 0.03   1.00 +- 0.04   1.00 +- 0.03   1.00 +- 0.03
+shade   0.66 +- 0.02   1.00 +- 0.04   1.00 +- 0.03   1.00 +- 0.04
+sos     1.03 +- 0.04   0.95 +- 0.03   0.32 +- 0.00   1.03 +- 0.04
+map     1.00 +- 0.03   1.51 +- 0.06   1.50 +- 0.04   1.01 +- 0.04
+uncorrected background std: factor 1.526
+8 channels: empty mean 3.938 sigma, std 0.701; 32 channels: mean 7.969
+SNR per volume and time: voxel 1x1x3 -> 1 mm cube needs 9 times the time
+relative error of a standard deviation from 400 values 0.035

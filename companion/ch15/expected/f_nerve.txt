@@ -1,0 +1,38 @@
+effective radius 0.34 m; from a measured coil 20/59.5 = 0.336 m, 20.9/59.5 =
+    0.351 ms
+swing 60 mT/m at 200: ts 0.30 ms, dB/dt 68 T/s, threshold 44.0, normal 35.2
+  30 at 200 LR: ts 0.30 ms, output 54.4, limit 35.2 T/s, ratio 1.545
+  30 at 200 AP: ts 0.30 ms, output 68.0, limit 35.2 T/s, ratio 1.932
+  45 at 200 LR: ts 0.45 ms, output 54.4, limit 28.8 T/s, ratio 1.889
+  45 at 200 AP: ts 0.45 ms, output 68.0, limit 28.8 T/s, ratio 2.361
+  chosen LR: ts 0.32 ms, output 31.7, limit 34.0 T/s, ratio 0.932
+  chosen AP: ts 0.32 ms, output 39.6, limit 34.0 T/s, ratio 1.165
+  shortest line LR, r 0.20 m: 0.3664 ms with 36.0 mT/m, 200.0 T/m/s; 64 lines
+    23.45 ms; +-30 at 200 gives 0.91
+  shortest line LR, r 0.25 m: 0.3996 ms with 24.0 mT/m, 200.0 T/m/s; 64 lines
+    25.57 ms; +-30 at 200 gives 1.14
+  shortest line LR, r 0.30 m: 0.4545 ms with 21.2 mT/m, 154.0 T/m/s; 64 lines
+    29.09 ms; +-30 at 200 gives 1.36
+  shortest line LR, r 0.34 m: 0.4955 ms with 19.9 mT/m, 126.0 T/m/s; 64 lines
+    31.71 ms; +-30 at 200 gives 1.55
+  shortest line AP, r 0.20 m: 0.3996 ms with 24.0 mT/m, 200.0 T/m/s; 64 lines
+    25.57 ms; +-30 at 200 gives 1.14
+  shortest line AP, r 0.25 m: 0.4676 ms with 20.7 mT/m, 144.1 T/m/s; 64 lines
+    29.93 ms; +-30 at 200 gives 1.42
+  shortest line AP, r 0.30 m: 0.5294 ms with 18.9 mT/m, 108.3 T/m/s; 64 lines
+    33.88 ms; +-30 at 200 gives 1.70
+  shortest line AP, r 0.34 m: 0.5752 ms with 17.8 mT/m, 89.9 T/m/s; 64 lines
+    36.82 ms; +-30 at 200 gives 1.93
+  LR, machine of 200 mT/m and 1000 T/m/s: 31.71 ms
+  line LR: 58.8 (ts + 0.36); full slew allowed up to swing 30.0 mT/m,
+    amplitude 15.0
+  line AP: 47.1 (ts + 0.36); full slew allowed up to swing 22.2 mT/m,
+    amplitude 11.1
+shortest line on the raster: 0.50 ms (ramp 0.13, flat 0.24), 64 lines 32.0 ms
+chosen line: T 0.5200 ms, peak 18.64 mT/m, ramp 0.1600, flat 0.2000, slew
+    116.5, 64 lines 33.28 ms
+  blip of 0.06 ms: peak 3.50 mT/m, slew 117, own ratio 0.190, together 0.951
+    (alone 0.932); kx moves 0.50 steps in half of it
+  blip of 0.32 ms: peak 0.66 mT/m, slew 4, own ratio 0.027, together 0.932
+    (alone 0.932); kx moves 14.22 steps in half of it
+cardiac limit at 0.3 ms: 65 T/s; bench at 5 cm: 1.5 T/s

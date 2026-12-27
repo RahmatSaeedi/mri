@@ -1,0 +1,7 @@
+phase cut to P bits: worst line -56.3 dB (P = 10)
+phase cut to P bits: worst line -68.3 dB (P = 12)
+phase cut to P bits: worst line -80.4 dB (P = 14)
+phase cut to P bits: worst line -92.4 dB (P = 16)
+   counted by a spectrum, P = 10: -56.3 dB
+supply at 304.9 kHz: harmonic 7 at 2134.3 kHz, 5426 Hz from the reference;
+    pixel 312 Hz: column 17.4

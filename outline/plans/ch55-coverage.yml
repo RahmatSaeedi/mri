@@ -1,0 +1,6 @@
+- {id: ch55-b1, kind: bullet, text: "Integrate subsystems and obtain a first MR signal/image; debug the full chain.", sections: [sec-ch55-b-order, sec-ch55-c-interface, sec-ch55-f-halving, sec-ch55-i-answer]}
+- {id: ch55-b2, kind: bullet, text: "Document the integration bring-up procedure.", sections: [sec-ch55-b-order, sec-ch55-j-notes]}
+- {id: ch55-x1, kind: audit, text: "Old chapter: level budget and receiver noise", sections: [sec-ch55-a-expect, sec-ch55-d-noise]}
+- {id: ch55-x2, kind: audit, text: "Old chapter: frequency sweep", sections: [sec-ch55-g-search]}
+- {id: ch55-x3, kind: audit, text: "Old chapter: flip calibration, echo, projection, first picture", sections: [sec-ch55-h-ladder]}
+- {id: ch55-x4, kind: audit, text: "Old chapter: halving and symptom table", sections: [sec-ch55-e-peak, sec-ch55-f-halving]}

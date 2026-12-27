@@ -1,0 +1,11 @@
+% One ring capacitor with an inductor and a PIN diode in parallel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{circuitikz}[>=Stealth, font=\small, line width=0.6pt]
+  \ctikzset{bipoles/length=9mm}
+  \draw[c2, line width=2pt] (-4,0) -- (-2.4,0); \draw[c2, line width=2pt] (2.4,0) -- (4,0);
+  \draw (-2.4,0) to[C, l={$42\ \mathrm{pF}$}] (2.4,0);
+  \draw (-2.4,0) -- (-2.4,-1.6) to[L, l_={$37\ \mathrm{nH}$}] (0,-1.6) to[D] (2.4,-1.6) -- (2.4,0);
+  \node[anchor=north] at (1.2,-1.95) {دیود پین}; \node[anchor=west] at (4.2,0) {به میله بعدی}; \node[anchor=east] at (-4.2,0) {به میله قبلی};
+\end{circuitikz}}
+\end{document}

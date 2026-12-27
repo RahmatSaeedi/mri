@@ -1,0 +1,14 @@
+% Field after the air became 2 K warmer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, height=58mm, xmin=0, xmax=240, ymin=-2700, ymax=0, xtick={0,60,120,180,240}, ytick={-2400,-1800,-1200,-600,0},
+      xlabel={زمان پس از گرم شدن هوا ($\mathrm{min}$)}, ylabel={تغییر میدان ($\mathrm{ppm}$)}]
+    \addplot[s1] table[col sep=comma, x=t, y=p] {data/ch26-drift.csv};
+    \draw[s5] (axis cs:0,-360) -- (axis cs:240,-360);
+    \node[text=cInk, font=\footnotesize, anchor=south] at (axis cs:170,-350) {تغییر مجاز میان دو اندازه‌گیری بسامد};
+    \draw[sLimit] (axis cs:0,-2400) -- (axis cs:240,-2400);
+    \node[text=cInkB, font=\footnotesize, anchor=north] at (axis cs:120,-2420) {مقدار نهایی برای ۲ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

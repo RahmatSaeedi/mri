@@ -1,0 +1,12 @@
+twelve modules store 1693 J at 65 V: at most 7.9 J/kg in 75 kg; at full power
+    empty after 52 ms
+full power: 23951 W x 0.794 (1 dB) x 0.6 / 75 kg = 152.2 W/kg; supply 1000 W x
+    0.73 x 0.794 x 0.6 / 75 = 4.64
+supply limited to 1000 W (protocol needs about 400 W): then 4.64 W/kg; 40 J/kg
+    after 6.9 s instead of 0.26 s; ratio 26
+bench pulse needs 0.66 W at 20 uT; amplifier 50 W is 76 times, 2 W is 3.0
+    times
+weight 90 typed, 60 true: shown 0.93, true 1.40 W/kg, ratio 1.50
+alarm with 1 % real: chance of at least one real among n ignored: 1: 0.01, 10:
+    0.10, 50: 0.39, 100: 0.63
+the same with 15 % real: 1: 0.15, 5: 0.56, 10: 0.80

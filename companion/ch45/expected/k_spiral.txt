@@ -1,0 +1,10 @@
+spiral 25.8 ms; difference of the magnitude in the head (%)
+smooth field, -92 to 38 Hz, 3.4 turns; head: no correction 14, conjugate phase
+    2
+  2 base frequencies: 59.3 % away from the pixel-by-pixel sum
+  3 base frequencies: 33.0 % away from the pixel-by-pixel sum
+  5 base frequencies: 18.1 % away from the pixel-by-pixel sum
+  7 base frequencies: 0.9 % away from the pixel-by-pixel sum
+  9 base frequencies: 0.1 % away from the pixel-by-pixel sum
+sinus field, -3 to 159 Hz, 4.2 turns; within 30 mm of the sinus: no correction
+    25, conjugate phase 71

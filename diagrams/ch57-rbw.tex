@@ -1,0 +1,10 @@
+% A line and noise at two widths of the filter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=56mm, xmin=-150, xmax=150, ymin=-126, ymax=-100, xtick={-100,0,100}, ytick={-120,-110,-100}, xlabel={فاصله از بسامد خط ($\mathrm{kHz}$)}, ylabel={توان نمایش‌داده‌شده ($\mathrm{dBm}$)}]
+    \addplot[s2] table[col sep=comma, x=f, y=wide] {data/ch57-rbw.csv}; \addplot[s1] table[col sep=comma, x=f, y=narrow] {data/ch57-rbw.csv};
+    \node[anchor=south west] at (axis cs:55,-109) {پهنای $30\ \mathrm{kHz}$}; \node[anchor=south west] at (axis cs:55,-119) {پهنای $3\ \mathrm{kHz}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

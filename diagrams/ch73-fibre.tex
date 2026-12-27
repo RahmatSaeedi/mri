@@ -1,0 +1,33 @@
+% The dipole average along a fibre and the measured angles.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, scale only axis, width=90mm, height=34mm, xmin=0, xmax=90, ymin=0, ymax=52, xtick={0,30,54.7,70,90}, xticklabels={$0$,$30$,$54.7$,$70$,$90$}, xlabel={زاویه رشته با میدان (درجه)}, ylabel={زمان واهلش ($\mathrm{ms}$)}]
+    \addplot[s3] table[col sep=comma, x=angle, y=rho] {data/ch73-angle.csv};
+    \addplot[only marks, mark=o, mark size=2.4pt, c3, line width=0.9pt] coordinates {(30,22.7) (70,37.5) (90,29.3)};
+    \addplot[only marks, mark=*, mark size=2.2pt, c3] coordinates {(0,13.6) (55,48.4)};
+    \addplot[s4] table[col sep=comma, x=angle, y=wu] {data/ch73-angle.csv};
+    \addplot[s2] table[col sep=comma, x=angle, y=du] {data/ch73-angle.csv};
+    \node[anchor=west, font=\footnotesize] at (axis cs:91,29.5) {$T_{1\rho}$، گروه ب};
+    \node[anchor=west, font=\footnotesize] at (axis cs:91,10.6) {$T_2^*$، گروه ب};
+    \node[anchor=west, font=\footnotesize] at (axis cs:91,4) {$T_2^*$، گروه الف};
+  \end{axis}
+  % above: one fibre and two protons beside it, at 0, 54.7 and 90 degrees
+  \foreach \x/\t/\f in {0/0/2, 54.7/54.7/0, 90/90/-1} {
+    \begin{scope}[shift={(\x mm,53mm)}, rotate=-\t]
+      \draw[draw=c2, fill=c2!18, line width=0.6pt, rounded corners=2pt] (-2mm,-11mm) rectangle (2mm,11mm);
+      \draw[densely dotted, cInkB, line width=0.7pt] (6mm,-5mm) -- (6mm,5mm);
+      \coordinate (p) at (6mm,-5mm);
+      \coordinate (q) at (6mm,5mm);
+    \end{scope}
+    \fill[cInk] (p) circle (1.1mm);
+    \draw[cInk, fill=white, line width=0.7pt] (q) circle (1.1mm);
+    \ifnum\f=0\else \draw[->, c1, line width=1.5pt] ($(q)+(2.6mm,0)$) -- ++(0,\f*4mm); \fi
+  }
+  \node at (4mm,38mm) {$+2$};
+  \node at (56mm,38mm) {$0$};
+  \node at (88mm,38mm) {$-1$};
+  \draw[->, cInk, line width=1pt] (-13mm,45mm) -- (-13mm,61mm);
+  \node[anchor=east, inner sep=2pt] at (-13mm,53mm) {$B_0$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+full list 348 min, 15 tests
+all touched: 153 min: stop chain, settings and version, noise, transmitter
+    off, noise, transmitter ready, input closed during a pulse, reflected
+    power, low power, pulse calibration, fourteen images
+steady fault, no contact row: 49 min: stop chain, settings and version, noise,
+    transmitter off, noise, transmitter ready, input closed during a pulse,
+    reflected power, low power, pulse calibration, one image, ratio
+missed by one picture, of 1000: plug 1.5, contact 4.0, screen 2.5, transmit
+    plug 3.0, blanking 1.5, stop chain 2.0, settings 2.8
+nothing tested: missed 40.0 of 1000 passed = 4.00 %  (formula 4.00 %)
+one picture: missed 17.3 of 977 passed = 1.77 %  (formula 1.77 %)
+matched set: missed 2.0 of 962 passed = 0.21 %  (formula 0.21 %)
+short set (one picture instead of fourteen): missed 5.75 = 0.60 %
+10% of the faults outside the list: 0.60 %
+20% of the faults outside the list: 0.99 %
+first fault only hidden, 7 : 3, reseating heals .8: 25.5 % of exchanges that
+    look good
+12 numbers, limit 2 deviations: at least one false alarm 42.8 %; 4 numbers
+    17.0 %
+12 numbers, limit 3 deviations: at least one false alarm 3.2 %; 4 numbers 1.1
+    %

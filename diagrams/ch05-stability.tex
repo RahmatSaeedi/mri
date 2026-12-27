@@ -1,0 +1,12 @@
+% A precession that grows under Euler's method.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,0)}, axis equal image, width=72mm, xmin=-7, xmax=7, ymin=-7, ymax=9, axis lines=none, ymajorgrids=false]
+    \addplot[cInkB, line width=0.8pt, densely dashed, domain=0:360, samples=90] ({cos(x)},{sin(x)});
+    \addplot[s5, solid, mark=*, mark size=1pt] table[col sep=comma, x=x, y=y] {data/ch05-spiral.csv};
+    \draw[-{Stealth[length=2.4mm]}, cInk, line width=1.2pt] (axis cs:0,0) -- (axis cs:1,0);
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.1,0.5) {آغاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

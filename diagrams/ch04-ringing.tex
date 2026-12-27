@@ -1,0 +1,14 @@
+% Edge of an object from a limited range of k.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=70mm, xmin=-6, xmax=10, ymin=-0.15, ymax=1.25, xtick={-6,-4,-2,0,2,4,6,8,10}, ytick={0,0.5,1}, xlabel={فاصله از لبه ($\mathrm{mm}$)}, ylabel={شدت تصویر}]
+    \addplot[cInkB, line width=0.8pt] coordinates {(-6,0) (0,0) (0,1) (10,1)};
+    \addplot[s4, solid] table[col sep=comma, x=x, y=low] {data/ch04-ringing.csv};
+    \addplot[s1, dash pattern=on 4pt off 2pt] table[col sep=comma, x=x, y=high] {data/ch04-ringing.csv};
+    \addplot[s2, dash pattern=on 1.4pt off 1.6pt, line width=1.4pt] table[col sep=comma, x=x, y=hann] {data/ch04-ringing.csv};
+    \addplot[sLimit] coordinates {(0,1.0895) (7,1.0895)}; \node[anchor=west] at (axis cs:7,1.12) {۹ درصد};
+    \legend{,$k_{\max}=0.5\ \mathrm{mm^{-1}}$, $k_{\max}=1.5\ \mathrm{mm^{-1}}$, $k_{\max}=0.5\ \mathrm{mm^{-1}}$ با پنجره هَن}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

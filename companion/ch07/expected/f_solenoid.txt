@@ -1,0 +1,5 @@
+3 T with 500 A, endless: n = 4775 turns/m; 1.5 T, 400 A: 2984
+L = 1.2 m, R = 0.45 m, in units of mu0 n I: centre 0.8000, 25 cm 0.7489 (6.39
+    % below the centre), mouth 0.4682
+straight wire, 10 A at 5 cm: 40.0 uT
+concomitant: 45 mT/m over 20 cm: 9.0 mT

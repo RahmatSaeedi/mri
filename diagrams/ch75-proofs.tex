@@ -1,0 +1,15 @@
+% Chapter 75: two different proofs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{c/.style={blk, text width=57mm, minimum height=12mm}}
+  \node[font=\small\bfseries] at (34,11) {آمریکا: اطلاع پیش از عرضه}; \node[font=\small\bfseries] at (-34,11) {اروپا: ارزیابی انطباق (طبقه IIa)};
+  \node[c, blkA] (a) at (34,0) {با چه مقایسه می‌شود؟\\ یک دستگاه که قانونی در بازار است};
+  \node[c, blkD] (b) at (-34,0) {با چه مقایسه می‌شود؟\\ خواسته‌های عمومی ایمنی و کارکرد};
+  \node[c] (a1) at (34,-18) {چه کسی بررسی می‌کند؟\\ خود سازمان دولتی};
+  \node[c] (b1) at (-34,-18) {چه کسی بررسی می‌کند؟\\ نهاد اعلام‌شده، که دولت تعیین کرده};
+  \node[c] (a2) at (34,-36) {حاصل: نامه «اساساً هم‌ارز»\\ (نه تأیید رسمی دستگاه)};
+  \node[c] (b2) at (-34,-36) {حاصل: گواهی نهاد؛ سپس\\ \textbf{سازنده} نشان CE را می‌زند};
+  \foreach \x/\y in {a/a1,a1/a2,b/b1,b1/b2} {\draw[flow] (\x) -- (\y);}
+\end{tikzpicture}}
+\end{document}

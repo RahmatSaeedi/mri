@@ -1,0 +1,5 @@
+the same 81 values at 1000/s: 80 Hz 0.998197, 100 Hz 0.499924, 120 Hz
+    0.001640, 180 Hz 0.000004
+water line, zeros before the start 7.61 ms; first 40 outputs lost 2.73 ms
+factor at 520 Hz 0.34, 550 Hz 0.14
+supply for -2820 Hz: 101504 Hz, for 7180 Hz: 101027 Hz

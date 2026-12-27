@@ -1,0 +1,12 @@
+protons per m^3: 6.6739e+28 (293 K), 6.6415e+28 (310 K)
+field (T)  T (K)    x = hf/kT       P       1/P      M0 (A/m)  mu0 M0 (nT)
+  0.050     293   3.487e-07  1.744e-07  5.74e+06  1.641e-04  0.206
+  1.500     310   9.887e-06  4.944e-06  2.02e+05  4.632e-03  5.820
+  3.000     310   1.977e-05  9.887e-06  1.01e+05  9.263e-03  11.640
+  7.000     310   4.614e-05  2.307e-05  4.33e+04  2.161e-02  27.161
+fully polarized water, 293 K: 941.4 A/m
+ball: 4.189 mL, 2.796e+23 protons, P N = 4.87e+16
+mean cosine for directions with 1 + 3 P cos, P = 0.2: 0.200000
+tilt-free weights at 50 mT: 1 +- 5.23e-07
+kT at 310 K = 4.280e-21 J; h f at 3 T = 8.464e-26 J
+P = 0.5 at 3 T needs T = 5.58 mK

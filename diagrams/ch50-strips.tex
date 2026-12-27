@@ -1,0 +1,12 @@
+% Eddy current paths in one plate and in the same plate cut into strips.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill, draw=cInkB, line width=0.8pt] (62mm,0) rectangle (112mm,44mm);
+  \draw[c5, line width=1.2pt, rounded corners=3pt, ->] (87mm,4mm) -- (108mm,4mm) -- (108mm,40mm) -- (66mm,40mm) -- (66mm,4mm) -- (86mm,4mm);
+  \draw[c5, line width=0.9pt, rounded corners=3pt, ->] (87mm,13mm) -- (99mm,13mm) -- (99mm,31mm) -- (75mm,31mm) -- (75mm,13mm) -- (86mm,13mm);
+  \node[text=cInk] at (87mm,-6mm) {ورق یکپارچه: $2.35\ \mathrm{ms}$};
+  \foreach \i in {0,...,9} {\fill[cFill, draw=cInkB, line width=0.6pt] (\i*5mm,0) rectangle (\i*5mm+4.3mm,44mm); \draw[c5, line width=0.7pt, rounded corners=1pt] (\i*5mm+0.9mm,2mm) rectangle (\i*5mm+3.4mm,42mm);}
+  \node[text=cInk] at (25mm,-6mm) {۱۰ نوار جدا: $0.24\ \mathrm{ms}$};
+\end{tikzpicture}}
+\end{document}

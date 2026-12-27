@@ -1,0 +1,11 @@
+% Standard deviation of the model head for each way of shimming.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=106mm, height=78mm, xbar, bar width=4.6mm, xmin=0, xmax=31, ymin=0.4, ymax=9.6, y dir=reverse, ytick={1,...,9}, ymajorgrids=false, xmajorgrids=true, xtick={0,10,20,30},
+      yticklabels={بدون شیم, {مرتبه ۱، کل حجم}, {تا مرتبه ۲، کل حجم}, {تا مرتبه ۳، کل حجم}, {مرتبه ۱، برش به برش}, {تا مرتبه ۲، برش به برش}, {تا مرتبه ۳، برش به برش}, {۴۸ حلقه، کل حجم}, {۴۸ حلقه، برش به برش}}, yticklabel style={text=cInk},
+      xlabel={انحراف معیار بسامد در مدل سر ($\mathrm{Hz}$، ۳ تسلا)}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=0}]
+    \addplot[fill=c3!45, draw=c3] table[col sep=comma, x=sd, y=i] {data/ch27-headshim.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

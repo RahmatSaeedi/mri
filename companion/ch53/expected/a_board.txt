@@ -1,0 +1,14 @@
+I 1.493e+06 mm4, EI 27772 N m2, shear stiffness 610 kN, own mass 6.58 kg/m,
+    11.8 kg
+the two skins together, without core: I 8100 mm4, ratio 184
+load 2452 N, moment 551.6 N m, stress 9.24 MPa, strength/stress 26.1
+factor 4: 60.2 MPa, margin over it 6.5; factor 6: 40.2 MPa, 4.3
+sag from bending 6.70 mm, from shear 0.90 mm, sum 7.61 mm
+core shear stress 0.058 MPa of 1.15
+135 kg x 1 on the end, 0.6 m out: moment 794 N m, stress 13.3 MPa,
+    strength/stress 18.1, deflection 4.73 mm
+135 kg x 2 on the end, 0.6 m out: moment 1589 N m, stress 26.6 MPa,
+    strength/stress 9.1, deflection 9.47 mm
+core 20 mm: EI 6679, own 5.71 kg/m, stress 20.0 MPa, sag 29.59 mm
+core 44 mm: EI 27772, own 6.58 kg/m, stress 9.2 MPa, sag 7.61 mm
+core 94 mm: EI 118168, own 8.38 kg/m, stress 4.3 MPa, sag 2.03 mm

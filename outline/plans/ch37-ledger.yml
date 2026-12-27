@@ -1,0 +1,8 @@
+- {id: A-750, chapter: 37, date: "2026-12-24", text: "Model body of 68 kg from simple shapes, uniform tissue 0.5 S/m and 50; muscle (0.719, 63.5) is calculated too."}
+- {id: A-751, chapter: 37, date: "2026-12-24", text: "Contact of hand and thigh: tissue bridge 2 cm by 2 cm, no skin layer; 4 cm by 4 cm is calculated too."}
+- {id: A-752, chapter: 37, date: "2026-12-24", text: "Cells of 10 mm in space; coil currents prescribed, metal tube 38 cm in radius along the whole body."}
+- {id: A-753, chapter: 37, date: "2026-12-24", text: "Both scans of the opening show 2.0 W/kg whole body, the limit of the normal mode as given by MHRA."}
+- {id: A-754, chapter: 37, date: "2026-12-24", text: "Heat balance: all tissue as resting muscle, constant blood flow 37 ml/min/kg; also calculated without flow and with three times the flow. 5 W/m2/K to the air."}
+- {id: A-755, chapter: 37, date: "2026-12-24", text: "Hand calculation of the contact: loop of 0.03 m2, arm 35 cm of 40 cm2."}
+- {id: A-756, chapter: 37, date: "2026-12-24", text: "Body share 0.5 to 0.8 of the coil power and 60 to 90 kg in the table of the console; 0.60 is chapter 33."}
+- {id: A-757, chapter: 37, date: "2026-12-24", text: "Studio: the two cables of the body coil sit at 45 degrees on either side of the front-to-back line; copper loss follows the current squared; each cable matched with the other one silent."}

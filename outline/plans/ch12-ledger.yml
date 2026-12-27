@@ -1,0 +1,6 @@
+- {id: A-240, chapter: 12, date: "2026-12-24", text: "Water ball sealed without dissolved oxygen, T1 = T2 = 3.0 s at room temperature (measured: T1 2.95 s at 20 C, T2 3.39 s at 21 C). Rounded for teaching."}
+- {id: A-241, chapter: 12, date: "2026-12-24", text: "Bench field over the ball: Lorentzian distribution, half width at half maximum 10 ppm. Chosen for teaching."}
+- {id: A-242, chapter: 12, date: "2026-12-24", text: "Bench gradient 10 mT/m, constant during a 100 ms spin echo. Chosen for teaching."}
+- {id: A-243, chapter: 12, date: "2026-12-24", text: "Refocusing pulses of 171 degrees and echoes every 10 ms in the train example. Angle as in Meiboom and Gill, spacing chosen for teaching."}
+- {id: A-244, chapter: 12, date: "2026-12-24", text: "Two-pool exercise: fractions 0.9 and 0.1, exchange rates 2 and 18 per second, T1 = 1 s for both. Chosen for teaching."}
+- {id: A-245, chapter: 12, date: "2026-12-24", text: "Small brain lesion of the second half: T1 = 1300 ms, T2 = 120 ms at 3 T, same M0 as white matter. Chosen for teaching, not a measured disease."}

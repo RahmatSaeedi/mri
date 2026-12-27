@@ -1,0 +1,9 @@
+middle slice value: two layers 0.400, one layer 0.400
+largest difference of all slice values: 0.0e+00
+largest difference after the learned rule: 0.0e+00
+
+five stacks moved by 1 mm: water at the middle / at 1.5 mm
+two layers: 0.00 / 0.95
+one layer : 0.99 / 0.00
+200 repetitions, layers 0 mm off the steps, told apart: two 100 %, one 100 %
+200 repetitions, layers 0.5 mm off the steps, told apart: two 100 %, one 100 %

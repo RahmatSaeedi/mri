@@ -1,0 +1,14 @@
+% Two T1 curves through the same two signals.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=40mm, xmin=0, xmax=25, ymin=0, ymax=8.4, xlabel={زاویه چرخش (درجه)}, ylabel={سیگنال ($10^{-2}M_0$)}]
+    \addplot[s1] table[col sep=comma, x=angle, y=true] {data/ch17-angle.csv};
+    \addplot[s2] table[col sep=comma, x=angle, y=seen] {data/ch17-angle.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c1] coordinates {(3.6,5.391) (18,6.075)};
+    \addplot[only marks, mark=o, mark size=2.2pt, c2, line width=0.9pt] coordinates {(4,5.391) (20,6.075)};
+    \node[anchor=north, text=c1] at (axis cs:13,6.0) {زاویه واقعی: $T_1=840$};
+    \node[anchor=east, text=c2] at (axis cs:25,7.4) {زاویه اسمی: $T_1=679$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 41: lock
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (0.00mm,20mm) rectangle (9.20mm,28mm);
+  \filldraw[draw=c2, fill=c2!30, line width=.5pt] (9.20mm,20mm) rectangle (101.20mm,28mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (101.20mm,20mm) rectangle (105.80mm,28mm);
+  \filldraw[draw=c5, fill=c5!65, line width=.5pt] (105.80mm,20mm) rectangle (110.40mm,28mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (0.00mm,0mm) rectangle (13.80mm,8mm);
+  \filldraw[draw=c5, fill=c5!65, line width=.5pt] (13.80mm,0mm) rectangle (18.40mm,8mm);
+  \filldraw[draw=c2, fill=c2!30, line width=.5pt] (18.40mm,0mm) rectangle (110.40mm,8mm);
+  \draw[draw=cRule, line width=.6pt] (0,-3mm) -- (112mm,-3mm);
+  \foreach \t in {0,2,4,8,12,16,20,24} {\draw[draw=cRule] (\t*4.6mm,-3mm) -- (\t*4.6mm,-4.5mm); \node[note] at (\t*4.6mm,-7.5mm) {$\t$};}
+  \node[note] at (55mm,-13mm) {زمان (میلی‌ثانیه)};
+  \draw[flowinfo] (4.6mm,34mm) -- (4.6mm,28.5mm); \node[note, anchor=west] at (5.5mm,33mm) {کار فوری قفل را می‌خواهد};
+  \node[anchor=west] at (45mm,24mm) {بدون ارث‌بری}; \node[anchor=west] at (45mm,4mm) {با ارث‌بری اولویت};
+  \foreach \x/\c/\p/\n in {88/c5/65/{کار فوری}, 48/c2/30/{کار میانه}, 0/c1/12/{کار کم‌اهمیت، با قفل}} {\filldraw[draw=\c, fill=\c!\p] (\x mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (\x mm+6mm,-20mm) {\n};}
+\end{tikzpicture}}
+\end{document}

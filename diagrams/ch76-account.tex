@@ -1,0 +1,19 @@
+% Chapter 76: balance of the account for ten machines at 60 000
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=118mm, height=78mm, xmin=0, xmax=24, ymin=-210, ymax=150, xtick={0,3,...,24}, xlabel={ماه پروژه}, ylabel={مانده حساب (هزار یورو)}, xticklabel style={yshift=0mm}]
+    \draw[fill=c3!9, draw=none] (axis cs:13,-210) rectangle (axis cs:22,150);
+    \node[font=\footnotesize] at (axis cs:17.5,139) {تحویل ده دستگاه};
+    \draw[cInkB, line width=0.7pt] (axis cs:0,0) -- (axis cs:24,0);
+    \addplot[s1, mark=*, mark size=1.3pt] table[col sep=comma, x=m, y=plain] {data/ch76-account.csv};
+    \addplot[s2, mark=o, mark size=1.4pt, mark options={solid}] table[col sep=comma, x=m, y=deposit] {data/ch76-account.csv};
+    \draw[dimline] (axis cs:13,-185) -- (axis cs:13,0); \node[anchor=west, font=\footnotesize] at (axis cs:13.2,-198) {بیشترین پول لازم: ۱۸۷};
+    \node[anchor=north east, font=\footnotesize] at (axis cs:9.4,-112) {پرداخت پس از تحویل};
+    \draw[cInkB] (axis cs:9.3,-122) -- (axis cs:11,-126);
+    \node[anchor=south west, font=\footnotesize] at (axis cs:4.2,-34) {نیمی پیش‌پرداخت};
+    \draw[cInkB] (axis cs:8.6,-36) -- (axis cs:11.4,-86);
+    \draw[->, cInkB] (axis cs:21,-100) -- (axis cs:21,8); \node[anchor=north, font=\footnotesize] at (axis cs:21.6,-100) {نخستین ماه بالای صفر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

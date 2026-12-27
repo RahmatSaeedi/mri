@@ -1,0 +1,19 @@
+Organs
+heart: 12 lines per beat, acceleration 1: 14 beats, 14 s at 60, 8 s at 100 per
+    min
+heart: 12 lines per beat, acceleration 2: 7 beats, 7 s at 60, 4 s at 100 per
+    min
+heart: window of the mean rest of 161 ms against the shortest rest of 66 ms:
+    2.4 times; longest against shortest 5.0
+heart voltage across 25 mm at 1 m/s and 3 T: 75 mV
+air ball 20 mm, 10 mm beyond its wall, 0.55 T: 44 Hz
+air ball 20 mm, 10 mm beyond its wall, 1.5 T: 119 Hz
+air ball 20 mm, 10 mm beyond its wall, 3.0 T: 237 Hz
+balanced sequence TR 3.5 ms: dark band at 143 Hz
+1.5 T: liver T2* 25.5 ms; liver at TE 10 ms 0.68, white matter 0.82
+3.0 T: liver T2* 14.5 ms; liver at TE 10 ms 0.50, white matter 0.80
+liver, advantage of 3 T over 1.5 T after 10 ms: 1.48
+joint: fat shift 434 Hz, 100 Hz/pixel of 0.4 mm: 1.74 mm
+joint: fat shift 434 Hz, 400 Hz/pixel of 0.4 mm: 0.43 mm
+cortical bone, T2 0.45 ms: TE 2 ms 0.012, TE 0.1 ms 0.80
+sinus: 2.7 pixels for 81 Hz in the head EPI

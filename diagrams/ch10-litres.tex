@@ -1,0 +1,15 @@
+% Litres of helium against the share of the gas heat that is used.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=56mm, ymode=log, xmin=0, xmax=1, ymin=300, ymax=300000, xtick={0,0.25,0.5,0.75,1}, ytick={1000,10000,100000}, yticklabels={1000,10000,100000}, xlabel={نسبت گرمای گرفته‌شده با گاز به بیشترین مقدار آن، $\eta$}, ylabel={هلیوم مایع ($\mathrm{L}$)}]
+    \addplot[s2] table[col sep=comma, x=s, y=warm] {data/ch10-litres.csv};
+    \addplot[s1] table[col sep=comma, x=s, y=cold] {data/ch10-litres.csv};
+    \addplot[cInkB, dash pattern=on 4pt off 2pt, domain=0:1, samples=2] {513};
+    \node[anchor=south west, fill=white, inner sep=1.5pt] at (axis cs:0.03,540) {حد پایین از $77\ \mathrm{K}$: $510\ \mathrm{L}$};
+    \fill[c1] (axis cs:0.5,1366) circle (2pt);
+    \node[fill=white, inner sep=1.5pt, anchor=south west] at (axis cs:0.3,13000) {شروع از دمای اتاق};
+    \node[fill=white, inner sep=1.5pt, anchor=south west] at (axis cs:0.52,1400) {شروع از $77\ \mathrm{K}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

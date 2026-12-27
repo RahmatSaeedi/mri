@@ -1,0 +1,6 @@
+- {id: A-790, chapter: 39, date: "2026-12-24", text: "Story: desk test, one start per second, timing margin 0.1 ns; the rate of once in nine hours comes from the model of the chapter, nothing was measured."}
+- {id: A-791, chapter: 39, date: "2026-12-24", text: "Undecided register: window 2 ps and time constant 47 ps measured on a Virtex-4 (Polzer 2013), used for a newer chip; table for 30 and 90 ps; no published constant found for the 7 series."}
+- {id: A-792, chapter: 39, date: "2026-12-24", text: "Longest path: cell times of DS187 speed grade -1; wire of 0.5 ns per connection and six levels of logic are own assumptions."}
+- {id: A-793, chapter: 39, date: "2026-12-24", text: "Teaching sequencer: 8192 rows of 128 bits, tick 8 ns; played by an own reader of Verilog; read, mapped to gates and two properties proven with Yosys 0.72; not placed on a chip, not run on a board."}
+- {id: A-794, chapter: 39, date: "2026-12-24", text: "Table of the example: gradients as targets, rephasing of the slice left out, one value of the pulse each microsecond."}
+- {id: A-795, chapter: 39, date: "2026-12-24", text: "Story: the margin of 0.1 ns from the start register to the memory address needs three wires of 2.18 ns; with wires of 0.5 ns the margin would be 5.14 ns and the fault never seen."}

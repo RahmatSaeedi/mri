@@ -1,0 +1,122 @@
+{
+  "clinical_joint_count": {
+    "value": 13,
+    "unit": "",
+    "note": "closed circuit, wire pieces of at most 8 km, at most two pieces per coil, one switch",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_joint_count_upper": {
+    "value": 31,
+    "unit": "",
+    "note": "upper estimate for the budget of resistance: wire pieces of at most 3 km",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_winding_tension": {
+    "value": 60000000.0,
+    "unit": "Pa",
+    "note": "stress on the metal of the wire during winding",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_end_coil_shift": {
+    "value": 0.0005,
+    "unit": "m",
+    "note": "axial error of one end coil in the story",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_end_coil_shift_ppm": {
+    "value": 403.0,
+    "unit": "ppm",
+    "note": "peak-to-peak on 45 cm, one end coil 0.5 mm along the axis",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "loose_wire_length": {
+    "value": 0.1,
+    "unit": "m",
+    "note": "length of each loose piece of wire in the end coil",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "loose_wire_slip": {
+    "value": 4e-05,
+    "unit": "m",
+    "note": "sudden slip of a loose piece",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "first_quench_current": {
+    "value": 430.0,
+    "unit": "A",
+    "note": "first charge; the loose piece slips at this current; half of the work heats the wire",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "second_quench_current": {
+    "value": 480.0,
+    "unit": "A",
+    "note": "second charge; the third one reaches 500 A",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "switch_open_resistance": {
+    "value": 20.0,
+    "unit": "ohm",
+    "note": "persistent-current switch above its critical temperature; value of a Nb3Sn tape switch in US 5394130",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 23",
+    "retrieved": "2026-12-24"
+  },
+  "switch_voltage_without_path": {
+    "value": 10000.0,
+    "unit": "V",
+    "note": "switch turns normal at 500 A and there is no parallel path",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_charge_voltage": {
+    "value": 10.0,
+    "unit": "V",
+    "note": "voltage on the magnet, the switch and every protection path during charging",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_warm_resistance": {
+    "value": 307.0,
+    "unit": "ohm",
+    "note": "all eight coils in series at 20 C",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "helium_per_charge": {
+    "value": 19.0,
+    "unit": "L",
+    "note": "switch 8.5, leads 1.9, losses of the wire at most 8.2; without the heater of the switch",
+    "tag": "computed",
+    "source": "companion/ch23/build.py",
+    "retrieved": "2026-12-24"
+  },
+  "helium_per_training": {
+    "value": 2000.0,
+    "unit": "L",
+    "note": "whole-body magnet, one complete training sequence of one to six quenches, NOT one quench",
+    "tag": "document",
+    "source": "US 9324486",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,18 @@
+% Many small quarter-turned steps come close to a pure turn.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, axis equal image, width=100mm, xmin=0, xmax=1.65, ymin=0, ymax=1.65, xtick={0,0.5,1,1.5}, ytick={0,0.5,1,1.5},
+      xlabel={بخش حقیقی}, ylabel={بخش موهومی}, clip=false]
+    \addplot[cInkB, line width=0.8pt, densely dashed, domain=0:90, samples=60] ({cos(x)},{sin(x)});
+    \addplot[s1, mark=*, mark size=1pt, solid] table[col sep=comma, x=x, y=y] {data/ch02-steps-2.csv};
+    \addplot[s3, mark=*, mark size=1pt, mark options={solid}] table[col sep=comma, x=x, y=y] {data/ch02-steps-4.csv};
+    \addplot[s2, solid, line width=1.4pt] table[col sep=comma, x=x, y=y] {data/ch02-steps-16.csv};
+    \draw[-{Stealth[length=3mm]}, cInk, line width=1.4pt] (axis cs:0,0) -- (axis cs:1,0);
+    \node[anchor=west] at (axis cs:0.45,1.55) {۲ گام};
+    \node[anchor=west] at (axis cs:0.02,1.42) {۴ گام};
+    \node[anchor=west] at (axis cs:0.02,1.17) {۱۶ گام};
+    \node[anchor=east] at (axis cs:0.66,0.60) {دایره به شعاع ۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

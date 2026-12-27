@@ -1,0 +1,13 @@
+% Chapter 23 map: paper design, building, tests, first charge.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=26mm, minimum height=28mm] (a) at (108mm,0) {طرح روی کاغذ\\{\footnotesize\color{cInkB}محل سیم‌پیچ}\\{\footnotesize\color{cInkB}لغزش سیم}};
+  \node[blkA, minimum width=30mm, minimum height=28mm] (b) at (72mm,0) {ساخت سیم‌پیچ\\{\footnotesize\color{cInkB}سیم و قالب}\\{\footnotesize\color{cInkB}کشش}\\{\footnotesize\color{cInkB}رزین}};
+  \node[blkA, minimum width=30mm, minimum height=28mm] (c) at (34mm,0) {بستن مدار\\{\footnotesize\color{cInkB}اتصال ابررسانا}\\{\footnotesize\color{cInkB}کلید جریان پایا}};
+  \node[blkWarn, minimum width=30mm, minimum height=28mm] (d) at (-4mm,0) {آزمون و مونتاژ\\{\footnotesize\color{cInkB}آزمون برقی}\\{\footnotesize\color{cInkB}هم‌ترازی و میدان}};
+  \node[blkD, minimum width=26mm, minimum height=28mm] (e) at (-40mm,0) {نخستین شارژ\\{\footnotesize\color{cInkB}پاسخ زهره}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.west) -- (d.east); \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

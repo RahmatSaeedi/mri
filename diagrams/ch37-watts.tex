@@ -1,0 +1,13 @@
+% What is measured, what is assumed: from the amplifier to the number on the screen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA] (a) at (104mm,0) {تقویت‌کننده\\$176\ \mathrm W$};
+  \node[blkA] (b) at (69mm,0) {سیم‌پیچ\\$140\ \mathrm W$};
+  \node[blkB] (c) at (34mm,0) {بدن\\$84\ \mathrm W$};
+  \node[blkC] (d) at (-3mm,0) {کنسول\\$1.1\ \mathrm{W/kg}$};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow, dashed] (c)--(d);
+  \node[align=center, note] at (86.5mm,13mm) {اتلاف کابل}; \node[align=center, note] at (51.5mm,13mm) {سهم بدن: ۰٫۶۰}; \node[align=center, note] at (15.5mm,12mm) {محاسبه با\\جرم ۷۵ کیلوگرم};
+  \node[align=center, note, text=cInk] at (86.5mm,-15mm) {کنسول اینجا اندازه می‌گیرد:\\توان رفت و توان بازتابیده}; \node[align=center, note, text=cInk] at (17mm,-15mm) {در حساب کنسول نیست:\\سهم واقعی بدن، حالت دست‌ها};
+\end{tikzpicture}}
+\end{document}

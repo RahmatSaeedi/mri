@@ -1,0 +1,25 @@
+2000 sets of each kind, r.m.s. deviation 0.10 mm; no other error
+ppm on the 20 cm sphere                            5 %  median    95 %
+A: scatter, total length right                    843    1682    2947
+B: common 0.098 mm, scatter 0.020 mm              392     568     829
+B, one number subtracted from all                 367     531     789
+A without the orders 1 to 1                       565    1193    2128
+B without the orders 1 to 1                       334     458     678
+A without the orders 1 to 2                       421     762    1387
+B without the orders 1 to 2                       306     356     457
+half and half without the order 1: 1256; thickness drifts from holder to
+    holder, r.m.s. 0.10 mm: 4014 (length right)
+B with scatter 0.05 instead of 0.02 mm, median: 971
+design, perfect holders: 282; all holders + 0.10 mm: 375; all - 0.10 mm: 409
+12 holders + 0.10 mm on one side, 12 holders - 0.10 mm on the other: 5164
+share of sets A with every holder inside +-0.25 mm: 77 %
+a random A is better than a random B in 1.2 % of the pairs
+
+the two sets of the story (read in steps of 0.01 mm), thickness - 22.00 in
+    0.01 mm:
+A 16 9 1 -2 -5 0 -7 -8 0 -7 -6 -16 -14 16 1 14 -23 -2 7 -9 3 9 0 11 11
+B 11 7 10 8 13 9 9 7 9 11 12 14 9 8 11 9 14 9 8 11 8 13 10 8 9
+A: length 549.99 mm, rms 0.099 mm, 1688 ppm
+B: length 552.47 mm, rms 0.101 mm, 567 ppm
+mean field with B: -4134 ppm
+largest error of place: A 0.57 mm, B 1.19 mm

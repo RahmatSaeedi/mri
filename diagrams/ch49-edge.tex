@@ -1,0 +1,13 @@
+% Chapter 49: the same shift of the edge on a large and a small ball (cross sections)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!55] (78mm,0) circle[radius=25mm]; \fill[c1!18] (78mm,0) circle[radius=22mm]; \draw[cInk, line width=.7pt] (78mm,0) circle[radius=25mm];
+  \fill[c2!55] (22mm,0) circle[radius=10mm]; \fill[c1!18] (22mm,0) circle[radius=7mm]; \draw[cInk, line width=.7pt] (22mm,0) circle[radius=10mm];
+  \node[font=\footnotesize] at (78mm,0) {$R=25$}; \node[font=\footnotesize] at (22mm,0) {$R=10$};
+  \draw[{Stealth[length=1.6mm]}-, cInk] (22mm,8.5mm) -- (36mm,20mm) node[note, anchor=south] {جابه‌جایی مرز در هر دو: $3$};
+  \draw[{Stealth[length=1.6mm]}-, cInk] (60mm,14.8mm) -- (46mm,20mm);
+  \node[align=center] at (78mm,-32mm) {کره بزرگ\\کاهش حجم: $32$ درصد};
+  \node[align=center] at (22mm,-32mm) {کره کوچک\\کاهش حجم: $66$ درصد};
+\end{tikzpicture}}
+\end{document}

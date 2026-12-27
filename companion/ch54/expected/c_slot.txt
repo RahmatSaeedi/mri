@@ -1,0 +1,24 @@
+slot     5 cm x 1 mm: alpha      3.81 cm3; at 3 m small-hole 110.8 dB, full
+    109.2 dB
+slot    10 cm x 1 mm: alpha      26.2 cm3; at 3 m small-hole 94.1 dB, full
+    92.6 dB
+slot    20 cm x 1 mm: alpha       184 cm3; at 3 m small-hole 77.1 dB, full
+    75.7 dB
+slot    30 cm x 1 mm: alpha       580 cm3; at 3 m small-hole 67.2 dB, full
+    65.4 dB
+slot    50 cm x 1 mm: alpha  2.48e+03 cm3; at 3 m small-hole 54.6 dB, full
+    51.7 dB
+slot   100 cm x 1 mm: alpha  1.79e+04 cm3; at 3 m small-hole 37.4 dB, full
+    23.8 dB
+slot   114 cm x 1 mm: alpha   2.6e+04 cm3; at 3 m small-hole 34.1 dB, full
+    14.0 dB
+slot 10 cm x 0.1 mm: at 3 m 97.4 dB (ellipse)
+slot 10 cm x 1 mm: at 3 m 94.1 dB (ellipse)
+slot 10 cm x 5 mm: at 3 m 90.7 dB (ellipse)
+rectangle 100 x 5 mm: alpha 49.2 cm3 (ellipse 38.6); at 3 m 88.6 dB
+20 squares of 5 mm, same open area 5 cm2: alpha 0.634 cm3 (20 alone: 0.632);
+    at 3 m 126.4 dB
+ratio 78, 37.8 dB
+current on the inner face, in units of field x cm: slot 2.46 on each side
+    (rule length/4 = 2.50), holes 0.114
+square hole of side 1, polarizability with finer cells: 0.2529, 0.2582, 0.2596

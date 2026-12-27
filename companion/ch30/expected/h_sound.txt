@@ -1,0 +1,36 @@
+fast: spacing 0.52 ms, 962 Hz, first harmonic 22.8 mT/m, largest motion 20.9
+    um, rms speed 27.2 mm/s, 115.0 dB; all harmonics 114.9 dB(A); third
+    harmonic 2885 Hz 93.2 dB
+slow: spacing 0.60 ms, 833 Hz, first harmonic 23.0 mT/m, largest motion 61.8
+    um, rms speed 78.9 mm/s, 124.2 dB; all harmonics 123.6 dB(A); third
+    harmonic 2500 Hz 93.0 dB
+E 12 GPa, second bending [441, 495, 677, 735] Hz: fast 117.1, slow 117.3,
+    difference +0.2 dB
+E 15 GPa, second bending [493, 553, 757, 822] Hz: fast 114.9, slow 123.6,
+    difference +8.7 dB
+E 18 GPa, second bending [541, 606, 829, 900] Hz: fast 121.1, slow 113.4,
+    difference -7.7 dB
+E 20 GPa, second bending [570, 638, 874, 949] Hz: fast 122.9, slow 109.5,
+    difference -13.5 dB
+E 25 GPa, second bending [637, 714, 977, 1061] Hz: fast 110.7, slow 108.5,
+    difference -2.2 dB
+E 30 GPa, second bending [698, 782, 1071, 1163] Hz: fast 106.4, slow 107.9,
+    difference +1.5 dB
+10 to 30 GPa, damping 0.01: slow train louder in 47 %, sign changes at [11.9,
+    16.6, 25.4] GPa; more than 3 dB either way in 77 %
+10 to 30 GPa, damping 0.02: slow train louder in 46 %, sign changes at [12.0,
+    16.6, 25.6] GPa; more than 3 dB either way in 72 %
+10 to 30 GPa, damping 0.05: slow train louder in 35 %, sign changes at [12.2,
+    16.6, 27.6] GPa; more than 3 dB either way in 59 %
+one real train of 64 lines: fast 115.6, slow 123.3, difference +7.7 dB(A)
+damping 0.01: difference +11.3 dB
+damping 0.02: difference +8.7 dB
+damping 0.03: difference +6.7 dB
+damping 0.05: difference +4.1 dB
+density x 1.3: fast 116.1, slow 113.9 dB(A)
+density x 1.5: fast 122.8, slow 112.5 dB(A)
+density x 2: fast 115.5, slow 121.2 dB(A)
+spacing 0.72 ms: 108.9 dB(A) at 15 GPa, 110.0 at 20 GPa, 125.2 at 30 GPa
+A-weighting: 100 Hz -19.1, 250 Hz -8.7, 500 Hz -3.2, 1000 Hz +0.0, 2000 Hz
+    +1.2, 4000 Hz +1.0
+110 dB: 6.32 Pa, plane wave 15.3 mm/s, at 960 Hz amplitude 3.6 um

@@ -1,0 +1,21 @@
+% The pattern of phase in the box at one point of k-space, with the two arrangements of tubes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \cx/\s/\nm/\sg in {0/1/{چینش ۱}/{$s=-2$}, 58/-1/{چینش ۲}/{$s=+2$}}{
+    \begin{scope}[xshift=\cx mm, x=0.44mm, y=0.44mm]
+      \begin{scope}
+        \clip (-50,-50) rectangle (50,50);
+        \foreach \n in {-2,...,2} \fill[c4!20] ({80*\n-80},60) -- ({80*\n-40},60) -- ({80*\n+80},-60) -- ({80*\n+40},-60) -- cycle;
+      \end{scope}
+      \draw[cInkB, line width=0.8pt] (-50,-50) rectangle (50,50);
+      \foreach \m in {-1,1}{ \draw[fill=white, draw=c1, line width=1pt] ({20*\m},{20*\m*\s}) circle (4.5);}
+      \ifnum\s=1
+        \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] (20,20) -- ++(-17,0); \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] (-20,-20) -- ++(-17,0);
+      \else
+        \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] (20,-20) -- ++(17,0); \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] (-20,20) -- ++(17,0);
+      \fi
+      \node at (0,-60) {\nm}; \node at (0,-74) {\sg};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

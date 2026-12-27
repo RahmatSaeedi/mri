@@ -1,0 +1,9 @@
+Vida XQ, 70 cm bore: 2.025 MVA; L/eta2 = 2.25e+05 V A per (T/m)(T/m/s)
+Prisma, 60 cm bore: 2.025 MVA; L/eta2 = 1.266e+05 V A per (T/m)(T/m/s)
+ratio of L/eta2: 1.778; fifth power of the inner diameters 76 and 66 cm: 2.025
+MR750 X: L/R 5.14 ms
+MR750 Y: L/R 5.18 ms
+MR750 Z: L/R 4.46 ms
+example eta 0.05 mT/m/A, L 1 mH, R 0.1 ohm: I 900 A; L S/eta 4000 V; R I 90 V;
+    twice the turns: 450 A, 8000 V
+scale to radius 0.8: volt-amperes times 0.3277; half radius 1/32

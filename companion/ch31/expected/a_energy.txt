@@ -1,0 +1,11 @@
+y coil: dI/dt 5.333 A/us, L dI/dt 2037 V, RI cold 136 V, top of the ramp 2173
+    V, power there 2.61 MW, flat 163 kW, down, first moment -2.28 MW
+energy in the coil 275 J; mean power of the ramp 1.22 MW; heat in one ramp
+    12.2 J
+capacitor 3.5 mF at 2250 V: 8859 J; after giving 275 J: 2215 V
+230 V outlet, 3.7 kW, with the same coil: 74 ms for 275 J
+x: needs 2093 V cold, 2122 V hot
+y: needs 2173 V cold, 2204 V hot
+z: needs 2048 V cold, 2080 V hot
+head EPI on y: top 497 A, rms 382 A, volts 1256, peak 624 kW, heat hot 20.3
+    kW, energy 47 J, ratio 31

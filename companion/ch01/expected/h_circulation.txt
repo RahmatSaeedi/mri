@@ -1,0 +1,5 @@
+mu0 I = 6.2832 uT m
+circle around the wire 6.2832, shifted circle 6.2832, beside it -0.00000
+axis -40..40 cm, step 1 cm: 0.6096 mT m; whole axis mu0 N I = 0.6283; fraction
+    0.9701
+turns from the partial integral 97.0; closed form fraction 0.9701

@@ -1,0 +1,10 @@
+- {id: ch02-b1, kind: bullet, text: "Master complex arithmetic, phasors, and rotation as the language of MR signals", sections: [sec-ch02-a-plane, sec-ch02-b-product, sec-ch02-c-exponential, sec-ch02-d-turning, sec-ch02-f-sum, sec-ch02-h-phasor]}
+- {id: ch02-b2, kind: bullet, text: "Introduce the rotating frame geometrically", sections: [sec-ch02-e-frame]}
+- {id: ch02-x1, kind: audit, text: "Old chapter: phase from both components, division, phase difference of two images", sections: [sec-ch02-a-plane, sec-ch02-b-product, sec-ch02-g-image]}
+- {id: ch02-x2, kind: audit, text: "Old chapter: Euler's formula by series and by its slope", sections: [sec-ch02-c-exponential, sec-ch02-derivations]}
+- {id: ch02-x3, kind: audit, text: "Old chapter: roots of unity", sections: [sec-ch02-f-sum, sec-ch02-exercises]}
+- {id: ch02-x4, kind: audit, text: "Old chapter: analytic signal, Hilbert transform, I/Q imbalance", sections: [sec-ch02-examples, sec-ch02-derivations]}
+- {id: ch02-x5, kind: audit, text: "Old chapter: impedance and the tuned coil", sections: [sec-ch02-h-phasor]}
+- {id: ch02-x6, kind: audit, text: "Old chapter: Cauchy-Riemann equations and harmonic functions", sections: [sec-ch02-i-analytic]}
+- {id: ch02-x7, kind: audit, text: "Old chapter: residue theorem, Lorentzian line, poles and stability", sections: [sec-ch02-j-residue, sec-ch02-derivations]}
+- {id: ch02-x8, kind: audit, text: "Old chapter: from phase under a gradient to k-space (picture only; the integral, the step of k and the field of view are in Ch 13)", sections: [sec-ch02-f-sum, sec-ch02-exercises]}

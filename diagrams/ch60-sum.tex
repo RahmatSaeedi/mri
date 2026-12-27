@@ -1,0 +1,18 @@
+% Single readings and their running sum over the same days.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(0,62mm)}, width=132mm, height=58mm, xmin=20, xmax=61, ymin=92, ymax=108, xtick={21,30,40,50,60}, ytick={94,100,106}, ylabel={یک خواندن}]
+    \draw[c5, line width=0.8pt, dash pattern=on 3pt off 2pt] (axis cs:20,94) -- (axis cs:61,94); \draw[c5, line width=0.8pt, dash pattern=on 3pt off 2pt] (axis cs:20,106) -- (axis cs:61,106);
+    \draw[cInkB, line width=0.6pt] (axis cs:20,100) -- (axis cs:61,100);
+    \addplot[c1, line width=0.5pt, mark=*, mark size=1.6pt, mark options={solid}] table[col sep=comma, x=day, y=x, restrict x to domain=21:60] {data/ch60-days60.csv};
+    \draw[c5, line width=0.8pt] (axis cs:26,93.9) circle [radius=1.6mm]; \node[anchor=west] at (axis cs:26.6,93.0) {روز $26$: تنها نقطه بیرون از حد};
+  \end{axis}
+  \begin{axis}[bookplot, tick label style={font=\small}, width=132mm, height=66mm, xmin=20, xmax=61, ymin=0, ymax=54, xtick={21,30,36,42,50,60}, ytick={0,10,20,30,40,50}, xlabel={شماره روز}, ylabel={مجموع انباشته افت‌ها}]
+    \draw[c5, line width=0.8pt, dash pattern=on 3pt off 2pt] (axis cs:20,10) -- (axis cs:61,10); \node[anchor=south west] at (axis cs:20.6,10.3) {حد هشدار مجموع $10$};
+    \addplot[c4, line width=1.1pt, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=day, y=sum, restrict x to domain=21:60] {data/ch60-days60.csv};
+    \draw[flowinfo] (axis cs:33,29) -- (axis cs:36,1.2); \node[anchor=south, align=center] at (axis cs:32,29) {آخرین صفر\\روز $36$};
+    \draw[flowinfo] (axis cs:39.5,37) -- (axis cs:41.9,12.6); \node[anchor=south, align=center] at (axis cs:39,37) {هشدار\\روز $42$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

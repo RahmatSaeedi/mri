@@ -1,0 +1,10 @@
+% Chapter 38: clock
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm, minimum height=14mm] (o) at (100mm,0) {یک نوسان‌ساز\\مرجع};
+  \node[blk, minimum width=30mm, minimum height=14mm] (d) at (60mm,0) {توزیع ساعت و\\یک پالس شروع};
+  \draw[flow] (o) -- (d);
+  \foreach \y/\t/\s in {18/{بسامد و لحظه پالس}/blkB, 6/{جدول گرادیان}/blkC, -6/{نمونه‌برداری ۶۴ کانال}/blkD, -18/{موج مرجع گیرنده}/blkD} {\node[\s, minimum width=42mm, minimum height=9mm] (n) at (8mm,\y mm) {\t}; \draw[flow] (d.west) -- (29.6mm,\y mm);}
+\end{tikzpicture}}
+\end{document}

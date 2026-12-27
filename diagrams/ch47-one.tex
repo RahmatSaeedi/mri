@@ -1,0 +1,14 @@
+% Lesson a: the mean square error against the one trained number, with the rounds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=95mm, height=52mm, scale only axis, xmin=0, xmax=0.5, ymin=0, ymax=0.25, xlabel={عدد $w$}, ylabel={میانگین مربع خطا}, xtick={0,0.1,0.2,0.27,0.4,0.5}, ytick={0,0.05,0.1,0.15,0.2,0.25}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s4, domain=0:0.5, samples=80] {(8*x^2-4.32*x+0.68)/3};
+    \addplot[only marks, mark=*, mark size=1.8pt, cInk] coordinates {(0,0.2267) (0.144,0.0746) (0.2112,0.0415) (0.2426,0.0343)};
+    \draw[c5, dashed] (axis cs:0.27,0) -- (axis cs:0.27,0.10);
+    \node[anchor=west] at (axis cs:0.012,0.2267) {آغاز، $w=0$};
+    \node[anchor=west] at (axis cs:0.15,0.085) {گام ۱};
+    \node[anchor=south] at (axis cs:0.30,0.10) {کمینه: $w=0.27$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

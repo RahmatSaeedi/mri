@@ -1,0 +1,5 @@
+change of the slow factor in one period / change of the carrier (2 pi)
+bench 50 mT, 10 mT/m, 5 cm: gradient      21289 Hz = 1.00 % of f0; decay
+    1.0e-05
+clinical 3 T, 45 mT/m, 25 cm: gradient     478997 Hz = 0.38 % of f0; decay
+    2.7e-08

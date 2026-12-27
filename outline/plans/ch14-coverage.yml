@@ -1,0 +1,10 @@
+- {id: ch14-b1, kind: bullet, text: "Design slice-selective and small/large-tip pulses (incl. SLR/optimal control).", sections: [sec-ch14-a-selection, sec-ch14-b-smalltip, sec-ch14-d-sinc, sec-ch14-e-large, sec-ch14-f-slr]}
+- {id: ch14-b2, kind: bullet, text: "Introduce SAR and its constraints.", sections: [sec-ch14-i-sar, sec-ch14-j-final]}
+- {id: ch14-x1, kind: audit, text: "Old chapter: slice thickness, position, rephasing lobe", sections: [sec-ch14-a-selection, sec-ch14-c-rephase]}
+- {id: ch14-x2, kind: audit, text: "Old chapter: small-tip approximation, excitation k-space, multidimensional pulses", sections: [sec-ch14-b-smalltip]}
+- {id: ch14-x3, kind: audit, text: "Old chapter: windowed sinc and time-bandwidth product", sections: [sec-ch14-d-sinc]}
+- {id: ch14-x4, kind: audit, text: "Old chapter: SLR, ripple relations, phase types", sections: [sec-ch14-f-slr, sec-ch14-derivations]}
+- {id: ch14-x5, kind: audit, text: "Old chapter: refocusing and inversion, crushers", sections: [sec-ch14-g-refocus]}
+- {id: ch14-x6, kind: audit, text: "Old chapter: adiabatic pulses", sections: [sec-ch14-k-adiabatic]}
+- {id: ch14-x7, kind: audit, text: "Old chapter: chemical shift displacement, crosstalk, SMS", sections: [sec-ch14-h-neighbours]}
+- {id: ch14-x8, kind: audit, text: "Old chapter: SAR limits, B1+rms, VERSE, low field", sections: [sec-ch14-i-sar, sec-ch14-j-final]}

@@ -1,0 +1,9 @@
+- {id: ch51-b1, kind: bullet, text: "Apply tolerancing/GD&T and surface finish to MRI components.", sections: [sec-ch51-a-cube, sec-ch51-b-budget, sec-ch51-c-chain, sec-ch51-d-drawing, sec-ch51-e-fit, sec-ch51-j-rough, sec-ch51-l-batch]}
+- {id: ch51-b2, kind: bullet, text: "Use 3D printing for formers and fixtures.", sections: [sec-ch51-g-print, sec-ch51-i-answer, sec-ch51-examples]}
+- {id: ch51-x1, kind: audit, text: "Old chapter: worst case, r.s.s., Monte Carlo stack-up", sections: [sec-ch51-c-chain, sec-ch51-derivations]}
+- {id: ch51-x2, kind: audit, text: "Old chapter: position zone, datum, independence principle, rule 1", sections: [sec-ch51-d-drawing]}
+- {id: ch51-x3, kind: audit, text: "Old chapter: maximum material condition, virtual condition, gauge", sections: [sec-ch51-l-batch]}
+- {id: ch51-x4, kind: audit, text: "Old chapter: process capability", sections: [sec-ch51-l-batch]}
+- {id: ch51-x5, kind: audit, text: "Old chapter: roughness, copper loss, O-ring", sections: [sec-ch51-j-rough]}
+- {id: ch51-x6, kind: audit, text: "Old chapter: machining rules, iron chips", sections: [sec-ch51-f-machine]}
+- {id: ch51-x7, kind: audit, text: "Old chapter: thermal expansion, ten to one rule, inspection", sections: [sec-ch51-h-measure, sec-ch51-l-batch]}

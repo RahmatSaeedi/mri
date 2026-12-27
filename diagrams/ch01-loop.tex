@@ -1,0 +1,21 @@
+% The axis closed by a large half circle; each turn passes through the path once.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, densely dashed, line width=0.5pt] (-56mm,0) -- (56mm,0) node[right, text=cInk] {$z$};
+  \fill[c2!7] (-48mm,0) arc (180:0:48mm) -- cycle;
+  \draw[c2, line width=1.8pt] (-48mm,0) -- (48mm,0) arc (0:180:48mm);
+  \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (18mm,0) -- (28mm,0);
+  \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (52:48mm) arc (52:62:48mm);
+  \draw[c1!60, line width=0.6pt] (0,0) ellipse (3.5mm and 15mm);
+  \foreach \x in {-5,0,5} {
+    \filldraw[fill=white, draw=c1, line width=1pt] (\x mm,15mm) circle (1.9mm); \fill[c1] (\x mm,15mm) circle (0.6mm);
+    \filldraw[fill=white, draw=c1, line width=1pt] (\x mm,-15mm) circle (1.9mm);
+    \draw[c1, line width=0.8pt] ($(\x mm,-15mm)+(45:1.9mm)$) -- ++(225:3.8mm) ($(\x mm,-15mm)+(135:1.9mm)$) -- ++(315:3.8mm);
+  }
+  \node[anchor=west, align=right] at (9mm,16mm) {$N$ دور، درون مسیر};
+  \node[anchor=west, align=right] at (9mm,-15mm) {همان دورها، بیرون مسیر};
+  \node[anchor=south] at (0,34mm) {نیم‌دایره بزرگ: میدان بسیار ضعیف};
+  \node[anchor=north] at (-29mm,-1.5mm) {محور: میدان اندازه‌گیری می‌شود};
+\end{tikzpicture}}
+\end{document}

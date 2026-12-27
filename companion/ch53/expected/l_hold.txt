@@ -1,0 +1,57 @@
+rubber: shear modulus 1.94 MPa, strip 50 x 25 mm: pressed 31.1, sheared 3.9
+    MN/m2; two at 45 degrees, upward or sideways 35.0
+thin soft strip 50 x 10 mm with the same upward stiffness: shear modulus 0.23
+    MPa, pressed 33.8, sheared 1.2 MN/m2
+trunk: 0.729 of the mass per metre
+first board bending sideways, rigid supports: EI 847 kN m2, 31 times; skin
+    shear modulus 3 GPa: 64 Hz (75 kg), 37 Hz (250 kg)
+first board bending sideways, rigid supports: EI 847 kN m2, 31 times; skin
+    shear modulus 5 GPa: 68 Hz (75 kg), 40 Hz (250 kg)
+thin soft, 15 kg: 116.7 224.9 408.3 Hz | sideways: difference 0.03, sound path
+    0.205 | up: difference 0.05, sound path 0.081
+thin soft, 30 kg: 103.1 176.5 290.0 Hz | sideways: difference 0.01, sound path
+    0.087 | up: difference 0.09, sound path 0.050
+thin soft, 75 kg: 79.7 120.3 143.2 Hz | sideways: difference 0.11, sound path
+    0.025 | up: difference 0.15, sound path 0.024
+thin soft, 135 kg: 56.8 91.9 92.9 Hz | sideways: difference 0.07, sound path
+    0.014 | up: difference 0.08, sound path 0.015
+thin soft, 250 kg: 31.6 68.5 69.9 Hz | sideways: difference 0.39, sound path
+    0.010 | up: difference 0.26, sound path 0.009
+thick hard, 15 kg: 188.7 224.9 433.9 Hz | sideways: difference 0.01, sound
+    path 0.171 | up: difference 0.05, sound path 0.081 | allowed sideways 355
+    um | turning only 215.9 Hz
+thick hard, 30 kg: 159.5 176.5 322.1 Hz | sideways: difference 0.02, sound
+    path 0.073 | up: difference 0.09, sound path 0.050 | allowed sideways 201
+    um | turning only 193.0 Hz
+thick hard, 75 kg: 118.7 120.3 165.3 Hz | sideways: difference 0.11, sound
+    path 0.024 | up: difference 0.15, sound path 0.024 | allowed sideways 63
+    um | turning only 145.5 Hz
+thick hard, 135 kg: 88.1 91.9 102.9 Hz | sideways: difference 0.09, sound path
+    0.015 | up: difference 0.08, sound path 0.015 | allowed sideways 101 um |
+    turning only 101.1 Hz
+thick hard, 250 kg: 48.8 68.5 77.8 Hz | sideways: difference 0.34, sound path
+    0.010 | up: difference 0.26, sound path 0.009 | allowed sideways 47 um |
+    turning only 58.0 Hz
+thick hard, 1.5 times stiffer, 15 kg: 231.1 275.5 531.4 Hz | sideways:
+    difference 0.02, sound path 0.302 | up: difference 0.03, sound path 0.126
+thick hard, 1.5 times stiffer, 30 kg: 195.4 216.2 394.5 Hz | sideways:
+    difference 0.01, sound path 0.116 | up: difference 0.02, sound path 0.075
+thick hard, 1.5 times stiffer, 75 kg: 145.4 147.3 202.5 Hz | sideways:
+    difference 0.02, sound path 0.036 | up: difference 0.01, sound path 0.035
+thick hard, 1.5 times stiffer, 135 kg: 107.9 112.5 126.1 Hz | sideways:
+    difference 0.05, sound path 0.022 | up: difference 0.07, sound path 0.021
+thick hard, 1.5 times stiffer, 250 kg: 59.8 83.9 95.2 Hz | sideways:
+    difference 0.06, sound path 0.014 | up: difference 0.08, sound path 0.013
+thick strip below 50 Hz from 250 kg
+two side strips 30 mm more: 250 kg 53.9 Hz, sound path sideways at 15 kg 0.21
+two side strips 50 mm more: 250 kg 56.6 Hz, sound path sideways at 15 kg 0.27
+lengthwise, lock 0 MN/m: 114.9 63.9 36.8 Hz (15, 75, 250 kg)
+lengthwise, lock 5 MN/m: 132.9 73.9 42.5 Hz (15, 75, 250 kg)
+lengthwise, lock 12 MN/m: 151.9 84.5 48.6 Hz (15, 75, 250 kg)
+lengthwise, lock 20 MN/m: 168.3 93.6 53.9 Hz (15, 75, 250 kg)
+lengthwise, lock 50 MN/m: 204.6 113.8 65.5 Hz (15, 75, 250 kg)
+weight 2568 N; pull by hand: rollers with 0.05: 128 N; lying on the strips,
+    friction 0.3: 1089 N, 0.6: 2179 N
+strip 1.5 times stiffer at 833 Hz, 15 kg: sound path up 0.091
+strip 1.5 times stiffer at 833 Hz, 75 kg: sound path up 0.092
+strip 1.5 times stiffer at 833 Hz, 250 kg: sound path up 0.075

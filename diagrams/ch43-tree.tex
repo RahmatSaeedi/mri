@@ -1,0 +1,13 @@
+% Chapter 43: tree
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=26mm] (p) at (104mm,0) {بیمار\\{\footnotesize\color{cInkB}نام، شماره}};
+  \node[blk, minimum width=26mm] (s) at (70mm,0) {مطالعه\\{\footnotesize\color{cInkB}یک مراجعه}};
+  \node[blk, minimum width=26mm] (r1) at (36mm,9mm) {سری ۱\\{\footnotesize\color{cInkB}یک اسکن}};
+  \node[blk, minimum width=26mm] (r2) at (36mm,-9mm) {سری ۲};
+  \foreach \y in {15,9,3} {\node[blkD, minimum width=20mm, minimum height=5mm, inner sep=1pt] (i\y) at (2mm,\y mm) {\footnotesize تصویر}; \draw[flow] (r1.west) -- (i\y.east);}
+  \node[blkD, minimum width=20mm, minimum height=5mm, inner sep=1pt] (j) at (2mm,-9mm) {\footnotesize تصویر}; \draw[flow] (r2.west) -- (j.east);
+  \draw[flow] (p) -- (s); \draw[flow] (s.west) -- (r1.east); \draw[flow] (s.west) -- (r2.east);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+image every 128 ms, program 1: age grows 112 ms per image, so it needs about
+    240 ms
+first 329 ms, image 30: 4600, last (75): 8890 ms; after a minute (469 images)
+    53 s
+batch 1: all 5.0 ms, per image 4.95, images per s 202, first image waits 0 ms,
+    calculate 0.18
+batch 2: all 6.2 ms, per image 3.10, images per s 323, first image waits 128
+    ms, calculate 0.30
+batch 4: all 9.4 ms, per image 2.35, images per s 426, first image waits 384
+    ms, calculate 0.55
+batch 8: all 13.9 ms, per image 1.73, images per s 577, first image waits 896
+    ms, calculate 1.11

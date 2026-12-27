@@ -1,0 +1,30 @@
+% Chapter 41: jobs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (0.00mm,22mm) rectangle (57.00mm,30mm);
+  \filldraw[draw=c4, fill=c4!35, line width=.5pt] (57.00mm,22mm) rectangle (66.50mm,30mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (66.50mm,22mm) rectangle (70.30mm,30mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (0.00mm,0mm) rectangle (3.80mm,8mm);
+  \filldraw[draw=c4, fill=c4!35, line width=.5pt] (3.80mm,0mm) rectangle (13.30mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (13.30mm,0mm) rectangle (19.00mm,8mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (19.00mm,0mm) rectangle (22.80mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (22.80mm,0mm) rectangle (38.00mm,8mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (38.00mm,0mm) rectangle (41.80mm,8mm);
+  \filldraw[draw=c4, fill=c4!35, line width=.5pt] (41.80mm,0mm) rectangle (51.30mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (51.30mm,0mm) rectangle (57.00mm,8mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (57.00mm,0mm) rectangle (60.80mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (60.80mm,0mm) rectangle (76.00mm,8mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (76.00mm,0mm) rectangle (79.80mm,8mm);
+  \filldraw[draw=c4, fill=c4!35, line width=.5pt] (79.80mm,0mm) rectangle (89.30mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (89.30mm,0mm) rectangle (95.00mm,8mm);
+  \filldraw[draw=c3, fill=c3!70, line width=.5pt] (95.00mm,0mm) rectangle (98.80mm,8mm);
+  \filldraw[draw=c1, fill=c1!12, line width=.5pt] (98.80mm,0mm) rectangle (108.30mm,8mm);
+  \draw[draw=cRule, line width=.6pt] (0,-3mm) -- (114mm,-3mm);
+  \foreach \t in {0,10,20,30,40,50,60} {\draw[draw=cRule] (\t*1.9mm,-3mm) -- (\t*1.9mm,-4.5mm); \node[note] at (\t*1.9mm,-7.5mm) {$\t$};}
+  \node[note] at (57mm,-13mm) {زمان (میلی‌ثانیه)};
+  \draw[sLimit] (19mm,-3mm) -- (19mm,33mm); \node[note, anchor=south] at (19mm,33mm) {مهلت پر کردن بافر};
+  \node[anchor=west] at (72mm,26mm) {به نوبت، بدون اولویت}; \node[anchor=south] at (76mm,9mm) {با اولویت};
+  \foreach \x/\c/\p/\n in {88/c3/70/{پر کردن بافر}, 48/c4/35/{خواندن داده}, 8/c1/12/{رسم تصویر}} {\filldraw[draw=\c, fill=\c!\p] (\x mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (\x mm+6mm,-20mm) {\n};}
+\end{tikzpicture}}
+\end{document}

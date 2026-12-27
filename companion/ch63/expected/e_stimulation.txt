@@ -1,0 +1,27 @@
+x: largest |B| on the cylinder of 20 cm = 0.374 m x gradient at z 0.33; Bz
+    alone 0.224
+y: largest |B| on the cylinder of 20 cm = 0.363 m x gradient at z 0.32; Bz
+    alone 0.221
+z: largest |B| on the cylinder of 20 cm = 0.315 m x gradient at z 0.34; Bz
+    alone 0.315
+train: ts 0.320 ms, 39.6 T/s, mean threshold 42.5, ratio 0.932, heart 198,
+    ratio 0.20
+hard stop, radius 0.34 = 0.340: 90 T/s, ts 0.171 ms, nerve 1.45 of 62, heart
+    0.25 of 361; with a root 1.06 of 85
+hard stop, radius y coil = 0.363: 96 T/s, ts 0.171 ms, nerve 1.54 of 62, heart
+    0.27 of 361; with a root 1.13 of 85
+hard stop, radius 0.20 = 0.200: 53 T/s, ts 0.171 ms, nerve 0.85 of 62, heart
+    0.15 of 361; with a root 0.62 of 85
+hard stop, radius 0.40 = 0.400: 106 T/s, ts 0.171 ms, nerve 1.70 of 62, heart
+    0.29 of 361; with a root 1.24 of 85
+radius at which the hard stop would reach the heart limit: 1.37 m
+two axes at once, both 264: 138 T/s; three together 0.635 m, 168 T/s, heart
+    0.46
+electric field: skin 11.6 V/m, limit for the heart 36, ratio 0.32
+soft stop 18.4 T/m/s in 2.45 ms: 6.7 T/s, nerve 0.29, heart 0.19
+y, swing 90 mT/m at 200: ts 0.45 ms, 73 T/s, nerve 2.02, heart 0.51; radius
+    .34: 1.89, 0.47
+curves: nerve and heart limits meet at 10.11 ms?; ratio heart/nerve at .1 6.6,
+    .3 4.8, 1 2.59, 3 1.41, 10 1.00
+check of the formula: pig 1660 T/s at 0.45 ms over the limit: 11.6 without
+    root, 31 with root; 92.9 V/m: 6.5, 17; paper says 11 and 6

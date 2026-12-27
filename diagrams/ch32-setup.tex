@@ -1,0 +1,11 @@
+% Measuring Q with two small pick-up loops and a network analyser.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=46mm, minimum height=13mm] (na) at (0,0) {تحلیلگر شبکه\\{\footnotesize $S_{21}$ بر حسب بسامد}};
+  \draw[c4, line width=1.2pt] (-14mm,28mm) ellipse (1.6mm and 4mm); \draw[c4, line width=1.2pt] (14mm,28mm) ellipse (1.6mm and 4mm);
+  \draw[c2, line width=1.6pt] (0,28mm) ellipse (4.5mm and 13mm);
+  \draw[c4, line width=0.8pt] (-14mm,24mm) -- (-14mm,6.7mm); \draw[c4, line width=0.8pt] (14mm,24mm) -- (14mm,6.7mm);
+  \node[anchor=south, align=center] at (0,42mm) {حلقه تشدید،\\بدون کابل}; \node[anchor=east] at (-17mm,28mm) {حلقه کاوشگر ۱}; \node[anchor=west] at (17mm,28mm) {حلقه کاوشگر ۲};
+\end{tikzpicture}}
+\end{document}

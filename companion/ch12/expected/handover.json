@@ -1,0 +1,26 @@
+{
+  "water_t2star_bench": {
+    "value": 0.007457,
+    "unit": "s",
+    "note": "oxygen-free water ball, field half width 10 ppm",
+    "tag": "computed",
+    "source": "companion/ch12/relax.py",
+    "retrieved": "2026-12-24"
+  },
+  "echo_voltage_bench_100ms": {
+    "value": 0.5589,
+    "unit": "uV",
+    "note": "one turn, 180 deg at 50 ms",
+    "tag": "computed",
+    "source": "companion/ch12/relax.py",
+    "retrieved": "2026-12-24"
+  },
+  "t1_minimum_omega_tau": {
+    "value": 0.6158,
+    "unit": "",
+    "note": "single correlation time, two like spins 1/2",
+    "tag": "computed",
+    "source": "companion/ch12/relax.py",
+    "retrieved": "2026-12-24"
+  }
+}

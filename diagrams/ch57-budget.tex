@@ -1,0 +1,11 @@
+% Parts of the doubt of the power, and their root of squares.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=104mm, height=46mm, xbar, bar shift=0pt, bar width=5mm, xmin=0, xmax=3.1, ymin=0.4, ymax=4.6, ymajorgrids=false, xmajorgrids=true, xtick={0,1,2,3}, ytick={1,2,3,4}, yticklabels={روی هم,مقاومت $50$ اهمی,تکرار خواندن,ضریب اسیلوسکوپ}, xlabel={سهم در عدم قطعیت توان (درصد)}]
+    \addplot[draw=c4, fill=c4!30, line width=0.8pt] coordinates {(0.58,2) (1.00,3) (2.31,4)};
+    \addplot[draw=cInk, fill=cInk!18, line width=0.8pt, forget plot] coordinates {(2.58,1)};
+    \node[anchor=west] at (axis cs:2.58,1) {$2.58$}; \node[anchor=west] at (axis cs:0.58,2) {$0.58$}; \node[anchor=west] at (axis cs:1.0,3) {$1.00$}; \node[anchor=west] at (axis cs:2.31,4) {$2.31$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

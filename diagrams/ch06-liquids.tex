@@ -1,0 +1,13 @@
+% Signals of water and liquid resin at the second echo against the spacing of the echoes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=58mm, xmin=0, xmax=200, ymin=0, ymax=22, xtick={0,40,110,200}, ytick={0,5,10,15,20}, xlabel={فاصله دو اکو ($\mathrm{ms}$)}, ylabel={سیگنال اکوی دوم}]
+    \addplot[s4, solid] table[col sep=comma, x=dt, y=water] {data/ch06-liquids.csv};
+    \addplot[s2] table[col sep=comma, x=dt, y=resin] {data/ch06-liquids.csv};
+    \draw[dimline] (axis cs:40,2.71) -- (axis cs:40,13.41); \draw[dimline] (axis cs:110,0.1) -- (axis cs:110,6.66);
+    \node[anchor=west] at (axis cs:41,7) {$5.3\,\sigma$}; \node[anchor=west] at (axis cs:111,2.6) {$3.3\,\sigma$};
+    \node[anchor=south west] at (axis cs:55,11.6) {آب}; \node[anchor=north east] at (axis cs:17,7.5) {رزین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

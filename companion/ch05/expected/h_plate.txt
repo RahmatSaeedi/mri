@@ -1,0 +1,21 @@
+L^2/D = 909 s; slowest shape 1/(D k^2) = 368.4 s; second 40.9 s
+exact rise (K) at x = 0, 2.5, 5, 7.5, 10 mm
+     10 s  20.000   1.838   0.015   0.000   0.000
+     40 s  20.000   7.987   1.838   0.230   0.030
+     90 s  20.000  11.486   5.238   1.937   0.985
+    120 s  20.000  12.544   6.680   3.187   2.065
+    200 s  20.000  14.278   9.491   6.353   5.266
+    600 s  20.000  18.088  16.467  15.383  15.003
+   1200 s  20.000  19.625  19.307  19.094  19.019
+delay of 1 K at the far face 90.48 s; 10 K 344.3 s
+  plate 3 mm: 8.1 s
+  plate 5 mm: 22.6 s
+  plate 20 mm: 361.9 s
+  depth 1 mm in the 10 mm plate: 1.18 s
+  depth 2 mm in the 10 mm plate: 4.73 s
+  depth 3 mm in the 10 mm plate: 10.65 s
+  depth 4 mm in the 10 mm plate: 18.93 s
+  depth 5 mm in the 10 mm plate: 29.58 s
+  2.1 mm depth: 5.22 s; delay with D 0.95, 1.13, 1.3e-7: 104.8, 88.1, 76.6 s
+  loss 10 W/m2K behind the sensor: delay 93.03 s (2.8 %), final rise 13.2 K
+  behind the coil of lesson a (20 W): 1 K after 170 s, coil then 13.9 K

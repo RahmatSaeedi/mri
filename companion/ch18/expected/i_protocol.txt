@@ -1,0 +1,59 @@
+kappa of 64 loops: centre 65, 4 cm 118, 2 cm 242
+MPRAGE full: 120/1 inversions 120, 276.0 s; white-grey centre 7.19, 4 cm
+    13.01, 2 cm 26.83; lesion-white centre 6.4; kappa needed 45.2
+MPRAGE half: 120/2 inversions 60, 138.0 s; white-grey centre 5.06, 4 cm 9.17,
+    2 cm 18.92; lesion-white centre 4.5; kappa needed 64.3
+MPRAGE half, 1.5 mm: 100/2 inversions 50, 115.0 s; white-grey centre 5.54, 4
+    cm 10.05, 2 cm 20.73; lesion-white centre 4.9; kappa needed 58.7
+MPRAGE half, 1.5 mm, 168 mm: 112/2 inversions 56, 128.8 s; white-grey centre
+    5.89, 4 cm 10.66, 2 cm 21.98; lesion-white centre 5.2; kappa needed 55.2
+MPRAGE half, 2 mm, 168 mm: 84/2 inversions 42, 96.6 s; white-grey centre 6.80,
+    4 cm 12.31, 2 cm 25.38; lesion-white centre 6.0; kappa needed 47.8
+MPRAGE quarter LR: 120/4 inversions 30, 69.0 s; white-grey centre 2.02, 4 cm
+    4.66, 2 cm 10.98; lesion-white centre 1.8; kappa needed 161.2
+MPRAGE quarter 2x2: 120/4 inversions 30, 69.0 s; white-grey centre 3.57, 4 cm
+    6.49, 2 cm 13.38; lesion-white centre 3.2; kappa needed 90.9
+largest factor with g = 1 at the centre, 1.25 mm3: 2.07; at kappa 55 1.48
+front-back 1: lines 224, shots 14: FLAIR 126 s, T2 56 s, GRE 134.4 s; centre:
+    FLAIR WG 8.4 LW 24.7 LC 72.4 LF 67.0; T2 WG 25.1 LW 46.3 LC 49.6 LF 34.3;
+    GRE WG 7.9 LW 6.6 LC 36.9 LF 60.0
+front-back 2: lines 112, shots 7: FLAIR 63 s, T2 28 s, GRE 67.2 s; centre:
+    FLAIR WG 5.9 LW 17.4 LC 51.2 LF 47.4; T2 WG 17.8 LW 32.8 LC 35.1 LF 24.2;
+    GRE WG 5.6 LW 4.7 LC 26.1 LF 42.4
+front-back 3: lines 75, shots 5: FLAIR 45 s, T2 20 s, GRE 45.0 s; centre:
+    FLAIR WG 4.8 LW 14.1 LC 41.3 LF 38.2; T2 WG 14.3 LW 26.4 LC 28.3 LF 19.5;
+    GRE WG 4.5 LW 3.8 LC 21.0 LF 34.2
+front-back 4: lines 56, shots 4: FLAIR 36 s, T2 16 s, GRE 33.6 s; centre:
+    FLAIR WG 3.8 LW 11.2 LC 32.8 LF 30.3; T2 WG 11.4 LW 21.0 LC 22.5 LF 15.5;
+    GRE WG 3.6 LW 3.0 LC 16.7 LF 27.2
+old: MPRAGE 276, FLAIR 126, T2 56, GRE 134, sum 592 s; first two 402
+new: calibration 4.1, MPRAGE 96.6, FLAIR 45: 145.7 s before 180; with one idle
+    repetition each (11.3 s) 157.0 s; all 210.7 s = 3.5 min
+  MPRAGE of 1.25 mm instead: 187 s, with the idle repetitions 198 s
+  MPRAGE of 1.5 mm, 150 mm instead: 164 s, with the idle repetitions 175 s
+  MPRAGE of 1.5 mm, 168 mm instead: 178 s, with the idle repetitions 189 s
+calibration inside: 120 lines, R 2, 24 centre lines: 72 read, real factor 1.67
+calibration inside: 224 lines, R 2, 24 centre lines: 124 read, real factor
+    1.81
+calibration inside: 224 lines, R 3, 24 centre lines: 91 read, real factor 2.47
+calibration inside: 224 lines, R 4, 24 centre lines: 74 read, real factor 3.03
+calibration inside: 256 lines, R 4, 32 centre lines: 88 read, real factor 2.91
+calibration inside: 84 lines, R 2, 24 centre lines: 54 read, real factor 1.56
+MPRAGE 84 partitions with 24 centre lines inside: 54 inversions 124 s; FLAIR R
+    3 6 shots; together 178 s
+FLAIR R 3, lesion-white at the centre: kappa 45 9.7, kappa 55 11.9, kappa 100
+    21.6
+kappa 45: full 5.0, half 3.5, half, 1.5 mm 3.8, half, 1.5 mm, 168 mm 4.1,
+    half, 2 mm, 168 mm 4.7, quarter LR 1.4, quarter 2x2 2.5
+kappa 48: full 5.3, half 3.7, half, 1.5 mm 4.1, half, 1.5 mm, 168 mm 4.4,
+    half, 2 mm, 168 mm 5.0, quarter LR 1.5, quarter 2x2 2.6
+kappa 55: full 6.1, half 4.3, half, 1.5 mm 4.7, half, 1.5 mm, 168 mm 5.0,
+    half, 2 mm, 168 mm 5.8, quarter LR 1.7, quarter 2x2 3.0
+kappa 65: full 7.2, half 5.1, half, 1.5 mm 5.5, half, 1.5 mm, 168 mm 5.9,
+    half, 2 mm, 168 mm 6.8, quarter LR 2.0, quarter 2x2 3.6
+kappa 80: full 8.9, half 6.2, half, 1.5 mm 6.8, half, 1.5 mm, 168 mm 7.3,
+    half, 2 mm, 168 mm 8.4, quarter LR 2.5, quarter 2x2 4.4
+kappa 100: full 11.1, half 7.8, half, 1.5 mm 8.5, half, 1.5 mm, 168 mm 9.1,
+    half, 2 mm, 168 mm 10.5, quarter LR 3.1, quarter 2x2 5.5
+bench: 576 s, white-grey 5.7 (kappa 0.58); half of the lines once 4.0; half
+    Fourier 40/64: time 0.625, SNR 0.756, per root time 0.956

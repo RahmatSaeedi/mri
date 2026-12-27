@@ -1,0 +1,18 @@
+% The Kaiser-Bessel kernel (W=4) and its transform with the neighbouring copies on a twofold grid.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(72mm,0)}, width=55mm, height=45mm, scale only axis, xmin=-3, xmax=3, ymin=0, ymax=1.15, axis lines=left, xlabel={فاصله از نمونه (گام شبکه ریز)}, ylabel={هسته}, tick label style={font=\footnotesize}]
+    \addplot[c1, line width=1.2pt] table[col sep=comma, x=u, y=v] {data/ch44-kernel.csv};
+    \draw[c2, line width=0.9pt] (axis cs:-1.7,0) -- (axis cs:-1.7,0.0198) (axis cs:-0.7,0) -- (axis cs:-0.7,0.586) (axis cs:0.3,0) -- (axis cs:0.3,0.909) (axis cs:1.3,0) -- (axis cs:1.3,0.1330);
+    \addplot[only marks, mark=*, mark size=1.7pt, c2] coordinates {(-1.7,0.0198) (-0.7,0.586) (0.3,0.909) (1.3,0.1330)};
+  \end{axis}
+  \begin{axis}[at={(0,0)}, width=55mm, height=45mm, scale only axis, xmin=-1, xmax=1, ymin=0, ymax=1.15, axis lines=left, xlabel={$x$ (میدان دید پهن $=1$)}, ylabel={تبدیل هسته}, xtick={-1,-0.5,0,0.5,1}, tick label style={font=\footnotesize}, clip=true]
+    \fill[c4!12] (axis cs:-0.25,0) rectangle (axis cs:0.25,1.15);
+    \addplot[c1, line width=1.2pt] table[col sep=comma, x=x, y=v] {data/ch44-fall.csv};
+    \addplot[c5, line width=1pt, dashed] table[col sep=comma, x=x, y=l] {data/ch44-fall.csv};
+    \addplot[c5, line width=1pt, dashed] table[col sep=comma, x=x, y=r] {data/ch44-fall.csv};
+    \node[anchor=north] at (axis cs:0,0.35) {تصویر}; \node[anchor=south] at (axis cs:0.62,1.0) {نسخه همسایه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

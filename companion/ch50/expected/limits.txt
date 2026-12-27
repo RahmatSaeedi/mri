@@ -1,0 +1,31 @@
+readings of a uniform screw, mg: head down, tip down, sum; lying
+1.2         853.02  328.01  1181.04;  510.41
+1.02         85.30   32.80   118.10;   51.04
+1.015        63.98   24.60    88.58;   38.28
+1.004        17.06    6.56    23.62;   10.21
+titanium      0.78    0.30     1.07;    0.46
+sum 25 mg only: worst four screws 58 ppm, four alike 56 ppm, slice 12
+  all in slice  0 (-5.5 mm from the seat):   2.9 ppm, lying   1.6 mg
+  all in slice  3 (-2.5 mm from the seat):   7.8 ppm, lying   6.6 mg
+  all in slice  8 (+2.5 mm from the seat):  29.6 ppm, lying  37.7 mg
+  all in slice 12 (+6.5 mm from the seat):  54.0 ppm, lying  82.4 mg
+  all in slice 16 (+10.5 mm from the seat):  47.6 ppm, lying  68.2 mg
+  all in slice 20 (+14.5 mm from the seat):  24.0 ppm, lying  25.4 mg
+  all in slice 25 (+19.5 mm from the seat):   6.8 ppm, lying   3.6 mg
+25 mg all in a uniform head: 5.8 ppm, lying 4.8 mg
+25 mg all in a uniform thread: 19.3 ppm, lying 23.2 mg
+limits sum 25 and lying 17 mg: worst four 18.9 ppm
+limits sum 25 and lying 15 mg: worst four 17.4 ppm
+limits sum 25 and lying 12 mg: worst four 15.1 ppm
+limits sum 5 and lying 2 mg: worst four 2.7 ppm
+nut volume 333 mm3
+four nuts, susceptibility 0.001: 1.7 ppm; reading of one face 3.3 mg
+four nuts, susceptibility 0.2: 320.7 ppm; reading of one face 669.8 mg
+nut, both faces together at most 60 mg: worst four 17.1 ppm; uniform 15.0 ppm,
+    chi 0.0090
+nut, both faces together at most 40 mg: worst four 11.4 ppm; uniform 10.0 ppm,
+    chi 0.0060
+nut, both faces together at most 20 mg: worst four 5.7 ppm; uniform 5.0 ppm,
+    chi 0.0030
+titanium screws and brass nuts that just pass: at most 14.1 ppm together
+field of the cube at 20 mm 45.2 mT; 30 mg there: chi V 1.21 mm3

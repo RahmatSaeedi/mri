@@ -1,0 +1,146 @@
+{
+  "sequencer_start_delay": {
+    "value": 2,
+    "unit": "tick",
+    "note": "from the tick with start to the first change of the outputs, constant",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "sequencer_rows": {
+    "value": 8192,
+    "unit": "",
+    "note": "rows of 16 bytes in the memory of the teaching circuit",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_row_entries": {
+    "value": 1887,
+    "unit": "",
+    "note": "entries for one row of the image: pulse shape each microsecond, switches, gradients as targets",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "gradient_limiter_time": {
+    "value": 0.000333336,
+    "unit": "s",
+    "note": "0 to 10 mT/m at 30 T/m/s, in the circuit",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "synchronizer_registers": {
+    "value": 2,
+    "unit": "",
+    "note": "for every single-bit signal from outside the clock; several bits need another method",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "start_edge_uncertainty": {
+    "value": 8e-09,
+    "unit": "s",
+    "note": "an outside edge is noticed at the next clock edge or one tick later, never earlier",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "trigger_edge_uncertainty": {
+    "value": 1,
+    "unit": "tick",
+    "note": "the same in ticks; two circuits that notice the edge separately may differ by it",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "external_inputs_rule": {
+    "value": "one synchronizer (2 registers) per wire, one fan-out point after it",
+    "unit": "",
+    "note": "input longer than one tick; numbers of several bits: Gray code or a ready bit",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "table_words": {
+    "value": "127:96 wait; 95:80 pulse I; 79:64 pulse Q; 63:48 gx; 47:32 gy; 31:16 gz; 15 end; 2 receiver; 1 diodes; 0 gain",
+    "unit": "",
+    "note": "bits of one row; tbl-ch39-row",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "table_waits": {
+    "value": "first wait 0 or more, all others 1 or more",
+    "unit": "tick",
+    "note": "events of one tick are one row; a 0 later in the table runs one tick late and sets `late`",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "rows_max": {
+    "value": 8192,
+    "unit": "",
+    "note": "the last one must be an end row; the circuit does not stream beyond it; also full and without an end row it stops safely",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "fault_flags": {
+    "value": "late, empty",
+    "unit": "",
+    "note": "either one marks the data as invalid; both stay until the next start",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "second_start_rule": {
+    "value": "no start before run is 0",
+    "unit": "",
+    "note": "a start while run is 1 is ignored; clear and new rows only while run is 0",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "gradient_extra_delay": {
+    "value": 1,
+    "unit": "tick",
+    "note": "ramp.v moves one tick after its target, 3 ticks after the start",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "power_up_state": {
+    "value": "out SAFE (diodes on, gain off, receiver off), run 0",
+    "unit": "",
+    "note": "initial values in the text of the circuit; before the firmware is loaded none of it exists",
+    "tag": "assumed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "sequencer_checks": {
+    "value": "simulation, gate netlist (Yosys 0.72), three proven properties",
+    "unit": "",
+    "note": "NOT checked: timing, placement, a board, metastability; see check_yosys.py",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "sequencer_tests": {
+    "value": "ordinary table; waits of 1; a wait of 0 inside; nothing in the table; no end row; end row with outputs on; stop in the middle; two runs, one after the other; rows written at the last moment; full memory, no end row",
+    "unit": "",
+    "note": "the tests of tbl-ch39-tests, for the first circuit on a board",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  },
+  "loopback": {
+    "value": "outputs back to inputs: tick of the k-th change = start + 2 + sum of the waits",
+    "unit": "",
+    "note": "eq-ch39-instant; the test for a real board",
+    "tag": "computed",
+    "source": "companion/ch39/firmware.py",
+    "retrieved": "2026-12-24"
+  }
+}

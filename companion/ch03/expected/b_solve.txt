@@ -1,0 +1,5 @@
+inverse of NEAR: (5.263, -4.737) / (-4.737, 5.263); det 0.190
+run 1 (6.000, 4.000), run 2 (5.000, 5.000)
+APART: det 0.960, moved coils (5.625, 4.375)
+weighed tubes would read (9.560, 9.440) near, (6.480, 5.520) apart, (9.560,
+    9.440, 0.600) with three

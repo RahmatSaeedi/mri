@@ -1,0 +1,39 @@
+% Two equations are two lines; reading errors make strips; where they overlap lie all possible answers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=34mm, x=16mm, y=16mm, shift={(-6,-4)}]
+    \begin{scope}
+      \clip (4.6,2.6) rectangle (7.4,5.4);
+      \fill[c4!16] (4.6,5.444) -- (7.4,2.333) -- (7.4,2.556) -- (4.6,5.667) -- cycle;
+      \fill[c2!18] (4.6,5.16) -- (7.4,2.64) -- (7.4,2.84) -- (4.6,5.36) -- cycle;
+      \draw[c4, line width=1.1pt] (4.6,5.5556) -- (7.4,2.4444);
+      \draw[c2, line width=1.1pt, densely dashed] (4.6,5.26) -- (7.4,2.74);
+      \fill[c5!75] (7,3) -- (6.0526,4.0526) -- (5,5) -- (5.9474,3.9474) -- cycle;
+    \end{scope}
+    \draw[cRule, line width=0.6pt] (4.6,2.6) rectangle (7.4,5.4);
+    \fill[cInk] (6,4) circle (0.8mm) (5,5) circle (0.8mm);
+    \node[anchor=west] at (6.08,4.12) {پاسخ ۱}; \node[anchor=west] at (5.12,5.1) {پاسخ ۲};
+    \foreach \v in {5,6,7} \node[below, font=\footnotesize, text=cInkB] at (\v,2.6) {$\v$};
+    \foreach \v in {3,4,5} \node[left, font=\footnotesize, text=cInkB] at (4.6,\v) {$\v$};
+    \node[text=cInkB] at (6,2.15) {$x_1\;(\mathrm{ml})$};
+    \node at (6,5.65) {سیم‌پیچ‌ها کنار هم};
+  \end{scope}
+  \begin{scope}[xshift=-34mm, x=16mm, y=16mm, shift={(-6,-4)}]
+    \begin{scope}
+      \clip (4.6,2.6) rectangle (7.4,5.4);
+      \fill[c4!16] (6.18,2.6) -- (5.62,5.4) -- (5.82,5.4) -- (6.38,2.6) -- cycle;
+      \fill[c2!18] (4.6,4.18) -- (7.4,3.62) -- (7.4,3.82) -- (4.6,4.38) -- cycle;
+      \draw[c4, line width=1.1pt] (6.28,2.6) -- (5.72,5.4);
+      \draw[c2, line width=1.1pt, densely dashed] (4.6,4.28) -- (7.4,3.72);
+      \fill[c5!75] (6.0833,4.0833) -- (5.875,4.125) -- (5.9167,3.9167) -- (6.125,3.875) -- cycle;
+    \end{scope}
+    \draw[cRule, line width=0.6pt] (4.6,2.6) rectangle (7.4,5.4);
+    \fill[cInk] (6,4) circle (0.8mm); \node[anchor=south west] at (6.06,4.06) {$(6,4)$};
+    \foreach \v in {5,6,7} \node[below, font=\footnotesize, text=cInkB] at (\v,2.6) {$\v$};
+    \foreach \v in {3,4,5} \node[left, font=\footnotesize, text=cInkB] at (4.6,\v) {$\v$};
+    \node[text=cInkB] at (6,2.15) {$x_1\;(\mathrm{ml})$};
+    \node at (6,5.65) {سیم‌پیچ‌ها در دو طرف}; \node[text=cInkB, rotate=90] at (4.05,4) {$x_2\;(\mathrm{ml})$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

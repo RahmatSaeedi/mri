@@ -1,0 +1,16 @@
+% Chapter 17 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[anchor=east] at (76mm,15mm) {\textbf{بخش نخست: سه عدد آغاز فصل}};
+  \node[blkA, minimum width=46mm, minimum height=16mm] (a) at (52mm,0mm) {زمان‌های واهلش\\{\footnotesize\color{cInkB}نسبت دو تصویر، وارونگی،}\\{\footnotesize\color{cInkB}دو زاویه چرخش}};
+  \node[blkC, minimum width=46mm, minimum height=16mm] (b) at (0mm,0mm) {دیفیوژن\\{\footnotesize\color{cInkB}ضریب دیفیوژن و $b$،}\\{\footnotesize\color{cInkB}تانسور دیفیوژن}};
+  \node[blkB, minimum width=46mm, minimum height=16mm] (c) at (-52mm,0mm) {جریان خون بافت\\{\footnotesize\color{cInkB}نشان‌دار کردن خون}\\{\footnotesize\color{cInkB}و خواندن تفاضل}};
+  \node[blkD, minimum width=46mm, minimum height=16mm] (d) at (0mm,-24mm) {دو بیمارستان\\{\footnotesize\color{cInkB}کدام اختلاف از بدن است؟}\\{\footnotesize\color{cInkB}گزارش چه باید داشته باشد؟}};
+  \node[anchor=east] at (76mm,-37mm) {\textbf{بخش دوم: همان قاعده برای کمیت‌های دیگر}};
+  \node[blk, minimum width=46mm, minimum height=13mm] (e) at (52mm,-49mm) {سرعت\\{\footnotesize\color{cInkB}فاز ناشی از حرکت}\\{\footnotesize\color{cInkB}}};
+  \node[blk, minimum width=46mm, minimum height=13mm] (f) at (0mm,-49mm) {فعالیت مغز\\{\footnotesize\color{cInkB}اثر BOLD و آزمون آماری}\\{\footnotesize\color{cInkB}}};
+  \node[blk, minimum width=46mm, minimum height=13mm] (g) at (-52mm,-49mm) {متابولیت‌ها\\{\footnotesize\color{cInkB}طیف و غلظت}\\{\footnotesize\color{cInkB}}};
+  \draw[flow] (a.south) -- ++(0,-5mm) -| ([xshift=-6mm]d.north); \draw[flow] (b) -- (d); \draw[flow] (c.south) -- ++(0,-5mm) -| ([xshift=6mm]d.north);
+\end{tikzpicture}}
+\end{document}

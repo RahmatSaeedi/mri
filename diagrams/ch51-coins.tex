@@ -1,0 +1,40 @@
+% Eight combinations of three holders, each too thick or too thin.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[sLimit] (-3mm,28.5mm) -- (110mm,28.5mm);
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (0mm,0mm) rectangle (9mm,11mm); \node[text=cInk, font=\footnotesize] at (4.5mm,5.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (0mm,11mm) rectangle (9mm,22mm); \node[text=cInk, font=\footnotesize] at (4.5mm,16.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (0mm,22mm) rectangle (9mm,33mm); \node[text=cInk, font=\footnotesize] at (4.5mm,27.5mm) {$+$};
+  \node[text=cInk, font=\footnotesize] at (4.5mm,-4mm) {$+0.3$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (14mm,0mm) rectangle (23mm,11mm); \node[text=cInk, font=\footnotesize] at (18.5mm,5.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (14mm,11mm) rectangle (23mm,22mm); \node[text=cInk, font=\footnotesize] at (18.5mm,16.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (14mm,22mm) rectangle (23mm,30mm); \node[text=cInk, font=\footnotesize] at (18.5mm,26.0mm) {$-$};
+  \node[text=cInk, font=\footnotesize] at (18.5mm,-4mm) {$+0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (28mm,0mm) rectangle (37mm,11mm); \node[text=cInk, font=\footnotesize] at (32.5mm,5.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (28mm,11mm) rectangle (37mm,19mm); \node[text=cInk, font=\footnotesize] at (32.5mm,15.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (28mm,19mm) rectangle (37mm,30mm); \node[text=cInk, font=\footnotesize] at (32.5mm,24.5mm) {$+$};
+  \node[text=cInk, font=\footnotesize] at (32.5mm,-4mm) {$+0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (42mm,0mm) rectangle (51mm,8mm); \node[text=cInk, font=\footnotesize] at (46.5mm,4.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (42mm,8mm) rectangle (51mm,19mm); \node[text=cInk, font=\footnotesize] at (46.5mm,13.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (42mm,19mm) rectangle (51mm,30mm); \node[text=cInk, font=\footnotesize] at (46.5mm,24.5mm) {$+$};
+  \node[text=cInk, font=\footnotesize] at (46.5mm,-4mm) {$+0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (56mm,0mm) rectangle (65mm,11mm); \node[text=cInk, font=\footnotesize] at (60.5mm,5.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (56mm,11mm) rectangle (65mm,19mm); \node[text=cInk, font=\footnotesize] at (60.5mm,15.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (56mm,19mm) rectangle (65mm,27mm); \node[text=cInk, font=\footnotesize] at (60.5mm,23.0mm) {$-$};
+  \node[text=cInk, font=\footnotesize] at (60.5mm,-4mm) {$-0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (70mm,0mm) rectangle (79mm,8mm); \node[text=cInk, font=\footnotesize] at (74.5mm,4.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (70mm,8mm) rectangle (79mm,19mm); \node[text=cInk, font=\footnotesize] at (74.5mm,13.5mm) {$+$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (70mm,19mm) rectangle (79mm,27mm); \node[text=cInk, font=\footnotesize] at (74.5mm,23.0mm) {$-$};
+  \node[text=cInk, font=\footnotesize] at (74.5mm,-4mm) {$-0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (84mm,0mm) rectangle (93mm,8mm); \node[text=cInk, font=\footnotesize] at (88.5mm,4.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (84mm,8mm) rectangle (93mm,16mm); \node[text=cInk, font=\footnotesize] at (88.5mm,12.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=c1!55] (84mm,16mm) rectangle (93mm,27mm); \node[text=cInk, font=\footnotesize] at (88.5mm,21.5mm) {$+$};
+  \node[text=cInk, font=\footnotesize] at (88.5mm,-4mm) {$-0.1$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (98mm,0mm) rectangle (107mm,8mm); \node[text=cInk, font=\footnotesize] at (102.5mm,4.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (98mm,8mm) rectangle (107mm,16mm); \node[text=cInk, font=\footnotesize] at (102.5mm,12.0mm) {$-$};
+  \draw[draw=cInkB, line width=0.5pt, fill=cFill] (98mm,16mm) rectangle (107mm,24mm); \node[text=cInk, font=\footnotesize] at (102.5mm,20.0mm) {$-$};
+  \node[text=cInk, font=\footnotesize] at (102.5mm,-4mm) {$-0.3$};
+  \node[anchor=south west, text=cInkB, font=\footnotesize] at (72mm,29mm) {ارتفاع اسمی};
+\end{tikzpicture}}
+\end{document}

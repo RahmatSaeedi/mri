@@ -1,0 +1,6 @@
+profile, 160.0 us allowed for: |value| at -30, 0, +30 mm: 1.00 0.02 0.68;
+    phase between them -0 degree
+profile, 185.0 us allowed for: |value| at -30, 0, +30 mm: 1.00 0.02 0.69;
+    phase between them -85 degree
+EPI at 3 T: a forgotten 16.0 us moves odd and even lines apart by 12.8 output
+    samples

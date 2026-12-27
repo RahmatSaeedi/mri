@@ -1,0 +1,31 @@
+port 5970 W: 773 V, 15.45 A peak in 50 ohm
+no switch: preamplifier limit 79 mW, exceeded 75570 times (48.8 dB)
+wavelength in air 2.348 m, quarter in cable (0.66): 0.387 m
+0.30 ohm, 1 stage: |Zd| 0.30 ohm, seen from the coil 8383 ohm, diode currents
+    15.361 A, heat in the first 35.4 W, preamplifier 0.212 W = 23.3 dBm,
+    isolation 44.5 dB
+0.30 ohm, 2 stage: |Zd| 0.30 ohm, seen from the coil 8334 ohm, diode currents
+    15.453, 0.092 A, heat in the first 35.8 W, preamplifier 7.64e-06 W = -21.2
+    dBm, isolation 88.9 dB
+0.30 ohm + 1 nH, 1 stage: |Zd| 0.86 ohm, seen from the coil 2936 ohm, diode
+    currents 15.359 A, heat in the first 35.4 W, preamplifier 1.73 W = 32.4
+    dBm, isolation 35.4 dB
+0.30 ohm + 1 nH, 2 stage: |Zd| 0.86 ohm, seen from the coil 2918 ohm, diode
+    currents 15.457, 0.263 A, heat in the first 35.8 W, preamplifier 0.000508
+    W = -2.9 dBm, isolation 70.7 dB
+0.30 ohm + 3 nH, 1 stage: |Zd| 2.43 ohm, seen from the coil 1038 ohm, diode
+    currents 15.343 A, heat in the first 35.3 W, preamplifier 13.9 W = 41.4
+    dBm, isolation 26.3 dB
+0.30 ohm + 3 nH, 2 stage: |Zd| 2.43 ohm, seen from the coil 1028 ohm, diode
+    currents 15.488, 0.746 A, heat in the first 36.0 W, preamplifier 0.0327 W
+    = 15.2 dBm, isolation 52.6 dB
+one stage: diode voltage 13.2 V; times the limit 22; current drawn from the
+    coil side 0.26 A
+first diode at 5 K/W: 177 K if the pulse never ended; mean over the protocol
+    0.52 W, 2.6 K
+full reflection: up to 1545 V or 31 A
+receive: loss 0.23 dB with 3 pF at each diode; one series diode off isolates
+    12.8 dB
+one stage at 0.95 f0: 35.4 dB
+one stage at 1.00 f0: 35.4 dB
+one stage at 1.05 f0: 35.4 dB

@@ -1,0 +1,117 @@
+{
+  "sign_line_weeks": {
+    "value": [
+      8.7,
+      8.0,
+      9.6
+    ],
+    "unit": "week",
+    "note": "story: date of the action limit from five weekly means, middle, early and late end (2 standard uncertainties)",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "oven_upper_limit": {
+    "value": {
+      "experiment": 0.7,
+      "four weeks, old setting, oven on": 0.3
+    },
+    "unit": "K/week",
+    "note": "story: largest effect of the oven that is not excluded, two standard uncertainties; says nothing of oven together with the new setting",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "cause_effects": {
+    "value": {
+      "software": 1.48,
+      "oven": 0.11,
+      "uncertainty": 0.29
+    },
+    "unit": "K/week",
+    "note": "story, simulated: change of the slope of the morning reading, four periods of two weeks",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "sign_reading": {
+    "value": {
+      "start": 20.0,
+      "action limit": 30.0,
+      "at failure": [
+        35.2,
+        36.6,
+        35.9
+      ]
+    },
+    "unit": "K",
+    "note": "story: rise of the supply module above the intake air after ten minutes at 40 W; bench machine, invented",
+    "tag": "assumed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "module_time_constant": {
+    "value": 2.0,
+    "unit": "min",
+    "note": "story: supply module, case against air; swing 20 K needs pauses of several minutes",
+    "tag": "assumed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "sign_noise": {
+    "value": 0.5,
+    "unit": "K",
+    "note": "story: scatter of one morning reading",
+    "tag": "assumed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "failures_story": {
+    "value": [
+      9.2,
+      21.6,
+      33.6
+    ],
+    "unit": "week",
+    "note": "weeks after the new software version; bench supply module, invented record",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "cause_story": {
+    "value": "output switched off between two scans by the new version: shown; by way of the temperature swing, 20 K instead of 6 K: likely",
+    "unit": "",
+    "note": "answer of the chapter; the burnt transistor is a result, the oven runs beside it",
+    "tag": "assumed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "alarm_share_right": {
+    "value": 0.31,
+    "unit": "",
+    "note": "1 % of the weeks with a failure near, 90 % found, 2 % false",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  },
+  "coil_screen_published": {
+    "value": {
+      "examinations": 892,
+      "flags": 5,
+      "confirmed": 4
+    },
+    "unit": "",
+    "note": "one hospital, six scanners, one year; quick scan in each whole-body examination",
+    "tag": "document",
+    "source": "refs.bib: keaveney2024coilqc",
+    "retrieved": "2026-12-24"
+  },
+  "quiet_weeks_5_percent": {
+    "value": 36,
+    "unit": "week",
+    "note": "without failure, if failures came at random with mean 12 weeks, before chance falls to 5 %",
+    "tag": "computed",
+    "source": "companion/ch69/signs.py",
+    "retrieved": "2026-12-24"
+  }
+}

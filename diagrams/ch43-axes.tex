@@ -1,0 +1,15 @@
+% Chapter 43: axes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!12, draw=cInkB] (0,0) ellipse (17mm and 11mm); \fill[c1!12, draw=cInkB] (0,11mm) +(-1.5mm,-.4mm) -- +(0,2.4mm) -- +(1.5mm,-.4mm) -- cycle;
+  \node[note, anchor=south] at (0,14.5mm) {جلوی بدن}; \node[note, anchor=north] at (0,-20.5mm) {پشت بدن: $+y$}; \node[note, anchor=west] at (25mm,0) {چپ بیمار: $+x$}; \node[note, anchor=east] at (-18mm,0) {راست بیمار};
+  \draw[flow, draw=c1] (0,0) -- (24mm,0); \draw[flow, draw=c3] (0,0) -- (0,-20mm); \draw[cInk, fill=white, line width=.7pt] (0,0) circle (1.8mm); \draw[cInk, line width=.7pt] (-1.27mm,-1.27mm) -- (1.27mm,1.27mm) (-1.27mm,1.27mm) -- (1.27mm,-1.27mm); \node[note, anchor=south east] at (-1mm,1mm) {سر: $+z$};
+  \node at (0,-31mm) {برش عرضی، از سوی پا};
+  \begin{scope}[shift={(86mm,0)}]
+    \fill[c1!12, draw=cInkB] (0,9mm) circle (6mm); \fill[c1!12, draw=cInkB, rounded corners=2pt] (-7mm,-16mm) rectangle (7mm,3mm); \fill[c1!12, draw=cInkB] (-6mm,9mm) -- (-8.2mm,7.5mm) -- (-5.7mm,6.8mm) -- cycle;
+    \node[note, anchor=south] at (0,22.5mm) {سر: $+z$}; \draw[flow, draw=c3] (0,0) -- (19mm,0) node[note, anchor=west] {پشت بدن: $+y$}; \draw[flow, draw=c4] (0,0) -- (0,22mm); \node[note, anchor=east] at (-9mm,0) {جلوی بدن};
+    \node at (0,-31mm) {نما از پهلوی چپ بیمار};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

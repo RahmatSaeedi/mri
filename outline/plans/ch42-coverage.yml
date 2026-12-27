@@ -1,0 +1,8 @@
+- {id: ch42-b1, kind: bullet, text: "Author a sequence in PyPulseq and execute it on the open-source console.", sections: [sec-ch42-a-owner, sec-ch42-b-line, sec-ch42-d-units, sec-ch42-j-state]}
+- {id: ch42-b2, kind: bullet, text: "Close the loop from design to acquired data.", sections: [sec-ch42-f-receive, sec-ch42-g-record, sec-ch42-h-answer]}
+- {id: ch42-x1, kind: audit, text: "Old chapter: format, blocks, shapes, extensions, signature", sections: [sec-ch42-a-owner, sec-ch42-i-read]}
+- {id: ch42-x2, kind: audit, text: "Old chapter: quantization of time, 122.88 MHz", sections: [sec-ch42-c-clock]}
+- {id: ch42-x3, kind: audit, text: "Old chapter: calibrations and limits", sections: [sec-ch42-d-units]}
+- {id: ch42-x4, kind: audit, text: "Old chapter: group delay and its measurement", sections: [sec-ch42-e-delays, sec-ch42-f-receive]}
+- {id: ch42-x5, kind: audit, text: "Old chapter: symptoms and causes", sections: [sec-ch42-g-record]}
+- {id: ch42-x6, kind: audit, text: "Old chapter: interpreters, history, state", sections: [sec-ch42-j-state]}

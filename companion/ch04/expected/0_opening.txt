@@ -1,0 +1,7 @@
+rate 1000: 200 samples; water 7.97 ms at -121 Hz; second 8.02 ms at 180 Hz
+    (largest at 180)
+rate 1250: 250 samples; water 7.86 ms at -118 Hz; second 8.87 ms at -320 Hz
+    (largest at -320)
+water f0 = 2128874 Hz, reference 2128754 Hz, disturbance 2126574 Hz
+supply = 101265.4 Hz; 21 x 101265 Hz = 2126565 Hz, distance 2189 Hz
+width of the water line 1/(pi T2*) = 42.7 Hz (T2* = 7.46 ms)

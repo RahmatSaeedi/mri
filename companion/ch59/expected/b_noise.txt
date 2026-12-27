@@ -1,0 +1,18 @@
+scatter from picture to picture (water = 1)
+package     one pixel   mean over 6 mm   mean over 14 mm
+A           0.0400      0.0133           0.0066
+B           0.0046      0.0042           0.0036
+map         0.0414      0.0129           0.0071
+disc 6 mm, 12 %: mean depth, and depth that raises the alarm
+A           0.0729      0.0446
+B           0.0049      0.0098
+map         0.0926      0.0634
+at the three places: limit, depth and scatter with disc, and without
+A           0.0446  0.0732  0.0140  -0.0099  0.0143
+B           0.0098  0.0051  0.0028  0.0004  0.0024
+scatter of one pixel, centre and rim
+A even      0.0412  0.0571
+B           0.0046  0.0090
+edge without noise: 1.80 mm, after B 1.21 mm
+  before 0.05 0.08 0.32 1.06 0.97 1.02
+  after  0.04 0.05 0.18 1.00 1.00 1.00

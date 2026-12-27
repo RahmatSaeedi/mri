@@ -1,0 +1,12 @@
+% Chapter 61: two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=34mm] (n) at (110mm,0) {نیاز کاربر};
+  \node[blk, minimum width=34mm] (r) at (55mm,0) {خواسته نوشته‌شده};
+  \node[blkC, minimum width=34mm] (p) at (0,0) {دستگاه};
+  \draw[flow] (n) -- (r); \draw[flow] (r) -- (p);
+  \draw[flowinfo] (p.south) -- ++(0,-9mm) -| node[pos=0.25, below, text=cInk] {راستی‌آزمایی} ([xshift=-4mm]r.south);
+  \draw[flowinfo] ([xshift=-6mm]p.south) -- ++(0,-22mm) -| node[pos=0.25, below, text=cInk] {صحه‌گذاری} (n.south);
+\end{tikzpicture}}
+\end{document}

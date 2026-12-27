@@ -1,0 +1,26 @@
+triangle, sample 1 at 0.3 step; x as a fraction of the field of view
+  u=0, x=0.125: 1.000+0.000j, |.| 1.000 phase 0.0, exact phase 0.0, transform
+    0.950, after division 1.053, error 0.05
+  u=0.3, x=0.125: 0.912+0.212j, |.| 0.936 phase 13.1, exact phase 13.5,
+    transform 0.950, after division 0.986, error 0.02
+  u=0.3, x=0.500: 0.400+0.000j, |.| 0.400 phase 0.0, exact phase 54.0,
+    transform 0.405, after division 0.987, error 0.90
+  u=0.5, x=0.125: 0.854+0.354j, |.| 0.924 phase 22.5, exact phase 22.5,
+    transform 0.950, after division 0.973, error 0.03
+  u=0.6, x=0.250: 0.400+0.600j, |.| 0.721 phase 56.3, exact phase 54.0,
+    transform 0.811, after division 0.890, error 0.12
+alpha  W   beta   folding (one direction)   difference from the exact sum
+    best beta   folding there
+ 1.25  3   4.91    4.1e-02    7.5e-01 %    4.87   3.8e-02
+ 1.25  4   7.00    1.0e-02    7.3e-02 %    7.00   1.0e-02
+ 1.25  5   9.00    3.0e-03    1.6e-02 %    9.00   3.0e-03
+ 2.00  2   3.78    4.8e-02    3.7e+00 %    3.78   4.8e-02
+ 2.00  3   6.49    5.6e-03    2.3e-01 %    6.55   5.3e-03
+ 2.00  4   9.00    7.1e-04    2.4e-02 %    9.04   6.8e-04
+ 2.00  5  11.44    8.9e-05    3.3e-03 %   11.48   8.5e-05
+ 2.00  6  13.86    1.1e-05    2.6e-04 %   13.88   1.1e-05
+W 4, alpha 2: largest error of a pixel 0.062 % of water; inside 0.014 %
+round kernel, divided by a product (best scale): 0.45 %
+alpha 2, W 4: transform at the edge of the picture / centre 0.606, corner
+    0.367
+without the division: rim / water 0.837; big 1.387

@@ -1,0 +1,13 @@
+- {id: ch33-b1, kind: bullet, text: "Design and build birdcage/TEM coils and parallel-transmit (pTx) arrays.", sections: [sec-ch33-a-cosine, sec-ch33-b-ladder, sec-ch33-c-capacitor, sec-ch33-k-seven, sec-ch33-j-shimming]}
+- {id: ch33-b2, kind: bullet, text: "Tune/match, balun design, and B1 shimming.", sections: [sec-ch33-g-cable, sec-ch33-h-bench, sec-ch33-j-shimming]}
+- {id: ch33-x1, kind: audit, text: "Old chapter: cosine current sheet, discrete rungs, harmonics", sections: [sec-ch33-a-cosine, sec-ch33-derivations]}
+- {id: ch33-x2, kind: audit, text: "Old chapter: high-pass, low-pass and band-pass dispersion, circulant matrix", sections: [sec-ch33-b-ladder, sec-ch33-derivations]}
+- {id: ch33-x3, kind: audit, text: "Old chapter: capacitor design, inductance of strips", sections: [sec-ch33-c-capacitor]}
+- {id: ch33-x4, kind: audit, text: "Old chapter: quadrature drive", sections: [sec-ch33-d-quadrature]}
+- {id: ch33-x5, kind: audit, text: "Old chapter: efficiency, power, capacitor voltage", sections: [sec-ch33-f-power]}
+- {id: ch33-x6, kind: audit, text: "Old chapter: matching network, balun, cable traps", sections: [sec-ch33-g-cable]}
+- {id: ch33-x7, kind: audit, text: "Old chapter: building with the analyser, tolerance, mode splitting", sections: [sec-ch33-h-bench]}
+- {id: ch33-x8, kind: audit, text: "Old chapter: dielectric effects and pads", sections: [sec-ch33-i-waves, sec-ch33-j-shimming]}
+- {id: ch33-x9, kind: audit, text: "Old chapter: static shimming, magnitude least squares, spokes and kT-points, virtual observation points", sections: [sec-ch33-j-shimming, sec-ch33-k-seven]}
+- {id: ch33-x10, kind: audit, text: "Old chapter: TEM element", sections: [sec-ch33-k-seven]}
+- {id: ch33-x11, kind: audit, text: "Old chapter: PIN-diode detuning", sections: [sec-ch33-l-detune]}

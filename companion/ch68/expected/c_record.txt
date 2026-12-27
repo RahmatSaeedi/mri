@@ -1,0 +1,20 @@
+pump  None : part  50.0 + own  2.0 =  52.0 failures; planned   0.0; hours a
+    year and machine  28.1 (planned  0.0)
+pump  12.0 : part   4.2 + own  4.0 =   8.2 failures; planned  96.7; hours a
+    year and machine  10.2 (planned  5.8)
+board None : part  50.0 + own  2.0 =  52.0 failures; planned   0.0; hours a
+    year and machine  28.1 (planned  0.0)
+board 12.0 : part  50.0 + own  5.1 =  55.1 failures; planned  77.1; hours a
+    year and machine  34.4 (planned  4.6)
+early None : part  50.0 + own  2.0 =  52.0 failures; planned   0.0; hours a
+    year and machine  28.1 (planned  0.0)
+early 12.0 : part 119.6 + own  7.6 = 127.2 failures; planned  69.6; hours a
+    year and machine  72.9 (planned  4.2)
+pump, all on one date of the year: part 4.1 + own 4.2 = 8.3 failures, 10.5 h a
+    year and machine
+board, all on one date of the year: part 50.0 + own 6.0 = 56.0 failures, 36.2
+    h a year and machine
+events pump  None : mean  52.1, standard deviation  3.1
+events pump  12.0 : mean   8.3, standard deviation  2.9
+events board None : mean  51.9, standard deviation  7.3
+events board 12.0 : mean  55.0, standard deviation  7.5

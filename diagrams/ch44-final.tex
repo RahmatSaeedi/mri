@@ -1,0 +1,14 @@
+% Both files, reconstructed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(56mm,0mm)}, width=50mm, height=50mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.8]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-final-lines.csv};
+  \end{axis}
+  \begin{axis}[at={(0mm,0mm)}, width=50mm, height=50mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.8]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-final-spokes.csv};
+  \end{axis}
+  \node[align=center] at (81mm,-5mm) {پرونده نخست};
+  \node[align=center] at (25mm,-5mm) {پرونده دوم};
+\end{tikzpicture}}
+\end{document}

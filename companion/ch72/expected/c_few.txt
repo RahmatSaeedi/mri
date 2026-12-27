@@ -1,0 +1,25 @@
+fan: 16 counted, 9.15 to 25.98 fit; per year 2.29 to 6.50; first part 68 to
+    193 h
+receive coil: 14 counted, 7.65 to 23.49 fit; per year 1.91 to 5.87; first part
+    54 to 161 h
+supply: 6 counted, 2.20 to 13.06 fit; per year 0.55 to 3.26; first part 79 to
+    458 h
+RF module: 5 counted, 1.62 to 11.67 fit; per year 0.41 to 2.92; first part 58
+    to 410 h
+pump: 4 counted, 1.09 to 10.24 fit; per year 0.27 to 2.56; first part 65 to
+    593 h
+gradient module: 3 counted, 0.62 to 8.77 fit; per year 0.15 to 2.19; first
+    part 22 to 310 h
+control board: 2 counted, 0.24 to 7.22 fit; per year 0.06 to 1.81; first part
+    41 to 1133 h
+table controller: 0 counted, 0.00 to 3.69 fit; per year 0.00 to 0.92; first
+    part 0 to 882 h
+half a failure added to each count: {'fan': 2, 'supply': 1, 'RF module': 1,
+    'pump': 1, 'control board': 1}, saved 1226; table controller 125 h
+1000 draws: chosen five in the best purchase 66 %; loss against the best: mean
+    3 %, 95 % of draws below 19 %
+with 0.02 added to the counts: RF module in 79 %
+with 1.0 added to the counts: RF module in 49 %
+in the best purchase: fan 100 %, receive coil 11 %, supply 100 %, RF module 66
+    %, pump 100 %, gradient module 0 %, control board 100 %, table controller
+    23 %

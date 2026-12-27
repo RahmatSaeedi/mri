@@ -1,0 +1,10 @@
+% Chapter 66: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=38mm, minimum height=26mm] (a) at (112mm,0) {\textbf{نخستین کار}\\[1mm]هر دکمه چه می‌کند؟\\پیش از دانستن علت\\چه باید کرد؟};
+  \node[blkC, minimum width=38mm, minimum height=26mm] (b) at (62mm,0) {\textbf{شبکه کارها}\\[1mm]کدام کار منتظر کدام است؟\\کدام کار کوتاه شود؟};
+  \node[blkD, minimum width=38mm, minimum height=26mm] (c) at (12mm,0) {\textbf{انسان و تمرین}\\[1mm]برگه، نام، پاسخ\\تمرین چه چیزی را\\ثابت می‌کند؟};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+\end{tikzpicture}}
+\end{document}

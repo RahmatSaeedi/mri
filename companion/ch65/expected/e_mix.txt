@@ -1,0 +1,12 @@
+helium as heavy as air at 40.5 K; density of air 1.204, helium 0.1664 kg/m3
+1 kg at 15 K: 6.01 m3 when warm; adds 1.94 m3 to a room before the walls heat
+    it
+oxygen %: density over that of room air for helium at 10, 15, 50, 293 K;
+    temperature at 15 K
+ 19.5: 0.99 0.99 0.98 0.94   6 C, 10 g per kg air
+ 18.0: 0.98 0.98 0.96 0.88   -9 C, 22 g per kg air
+ 15.0: 0.96 0.96 0.92 0.76   -41 C, 54 g per kg air
+ 12.0: 0.95 0.94 0.89 0.63   -76 C, 102 g per kg air
+ 10.0: 0.95 0.94 0.86 0.55   -102 C, 151 g per kg air
+  5.0: 1.05 1.01 0.81 0.34   -173 C, 439 g per kg air
+  2.0: 1.39 1.27 0.79 0.22   -222 C, 1306 g per kg air

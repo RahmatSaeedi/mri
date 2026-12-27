@@ -1,0 +1,15 @@
+% Angle between M and B0 while the transmitter is on, stepped in the laboratory frame.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=66mm, xmin=0, xmax=300, ymin=0, ymax=98, xtick={0,100,200,300}, ytick={0,30,60,90},
+      xlabel={زمان روشن بودن فرستنده ($\mu\mathrm{s}$)}, ylabel={زاویه مغناطش با $B_0$ (درجه)}]
+    \addplot[s2] table[col sep=comma, x=t, y=tuned] {data/ch11-accumulate.csv};
+    \addplot[s1, solid] table[col sep=comma, x=t, y=off] {data/ch11-accumulate.csv};
+    \addplot[s4, line width=1.8pt] table[col sep=comma, x=t, y=steady] {data/ch11-accumulate.csv};
+    \node[anchor=south east, text=cInk] at (axis cs:205,66) {بسامد برابر با بسامد لارمور};
+    \node[anchor=south, text=cInk] at (axis cs:230,45) {بسامد با ۰٫۱ درصد خطا};
+    \node[anchor=south, text=cInk] at (axis cs:70,2) {میدان ساکن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Frequency against place for two gradients; an offset of 100 Hz moves the apparent place.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=105mm, height=66mm, xmin=-3.2, xmax=3.6, ymin=-350, ymax=560, xtick={-3,-2,-1,0,1,2,3}, ytick={-300,0,100,300}, xlabel={مکان ظاهری ($\mathrm{mm}$)}, ylabel={بسامد نسبت به مرجع ($\mathrm{Hz}$)}]
+    \addplot[s1, domain=-3.2:3.2, samples=2] {78.125*x};
+    \addplot[s2, domain=-1.1:1.7, samples=2] {312.5*x};
+    \addplot[sLimit, domain=-3.2:3.4, samples=2] {100};
+    \draw[c5, densely dashed] (axis cs:1.28,100) -- (axis cs:1.28,-350) (axis cs:0.32,100) -- (axis cs:0.32,-350);
+    \fill[c5] (axis cs:1.28,100) circle (1.1mm) (axis cs:0.32,100) circle (1.1mm);
+    \node[anchor=west, text=cInk] at (axis cs:3.25,250) {$1.83\ \mathrm{mT/m}$};
+    \node[anchor=west, text=cInk] at (axis cs:1.75,520) {$7.34\ \mathrm{mT/m}$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:-2.2,105) {خطای ۱۰۰ هرتز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

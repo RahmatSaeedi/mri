@@ -1,0 +1,16 @@
+% Error against the drawing and misfit against the number of rounds, conjugate gradients on the file.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(82mm,0mm)}, width=62mm, height=50mm, scale only axis, xmode=log, xmin=1, xmax=60, xtick={1,2,5,10,20,50}, xticklabels={$1$,$2$,$5$,$10$,$20$,$50$}, xlabel={تعداد دور}, ymin=0, ymax=45, ytick={0,10,20,30,40}, title={خطای کل (درصد)}]
+    \addplot[s1, mark=*, mark size=1pt, mark options={solid}] table[col sep=comma, x=k, y=e] {data/ch46-turn.csv};
+    \draw[c5, dashed, line width=0.8pt] (axis cs:5,0) -- (axis cs:5,38);
+    \node[anchor=west] at (axis cs:5.4,34) {دور ۵};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,0mm)}, width=62mm, height=50mm, scale only axis, xmode=log, xmin=1, xmax=60, xtick={1,2,5,10,20,50}, xticklabels={$1$,$2$,$5$,$10$,$20$,$50$}, xlabel={تعداد دور}, ymode=log, ymin=0.4, ymax=100, ytick={1,10,100}, yticklabels={$1$,$10$,$100$}, title={نسبت باقی‌مانده به نوفه}]
+    \addplot[s2, mark=*, mark size=1pt, mark options={solid}] table[col sep=comma, x=k, y=m] {data/ch46-turn.csv};
+    \addplot[sLimit] coordinates {(1,1) (60,1)};
+    \node[anchor=south east] at (axis cs:60,1.1) {اندازه نوفه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+2000 W for 0.1 ms: heat 743 W, rise 10 K
+2000 W for 2 ms: heat 743 W, rise 26 K
+2000 W for 10 ms: heat 743 W, rise 42 K
+2000 W for ever: 57 K
+module peak in the slice pulse 1350 W; mean heat in the protocol 128.4 W; mean
+    RF 30.7 W
+protocol: mean rise 9.9 K, highest 25.0 K
+supply for 6 modules: 955 W mean
+rectangular 2 ms at 2090 W: 25 K
+2090 W for 2 ms: 43 A, 87 mC; for a fall of 2 % 67 mF, 141 J each, 846 J for 6

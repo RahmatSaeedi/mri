@@ -1,0 +1,21 @@
+chain            scan  cable  calc  screen | appears | until next | oldest |
+    mm at 50 mm/s
+scene             254   67.1  334.6    9.5 |   665.2 |    512     | 1177.2 |
+    58.9
+   by the place of the tube: mean 665.0, largest 740.2; oldest 1177.0, largest
+    1252.2
+scene_card        254   67.1   20.0    7.7 |   348.8 |    512     |  860.8 |
+    43.0
+   by the place of the tube: mean 348.5, largest 367.4; oldest 860.5, largest
+    879.4
+quarter_linear     62    0.5   11.7    8.2 |    82.5 |    128     |  210.5 |
+    10.5
+   by the place of the tube: mean 82.7, largest 104.6; oldest 210.7, largest
+    232.6
+quarter_last        2    0.5   10.7    8.0 |    21.2 |    128     |  149.2 |
+    7.5
+   by the place of the tube: mean 40.9, largest 55.1; oldest 168.9, largest
+    183.1
+calculation shorter by 16.8, whole 1.37; calculation zero: 1.40
+share of the calculation 0.284; each step alone to zero: 923, 1110, 843, 1168,
+    665

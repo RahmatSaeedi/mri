@@ -1,0 +1,66 @@
+% Points on the sphere, sources outside, and the two mistakes: source inside; too few points.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt, fill=c1!6] (0,0) circle (22mm);
+  \fill[c1] (1.1mm,-2.9mm) circle (0.55mm);
+  \fill[c1] (-4.8mm,2.4mm) circle (0.55mm);
+  \fill[c1] (6.6mm,1.9mm) circle (0.55mm);
+  \fill[c1] (-4.2mm,-6.9mm) circle (0.55mm);
+  \fill[c1] (-1.8mm,8.9mm) circle (0.55mm);
+  \fill[c1] (8.1mm,-5.9mm) circle (0.55mm);
+  \fill[c1] (-10.8mm,-1.2mm) circle (0.55mm);
+  \fill[c1] (7.7mm,8.7mm) circle (0.55mm);
+  \fill[c1] (0.3mm,-12.3mm) circle (0.55mm);
+  \fill[c1] (-8.9mm,9.3mm) circle (0.55mm);
+  \fill[c1] (13.5mm,-0.9mm) circle (0.55mm);
+  \fill[c1] (-11.0mm,-8.8mm) circle (0.55mm);
+  \fill[c1] (2.2mm,14.4mm) circle (0.55mm);
+  \fill[c1] (8.3mm,-12.5mm) circle (0.55mm);
+  \fill[c1] (-15.0mm,3.7mm) circle (0.55mm);
+  \fill[c1] (14.0mm,7.6mm) circle (0.55mm);
+  \fill[c1] (-5.3mm,-15.5mm) circle (0.55mm);
+  \fill[c1] (-6.7mm,15.3mm) circle (0.55mm);
+  \fill[c1] (15.6mm,-6.9mm) circle (0.55mm);
+  \fill[c1] (-16.5mm,-5.6mm) circle (0.55mm);
+  \fill[c1] (8.6mm,15.5mm) circle (0.55mm);
+  \fill[c1] (4.2mm,-17.6mm) circle (0.55mm);
+  \fill[c1] (-15.2mm,10.3mm) circle (0.55mm);
+  \fill[c1] (18.4mm,2.8mm) circle (0.55mm);
+  \fill[c1] (-11.9mm,-14.7mm) circle (0.55mm);
+  \fill[c1] (-1.2mm,19.1mm) circle (0.55mm);
+  \fill[c1] (14.0mm,-13.5mm) circle (0.55mm);
+  \fill[c1] (-19.6mm,0.5mm) circle (0.55mm);
+  \fill[c1] (15.0mm,13.0mm) circle (0.55mm);
+  \fill[c1] (-2.3mm,-19.9mm) circle (0.55mm);
+  \fill[c1] (-11.9mm,16.4mm) circle (0.55mm);
+  \fill[c1] (20.0mm,-4.1mm) circle (0.55mm);
+  \fill[c1] (-17.7mm,-10.6mm) circle (0.55mm);
+  \fill[c1] (5.9mm,19.9mm) circle (0.55mm);
+  \fill[c1] (9.2mm,-18.8mm) circle (0.55mm);
+  \fill[c1] (-19.6mm,7.7mm) circle (0.55mm);
+  \fill[c1] (19.8mm,7.6mm) circle (0.55mm);
+  \fill[c1] (-9.5mm,-19.1mm) circle (0.55mm);
+  \fill[c1] (-5.9mm,20.6mm) circle (0.55mm);
+  \fill[c1] (18.3mm,-11.3mm) circle (0.55mm);
+  \fill[c1] (-21.2mm,-4.1mm) circle (0.55mm);
+  \fill[c1] (12.9mm,17.4mm) circle (0.55mm);
+  \fill[c1] (2.2mm,-21.6mm) circle (0.55mm);
+  \fill[c1] (-16.3mm,14.5mm) circle (0.55mm);
+  \fill[c1] (21.9mm,0.3mm) circle (0.55mm);
+  \fill[c1] (-15.9mm,-15.1mm) circle (0.55mm);
+  \fill[c1] (1.6mm,21.9mm) circle (0.55mm);
+  \fill[c1] (13.6mm,-17.2mm) circle (0.55mm);
+  \fill[c1] (-21.7mm,3.5mm) circle (0.55mm);
+  \fill[c1] (18.4mm,12.1mm) circle (0.55mm);
+  \node[note] at (0,-42mm) {۱۰۰ نقطه روی سطح کره؛\\فقط نیمه رو به ما دیده می‌شود};
+  \foreach \a in {20,65,110,155,200,245,290,335} { \draw[cInkB, fill=cFill, line width=0.5pt] (\a:35mm) +(-1.6mm,-1.6mm) rectangle +(1.6mm,1.6mm); }
+  \node[note, anchor=south] at (0,38mm) {آهنرباها و جریان‌ها بیرون کره};
+  \begin{axis}[bookplot, at={(62mm,-27mm)}, width=82mm, height=66mm, xmode=log, xmin=14, xmax=1150, ymin=0, ymax=1000, xtick={16,36,100,200,400,1000}, xticklabels={16,36,100,200,400,1000}, ytick={0,200,400,600,800,1000}, minor tick style={draw=none}, xlabel={تعداد نقطه‌ها روی کره}, ylabel={بزرگ‌ترین خطای نقشه ($\mathrm{ppm}$)}]
+    \addplot[s1, mark=*, mark size=1.3pt] table[col sep=comma, x=n, y=a] {data/ch27-points.csv};
+    \addplot[s2, mark=square*, mark size=1.2pt, mark options={solid}] table[col sep=comma, x=n, y=b] {data/ch27-points.csv};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:180,540) {نوفه ۲۰۰ $\mathrm{ppm}$};
+    \node[font=\footnotesize, anchor=north east] at (axis cs:330,200) {نوفه ۲۰ $\mathrm{ppm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

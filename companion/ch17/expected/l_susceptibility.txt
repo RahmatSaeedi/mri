@@ -1,0 +1,6 @@
+share of directions with |D| < 0.1: 0.175; zero angle 54.7 deg
+threshold   ball found (true +0.100 against surroundings)   rms error
+0.02                 0.0914   0.0309
+0.10                 0.0896   0.0134
+0.20                 0.0811   0.0094
+three orientations   0.0999   0.0044

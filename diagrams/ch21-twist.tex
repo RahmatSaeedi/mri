@@ -1,0 +1,22 @@
+% Two filaments in a changing field: not twisted (top) and twisted (bottom).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!14] (0,18mm) rectangle (104mm,34mm);
+  \draw[c1, line width=1.4pt] (0,31mm) -- (104mm,31mm);
+  \draw[c1, line width=1.4pt] (0,21mm) -- (104mm,21mm);
+  \draw[flow, c5] (30mm,31mm) -- (74mm,31mm);
+  \draw[flow, c5] (74mm,21mm) -- (30mm,21mm);
+  \draw[flow, c5, densely dashed] (99mm,30mm) -- (99mm,22mm);
+  \draw[flow, c5, densely dashed] (5mm,22mm) -- (5mm,30mm);
+  \node at (52mm,26mm) {یک حلقه، به درازای سیم};
+  \fill[c2!14] (0,-8mm) rectangle (104mm,8mm);
+  \draw[c1, line width=1.4pt] plot[domain=0:104, samples=200] (\x mm,{5mm*sin(\x*6.923)});
+  \draw[c1, line width=1.4pt, dash pattern=on 5pt off 2pt] plot[domain=0:104, samples=200] (\x mm,{-5mm*sin(\x*6.923)});
+  \foreach \x in {13,39,65,91} \draw[flow, c5, densely dashed] (\x mm-2.3mm,1.9mm) arc (140:-170:3mm);
+  \draw[dimline] (0,-11mm) -- node[below] {یک گام تاب} (52mm,-11mm);
+  \node[anchor=west, align=center] at (107mm,26mm) {رشته‌های\\موازی};
+  \node[anchor=west, align=center] at (107mm,0) {رشته‌های\\تابیده};
+  \node[anchor=south] at (52mm,35mm) {میدان عمود بر صفحه، رو به خواننده، افزایش می‌یابد};
+\end{tikzpicture}}
+\end{document}

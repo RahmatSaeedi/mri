@@ -1,0 +1,12 @@
+% Chapter 61: repeat
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=108mm, height=60mm, xmin=0.7, xmax=10.5, ymin=0, ymax=108, xtick={1,2,3,5,10}, ytick={0,30,60,100}, xlabel={تعداد تکرار همان آزمون}, ylabel={خرابی دیده نمی‌شود (درصد)}]
+    \addplot[s5, mark=triangle*, mark options={solid}] table[col sep=comma, x=n, y=blind] {data/ch61-repeat.csv};
+    \addplot[s2, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=n, y=part] {data/ch61-repeat.csv};
+    \addplot[s1, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=n, y=free] {data/ch61-repeat.csv};
+    \node[anchor=north] at (axis cs:7,97) {به این خرابی حساس نیست}; \node[anchor=south] at (axis cs:7,33) {به $30$ درصد خرابی‌ها حساس نیست}; \node[anchor=south] at (axis cs:7,3) {به همه خرابی‌ها حساس است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

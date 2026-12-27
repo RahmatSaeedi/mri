@@ -1,0 +1,13 @@
+% What is left of a 0.5 mm error of one end coil after the lowest orders are removed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=64mm, ybar, bar width=7mm, xmin=0.4, xmax=4.6, ymin=0, ymax=450, xtick={1,2,3,4},
+      xticklabels={بدون اصلاح,پس از مرتبه ۱,پس از ۱ و ۲,پس از ۱ تا ۴}, xticklabel style={text=cInk}, ytick={0,100,200,300,400},
+      ylabel={انحراف قله‌به‌قله ($\mathrm{ppm}$)}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/precision=0, /pgf/number format/fixed}, legend style={at={(0.5,-0.17)}}]
+    \addplot[fill=c1!60, draw=c1] table[col sep=comma, x=i, y=axial] {data/ch23-position.csv};
+    \addplot[fill=white, draw=c1, postaction={pattern=north east lines, pattern color=c1}] table[col sep=comma, x=i, y=radial] {data/ch23-position.csv};
+    \legend{نیم میلی‌متر جابه‌جایی محوری, نیم میلی‌متر افزایش شعاع}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Gain and efficiency of one 2 kW LDMOS transistor (data sheet).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(74mm,0)}, width=66mm, height=50mm, xmin=0, xmax=2500, ymin=26, ymax=31, xlabel={توان خروجی (وات)}, ylabel={بهره (دسی‌بل)}, xtick={0,1000,2000}, clip=true]
+    \addplot[s2] table[col sep=comma,x=p,y=g] {data/ch35-gain.csv};
+    \draw[sLimit] (axis cs:2090,26) -- (axis cs:2090,30.6); \node[anchor=east, font=\footnotesize] at (axis cs:2070,26.6) {$2090\ \mathrm W$};
+  \end{axis}
+  \begin{axis}[bookplot, width=66mm, height=50mm, xmin=0, xmax=2500, ymin=0, ymax=100, xlabel={توان خروجی (وات)}, ylabel={بازده (درصد)}, xtick={0,1000,2000}, clip=true]
+    \addplot[s1] table[col sep=comma,x=p,y=e] {data/ch35-eff.csv};
+    \addplot[sLimit, domain=0:2090, samples=80] {72.9*sqrt(x/2000)}; \node[anchor=west, font=\footnotesize] at (axis cs:900,38) {متناسب با ولتاژ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

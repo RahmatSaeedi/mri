@@ -1,0 +1,23 @@
+field at -80 and +80 mm: 50.0181 50.0134 mT, difference -4.70 uT, -94 ppm
+four scans 2304 s = 38.4 min; warming 1.33 K and 24.97 K; final 30.5 K, tau
+    1350 s
+gradient, mT/m: own monitor, outside resistor
+  healthy cold: 10.000 9.999
+  healthy warm: 10.000 9.973
+  faulty cold: 10.000 9.981
+  faulty warm: 10.000 9.662
+command current 14.08 A, faulty warm 13.61 A
+distance of the tubes, mm: image, two points
+  cold, polarity +1: 159.23 159.23
+  warm, polarity +1: 154.13 154.13
+  cold, polarity -1: 160.17 160.17
+  warm, polarity -1: 155.07 155.07
+  repaired, warm: 159.09 159.09
+voltage of the outside 10 milliohm resistor: 140.8 mV cold, 136.1 mV warm
+acceptance limit 0.60 %, smallest error caught in 97.7 % of tests 1.00 %,
+    coefficient 401 ppm/K
+after 2 min and 20 min of the sequence the faulty error is -0.36 and -2.45 %
+tubes across the bore (y), sound amplifier of that axis, warm: 159.2 mm, other
+    polarity 159.9, mean 159.6; a wrong clock would give 154.6
+coefficient -1400 ppm/K: current +3.62 %, distance 165.3 mm
+error of the faulty warm distance 5.9 mm

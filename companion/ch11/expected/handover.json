@@ -1,0 +1,66 @@
+{
+  "larmor_frequency_bench": {
+    "value": 2128874,
+    "unit": "Hz",
+    "note": "free proton, 50 mT",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "larmor_frequency_clinical": {
+    "value": 127732435,
+    "unit": "Hz",
+    "note": "free proton, 3 T",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "polarization_bench_room": {
+    "value": 1.7435e-07,
+    "unit": "",
+    "note": "protons, 50 mT, 293 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "polarization_clinical_body": {
+    "value": 9.8874e-06,
+    "unit": "",
+    "note": "protons, 3 T, 310 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "proton_density_water_room": {
+    "value": 6.6739e+28,
+    "unit": "1/m^3",
+    "note": "pure water, 293 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "proton_density_water_body": {
+    "value": 6.6415e+28,
+    "unit": "1/m^3",
+    "note": "pure water, 310 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "magnetization_water_bench_room": {
+    "value": 0.00016414,
+    "unit": "A/m",
+    "note": "pure water, 50 mT, 293 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  },
+  "magnetization_water_clinical_body": {
+    "value": 0.009263,
+    "unit": "A/m",
+    "note": "pure water, 3 T, 310 K",
+    "tag": "computed",
+    "source": "companion/ch11/nmr.py",
+    "retrieved": "2026-12-24"
+  }
+}

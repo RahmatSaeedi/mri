@@ -1,0 +1,14 @@
+% Coil, plastic plate and sensor.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!55] (-6mm,-16mm) rectangle (0,16mm);
+  \fill[cFill] (0,-16mm) rectangle (40mm,16mm); \draw[cInkB, line width=0.7pt] (0,-16mm) rectangle (40mm,16mm);
+  \fill[c4] (40mm,-3mm) rectangle (43.5mm,3mm);
+  \foreach \y in {-10mm,0,10mm} \draw[-{Stealth[length=2.4mm]}, c2, line width=1.1pt] (4mm,\y) -- (15mm,\y);
+  \draw[dimline] (0,-20mm) -- (40mm,-20mm); \node at (20mm,-24mm) {$10\ \mathrm{mm}$};
+  \node[anchor=east, align=center] at (-9mm,0) {سیم‌پیچ گرادیان\\ناگهان ۲۰ درجه\\گرم‌تر می‌شود};
+  \node[align=center] at (27mm,0) {ورق\\پلاستیکی};
+  \node[anchor=west] at (46mm,0) {حسگر دما};
+\end{tikzpicture}}
+\end{document}

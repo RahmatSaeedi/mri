@@ -1,0 +1,12 @@
+- {id: A-660, chapter: 33, date: "2026-12-24", text: "Body coil of the clinical design on paper: high-pass birdcage, 16 rungs, radius 36 cm, shield 38 cm, 49 cm between the centres of the end rings, rungs 7 cm and rings 10 cm wide; scaled from the measured coil of Boskamp 2016."}
+- {id: A-661, chapter: 33, date: "2026-12-24", text: "In Boskamp 2016 the length 39 cm is read as the free length of a rung between the end rings; checked with the reported fall of the field to one half over 45 cm."}
+- {id: A-662, chapter: 33, date: "2026-12-24", text: "Abdomen in the coil: long elliptic cylinder of 38 x 24 cm with the values of muscle (0.719 S/m, 63.5); table with other tissues and sizes."}
+- {id: A-663, chapter: 33, date: "2026-12-24", text: "Loss of 1 dB between amplifier and coil. Teaching assumption."}
+- {id: A-664, chapter: 33, date: "2026-12-24", text: "Two separately driven ports of the body coil."}
+- {id: A-665, chapter: 33, date: "2026-12-24", text: "Quality factor 1000 of one ring capacitor for the heat per capacitor. Teaching assumption, as in chapter 32."}
+- {id: A-666, chapter: 33, date: "2026-12-24", text: "Head at 7 T: elliptic cylinder of 15 x 19 cm, 0.55 S/m, relative permittivity 52; coil radius 15 cm, shield 18 cm. Teaching assumption."}
+- {id: A-667, chapter: 33, date: "2026-12-24", text: "Pads: 24 cm wide, 5 mm from the body in front and behind, permittivity 110 (0.1 S/m) and 300 (0.4 S/m). Teaching assumption."}
+- {id: A-668, chapter: 33, date: "2026-12-24", text: "Eight channels: each feeds two neighbouring rungs with ideal currents, without coupling."}
+- {id: A-669, chapter: 33, date: "2026-12-24", text: "Bench transmit coil: solenoid 15 cm long and wide, 57 turns, loaded Q 47, dimensions and Q of O'Reilly 2021."}
+- {id: A-670, chapter: 33, date: "2026-12-24", text: "Experiment in the scene: gradient echo with a mean flip angle of 30 degrees at a hospital's 3 T scanner; the numbers come from the model of the chapter."}
+- {id: A-671, chapter: 33, date: "2026-12-24", text: "Cable trap example: 100 nH of cable sheath, Q 100; PIN diode with 1 microsecond life time and 0.2 A. Chosen for teaching."}

@@ -1,0 +1,12 @@
+64 lines; difference of the magnitude from the right picture
+  constant: 0.0 %; copies (pixels, strength) [(0, 1.0)]
+  linear: 105.2 %; copies (pixels, strength) [(10, 1.0)]
+  two: 51.4 %; copies (pixels, strength) [(-32, 0.5), (0, 0.866)]
+  four: 27.0 %; copies (pixels, strength) [(-16, 0.2), (0, 1.0), (16, 0.2)]
+  random: 35.1 %; copies (pixels, strength) [(-22, 0.128), (0, 0.86)]
+    random: centre 0.860, others root mean square 0.064, largest 0.128
+alternating phase +-a between even and odd lines: picture cos a, copy half a
+    field away sin a
+  a = 5 deg: 0.996, 0.087, ratio 0.087
+  a = 30 deg: 0.866, 0.500, ratio 0.577
+  a = 50 deg: 0.643, 0.766, ratio 1.192

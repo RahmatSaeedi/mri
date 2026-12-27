@@ -1,0 +1,11 @@
+- {id: A-640, chapter: 32, date: "2026-12-24", text: "Two receive loops of radius 5 cm: copper wire of 1 mm diameter, copper tube of 6 mm diameter. Chosen for teaching."}
+- {id: A-641, chapter: 32, date: "2026-12-24", text: "Loop 1 cm from a flat tank; target point 4 cm deep, so 5 cm from the plane of the loop. Chosen for teaching."}
+- {id: A-642, chapter: 32, date: "2026-12-24", text: "Salt water in the tank: 0.7 S/m and relative permittivity 78 at both frequencies, 293 K; the tank is a half-space. Teaching assumption."}
+- {id: A-643, chapter: 32, date: "2026-12-24", text: "Quality factor of the capacitors: 1000 at both frequencies. Teaching assumption."}
+- {id: A-644, chapter: 32, date: "2026-12-24", text: "Voxel of water of 4 mm, 90 degree pulse, 1 s of recording, no relaxation. Chosen for teaching."}
+- {id: A-645, chapter: 32, date: "2026-12-24", text: "Ten turns with the same copper surface in total; a solder joint of 2 milliohm. Chosen for teaching."}
+- {id: A-646, chapter: 32, date: "2026-12-24", text: "Example of the hand coil: 15 uH, Q 280 empty, 230 with the phantom, 400 with Litz wire. Chosen for teaching."}
+- {id: A-647, chapter: 32, date: "2026-12-24", text: "Image of lesson e: the pulse is 90 degrees on the axis, 4 cm deep. Chosen for teaching."}
+- {id: A-648, chapter: 32, date: "2026-12-24", text: "Proximity effect raises the copper resistance of ten turns 1.5 times: an example, not a calculation of a winding."}
+- {id: A-649, chapter: 32, date: "2026-12-24", text: "Third machine for the rule: 0.3 T, 12.8 MHz, same tank, point and tube; three turns. Chosen for teaching."}
+- {id: A-650, chapter: 32, date: "2026-12-24", text: "The measurements at 3 T are set on the scanner of a hospital (the clinical machine of the group exists on paper); their numbers come from the model of the chapter."}

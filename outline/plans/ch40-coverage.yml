@@ -1,0 +1,6 @@
+- {id: ch40-b1, kind: bullet, text: "Build a working low-cost console on Red Pitaya with OCRA/MaRCoS.", sections: [sec-ch40-a-needs, sec-ch40-d-open, sec-ch40-j-more]}
+- {id: ch40-b2, kind: bullet, text: "Bring up TX/RX (first free-induction decay: chapter 55).", sections: [sec-ch40-f-loop, sec-ch40-g-long, sec-ch40-h-quiet, sec-ch40-i-answer]}
+- {id: ch40-x1, kind: audit, text: "Old chapter: boards, converters, gain and noise", sections: [sec-ch40-b-receive]}
+- {id: ch40-x2, kind: audit, text: "Old chapter: gradient boards", sections: [sec-ch40-c-gradient, sec-ch40-h-quiet]}
+- {id: ch40-x3, kind: audit, text: "Old chapter: architecture of the server, events, commands", sections: [sec-ch40-j-more]}
+- {id: ch40-x4, kind: audit, text: "Old chapter: loopback, levels, two boards", sections: [sec-ch40-f-loop, sec-ch40-i-answer, sec-ch40-exercises]}

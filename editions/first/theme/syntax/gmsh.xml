@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE language>
+<!-- Gmsh geometry scripts (.geo), for the listings marked ```gmsh.
+     Loaded by Pandoc through `syntax-definitions:` in _quarto.yml. -->
+<language name="Gmsh" section="Scientific" version="1" kateversion="5.0"
+          extensions="*.geo" casesensitive="1" author="MRI book" license="MIT">
+  <highlighting>
+    <list name="entities">
+      <item>Point</item><item>Line</item><item>Curve</item><item>Circle</item>
+      <item>Ellipse</item><item>Spline</item><item>BSpline</item><item>Bezier</item>
+      <item>Surface</item><item>Volume</item><item>Loop</item><item>Plane</item>
+      <item>Ruled</item><item>Physical</item><item>Compound</item>
+      <item>Box</item><item>Sphere</item><item>Cylinder</item><item>Cone</item>
+      <item>Torus</item><item>Rectangle</item><item>Disk</item><item>Wedge</item>
+    </list>
+    <list name="commands">
+      <item>Extrude</item><item>Rotate</item><item>Translate</item><item>Dilate</item>
+      <item>Symmetry</item><item>Duplicata</item><item>Delete</item><item>Coherence</item>
+      <item>Transfinite</item><item>Recombine</item><item>Layers</item><item>Using</item>
+      <item>Mesh</item><item>Save</item><item>Merge</item><item>Include</item>
+      <item>Printf</item><item>SetFactory</item><item>Field</item><item>Background</item>
+      <item>BooleanUnion</item><item>BooleanDifference</item><item>BooleanIntersection</item>
+      <item>BooleanFragments</item><item>Geometry</item><item>General</item>
+      <item>Solver</item><item>PostProcessing</item><item>View</item>
+    </list>
+    <list name="control">
+      <item>If</item><item>ElseIf</item><item>Else</item><item>EndIf</item>
+      <item>For</item><item>EndFor</item><item>In</item>
+      <item>Function</item><item>Macro</item><item>Return</item><item>Call</item>
+      <item>Exit</item><item>Abort</item>
+    </list>
+    <list name="builtins">
+      <item>Pi</item><item>newp</item><item>newl</item><item>newc</item><item>news</item>
+      <item>newv</item><item>newll</item><item>newsl</item><item>newreg</item>
+      <item>Sin</item><item>Cos</item><item>Tan</item><item>Asin</item><item>Acos</item>
+      <item>Atan</item><item>Atan2</item><item>Sqrt</item><item>Exp</item><item>Log</item>
+      <item>Fabs</item><item>Floor</item><item>Ceil</item><item>Hypot</item><item>Rand</item>
+      <item>DefineConstant</item><item>Str</item><item>Sprintf</item>
+    </list>
+    <contexts>
+      <context name="Normal" attribute="Normal Text" lineEndContext="#stay">
+        <DetectSpaces/>
+        <Detect2Chars char="/" char1="/" attribute="Comment" context="LineComment"/>
+        <Detect2Chars char="/" char1="*" attribute="Comment" context="BlockComment"/>
+        <DetectChar char="&quot;" attribute="String" context="String"/>
+        <keyword String="entities" attribute="Entity"/>
+        <keyword String="commands" attribute="Command"/>
+        <keyword String="control" attribute="Control"/>
+        <keyword String="builtins" attribute="Builtin"/>
+        <Float attribute="Float"/>
+        <Int attribute="Decimal"/>
+        <DetectIdentifier/>
+        <AnyChar String="=+-*/^%&lt;&gt;!|&amp;?:" attribute="Operator"/>
+      </context>
+      <context name="LineComment" attribute="Comment" lineEndContext="#pop"/>
+      <context name="BlockComment" attribute="Comment" lineEndContext="#stay">
+        <Detect2Chars char="*" char1="/" attribute="Comment" context="#pop"/>
+      </context>
+      <context name="String" attribute="String" lineEndContext="#pop">
+        <DetectChar char="&quot;" attribute="String" context="#pop"/>
+      </context>
+    </contexts>
+    <itemDatas>
+      <itemData name="Normal Text" defStyleNum="dsNormal"/>
+      <itemData name="Entity" defStyleNum="dsDataType"/>
+      <itemData name="Command" defStyleNum="dsKeyword"/>
+      <itemData name="Control" defStyleNum="dsControlFlow"/>
+      <itemData name="Builtin" defStyleNum="dsFunction"/>
+      <itemData name="Float" defStyleNum="dsFloat"/>
+      <itemData name="Decimal" defStyleNum="dsDecVal"/>
+      <itemData name="String" defStyleNum="dsString"/>
+      <itemData name="Comment" defStyleNum="dsComment"/>
+      <itemData name="Operator" defStyleNum="dsOperator"/>
+    </itemDatas>
+  </highlighting>
+  <general>
+    <comments>
+      <comment name="singleLine" start="//"/>
+      <comment name="multiLine" start="/*" end="*/"/>
+    </comments>
+    <keywords casesensitive="1"/>
+  </general>
+</language>

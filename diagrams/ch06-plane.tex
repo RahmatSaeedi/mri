@@ -1,0 +1,15 @@
+% Noise cloud around zero and around a signal.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=78mm, scale only axis, axis equal image, axis lines=middle, xmin=-32, xmax=88, ymin=-32, ymax=66, xtick=\empty, ytick=\empty, ymajorgrids=false, axis line style={-{Stealth[length=1.8mm]}, draw=cMuted}]
+    \addplot[only marks, mark=*, mark size=0.9pt, cInkB] table[col sep=comma, x=x, y=y] {data/ch06-cloud-empty.csv};
+    \addplot[only marks, mark=*, mark size=0.9pt, c4] table[col sep=comma, x=x, y=y] {data/ch06-cloud-water.csv};
+    \draw[flow, c4, line width=1.4pt] (axis cs:0,0) -- (axis cs:49.5,33.9);
+    \draw[cInk, line width=0.8pt] (axis cs:0,0) circle [radius=12.53];
+    \node[anchor=north] at (axis cs:28,15) {$A$};
+    \node[anchor=north, fill=white, inner sep=1pt] at (axis cs:12,-24) {پیکسل خالی}; \node[anchor=north] at (axis cs:64,14) {پیکسل پر از آب};
+    \node[anchor=north east] at (axis cs:88,-1) {بخش حقیقی}; \node[anchor=west] at (axis cs:1,64) {بخش موهومی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

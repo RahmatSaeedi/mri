@@ -1,0 +1,7 @@
+100 new pictures with one disc
+B    found 8   right side chosen of two known places 86
+map  found 97   right side chosen of two known places 100
+discs 36 mm from the centre, percent found at three places
+A    96  94  92
+map  97  97  96
+package A with the ratio exactly 20: found 88 %

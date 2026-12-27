@@ -1,0 +1,8 @@
+B0/B1 = 2500; steady field tilts the total field by 0.0229 deg, M by at most
+    0.0458 deg
+tuned: 0.1440 deg in one turn; 90 deg after 625 turns = 293.6 us
+laboratory frame, rotating field: angle 89.985 deg, Mxy 1.000000
+laboratory frame, linear field 2 B1 cos: angle 89.999 deg
+laboratory frame, field 0.1 % off: angle 37.05 deg, Mxy 0.6026, largest angle
+    43.60
+wavelength at 3 T: 2.35 m; quantum 5.28e-07 eV

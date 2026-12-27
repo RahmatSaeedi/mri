@@ -1,0 +1,17 @@
+point spread, every third: [1. 0. 0. 0. 0. 1. 0. 0. 0. 0. 1. 0. 0. 0. 0.]
+point spread, seven: [1.     0.2857 0.2857 0.2857 0.2857 0.2857 0.2857 0.2857
+    0.2857 0.2857  0.2857 0.2857 0.2857 0.2857 0.2857]
+every third: [ 0.  6.  0.  0. 10.  0.  6.  0.  0. 10.  0.  6.  0.  0. 10.]
+seven: [ 1.59  1.14  3.68  4.57 10.56  3.68  2.94  3.68  3.68  2.94  3.68
+    7.26   4.57  3.68  1.14]
+largest at 4: 10.429+1.660j, size 10.56; after taking it out: [1.66 1.9  1.22
+    1.66 0.   2.16 1.31 2.16 2.16 1.31 2.16 5.51 1.66 1.22  1.9 ]
+  second 5.51; left [0.47 0.54 0.35 0.47 1.57 0.62 0.37 0.62 0.62 0.37 0.62 0.
+    0.47 0.35  0.54]
+  threshold 5: pixel 4 5.348, pixel 11 1.291, largest other 0.000
+  threshold 3: pixel 4 7.125, pixel 11 3.102, largest other 0.000
+  threshold 2: pixel 4 8.051, pixel 11 4.040, largest other 0.000
+  threshold 1: pixel 4 9.008, pixel 11 5.005, largest other 0.000
+  threshold 0.5: pixel 4 9.499, pixel 11 5.499, largest other 0.000
+  threshold 0.25: pixel 4 9.748, pixel 11 5.748, largest other 0.000
+least squares on the two places: [10.  6.]

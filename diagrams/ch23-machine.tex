@@ -1,0 +1,17 @@
+% Winding machine seen along the axis: spool with brake, guide, turning former.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \filldraw[fill=cInkB!18, draw=cInkB] (0,0) circle (15mm); \filldraw[fill=white, draw=cInkB] (0,0) circle (11mm);
+  \draw[c1, line width=2pt] (0,0) circle (16mm);
+  \filldraw[fill=c1!30, draw=c1] (106mm,6mm) circle (9mm); \filldraw[fill=white, draw=c1] (106mm,6mm) circle (3mm);
+  \draw[c1, line width=1.2pt] (0,16mm) -- (106mm,15mm);
+  \filldraw[fill=c5!40, draw=c5] (116mm,1mm) rectangle (121mm,11mm);
+  \filldraw[fill=cInkB!25, draw=cInk] (56mm,18.3mm) circle (2.6mm) (56mm,12.7mm) circle (2.6mm);
+  \draw[flow, draw=c1] (5.6mm,2mm) arc (20:160:6mm);
+  \node[note, anchor=north] at (0,-18mm) {قالب چرخان};
+  \node[note, anchor=north] at (56mm,8mm) {راهنما: در هر دور\\۳ میلی‌متر در راستای محور};
+  \node[note, anchor=north] at (102mm,-5mm) {قرقره سیم};
+  \node[note, anchor=north] at (122mm,-5mm) {ترمز};
+\end{tikzpicture}}
+\end{document}

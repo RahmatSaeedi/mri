@@ -1,0 +1,21 @@
+% One beat at 60 per minute and the window of a frame.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.8pt, cInkB] (0,0) -- (120mm,0);
+  \fill[c5!15, draw=c5] (6mm,0) rectangle (42mm,9mm);
+  \node at (24mm,4.5mm) {سیستول};
+  \fill[c1!12, draw=c1] (42mm,0) rectangle (120mm,9mm);
+  \node at (64mm,4.5mm) {دیاستول};
+  \fill[c3!45, draw=c3] (81mm,0) rectangle (100.3mm,9mm);
+  \node[font=\footnotesize] at (90.6mm,4.5mm) {دوره آرامش};
+  \fill[c4] (87mm,-9mm) rectangle (92.4mm,-4mm);
+  \node[note, anchor=north] at (89.7mm,-10mm) {پنجره نمونه، ۴۵ میلی‌ثانیه:\\۱۲ سطر فضای $k$};
+  \draw[dimline] (81mm,13mm) -- (100.3mm,13mm);
+  \node[note, anchor=south] at (90.6mm,14mm) {میانگین ۱۶۱ میلی‌ثانیه};
+  \draw[dimline] (0,-25mm) -- (120mm,-25mm);
+  \node[note, fill=white] at (60mm,-25mm) {یک ضربان: ۱۰۰۰ میلی‌ثانیه};
+  \draw[c2, line width=1.2pt] (0,0) -- (2mm,0) -- (3mm,-2mm) -- (4mm,18mm) -- (5mm,-3mm) -- (6mm,0);
+  \node[note, anchor=west] at (5mm,16mm) {موج R};
+\end{tikzpicture}}
+\end{document}

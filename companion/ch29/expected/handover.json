@@ -1,0 +1,1091 @@
+{
+  "clinical_gradient": {
+    "value": 0.045,
+    "unit": "T/m",
+    "note": "each axis alone",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_slew": {
+    "value": 200.0,
+    "unit": "T/m/s",
+    "note": "each axis alone",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_current_max": {
+    "value": 1200.0,
+    "unit": "A",
+    "note": "current of one wire step of the patterns; amplifier of chapter 31",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_voltage_max": {
+    "value": 2250.0,
+    "unit": "V",
+    "note": "amplifier class of published machines",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_copper_thickness": {
+    "value": 0.005,
+    "unit": "m",
+    "note": "strip, width differs from coil to coil",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_efficiency": {
+    "value": 3.75e-05,
+    "unit": "T/m/A",
+    "note": "wires, Biot-Savart",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_inductance": {
+    "value": 0.000369,
+    "unit": "H",
+    "note": "low frequency, coil alone, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_resistance": {
+    "value": 0.104,
+    "unit": "ohm",
+    "note": "20 C, direct current, one strip width at the closest place",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_current": {
+    "value": 1199.0,
+    "unit": "A",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_voltage": {
+    "value": 2090.0,
+    "unit": "V",
+    "note": "end of a ramp at 200 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_radii": {
+    "value": [
+      0.3875,
+      0.4375
+    ],
+    "unit": "m",
+    "note": "middle of the copper: primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_lengths": {
+    "value": [
+      1.4,
+      1.52
+    ],
+    "unit": "m",
+    "note": "primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_strip_width": {
+    "value": 0.0089,
+    "unit": "m",
+    "note": "closest pitch less 1.5 mm",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_wire_length": {
+    "value": 268.0,
+    "unit": "m",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_stray_cold_shield": {
+    "value": 0.003,
+    "unit": "T",
+    "note": "largest radial field at radius 0.48 m, |z| below 0.85 m, all angles, 45 mT/m, wires, no metal",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_eddy_after_1ms": {
+    "value": 0.013,
+    "unit": "",
+    "note": "missing share of the gradient 1 ms after a ramp of 0.225 ms, before pre-emphasis; bore wall and cold shield of chapter 8",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_nonlinearity": {
+    "value": 0.052,
+    "unit": "",
+    "note": "wires: largest error of Bz on the 40 cm sphere over G R",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_edge_gradient": {
+    "value": 0.73,
+    "unit": "",
+    "note": "local gradient over the one at the centre, 20 cm from the centre on the axis of the coil",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_resistance_hot": {
+    "value": 0.128,
+    "unit": "ohm",
+    "note": "copper at 80 C, direct current; y then needs 2.2 kV without leads, pre-emphasis or high-frequency loss: margin about 10 % or a smaller slew rate",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_resistance_built": {
+    "value": 0.138,
+    "unit": "ohm",
+    "note": "20 C, direct current, copper 4 mm (primary) and 3.5 mm (shield) as chapter 30 builds it; same wires",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_resistance_built_hot": {
+    "value": 0.17,
+    "unit": "ohm",
+    "note": "the same at 80 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_loops": {
+    "value": [
+      80,
+      56
+    ],
+    "unit": "",
+    "note": "closed loops: primary, shield",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_psi_max": {
+    "value": [
+      23950.0,
+      16330.0
+    ],
+    "unit": "A",
+    "note": "largest stream function: primary, shield, 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_copper_mass": {
+    "value": 107.0,
+    "unit": "kg",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_closest_pitch": {
+    "value": 0.0104,
+    "unit": "m",
+    "note": "centre to centre, both layers",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_power_45mT": {
+    "value": 149000.0,
+    "unit": "W",
+    "note": "45 mT/m without interruption, 20 C; no sequence does this",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_energy": {
+    "value": 265.0,
+    "unit": "J",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_eddy_terms": {
+    "value": [
+      [
+        3.89,
+        105.0
+      ],
+      [
+        -2.43,
+        58.0
+      ]
+    ],
+    "unit": "%, ms",
+    "note": "share of the gradient after a step, with sign (positive: gradient missing), and time constant; terms above 1 ms",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_nerve_slew_80": {
+    "value": [
+      99,
+      59
+    ],
+    "unit": "T/m/s",
+    "note": "swing -45 to +45 mT/m, one axis, 80 % of the MEAN threshold in a uniform elliptic cylinder 40 x 20 cm and 50 x 30 cm; not a permitted value",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_body_e_field": {
+    "value": 0.0249,
+    "unit": "V/m per T/m/s",
+    "note": "largest value on an elliptic cylinder 40 x 20 cm, uniform",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_efficiency": {
+    "value": 3.75e-05,
+    "unit": "T/m/A",
+    "note": "wires, Biot-Savart",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_inductance": {
+    "value": 0.000382,
+    "unit": "H",
+    "note": "low frequency, coil alone, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_resistance": {
+    "value": 0.113,
+    "unit": "ohm",
+    "note": "20 C, direct current, one strip width at the closest place",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_current": {
+    "value": 1201.0,
+    "unit": "A",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_voltage": {
+    "value": 2170.0,
+    "unit": "V",
+    "note": "end of a ramp at 200 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_radii": {
+    "value": [
+      0.3935,
+      0.443
+    ],
+    "unit": "m",
+    "note": "middle of the copper: primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_lengths": {
+    "value": [
+      1.4,
+      1.52
+    ],
+    "unit": "m",
+    "note": "primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_strip_width": {
+    "value": 0.00839,
+    "unit": "m",
+    "note": "closest pitch less 1.5 mm",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_wire_length": {
+    "value": 274.0,
+    "unit": "m",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_stray_cold_shield": {
+    "value": 0.0032,
+    "unit": "T",
+    "note": "largest radial field at radius 0.48 m, |z| below 0.85 m, all angles, 45 mT/m, wires, no metal",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_eddy_after_1ms": {
+    "value": 0.013,
+    "unit": "",
+    "note": "missing share of the gradient 1 ms after a ramp of 0.225 ms, before pre-emphasis; bore wall and cold shield of chapter 8",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_nonlinearity": {
+    "value": 0.06,
+    "unit": "",
+    "note": "wires: largest error of Bz on the 40 cm sphere over G R",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_edge_gradient": {
+    "value": 0.76,
+    "unit": "",
+    "note": "local gradient over the one at the centre, 20 cm from the centre on the axis of the coil",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_resistance_hot": {
+    "value": 0.139,
+    "unit": "ohm",
+    "note": "copper at 80 C, direct current; y then needs 2.2 kV without leads, pre-emphasis or high-frequency loss: margin about 10 % or a smaller slew rate",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_resistance_built": {
+    "value": 0.15,
+    "unit": "ohm",
+    "note": "20 C, direct current, copper 4 mm (primary) and 3.5 mm (shield) as chapter 30 builds it; same wires",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_resistance_built_hot": {
+    "value": 0.185,
+    "unit": "ohm",
+    "note": "the same at 80 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_loops": {
+    "value": [
+      80,
+      56
+    ],
+    "unit": "",
+    "note": "closed loops: primary, shield",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_psi_max": {
+    "value": [
+      24270.0,
+      16640.0
+    ],
+    "unit": "A",
+    "note": "largest stream function: primary, shield, 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_copper_mass": {
+    "value": 103.0,
+    "unit": "kg",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_closest_pitch": {
+    "value": 0.00989,
+    "unit": "m",
+    "note": "centre to centre, both layers",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_power_45mT": {
+    "value": 162000.0,
+    "unit": "W",
+    "note": "45 mT/m without interruption, 20 C; no sequence does this",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_energy": {
+    "value": 275.0,
+    "unit": "J",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_eddy_terms": {
+    "value": [
+      [
+        3.89,
+        105.0
+      ],
+      [
+        -2.43,
+        58.0
+      ],
+      [
+        -0.203,
+        40.1
+      ]
+    ],
+    "unit": "%, ms",
+    "note": "share of the gradient after a step, with sign (positive: gradient missing), and time constant; terms above 1 ms",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_nerve_slew_80": {
+    "value": [
+      48,
+      38
+    ],
+    "unit": "T/m/s",
+    "note": "swing -45 to +45 mT/m, one axis, 80 % of the MEAN threshold in a uniform elliptic cylinder 40 x 20 cm and 50 x 30 cm; not a permitted value",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_body_e_field": {
+    "value": 0.0438,
+    "unit": "V/m per T/m/s",
+    "note": "largest value on an elliptic cylinder 40 x 20 cm, uniform",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_efficiency": {
+    "value": 3.82e-05,
+    "unit": "T/m/A",
+    "note": "wires, Biot-Savart",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_inductance": {
+    "value": 0.000366,
+    "unit": "H",
+    "note": "low frequency, coil alone, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_resistance": {
+    "value": 0.112,
+    "unit": "ohm",
+    "note": "20 C, direct current, one strip width at the closest place",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_current": {
+    "value": 1178.0,
+    "unit": "A",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_voltage": {
+    "value": 2050.0,
+    "unit": "V",
+    "note": "end of a ramp at 200 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_radii": {
+    "value": [
+      0.3995,
+      0.432
+    ],
+    "unit": "m",
+    "note": "middle of the copper: primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_lengths": {
+    "value": [
+      1.4,
+      1.52
+    ],
+    "unit": "m",
+    "note": "primary, shield",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_strip_width": {
+    "value": 0.00879,
+    "unit": "m",
+    "note": "closest pitch less 1.5 mm",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_wire_length": {
+    "value": 286.0,
+    "unit": "m",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_stray_cold_shield": {
+    "value": 0.0024,
+    "unit": "T",
+    "note": "largest radial field at radius 0.48 m, |z| below 0.85 m, all angles, 45 mT/m, wires, no metal",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_eddy_after_1ms": {
+    "value": 0.011,
+    "unit": "",
+    "note": "missing share of the gradient 1 ms after a ramp of 0.225 ms, before pre-emphasis; bore wall and cold shield of chapter 8",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_nonlinearity": {
+    "value": 0.057,
+    "unit": "",
+    "note": "wires: largest error of Bz on the 40 cm sphere over G R",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_edge_gradient": {
+    "value": 0.77,
+    "unit": "",
+    "note": "local gradient over the one at the centre, 20 cm from the centre on the axis of the coil",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_resistance_hot": {
+    "value": 0.139,
+    "unit": "ohm",
+    "note": "copper at 80 C, direct current; y then needs 2.2 kV without leads, pre-emphasis or high-frequency loss: margin about 10 % or a smaller slew rate",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_resistance_built": {
+    "value": 0.15,
+    "unit": "ohm",
+    "note": "20 C, direct current, copper 4 mm (primary) and 3.5 mm (shield) as chapter 30 builds it; same wires",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_resistance_built_hot": {
+    "value": 0.185,
+    "unit": "ohm",
+    "note": "the same at 80 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_loops": {
+    "value": [
+      60,
+      50
+    ],
+    "unit": "",
+    "note": "closed loops: primary, shield",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_psi_max": {
+    "value": [
+      35900.0,
+      29640.0
+    ],
+    "unit": "A",
+    "note": "largest stream function: primary, shield, 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_copper_mass": {
+    "value": 113.0,
+    "unit": "kg",
+    "note": "both layers, without leads",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_closest_pitch": {
+    "value": 0.0103,
+    "unit": "m",
+    "note": "centre to centre, both layers",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_power_45mT": {
+    "value": 156000.0,
+    "unit": "W",
+    "note": "45 mT/m without interruption, 20 C; no sequence does this",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_energy": {
+    "value": 254.0,
+    "unit": "J",
+    "note": "at 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_eddy_terms": {
+    "value": [
+      [
+        4.97,
+        132.0
+      ],
+      [
+        -2.05,
+        72.0
+      ],
+      [
+        -1.74,
+        47.1
+      ]
+    ],
+    "unit": "%, ms",
+    "note": "share of the gradient after a step, with sign (positive: gradient missing), and time constant; terms above 1 ms",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_nerve_slew_80": {
+    "value": [
+      126,
+      78
+    ],
+    "unit": "T/m/s",
+    "note": "swing -45 to +45 mT/m, one axis, 80 % of the MEAN threshold in a uniform elliptic cylinder 40 x 20 cm and 50 x 30 cm; not a permitted value",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_z_body_e_field": {
+    "value": 0.021,
+    "unit": "V/m per T/m/s",
+    "note": "largest value on an elliptic cylinder 40 x 20 cm, uniform",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_epi_heat_x": {
+    "value": 15000.0,
+    "unit": "W",
+    "note": "head EPI of chapter 15, copper at 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_epi_heat_y": {
+    "value": 16000.0,
+    "unit": "W",
+    "note": "head EPI of chapter 15 read along this axis, copper at 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_epi_heat_z": {
+    "value": 16000.0,
+    "unit": "W",
+    "note": "head EPI of chapter 15 read along this axis, copper at 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_push_primary": {
+    "value": 87500.0,
+    "unit": "N",
+    "note": "sideways, from the middle plane to the centre of the eyes, each side of the middle plane; 45 mT/m, 3 T",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_push_shield": {
+    "value": 67300.0,
+    "unit": "N",
+    "note": "the same, opposite direction",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_x_half_moment": {
+    "value": -1510.0,
+    "unit": "A m2",
+    "note": "moment of one half of the coil, both layers; the other half has the opposite one; in 3 T a torque of 4.5 kN m on each half",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_push_primary": {
+    "value": 90000.0,
+    "unit": "N",
+    "note": "sideways, from the middle plane to the centre of the eyes, each side of the middle plane; 45 mT/m, 3 T",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_push_shield": {
+    "value": 69500.0,
+    "unit": "N",
+    "note": "the same, opposite direction",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_y_half_moment": {
+    "value": -1520.0,
+    "unit": "A m2",
+    "note": "moment of one half of the coil, both layers; the other half has the opposite one; in 3 T a torque of 4.5 kN m on each half",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_free_ring": {
+    "value": [
+      0.404,
+      0.427
+    ],
+    "unit": "m",
+    "note": "radii between primary and shield layers for cooling, shim trays and resin",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_layer_clearance": {
+    "value": [
+      0.001,
+      0.0005
+    ],
+    "unit": "m",
+    "note": "radial gap between neighbouring copper layers: primary, shield; insulation and crossings must fit",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_concomitant_transverse_20cm": {
+    "value": 575.0,
+    "unit": "Hz",
+    "note": "x or y coil, 20 cm along the bore, 45 mT/m, 3 T",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_concomitant_axial_20cm": {
+    "value": 144.0,
+    "unit": "Hz",
+    "note": "z coil, 20 cm across the bore, 45 mT/m, 3 T",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_concomitant_10cm": {
+    "value": 426.0,
+    "unit": "Hz",
+    "note": "gradient along B0, 10 cm upwards, 10 mT/m, 50 mT",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_peak_power_per_axis": {
+    "value": 2700000.0,
+    "unit": "V A",
+    "note": "1200 A times 2250 V; three pairs of leads through the filter panel",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_amplifier_class": {
+    "value": [
+      15.0,
+      30.0
+    ],
+    "unit": "A, V",
+    "note": "each axis, for 10 mT/m and 30 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wire_files": {
+    "value": "companion/ch29/wires_{x,y,z}.csv",
+    "unit": "",
+    "note": "points of every closed loop, 3 cm apart; layer 0 primary, 1 shield",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_field_file": {
+    "value": "companion/ch29/gradient_field.csv",
+    "unit": "",
+    "note": "field of each coil for 1 T/m on a 25 mm grid up to 22.5 cm from the centre",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_efficiency": {
+    "value": 0.00071,
+    "unit": "T/m/A",
+    "note": "along the bore",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_inductance": {
+    "value": 0.000441,
+    "unit": "H",
+    "note": "along the bore",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_resistance": {
+    "value": 0.364,
+    "unit": "ohm",
+    "note": "along the bore, wire 2 mm, 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_current": {
+    "value": 14.1,
+    "unit": "A",
+    "note": "at 10 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_voltage": {
+    "value": 23.8,
+    "unit": "V",
+    "note": "end of a ramp at 30 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_power_10mT": {
+    "value": 72.0,
+    "unit": "W",
+    "note": "while 10 mT/m is on",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bore_radius": {
+    "value": 0.1385,
+    "unit": "m",
+    "note": "middle of the wire",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_efficiency": {
+    "value": 0.00122,
+    "unit": "T/m/A",
+    "note": "along B0",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_inductance": {
+    "value": 0.00046,
+    "unit": "H",
+    "note": "along B0",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_resistance": {
+    "value": 0.353,
+    "unit": "ohm",
+    "note": "along B0, wire 2 mm, 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_current": {
+    "value": 8.18,
+    "unit": "A",
+    "note": "at 10 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_voltage": {
+    "value": 14.2,
+    "unit": "V",
+    "note": "end of a ramp at 30 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_power_10mT": {
+    "value": 24.0,
+    "unit": "W",
+    "note": "while 10 mT/m is on",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b0_radius": {
+    "value": 0.1425,
+    "unit": "m",
+    "note": "middle of the wire",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_efficiency": {
+    "value": 0.00116,
+    "unit": "T/m/A",
+    "note": "vertical",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_inductance": {
+    "value": 0.000466,
+    "unit": "H",
+    "note": "vertical",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_resistance": {
+    "value": 0.358,
+    "unit": "ohm",
+    "note": "vertical, wire 2 mm, 20 C",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_current": {
+    "value": 8.65,
+    "unit": "A",
+    "note": "at 10 mT/m",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_voltage": {
+    "value": 15.2,
+    "unit": "V",
+    "note": "end of a ramp at 30 T/m/s",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_power_10mT": {
+    "value": 27.0,
+    "unit": "W",
+    "note": "while 10 mT/m is on",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_up_radius": {
+    "value": 0.1465,
+    "unit": "m",
+    "note": "middle of the wire",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_gradient": {
+    "value": 0.01,
+    "unit": "T/m",
+    "note": "each axis alone",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_slew": {
+    "value": 30.0,
+    "unit": "T/m/s",
+    "note": "each axis alone",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_coil_length": {
+    "value": 0.5,
+    "unit": "m",
+    "note": "all three",
+    "tag": "assumed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_inner_radius": {
+    "value": 0.136,
+    "unit": "m",
+    "note": "free inside the gradient coils, former 1.5 mm",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_mean_power_limit": {
+    "value": 3.6,
+    "unit": "W",
+    "note": "0.3 K of chapter 20, no frequency update, 12 W/K; uneven heat is the real limit",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_nonlinearity": {
+    "value": 0.05,
+    "unit": "",
+    "note": "largest error in the 20 cm sphere over G r",
+    "tag": "computed",
+    "source": "chapter 29, companion/ch29/coils.py",
+    "retrieved": "2026-12-24"
+  }
+}

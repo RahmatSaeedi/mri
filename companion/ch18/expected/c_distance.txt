@@ -1,0 +1,16 @@
+distance 90 mm: 8 loops 1.00, 16 loops 1.00, 32 loops 1.00, 64 loops 1.00
+distance 75 mm: 8 loops 1.86, 16 loops 1.07, 32 loops 1.03, 64 loops 1.02
+distance 60 mm: 8 loops 3.87, 16 loops 1.19, 32 loops 1.11, 64 loops 1.08
+distance 56 mm: 8 loops 4.81, 16 loops 1.25, 32 loops 1.16, 64 loops 1.12
+distance 50 mm: 8 loops 6.72, 16 loops 1.38, 32 loops 1.26, 64 loops 1.21
+distance 45 mm: 8 loops 8.94, 16 loops 1.57, 32 loops 1.40, 64 loops 1.34
+distance 40 mm: 8 loops 15.90, 16 loops 6.15, 32 loops 2.40, 64 loops 1.88
+distance 37.5 mm: 8 loops 18.89, 16 loops 8.58, 32 loops 2.91, 64 loops 2.19
+distance 36 mm: 8 loops 21.09, 16 loops 10.65, 32 loops 3.32, 64 loops 2.43
+distance 30 mm: 8 loops 35.56, 16 loops 29.02, 32 loops 6.21, 64 loops 4.14
+field of view 180 mm, factor 3: 64 better than 32 by 1.03
+field of view 180 mm, factor 4: 64 better than 32 by 1.04
+field of view 180 mm, factor 5: 64 better than 32 by 1.37
+  3 x 3: 1.11
+field of view 190 mm, factor 5: 1.32  (independent models: 180 mm 1.03, 1.04,
+    1.37; 190 mm 1.03, 1.04, 1.32 and 3 x 3 1.09)

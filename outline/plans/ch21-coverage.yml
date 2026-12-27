@@ -1,0 +1,10 @@
+- {id: ch21-b1, kind: bullet, text: "Cover the critical surface, NbTi/Nb3Sn/HTS conductors, and AC losses", sections: [sec-ch21-c-surface, sec-ch21-h-compare, sec-ch21-f-losses]}
+- {id: ch21-b2, kind: bullet, text: "Select conductors for a target magnet", sections: [sec-ch21-i-choice, sec-ch21-examples]}
+- {id: ch21-x1, kind: audit, text: "Old chapter: zero resistance, Meissner effect against a perfect conductor", sections: [sec-ch21-a-zero]}
+- {id: ch21-x2, kind: audit, text: "Old chapter: type II, vortices, lattice spacing, pinning force, flux flow", sections: [sec-ch21-b-vortex]}
+- {id: ch21-x3, kind: audit, text: "Old chapter: Bottura fit, operating point and margins", sections: [sec-ch21-c-surface, sec-ch21-tools]}
+- {id: ch21-x4, kind: audit, text: "Old chapter: critical state, flux jump, largest filament", sections: [sec-ch21-d-jump, sec-ch21-derivations]}
+- {id: ch21-x5, kind: audit, text: "Old chapter: current sharing, Stekly, smallest propagating zone, MQE", sections: [sec-ch21-e-copper, sec-ch21-derivations]}
+- {id: ch21-x6, kind: audit, text: "Old chapter: hysteresis and coupling loss, twist", sections: [sec-ch21-f-losses, sec-ch21-derivations]}
+- {id: ch21-x7, kind: audit, text: "Old chapter: index n, persistent mode, joints", sections: [sec-ch21-g-index]}
+- {id: ch21-x8, kind: audit, text: "Old chapter: strain, anisotropy, tapes, prices, news", sections: [sec-ch21-h-compare, sec-ch21-i-choice]}

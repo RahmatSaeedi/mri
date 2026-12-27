@@ -1,0 +1,32 @@
+% Left: why a radial force makes tension. Right: axial forces on the coils of one half.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(0,0)}]
+    \draw[c1, line width=2.2pt] (-15mm,0) arc (180:0:15mm);
+    \foreach \t in {20,45,70,90,110,135,160} \draw[flow, draw=cInkB] (\t:16.5mm) -- (\t:23mm);
+    \draw[flow, draw=c5, line width=1.4pt] (-15mm,0) -- (-15mm,-11mm);
+    \draw[flow, draw=c5, line width=1.4pt] (15mm,0) -- (15mm,-11mm);
+    \node[anchor=north] at (-15mm,-11.5mm) {$T$};
+    \node[anchor=north] at (15mm,-11.5mm) {$T$};
+    \draw[dimline] (0,0) -- node[above, inner sep=1.5pt] {$r$} (50:13.5mm);
+    \node[note] at (0,-21mm) {نیمی از یک دور سیم: نیروی شعاعی\\با کشش دو سر آن متعادل می‌شود};
+  \end{scope}
+  \begin{scope}[shift={(36mm,-12mm)}, x=0.95mm, y=0.62mm]
+    \draw[dash pattern=on 5pt off 3pt, cInkB] (0,-4) -- (0,66);
+    \node[note, anchor=south] at (4,66) {صفحه میانی};
+    \fill[c1!55, draw=c1] (1.71,5) rectangle (14.91,9.2);
+    \fill[c1!55, draw=c1] (20.28,5) rectangle (36.18,10.2);
+    \fill[c1!55, draw=c1] (50.89,5) rectangle (79.39,13.4);
+    \fill[c5!45, draw=c5] (41,46.8) rectangle (80,50);
+    \draw[flow, draw=cInk, line width=1.8pt] (65,20) -- (37,20);
+    \node[anchor=south] at (52,21) {نیروی ۳٫۹ مگانیوتن};
+    \draw[flow, draw=cInk, line width=1.2pt] (28,17) -- (23,17);
+    \node[anchor=south] at (23,18) {۰٫۴۲ مگانیوتن};
+    \draw[flow, draw=cInk, line width=1.4pt] (60,56) -- (71,56);
+    \node[anchor=south] at (62,57) {۱٫۱ مگانیوتن};
+    \draw[dash pattern=on 8pt off 2pt on 1pt off 2pt, cInkB] (-2,-8) -- (84,-8);
+    \node[note, anchor=north] at (42,-9) {محور آهنربا (فاصله تا محور کوتاه شده است)};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+two pulses of 45 deg: A = +0.8536, -0.1464; B = i(+0.3536, +0.3536)
+  0.00 turn between: |b|^2 0.5000, Mz -0.0000, Mxy 1.0000
+  0.25 turn between: |b|^2 0.2500, Mz +0.5000, Mxy 0.8660
+  0.50 turn between: |b|^2 0.0000, Mz +1.0000, Mxy 0.0000
+60 then 30 deg: constant terms 0.837 and 0.224, ratio 0.268 = tan 15 deg
+SLR 90: peak 12.85 uT, width 5.18 mm, 90 to 10 % in 1.32 mm, beyond 5 mm
+    0.0120, energy 66.1
+Hann 90: peak 12.34 uT, width 5.50 mm, 90 to 10 % in 1.98 mm, beyond 5 mm
+    0.0202, energy 57.0

@@ -1,0 +1,37 @@
+% Left: a void in the insulation. Right: copper and gap before and after.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(66mm,0)}]
+    \node[font=\small\bfseries, text=cInk] at (43mm,38mm) {نقشه نخست};
+    \node[font=\small\bfseries, text=cInk] at (5mm,38mm) {طرح تازه};
+    \foreach \y/\n in {0/x,12/y,24/z} {
+      \fill[c2!55, draw=c2] (31mm,\y mm) rectangle (55mm,\y mm+10mm);
+      \node at (43mm,\y mm+5mm) {$\n$};
+      \fill[c2!55, draw=c2] (-7mm,\y mm+1mm) rectangle (17mm,\y mm+9mm);
+      \node at (5mm,\y mm+5mm) {$\n$};
+    }
+    \draw[dimline] (58mm,0mm) -- (58mm,10mm);
+    \node[note, anchor=west] at (58.5mm,5mm) {$5\ \mathrm{mm}$};
+    \draw[cInkB] (55mm,10mm) -- (62mm,10mm) (55mm,12mm) -- (62mm,12mm);
+    \node[note, anchor=south] at (61.5mm,12mm) {$1\ \mathrm{mm}$};
+    \draw[dimline] (20mm,1mm) -- (20mm,9mm);
+    \node[note, anchor=west] at (20.5mm,5mm) {$4\ \mathrm{mm}$};
+    \draw[dimline] (20mm,9mm) -- (20mm,13mm);
+    \node[note, anchor=west] at (20.5mm,11mm) {$2\ \mathrm{mm}$};
+    \node[note, anchor=north] at (24mm,-3mm) {سه لایه اصلی، تونل در پایین شکل};
+  \end{scope}
+  \begin{scope}[shift={(-5mm,0)}]
+    \fill[c2!55, draw=c2] (-20mm,0) rectangle (32mm,6mm);
+    \fill[c2!55, draw=c2] (-20mm,28mm) rectangle (32mm,34mm);
+    \fill[cFill, draw=cRule] (-20mm,6mm) rectangle (32mm,28mm);
+    \draw[cInk, fill=white, line width=0.8pt] (6mm,24.5mm) ellipse (9mm and 3.5mm);
+    \draw[c5, line width=1.2pt] (6mm,28mm) -- (7.2mm,25.7mm) -- (5mm,24.6mm) -- (6.6mm,23mm) -- (6mm,21mm);
+    \node at (6mm,12.5mm) {شیشه و اپوکسی};
+    \node at (6mm,3mm) {مس};
+    \node at (6mm,31mm) {مس};
+    \node[note, anchor=west] at (16mm,24.5mm) {حفره هوا};
+    \node[note, anchor=north] at (6mm,-3mm) {جرقه فقط درون حفره است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

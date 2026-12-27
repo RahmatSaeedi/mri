@@ -1,0 +1,12 @@
+% Three close readings on a slow warm-up.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=118mm, height=60mm, xmin=0, xmax=360, ymin=0, ymax=3.4, xtick={0,60,120,180,240,300,360}, ytick={0,1,2,3}, xlabel={زمان (دقیقه)}, ylabel={گرم شدن آهنربا (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=m, y=rise] {data/ch58-wait.csv}; \draw[sLimit] (axis cs:0,3) -- (axis cs:360,3); \node[anchor=south east] at (axis cs:360,3.02) {مقدار نهایی: $3$};
+    \fill[c5] (axis cs:20,0.706) circle (0.8mm) (axis cs:21,0.737) circle (0.8mm) (axis cs:22,0.766) circle (0.8mm);
+    \node[anchor=west] at (axis cs:32,0.62) {سه خواندن نزدیک به هم، دقیقه $20$ تا $22$};
+    \fill[cInk] (axis cs:253,2.9) circle (0.9mm); \node[anchor=north west] at (axis cs:240,2.72) {تا اینجا $0.1$ مانده است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

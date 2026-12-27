@@ -1,0 +1,18 @@
+% Square wave from its harmonics; amplitudes 4/(pi n).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\col/\ttl in {0/one/هارمونیک ۱, -26mm/three/هارمونیک‌های ۱ و ۳ و ۵, -52mm/eleven/هارمونیک‌های فرد ۱ تا ۲۱} {
+    \begin{axis}[bookplot, at={(0,\y)}, width=70mm, height=28mm, xmin=0, xmax=1, ymin=-1.4, ymax=1.4, xtick={0,0.5,1}, xticklabels={}, ytick={-1,0,1}]
+      \addplot[cInkB, line width=0.8pt] coordinates {(0,1) (0.5,1) (0.5,-1) (1,-1)};
+      \addplot[s4, solid] table[col sep=comma, x=u, y=\col] {data/ch04-series.csv};
+      \node[anchor=south] at (axis cs:0.6,1.35) {\ttl};
+    \end{axis}}
+  \node[text=cInkB] at (27mm,-58mm) {زمان، یک دوره};
+  \begin{axis}[bookplot, at={(74mm,-52mm)}, width=62mm, height=78mm, xmin=0, xmax=22, ymin=0, ymax=1.4, xtick={1,5,9,13,17,21}, ytick={0,0.5,1}, xlabel={شماره هارمونیک}, ylabel={دامنه هارمونیک}]
+    \addplot[ycomb, c4, line width=1.6pt, mark=*, mark size=1.4pt, samples at={1,3,...,21}] {1.2732/x};
+    \addplot[only marks, c4, mark=o, mark size=1.4pt, samples at={2,4,...,20}] {0};
+    \node[anchor=south] at (axis cs:19,0.16) {$0.061$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

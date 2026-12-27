@@ -1,0 +1,11 @@
+- {id: A-500, chapter: 25, date: "2026-12-24", text: "Cryostat of the 3 T magnet: outer radius 1.05 m, wall 8 mm, bore wall 3 mm; surfaces 21 and 19 m2 as in chapter 10. Chosen for teaching."}
+- {id: A-501, chapter: 25, date: "2026-12-24", text: "Transport 3 g in every direction, also along the axis where only two of four straps pull (CTU Code: at most 1 g on the road, quasi-static); damped frame and recorder required. Chosen for teaching."}
+- {id: A-502, chapter: 25, date: "2026-12-24", text: "Allowable stress 200 MPa (cold preload 100 MPa plus 100 MPa at 3 g) for glass-epoxy straps at 3 g; static strength 1330 MPa, fatigue 7e4 cycles at 293 MPa (NBSIR 75-828). Chapter 10 used 100 MPa."}
+- {id: A-503, chapter: 25, date: "2026-12-24", text: "Eight radial straps of 260 mm2 and four axial straps of 370 mm2, 0.35 m cold span and 0.25 m warm span, 45 degrees."}
+- {id: A-504, chapter: 25, date: "2026-12-24", text: "Insulation of the cold mass 0.050 W/m2 at a 50 K shield, installed LHC value, scaled with the blanket equation; shield 1.0 W/m2."}
+- {id: A-505, chapter: 25, date: "2026-12-24", text: "Helium at 1e-4 Pa, 1 cm2 of open holes, sensor wires 1.0 W and 0.02 W, neck tube 100 mm x 0.5 mm, 0.30 m each span."}
+- {id: A-506, chapter: 25, date: "2026-12-24", text: "Shield 2 K warmer than stage 1. Aged cooler 0.90 x 0.95 of new capacity on both stages (Wirths 2019, 415DP), taken over for the 1.8 W model."}
+- {id: A-507, chapter: 25, date: "2026-12-24", text: "Lowest level at field 500 L of 1500 L, free assumption without a source; stopped cooler: steel cylinders 2.51e-4 m2 over 0.20 m and 1.10e-4 m2 over 0.16 m."}
+- {id: A-508, chapter: 25, date: "2026-12-24", text: "Half of the cold of the leaving vapour reaches the shield; shield 170 kg of aluminium."}
+- {id: A-509, chapter: 25, date: "2026-12-24", text: "Gradient field of 1 mT at 1 kHz at the shield; 3 W on the cold mass for a hard scan (value of a maker's simulation)."}
+- {id: A-510, chapter: 25, date: "2026-12-24", text: "Vacuum space 1.4 m3, from the shell radii 0.45 to 1.05 m less a helium vessel of radii 0.49 to 0.97 m, 1.66 m long."}

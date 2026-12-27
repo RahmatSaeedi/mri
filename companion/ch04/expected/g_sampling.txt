@@ -1,0 +1,4 @@
+band +-300 Hz, value at 0.37 ms from samples at 1000/s: 0.999734; true
+    0.999734
+the same at 400/s: 0.9512
+a real 60, 150, 240 Hz cosine at 200/s is seen at 60, 50, 40 Hz

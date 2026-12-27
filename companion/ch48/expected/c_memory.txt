@@ -1,0 +1,10 @@
+row length 4096: rows 67, columns 683 ms; ratio of pairs 10.1 (8.1 to 16.1)
+row length 4112: rows 55, columns 158 ms; ratio of pairs 2.6 (1.6 to 3.7)
+transform along distant samples 24, side by side 12 ms; all at once 52, line
+    by line 16 + end 16 ms
+copy: 5.3 GB/s; matrix product 25 G operations/s; balance 4.8 operations per
+    byte
+product of complex numbers: 6 operations for 24 bytes = 0.25; limit 1.33,
+    measured 1.06 G operations/s; in the cache 4.07
+times: 47.6 and 12.4 ms, ratio 3.8
+three steps one after the other 127, together in pieces 98 ms

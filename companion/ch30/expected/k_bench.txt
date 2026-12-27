@@ -1,0 +1,6 @@
+bore: 66 m of wire, 1.87 kg; force 0.71 N/m; 72 W heats the copper by 0.101
+    K/s; share of time for the mean limit 5 %
+b0: 64 m of wire, 1.81 kg; force 0.41 N/m; 24 W heats the copper by 0.034 K/s;
+    share of time for the mean limit 15 %
+up: 65 m of wire, 1.84 kg; force 0.43 N/m; 27 W heats the copper by 0.038 K/s;
+    share of time for the mean limit 13 %

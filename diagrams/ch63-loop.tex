@@ -1,0 +1,21 @@
+% Chapter 63: current loop through a hand on the thigh, and the same loop opened by a pad
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\large]
+  \foreach \s/\k in {0/0,62/1} {\begin{scope}[shift={(\s mm,0)}]
+    \draw[cInkB, line width=9mm, line cap=round] (0,0) -- (0,-14mm); \draw[cFill, line width=8.4mm, line cap=round] (0,0) -- (0,-14mm);
+    \draw[cInkB, line width=5.4mm, line cap=round, line join=round] (0,-15mm) -- (0,-38mm); \draw[cFill, line width=4.8mm, line cap=round] (0,-13mm) -- (0,-38mm);
+    \ifnum\k=0 \draw[cInkB, line width=3.6mm, line cap=round, line join=round] (2mm,1mm) -- (13mm,-10mm) -- (4.6mm,-24mm); \draw[cFill, line width=3mm, line cap=round, line join=round] (1mm,2mm) -- (13mm,-10mm) -- (4.6mm,-24mm);
+      \draw[c5, line width=1pt, dash pattern=on 3pt off 1.6pt] (0,-1mm) -- (3mm,0) -- (13mm,-10mm) -- (4.4mm,-24mm) -- (0,-23mm) -- cycle; \fill[c5] (3.2mm,-24mm) circle (1.3mm);
+      \node[anchor=west, text=cInk, align=center] at (16mm,-10mm) {مسیر جریان}; \draw[cInkB, line width=0.4pt] (15.8mm,-10mm) -- (13.4mm,-10mm);
+      \node[anchor=west, text=cInk] at (11mm,-28mm) {تماس کوچک}; \draw[cInkB, line width=0.4pt] (10.8mm,-28mm) -- (4.6mm,-24.8mm);
+      \node[text=cInk] at (6mm,-47mm) {حلقه بسته};
+    \else \draw[cInkB, line width=3.6mm, line cap=round, line join=round] (2mm,1mm) -- (15mm,-10mm) -- (11.5mm,-24mm); \draw[cFill, line width=3mm, line cap=round, line join=round] (1mm,2mm) -- (15mm,-10mm) -- (11.5mm,-24mm);
+      \fill[c3!45, draw=c3, line width=0.7pt, rounded corners=1pt] (3.4mm,-32mm) rectangle (8.8mm,-14mm);
+      \node[anchor=west, text=cInk] at (16mm,-29mm) {بالشتک عایق ضخیم}; \draw[cInkB, line width=0.4pt] (15.8mm,-29mm) -- (8.9mm,-29mm);
+      \node[text=cInk] at (6mm,-47mm) {حلقه باز};
+    \fi
+    \draw[cInkB, fill=cFill, line width=0.6pt] (0,10mm) circle (4mm);
+  \end{scope}}
+\end{tikzpicture}}
+\end{document}

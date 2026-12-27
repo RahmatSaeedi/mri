@@ -1,0 +1,46 @@
+% Plane wave with one common maximum marked; the two closed paths of the derivation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[-{Stealth[length=2.6mm]},cInk,line width=0.8pt] (-4mm,0) -- (92mm,0) node[right] {$x$};
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (5mm,0) -- (5mm,10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (5mm,0) -- (-1.36mm,-4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=1.6pt] (10mm,0) -- (10mm,15.00mm); \draw[-{Stealth[length=1.5mm]},c1,line width=1.6pt] (10mm,0) -- (1.00mm,-7.00mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (15mm,0) -- (15mm,10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (15mm,0) -- (8.64mm,-4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (25mm,0) -- (25mm,-10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (25mm,0) -- (31.36mm,4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (30mm,0) -- (30mm,-15.00mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (30mm,0) -- (39.00mm,7.00mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (35mm,0) -- (35mm,-10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (35mm,0) -- (41.36mm,4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (45mm,0) -- (45mm,10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (45mm,0) -- (38.64mm,-4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (50mm,0) -- (50mm,15.00mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (50mm,0) -- (41.00mm,-7.00mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (55mm,0) -- (55mm,10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (55mm,0) -- (48.64mm,-4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (65mm,0) -- (65mm,-10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (65mm,0) -- (71.36mm,4.95mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (70mm,0) -- (70mm,-15.00mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (70mm,0) -- (79.00mm,7.00mm);
+\draw[-{Stealth[length=1.5mm]},c2,line width=0.7pt] (75mm,0) -- (75mm,-10.61mm); \draw[-{Stealth[length=1.5mm]},c1,line width=0.7pt] (75mm,0) -- (81.36mm,4.95mm);
+
+  \draw[c2,line width=1.2pt,domain=0:80,samples=90,variable=\t] plot ({\t*1mm},{15*sin(\t*9)*1mm});
+  \draw[c1,line width=1.2pt,domain=0:80,samples=90,variable=\t] plot ({(\t-9*sin(\t*9))*1mm},{-7*sin(\t*9)*1mm});
+  \fill[cInk] (10mm,0) circle (1mm);
+  \node at (6mm,18mm) {$E$}; \node at (-3mm,-9.5mm) {$B$};
+  \draw[cInkB,line width=0.4pt] (10.6mm,-0.8mm) -- (26mm,-16mm); \node[anchor=north] at (44mm,-15.5mm) {در این نقطه هر دو میدان بیشینه‌اند};
+  \draw[dimline] (10mm,23mm) -- (50mm,23mm) node[midway,above,text=cInkB] {$\lambda$};
+  \draw[cRule,line width=0.4pt] (10mm,16mm) -- (10mm,24.5mm) (50mm,16mm) -- (50mm,24.5mm);
+  \draw[flow] (66mm,20mm) -- (82mm,20mm) node[midway,above] {$c$};
+\begin{scope}[xshift=4mm,yshift=-43mm]
+  \draw[-{Stealth[length=2.6mm]},cInkB,line width=0.6pt] (-6mm,-4mm) -- (30mm,-4mm) node[right] {$x$}; \draw[-{Stealth[length=2.6mm]},cInkB,line width=0.6pt] (-6mm,-4mm) -- (-6mm,21mm) node[left] {$y$};
+  \draw[cInk,line width=1.1pt,densely dashed] (4mm,0) rectangle (18mm,18mm);
+  \draw[-{Stealth[length=2.6mm]},c2,line width=1.4pt] (1.5mm,4mm) -- (1.5mm,13mm); \draw[-{Stealth[length=2.6mm]},c2,line width=1.4pt] (20.5mm,4mm) -- (20.5mm,15mm); \node at (1mm,16.5mm) {$E$};
+  \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (9mm,0) -- (12.5mm,0); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (18mm,8mm) -- (18mm,11mm); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (12.5mm,18mm) -- (9mm,18mm); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (4mm,11mm) -- (4mm,8mm);
+  \draw[c1,fill=white,line width=0.9pt] (11mm,11mm) circle (1.7mm); \fill[c1] (11mm,11mm) circle (0.55mm); \node at (11mm,6mm) {$B$};
+  \draw[dimline] (4mm,-8mm) -- (18mm,-8mm) node[midway,below,text=cInkB] {$dx$}; \draw[dimline] (25mm,0) -- (25mm,18mm) node[midway,right,text=cInkB] {$h$};
+  \draw[cRule,line width=0.4pt] (18mm,0) -- (26mm,0) (18mm,18mm) -- (26mm,18mm);
+  \end{scope}
+\begin{scope}[xshift=58mm,yshift=-43mm]
+  \draw[-{Stealth[length=2.6mm]},cInkB,line width=0.6pt] (-6mm,-4mm) -- (30mm,-4mm) node[right] {$x$}; \draw[-{Stealth[length=2.6mm]},cInkB,line width=0.6pt] (-6mm,-4mm) -- (-6mm,21mm) node[left] {$z$};
+  \draw[cInk,line width=1.1pt,densely dashed] (4mm,0) rectangle (18mm,18mm);
+  \draw[-{Stealth[length=2.6mm]},c1,line width=1.4pt] (1.5mm,4mm) -- (1.5mm,13mm); \draw[-{Stealth[length=2.6mm]},c1,line width=1.4pt] (20.5mm,4mm) -- (20.5mm,15mm); \node at (1mm,16.5mm) {$B$};
+  \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (12.5mm,0) -- (9mm,0); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (18mm,11mm) -- (18mm,8mm); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (9mm,18mm) -- (12.5mm,18mm); \draw[-{Stealth[length=2.4mm]},cInk,line width=1.1pt] (4mm,8mm) -- (4mm,11mm);
+  \draw[c2,fill=white,line width=0.9pt] (11mm,11mm) circle (1.7mm); \draw[c2,line width=0.9pt] (9.81mm,9.81mm)--(12.19mm,12.19mm) (9.81mm,12.19mm)--(12.19mm,9.81mm); \node at (11mm,6mm) {$E$};
+  \draw[dimline] (4mm,-8mm) -- (18mm,-8mm) node[midway,below,text=cInkB] {$dx$}; \draw[dimline] (25mm,0) -- (25mm,18mm) node[midway,right,text=cInkB] {$h$};
+  \draw[cRule,line width=0.4pt] (18mm,0) -- (26mm,0) (18mm,18mm) -- (26mm,18mm);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

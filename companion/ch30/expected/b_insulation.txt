@@ -1,0 +1,14 @@
+between two axes, each symmetric about earth, full bank: 2.60 kV
+gap 0.5 mm: 5.20 kV/mm
+gap 1 mm: 2.60 kV/mm
+gap 1.5 mm: 1.73 kV/mm
+gap 2 mm: 1.30 kV/mm
+gap 2.5 mm: 1.04 kV/mm
+designed for 3.0 kV: 1.50 kV/mm at 2 mm; margin above the full bank 400 V = 15
+    %; y needs 2390 V
+eight resins over 2 mm, 1.9 to 4.5 kV: 0.95 to 2.25 kV/mm
+copper from and to, mm: x primary 385.50 to 389.50; x shield 435.75 to 439.25;
+    y primary 391.50 to 395.50; y shield 441.25 to 444.75; z primary 397.50 to
+    401.50; z shield 430.25 to 433.75
+free after 2 mm of insulation on both sides: 403.50 to 428.25 = 24.75 mm; two
+    rows of 8 mm pipe leave 8.75 mm, one row 16.75 mm

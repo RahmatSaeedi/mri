@@ -1,0 +1,12 @@
+B1 15.0 uT: emf 94.6 V, tuned current 7.01 A, power 332 W at the peak, in the
+    body 319 W, mean at duty 0.05: 15.9 W
+trap 47 pF: X 26.5 ohm, L 33.0 nH, resistance 0.3: 2343 ohm; current 40 mA,
+    less by 44.8 dB; power body 10.4 mW, trap 1.89 W peak
+trap 47 pF: X 26.5 ohm, L 33.0 nH, resistance 0.5: 1406 ohm; current 67 mA,
+    less by 40.4 dB; power body 28.8 mW, trap 3.12 W peak
+trap 47 pF: X 26.5 ohm, L 33.0 nH, resistance 1.0: 703 ohm; current 132 mA,
+    less by 34.5 dB; power body 113.0 mW, trap 6.12 W peak
+B1 at the centre from the tuned loop: 44 uT rotating
+wavelength / 8: 3 T 0.29 m, bench 17.6 m; quarter in cable (0.66) 3 T 0.39
+tuned loop with the 1.5 ohm input still working: loop 0.20 A, input 3.5 A, 9.4
+    W in the input at the peak

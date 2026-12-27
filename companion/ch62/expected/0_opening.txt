@@ -1,0 +1,7 @@
+A dead 5, B dead 6, both 4 of 500 mornings: pA 0.010, pB 0.012, product
+    1.20e-04 = 1 in 8333
+expected common mornings 0.060; seen 4; ratio 67
+chance of >= 4 if unrelated 2.91e-08; of >= 1 0.059
+rough by hand: 5 x (6/500)^4 = 1.0e-07
+both: 0.8 %, 95 % interval 0.22 to 2.0 %; B dead given A dead 0.80, given A
+    alive 0.0040

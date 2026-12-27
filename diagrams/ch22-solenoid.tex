@@ -1,0 +1,18 @@
+% Field on the axis, relative to the centre: two solenoids and the final design.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=66mm, xmin=0, xmax=32, ymin=-6, ymax=0.8, xtick={0,10,20,30}, ytick={-6,-4,-2,0},
+      yticklabels={$-6$,$-4$,$-2$,$0$},
+      xlabel={فاصله از مرکز روی محور ($\mathrm{cm}$)}, ylabel={تغییر نسبی میدان ($\%$)}]
+    \addplot[s1, dash pattern=on 6pt off 2.5pt, restrict x to domain=0:32] table[col sep=comma, x=z, y=short] {data/ch22-solenoid.csv};
+    \addplot[s4, restrict x to domain=0:32] table[col sep=comma, x=z, y=long] {data/ch22-solenoid.csv};
+    \addplot[s1, line width=1.6pt, restrict x to domain=0:32] table[col sep=comma, x=z, y=design] {data/ch22-solenoid.csv};
+    \draw[sLimit] (axis cs:22.5,-6) -- (axis cs:22.5,0.6);
+    \node[note, anchor=east] at (axis cs:22.2,-5.4) {مرز کره ۴۵ سانتی‌متری};
+    \node[anchor=east, text=cInk] at (axis cs:20.4,-2.9) {سیملوله ۱٫۶ متری};
+    \node[anchor=west, text=cInk] at (axis cs:23.2,-1.05) {سیملوله ۳٫۲ متری};
+    \node[anchor=south, text=cInk] at (axis cs:10,0.05) {طرح نهایی این فصل، ۱٫۶ متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+limits +-T, standard deviation of the parts T/2 (bad parts made: 4.5 %)
+instrument error / T    good parts rejected (%)   bad parts accepted (%)
+        0.02                      0.1                      0.1
+        0.10                      0.6                      0.5
+        0.20                      1.4                      0.8
+        0.25                      1.9                      1.0
+        0.40                      3.7                      1.3
+        0.50                      5.2                      1.5
+        1.00                     17.3                      1.8
+
+aluminium 6061: 22.6e-6 per K; ring of 300 mm, 10 K: 0.068 mm

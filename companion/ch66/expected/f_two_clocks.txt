@@ -1,0 +1,7 @@
+field after 5 s: 1.869 T
+field after 10 s: 0.605 T
+field after 13 s: 0.280 T
+field after 17 s: 0.099 T
+field after 23 s: 0.021 T
+20 mT at 23.2 s; nose below 18 % at 13 s; 10 s between
+rescue team with own air after 300 s: too late by 287 s

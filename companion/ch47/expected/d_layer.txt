@@ -1,0 +1,25 @@
+row (1, 1, 0.6, 1, 1): sums [-0.6, 0.6, -0.6], passed [0, 0.6, 0], new [1.0,
+    0.3, 1.0]
+row (1, 1, 0.95, 1, 1): sums [-0.25, -0.1, -0.25], passed [0, 0, 0], new [1.0,
+    0.95, 1.0]
+reference 0.2 for the middle pixel: error 0.10, slope for the constant -0.100,
+    for the weight -2 -0.060
+weights and constants per layer 160, 2320, 2320, 145, together 4945
+C: steps 8000, files per step 4, oranges 3000, 31 minutes on a busy machine,
+    trust [0.0126 0.0059 0.0102 0.033  0.0873]
+D: steps 6000, files per step 4, oranges 3000, 26 minutes on a busy machine,
+    trust [0.0425 0.0238 0.0172 0.0268 0.0743]
+M: steps 6000, files per step 4, oranges 3000, 17 minutes on a busy machine,
+    trust [0.0294 0.0119 0.0096 0.025  0.0788]
+E: steps 4000, files per step 4, oranges 3000, 20 minutes on a busy machine,
+    trust [0.048  0.0317 0.0142 0.009  0.0135]
+F: steps 3000, files per step 4, oranges 8, 9 minutes on a busy machine, trust
+    [0.0356 0.0283 0.0211 0.0281 0.0633]
+S: steps 8000, files per step 4, oranges 3000, 25 minutes on a busy machine,
+    trust [0.0449 0.1239 0.1793 0.1605 0.2824]
+U: steps 10000, files per step 4, oranges 3000, 30 minutes on a busy machine,
+    trust [0.0425 0.1313 0.1707 0.053  0.0919]
+V: steps 8000, files per step 4, oranges 3000, 25 minutes on a busy machine,
+    trust [0.027  0.0155 0.0178 0.0146 0.0493]
+H: steps 8000, files per step 4, oranges 3000, 24 minutes on a busy machine,
+    trust [0.0276 0.0095 0.0138 0.0208 0.0573]

@@ -1,0 +1,1 @@
+1000 spins, each up with probability 3/4: scatter of the count 13.7

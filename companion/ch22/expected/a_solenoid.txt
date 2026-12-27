@@ -1,0 +1,8 @@
+solenoid a = 0.55 m, length 1.6 m: c2 = -0.1545
+on the axis at 0.225 m: c2 (z/a)^2 = -2.59 %
+ampere-turns for 3 T: 4.635 MA
+length   1.6 m:   39417.3 ppm peak-to-peak on the 45 cm sphere
+length   2.4 m:   11514.3 ppm peak-to-peak on the 45 cm sphere
+length   3.2 m:    4248.8 ppm peak-to-peak on the 45 cm sphere
+length   6.4 m:     311.0 ppm peak-to-peak on the 45 cm sphere
+10 ppm needs 15.3 m

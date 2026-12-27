@@ -1,0 +1,18 @@
+length of the 160 mm distance, simulated image, after four scans
+  calibration factor in the settings (version 3): 159.1 mm, error 0.9
+  factor 1 (version 4, new installation):         155.1 mm, error 4.9
+  demand 4.0 mm, reading u 0.4 mm, accepted error 3.2 mm
+
+gradient less by length with factor 1   error   demand met
+   0.0 %          159.1 mm            0.9     yes
+   1.0 %          157.5 mm            2.5     yes
+   1.5 %          156.7 mm            3.3     yes
+   2.0 %          155.9 mm            4.1     no
+   2.5 %          155.1 mm            4.9     no
+   3.0 %          154.3 mm            5.7     no
+demand fails from 2.0 % on; the acceptance limit already from 1.4 %
+
+toy chain [96, 84, 97]: [96, 74, 61]
+one value changed [96, 95, 97]: [96, 85, 74]
+sha256 of the first row '96': 7b1a278f5abe8e9d...
+sha256 of the first row '97': d6d824abba4afde8...

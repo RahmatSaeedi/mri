@@ -1,0 +1,14 @@
+hand example 100 V, 1 mH, period 100 us, on 60 us: up 2.4 A, down 2.4 A (load
+    voltage 60 V)
+two: step 5200 V at 31.2 kHz: worst 108.90 A by formula, 108.90 A by waveform;
+    at the flat top (136 V) 108.61 A
+halves: step 2600 V at 62.5 kHz: worst 27.23 A by formula, 27.23 A by
+    waveform; at the flat top (136 V) 5.37 A
+four: step 1300 V at 125.0 kHz: worst 6.81 A by formula, 6.81 A by waveform;
+    at the flat top (136 V) 2.54 A
+flat top: share of time on 0.104, ripple 2.55 A
+0.1 A with one bridge, two halves: 8.5 MHz
+switching blanking time 0.5 us: 4 x 1300 V x 0.0156 = 81 V; current error
+    until the integral acts 4.9 A
+switching blanking time 1.0 us: 4 x 1300 V x 0.0312 = 162 V; current error
+    until the integral acts 9.7 A

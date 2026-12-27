@@ -1,0 +1,12 @@
+example 1: 400 tests, 8, 10, 3 both: product 5.0e-04, expected 0.20, chance
+    5.9e-04, both 0.0075, share 0.33
+own step: only 1 both: chance 0.18
+example 2: failure 0.5 per year, test each 90 days: hidden 0.062; test each 7
+    days 0.0048; share .1 of two: 0.0103
+example 3: pump stops, 40 s to limit; sensor 5 s, filter 10 s, relay .1 s,
+    ramp .0123 s: 15.11 s
+exercise tree: or(.01,.02) and or(.01c,.03): 0.01059; as unrelated 1.18e-03
+exercise oxygen: 2 sensors 2 %/month each, share .1, test monthly both: found
+    2.32e-03, time 1.11e-03
+exercise 0 of 200: below 1.5 %
+check gap: 100 W/kg, 10 J/kg allowed by the group: 0.10 s

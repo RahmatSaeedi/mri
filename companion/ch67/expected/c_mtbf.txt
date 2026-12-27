@@ -1,0 +1,8 @@
+one fan, MTBF 50000 h = 5.71 years; failures per year 0.175; nine fans 1.58
+100 fans, one year, replaced at once: 17.5
+still working after   8760 h: 0.839
+still working after  25000 h: 0.607
+still working after  34657 h: 0.500
+still working after  50000 h: 0.368
+still working after 100000 h: 0.135
+test: 1000 fans for 2000 h with 40 failures: MTBF 50000 h

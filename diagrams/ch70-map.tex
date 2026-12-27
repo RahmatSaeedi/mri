@@ -1,0 +1,17 @@
+% Chapter 70: way of the chapter, right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=29mm, minimum height=15mm, font=\footnotesize}}
+  \node[st, draw=c1, fill=c1!9] (a) at (0,0) {از شکایت\\تا فهرست مظنون‌ها};
+  \node[st, draw=c5, fill=c5!7] (b) at (-36,0) {چه وقت نباید\\عیب‌یابی کرد؟};
+  \node[st, draw=c1, fill=c1!9] (c) at (-72,0) {جدول پیش‌بینی};
+  \node[st, draw=c1, fill=c1!9] (d) at (-108,0) {ترتیب آزمون‌ها\\و دقیقه‌ها};
+  \node[st, draw=c3, fill=c3!10] (e) at (0,-24) {ورودی معلوم\\در نیمه زنجیره};
+  \node[st, draw=c3, fill=c3!10] (f) at (-36,-24) {پاسخ‌های\\نامطمئن};
+  \node[st, draw=c3, fill=c3!10] (g) at (-72,-24) {تعویض\\به جای آزمون};
+  \node[st, draw=c3, fill=c3!10] (h) at (-108,-24) {خرابی گهگاهی،\\دو خرابی با هم};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flow] (d.south) -- (-108,-12) -- (0,-12) -- (e.north);
+\end{tikzpicture}}
+\end{document}

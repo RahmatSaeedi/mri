@@ -1,0 +1,5 @@
+x pulse, then y pulse: (-0.0, 1.0, 0.0); y, then x: (-1.0, 0.0, 0.0)
+x pulse alone (0.0, 1.0, 0.0); y pulse alone (-1.0, 0.0, 0.0)
+field along z, quarter turn of M on x: (0.0, -1.0, 0.0)
+exercise: 90x, half turn about z, 90x: (0.0, 0.0, 1.0)
+exercise: 90x, quarter turn about z, 90x: (1.0, 0.0, -0.0)

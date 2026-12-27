@@ -1,0 +1,7 @@
+true 7 : 3; log of 'exchanged, good': module 9.4, other 0.6
+3 of 5: 15 to 95 %; wrong cause leads or draws 32 %
+6 of 10: 26 to 88 %; wrong cause leads or draws 37 %
+18 of 30: 41 to 77 %; wrong cause leads or draws 18 %
+60 of 100: 50 to 70 %; wrong cause leads or draws 3 %
+3 failures, 0.4 expected: 0.0079; at least one of 20 kinds: 0.147
+same, variance twice the mean: 0.0375

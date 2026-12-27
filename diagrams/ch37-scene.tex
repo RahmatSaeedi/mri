@@ -1,0 +1,12 @@
+% Two persons with the same number on the console; only one hand lies differently.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\f/\t in {62/apart/{اسکن نخست: هیچ دستی\\به ران نمی‌رسد}, 0/touch/{اسکن دوم: یک دست\\با ران تماس دارد}} {
+    \node[inner sep=0] at (\x mm,0) {\includegraphics[height=66mm]{data/ch37-plain-\f.png}};
+    \node[text width=50mm, align=center] at (\x mm,-40mm) {\t};
+    \node[draw=cInkB, fill=cFill, rounded corners=1pt, minimum width=34mm, minimum height=7mm] at (\x mm,41mm) {$2.0\ \mathrm{W/kg}$};
+    \draw[c1, line width=0.9pt] ({\x mm+8mm},-10.6mm) circle (4mm);
+  }
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+linac A: 4122 faults (83.1 %), 119.1 h (9.2 %), mean 1.7 min, median 2
+linac B: 666 faults (13.4 %), 210.4 h (16.2 %), mean 19.0 min, median 15
+linac C: 171 faults (3.4 %), 965.4 h (74.6 %), mean 338.7 min, median 127
+lognormal: sigma 1.40, mean/median 2.67; one in ten longer than 12.7 h; share
+    longer than the mean 0.242
+two values: 9 x 1 h and 1 x 91 h: mean 10.0, median 1
+A: hours and counts, sorted 16.5 x16, 53.5 x9, 55.5 x4, 59.0 x6, 181.0 x5
+A: 5 stage failures = 12.5 % of failures, 40.6 % of hours; fans 11.9 %
+A: mean 55.7, median 53.5
+years of A: mean 222 h, median 174, 10 % below 43, 10 % above 457; below 87.6
+    h (99 %): 24 %
+years of B: mean 115 h, median 102, 10 % below 36, 10 % above 208; below 87.6
+    h (99 %): 41 %
+one year: B loses fewer hours in 69 % ; fails more often in 51 %
+ten years: B loses fewer hours in 97.1 %; mean 2223 and 1146

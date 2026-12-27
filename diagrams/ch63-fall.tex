@@ -1,0 +1,12 @@
+% Chapter 63: place of the front end of the gas cylinder against time after a slip at 2 m (companion/ch63)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=54mm, xmin=0, xmax=240, ymin=0.8, ymax=1.8, xtick={0,50,100,167,213}, ytick={0.9,1.2,1.5,1.675}, yticklabels={$0.9$,$1.2$,$1.5$,$1.68$}, xlabel={زمان پس از لغزیدن ($\mathrm{ms}$)}, ylabel={فاصله انتهای جلویی از مرکز ($\mathrm{m}$)}]
+    \addplot[s5, solid, line width=1.4pt] table[col sep=comma, x=t, y=front] {data/ch63-fall.csv};
+    \addplot[sLimit] coordinates {(0,0.9) (240,0.9)}; \node[anchor=south west, text=cInkB] at (axis cs:3,0.9) {دهانه تونل};
+    \addplot[c4, line width=1pt, dash pattern=on 1.4pt off 1.8pt] coordinates {(213,0.8) (213,1.48)}; \node[anchor=south, text=cInk, align=center] at (axis cs:206,1.49) {میانگین زمان واکنش\\به یک چراغ};
+    \node[anchor=west, text=cInk] at (axis cs:126,1.42) {انتهای جلویی کپسول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+field in the centre 3.0000 T, saturation 1.713 MA/m, iron ball saturates at
+    0.717 T
+largest ratio 101 at z = 0.89 m where B = 1.84 T and slope 4.55 T/m
+ratio 1 at z = 1.75 m, B = 102 mT, slope 324 mT/m
+z 0.9 m: B  1769.7 mT  slope  4535.5 mT/m  force/weight 100.59  force on 1 kg
+    986 N
+z 1.2 m: B   682.6 mT  slope  2416.7 mT/m  force/weight  51.01  force on 1 kg
+    500 N
+z 1.5 m: B   234.8 mT  slope   817.0 mT/m  force/weight   5.93  force on 1 kg
+    58 N
+z 1.8 m: B    87.1 mT  slope   271.3 mT/m  force/weight   0.73  force on 1 kg
+    7 N
+z 2.0 m: B    48.0 mT  slope   136.6 mT/m  force/weight   0.20  force on 1 kg
+    2 N
+z 2.5 m: B    13.4 mT  slope    30.4 mT/m  force/weight   0.01  force on 1 kg
+    0 N
+z 3.0 m: B     4.9 mT  slope     8.9 mT/m  force/weight   0.00  force on 1 kg
+    0 N

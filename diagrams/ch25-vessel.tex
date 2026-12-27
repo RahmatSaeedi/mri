@@ -1,0 +1,21 @@
+% Two walls under the pressure of the atmosphere, and the collapse pressure of the outer wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-38mm,22mm)}]
+    \fill[c2!7, even odd rule] (0,0) circle (21mm) (0,0) circle (9mm);
+    \draw[cInkB, line width=1.8pt] (0,0) circle (21mm); \draw[cInkB, line width=1pt] (0,0) circle (9mm);
+    \foreach \t in {0,45,...,315} {\draw[flow, draw=c5] (\t:28mm) -- (\t:21.8mm); \draw[flow, draw=c1] (\t:4mm) -- (\t:8.4mm);}
+    \node at (0,15mm) {خلأ};
+    \node[note] at (0,-34mm) {پیکان‌ها: نیروی فشار جو\\بر هر دیواره};
+  \end{scope}
+  \begin{axis}[bookplot, at={(12mm,-3mm)}, width=78mm, height=62mm, ymode=log, xmin=2, xmax=12, ymin=0.003, ymax=30, xtick={2,4,6,8,10,12}, ytick={0.01,0.1,1,10}, yticklabels={0.01,0.1,1,10}, xlabel={ضخامت دیواره بیرونی ($\mathrm{mm}$)}, ylabel={نسبت فشار کمانش به فشار جو}]
+    \addplot[s1] table[col sep=comma, x=t, y=short] {data/ch25-buckling.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=long] {data/ch25-buckling.csv};
+    \addplot[sLimit, domain=2:12] {1};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(8,5.54)};
+    \node[anchor=south east] at (axis cs:8,6.2) {با دو صفحه انتهایی};
+    \node[anchor=north west] at (axis cs:5.6,0.075) {لوله بسیار بلند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

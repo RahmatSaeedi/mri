@@ -1,0 +1,13 @@
+% |b|^2 of two 180 degree pulses of equal duration.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=108mm, height=60mm, xmin=-7, xmax=7, ymin=0, ymax=1.12, xlabel={$z$ ($\mathrm{mm}$)}, ylabel={$\lvert b\rvert^2$}, clip=false]
+    \addplot[s2, restrict x to domain=-7:7] table[col sep=comma, x=z, y=q] {data/ch14-refocus-hann.csv};
+    \addplot[s1, restrict x to domain=-7:7] table[col sep=comma, x=z, y=q] {data/ch14-refocus-slr.csv};
+    \draw[cInkB, line width=0.4pt] (axis cs:2.35,0.62) -- (axis cs:3.2,0.75) node[right, text=cInk] {پالس SLR، $41.4\ \mathrm{\mu T}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:-1.75,0.45) -- (axis cs:-3.2,0.6) node[left, text=cInk] {سینک، $24.7\ \mathrm{\mu T}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

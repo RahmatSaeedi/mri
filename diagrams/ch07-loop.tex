@@ -1,0 +1,27 @@
+% Geometry of Biot-Savart for a loop seen from the side; field on the axis against distance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+  \draw[cRule,line width=0.6pt] (0,-6mm) -- (0,40mm) node[above,text=cInkB] {$z$};
+  \draw[c2,line width=1.2pt] (0,0) ellipse (13mm and 3.2mm);
+  \draw[-{Stealth[length=2.2mm]},c2,line width=1.2pt] (-3mm,-3.1mm) -- (1.5mm,-3.2mm);
+  \draw[cInkB,line width=0.8pt] (13mm,0) -- (0,20mm); \draw[cInkB,densely dashed,line width=0.6pt] (-13mm,0) -- (0,20mm);
+  \node[anchor=west] at (7.5mm,11.5mm) {$r$};
+  \draw[-{Stealth[length=2.6mm]},c1,line width=1.5pt] (0,20mm) -- (10.90mm,27.08mm) node[right,text=cInk] {$d\mathbf B$};
+  \draw[-{Stealth[length=2.4mm]},c1,line width=1pt,densely dashed] (0,20mm) -- (-10.90mm,27.08mm);
+  \draw[-{Stealth[length=3mm]},c1,line width=2.2pt] (0,20mm) -- (0,34.17mm) node[pos=0.95,left=0.6mm,text=cInk] {$\mathbf B$};
+  \draw[cInkB] (0,12mm) arc[start angle=270,end angle=303.0,radius=8mm]; \node at (2.6mm,8.8mm) {$\theta$};
+  \draw[c2,fill=white,line width=0.9pt] (13mm,0mm) circle (1.7mm); \draw[c2,line width=0.9pt] (11.8mm,-1.2mm)--(14.2mm,1.2mm) (11.8mm,1.2mm)--(14.2mm,-1.2mm); \draw[c2,fill=white,line width=0.9pt] (-13mm,0mm) circle (1.7mm); \fill[c2] (-13mm,0mm) circle (0.55mm);
+  \draw[dimline] (0,-8mm) -- (13mm,-8mm) node[midway,below,text=cInkB] {$R$};
+  \node[anchor=east] at (-16mm,0) {حلقه از پهلو};
+  \end{scope}
+
+  \begin{axis}[bookplot, at={(38mm,-7mm)}, width=72mm, height=56mm, xmin=0, xmax=4, ymin=0, ymax=1.12, restrict y to domain=0:1.12, xtick={0,1,2,3,4}, ytick={0,0.5,1}, xlabel={فاصله از صفحه حلقه، $z/R$}, ylabel={$B/B(0)$}]
+    \addplot[s1] table[col sep=comma,x=z,y=exact] {data/ch07-loop.csv};
+    \addplot[s5] table[col sep=comma,x=z,y=dipole] {data/ch07-loop.csv};
+    \node[anchor=west,text=cInk] at (axis cs:1.35,0.75) {تقریب دوقطبی}; \draw[cInkB,line width=0.4pt] (axis cs:1.33,0.73) -- (axis cs:1.15,0.67);
+    \node[anchor=east,text=cInk] at (axis cs:0.75,0.33) {حلقه}; \draw[cInkB,line width=0.4pt] (axis cs:0.7,0.37) -- (axis cs:0.77,0.48);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

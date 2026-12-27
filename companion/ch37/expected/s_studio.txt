@@ -1,0 +1,25 @@
+setting       ratio phase | spread  W/kg per uT2  hottest/screen in: apart
+    touch stout muscle | share of port 1
+quadrature    1.00   90 | 0.27 0.596 0.722 0.894 |  11.6  58.2  12.6  15.6 |
+    0.71
+most even     1.68   20 | 0.11 0.475 0.563 0.647 |   8.7  37.9  11.2  12.1 |
+    0.47
+least hot     2.38   80 | 0.20 0.429 0.512 0.588 |   5.8  25.0   7.1   7.8 |
+    0.30
+port 2 only  99.00    0 | 0.29 0.488 0.568 0.607 |   7.7   7.7   8.9   7.9 |
+    0.00
+cables along the two fields: kW per cable at the amplifier, used (sent), 15
+    uT, phantom coil and poorest coil
+  quadrature     7.5 (  7.5)   4.4 (  4.4) |  15.6 ( 15.6)   7.8 (  7.8)
+  most even      3.9 (  3.9)   6.6 (  6.6) |   8.2 (  8.2)  11.5 ( 11.5)
+  least hot      2.3 (  2.3)   7.7 (  7.7) |   4.8 (  4.8)  13.5 ( 13.5)
+  port 2 only    0.0 (  0.0)  12.6 ( 12.6) |   0.0 (  0.0)  22.0 ( 22.0)
+cables at 45 degrees: kW per cable at the amplifier, used (sent), 15 uT,
+    phantom coil and poorest coil
+  quadrature     5.9 (  6.0)   6.0 (  6.0) |  11.7 ( 12.0)  11.7 ( 12.0)
+  most even     10.1 ( 10.1)   0.3 (  0.5) |  19.5 ( 19.5)   0.2 (  0.8)
+  least hot      5.8 (  5.8)   4.3 (  4.4) |  10.6 ( 10.9)   7.7 (  8.0)
+  port 2 only    6.3 (  6.4)   6.3 (  6.4) |  11.0 ( 11.5)  11.0 ( 11.5)
+most even, poorest coil: 12 kW per cable gives 11.8 uT
+fault: all watts in one cable, hottest/screen: apart 12.3, touch 58.0
+one field direction alone (port 1): apart 15.9, touch 81.9

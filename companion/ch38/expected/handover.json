@@ -1,0 +1,235 @@
+{
+  "phase_criterion": {
+    "value": 0.1,
+    "unit": "rad",
+    "note": "group's criterion: standard deviation of a random phase error from row to row; on average at most 1 % of the image energy leaves its place",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_tick": {
+    "value": 8e-09,
+    "unit": "s",
+    "note": "one cycle of the counter, 125 MHz",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "table_rule": {
+    "value": [
+      "round instants, not waits",
+      "events of one tick are one line",
+      "wait 0 is forbidden or handled",
+      "no wait above max_wait"
+    ],
+    "unit": "",
+    "note": "rules of the event table for chapter 39",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "end_state": {
+    "value": [
+      "gain off",
+      "pulse 0",
+      "gradient ramps to 0"
+    ],
+    "unit": "",
+    "note": "state after the last line and after a stop",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "reset_state": {
+    "value": [
+      "gain off",
+      "pulse 0",
+      "gradient 0"
+    ],
+    "unit": "",
+    "note": "state after reset, before the first line",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "max_wait": {
+    "value": 0.05,
+    "unit": "s",
+    "note": "longest wait in one line; longer pauses are cut into pieces, so that the counter reports in time",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "watchdog_time": {
+    "value": 0.25,
+    "unit": "s",
+    "note": "example 3 of the chapter: longer than max_wait; no recommended setting",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "external_trigger_timeout_needed": {
+    "value": true,
+    "unit": "",
+    "note": "a line that waits for an outside trigger needs a limit of time",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "pulse_time_limit": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "a separate circuit ends any transmission; own choice for the 3 T design, longest pulse of chapter 14 is 4 ms",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "oscillator_rule": {
+    "value": "never restarted, never retuned between rows",
+    "unit": "",
+    "note": "transmitter and receiver count f0 without interruption",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "phase_reference_rule": {
+    "value": "reference at f0, angle of the offset counted from the centre of each pulse, in reception from the echo",
+    "unit": "",
+    "note": "answer of the chapter",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "loopback_test_offset": {
+    "value": 8515.5,
+    "unit": "Hz",
+    "note": "slice 20 mm from the centre at 10 mT/m: phase must be the same in all rows; comparison test for consoles",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_start_tolerance_20mm": {
+    "value": 1.87e-06,
+    "unit": "s",
+    "note": "permitted timing error of the start if the offset oscillator runs free",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_readout_tolerance": {
+    "value": 1.59e-06,
+    "unit": "s",
+    "note": "permitted timing error of reception against the readout gradient, edge of the image",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_readout_tolerance": {
+    "value": 1.6e-07,
+    "unit": "s",
+    "note": "the same at 3 T, 200 kHz",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "computer_delay_median": {
+    "value": 0.0007985,
+    "unit": "s",
+    "note": "measured on one busy Windows server, Python sleep, 1500 starts",
+    "tag": "data",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "computer_delay_largest": {
+    "value": 0.0438,
+    "unit": "s",
+    "note": "largest of 3064 starts in that measurement; not an upper limit, not a rate for other computers",
+    "tag": "data",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "buffer_time_min": {
+    "value": 0.05,
+    "unit": "s",
+    "note": "above the largest lateness measured, for that computer only; an empty buffer marks the data as invalid",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "pulseq_phase_origin": {
+    "value": "start of the shape",
+    "unit": "",
+    "note": "pulse and reception; the author adds -2 pi delta times (start to centre)",
+    "tag": "document",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_gradient_path_delay": {
+    "value": 2e-05,
+    "unit": "s",
+    "note": "update step, amplifier and coil together; assumed until measured",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_rf_path_delay": {
+    "value": 7.027e-06,
+    "unit": "s",
+    "note": "delay of the envelope in the transmit coil, 2Q/omega, Q 47",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_receive_label_delay": {
+    "value": 0.000167011,
+    "unit": "s",
+    "note": "subtract from the instant at which a number leaves the filters: coil and filters",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_receiver_lead": {
+    "value": 0.00016,
+    "unit": "s",
+    "note": "receiver on this long before the first wanted sample leaves the coil",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_data_rate": {
+    "value": 204800000.0,
+    "unit": "B/s",
+    "note": "64 channels while reading",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_buffer_min": {
+    "value": 9000000.0,
+    "unit": "B",
+    "note": "data of the largest lateness measured",
+    "tag": "computed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "row_record": {
+    "value": [
+      "row number",
+      "start time",
+      "valid or not"
+    ],
+    "unit": "",
+    "note": "stored with each row of data",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  },
+  "event_size": {
+    "value": 16,
+    "unit": "byte",
+    "note": "32 bit wait, 2 x 16 bit pulse, 3 x 16 bit gradient, 16 bit switches and receiver",
+    "tag": "assumed",
+    "source": "companion/ch38/console.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "bench_magnet_field_centre": {
+    "value": 0.04998,
+    "unit": "T",
+    "note": "design field at the centre at 20 C",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_clear_bore": {
+    "value": 0.3,
+    "unit": "m",
+    "note": "free diameter inside the holders of the cubes",
+    "tag": "assumed",
+    "source": "chosen, Ch 26",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_length": {
+    "value": 0.54,
+    "unit": "m",
+    "note": "outer faces of the first and last ring; frame not included",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_rings": {
+    "value": 25,
+    "unit": "",
+    "note": "rings of two layers, 22 mm apart; radii in companion/ch26/magnet.py",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_cubes": {
+    "value": 3126,
+    "unit": "",
+    "note": "12 mm cubes, sintered NdFeB grade N45H",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_cube_side": {
+    "value": 0.012,
+    "unit": "m",
+    "note": "side of one cube",
+    "tag": "assumed",
+    "source": "chosen, Ch 26",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_remanence": {
+    "value": 1.35,
+    "unit": "T",
+    "note": "nominal, N45H at 20 C",
+    "tag": "document",
+    "source": "arnold2015neo",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_recoil_permeability": {
+    "value": 1.05,
+    "unit": "",
+    "note": "relative, along the magnetization",
+    "tag": "assumed",
+    "source": "usual value, Ch 26",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_recoil_permeability_across": {
+    "value": 1.15,
+    "unit": "",
+    "note": "relative, across the magnetization; published values 1.12 to 1.17",
+    "tag": "assumed",
+    "source": "bahrdt2011permanent",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_ring_positions": {
+    "value": [
+      0.0,
+      0.022,
+      0.044,
+      0.066,
+      0.088,
+      0.11,
+      0.132,
+      0.154,
+      0.176,
+      0.198,
+      0.22,
+      0.242,
+      0.264
+    ],
+    "unit": "m",
+    "note": "x of the 13 independent rings; the others are mirror images",
+    "tag": "computed",
+    "source": "companion/ch26/optimise.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_ring_radii": {
+    "value": [
+      [
+        0.2024,
+        0.2209
+      ],
+      [
+        0.1879,
+        0.2065
+      ],
+      [
+        0.1884,
+        0.2179
+      ],
+      [
+        0.2019,
+        0.2205
+      ],
+      [
+        0.1814,
+        0.2061
+      ],
+      [
+        0.1825,
+        0.212
+      ],
+      [
+        0.1922,
+        0.212
+      ],
+      [
+        0.203,
+        0.2215
+      ],
+      [
+        0.1658,
+        0.1843
+      ],
+      [
+        0.163,
+        0.1826
+      ],
+      [
+        0.163,
+        0.1825
+      ],
+      [
+        0.163,
+        0.1826
+      ],
+      [
+        0.1631,
+        0.1825
+      ]
+    ],
+    "unit": "m",
+    "note": "radii of the cube centres (inner, outer layer) in the order of bench_magnet_ring_positions",
+    "tag": "computed",
+    "source": "companion/ch26/optimise.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_ring_numbers": {
+    "value": [
+      [
+        66,
+        72
+      ],
+      [
+        60,
+        66
+      ],
+      [
+        64,
+        74
+      ],
+      [
+        60,
+        70
+      ],
+      [
+        60,
+        70
+      ],
+      [
+        62,
+        72
+      ],
+      [
+        64,
+        72
+      ],
+      [
+        56,
+        64
+      ],
+      [
+        54,
+        62
+      ],
+      [
+        54,
+        62
+      ],
+      [
+        54,
+        62
+      ],
+      [
+        54,
+        62
+      ],
+      [
+        54,
+        62
+      ]
+    ],
+    "unit": "",
+    "note": "cubes per layer, the same order",
+    "tag": "computed",
+    "source": "companion/ch26/optimise.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_pocket_turn_back": {
+    "value": [
+      [
+        0.5,
+        0.44
+      ],
+      [
+        0.33,
+        0.5
+      ],
+      [
+        0.49,
+        0.61
+      ],
+      [
+        0.37,
+        0.47
+      ],
+      [
+        0.37,
+        0.61
+      ],
+      [
+        0.46,
+        0.63
+      ],
+      [
+        0.39,
+        0.54
+      ],
+      [
+        0.26,
+        0.28
+      ],
+      [
+        0.27,
+        0.43
+      ],
+      [
+        0.36,
+        0.55
+      ],
+      [
+        0.39,
+        0.55
+      ],
+      [
+        0.39,
+        0.54
+      ],
+      [
+        0.33,
+        0.45
+      ]
+    ],
+    "unit": "deg",
+    "note": "largest turning back per ring and layer; every pocket in companion/ch26/pocket_angles.csv",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_pocket_turn_back_largest": {
+    "value": 0.63,
+    "unit": "deg",
+    "note": "largest of all pockets",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_least_corner_radius": {
+    "value": 0.1545,
+    "unit": "m",
+    "note": "corner of a cube nearest to the bore axis, in any orientation",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_field_centre_least": {
+    "value": 0.0489,
+    "unit": "T",
+    "note": "if the batch has Br 1.32 T",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_field_centre_largest": {
+    "value": 0.0511,
+    "unit": "T",
+    "note": "if the batch has Br 1.38 T",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_moment_all_parallel": {
+    "value": 5800.0,
+    "unit": "A m2",
+    "note": "all cubes in one direction (box, store)",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_extra_ppm_per_kelvin_vertical": {
+    "value": 571.0,
+    "unit": "ppm/K",
+    "note": "top warmer than the bottom, 20 cm sphere",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_extra_ppm_per_kelvin_bore": {
+    "value": 399.0,
+    "unit": "ppm/K",
+    "note": "one end warmer than the other, 20 cm sphere",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_uncorrected_built_homogeneity_20cm": {
+    "value": 8970.0,
+    "unit": "ppm",
+    "note": "median if the pockets are not turned back",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_built_homogeneity_20cm_p05": {
+    "value": 2470.0,
+    "unit": "ppm",
+    "note": "5 % of the magnets are below; scatter for one set of assumptions",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_built_homogeneity_20cm_soft112": {
+    "value": 2530.0,
+    "unit": "ppm",
+    "note": "median if the recoil permeability across is 1.12",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_built_homogeneity_20cm_soft117": {
+    "value": 4320.0,
+    "unit": "ppm",
+    "note": "median if the recoil permeability across is 1.17",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_mass": {
+    "value": 40.5,
+    "unit": "kg",
+    "note": "cubes only, density 7500 kg/m3",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_total_mass_estimate": {
+    "value": 75.0,
+    "unit": "kg",
+    "note": "cubes and frame; rough, the frame is not designed here",
+    "tag": "assumed",
+    "source": "estimate, Ch 26",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_outer_diameter": {
+    "value": 0.48,
+    "unit": "m",
+    "note": "cubes to 0.46 m plus the wall of the holders",
+    "tag": "assumed",
+    "source": "estimate, Ch 26",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_temperature_coefficient": {
+    "value": -0.0012,
+    "unit": "1/K",
+    "note": "of remanence and of the field",
+    "tag": "document",
+    "source": "arnold2015neo",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_design_homogeneity_20cm": {
+    "value": 287.0,
+    "unit": "ppm",
+    "note": "peak to peak, on paper, no building errors",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_built_homogeneity_20cm": {
+    "value": 3290.0,
+    "unit": "ppm",
+    "note": "peak to peak before shimming, median of 200 simulated magnets with assumed workmanship",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_built_homogeneity_20cm_p95": {
+    "value": 4210.0,
+    "unit": "ppm",
+    "note": "the same, 95 % of the magnets are below",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_loose_homogeneity_20cm": {
+    "value": 18300.0,
+    "unit": "ppm",
+    "note": "the same with 0.2 mm loose pockets, all cubes turned 0.95 degree by their torque",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_example_homogeneity_20cm": {
+    "value": 3310.0,
+    "unit": "ppm",
+    "note": "column example_mT of companion/ch26/field_map.csv",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_example_order1": {
+    "value": 941.0,
+    "unit": "ppm",
+    "note": "peak to peak of all terms of order 1, example magnet",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_example_order2": {
+    "value": 2170.0,
+    "unit": "ppm",
+    "note": "the same, order 2",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_example_order3": {
+    "value": 572.0,
+    "unit": "ppm",
+    "note": "the same, order 3",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_example_order4": {
+    "value": 786.0,
+    "unit": "ppm",
+    "note": "the same, order 4",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_05mT_bore": {
+    "value": 0.639,
+    "unit": "m",
+    "note": "0.5 mT on the bore axis, from the centre; design",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_05mT_vertical": {
+    "value": 0.37,
+    "unit": "m",
+    "note": "0.5 mT on y",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_05mT_b0": {
+    "value": 0.5,
+    "unit": "m",
+    "note": "0.5 mT on z, along B0",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_05mT_largest": {
+    "value": 0.66,
+    "unit": "m",
+    "note": "0.5 mT, largest distance in any direction",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_09mT_bore": {
+    "value": 0.577,
+    "unit": "m",
+    "note": "0.9 mT on the bore axis, from the centre; design",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_stray_09mT_largest": {
+    "value": 0.597,
+    "unit": "m",
+    "note": "0.9 mT, largest distance in any direction",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_cube_pair_force": {
+    "value": 85.0,
+    "unit": "N",
+    "note": "two cubes in contact, attracting",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_cube_force": {
+    "value": 12.6,
+    "unit": "N",
+    "note": "largest force on one cube in the finished magnet",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_end_ring_force": {
+    "value": 477.0,
+    "unit": "N",
+    "note": "axial force that pushes the last ring away, in place",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_halves_force": {
+    "value": 503.0,
+    "unit": "N",
+    "note": "axial force between 12 rings and the other 13",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_largest_cut_force": {
+    "value": 614.0,
+    "unit": "N",
+    "note": "largest axial force between two parts of the finished magnet",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_ring_attraction": {
+    "value": 91.2,
+    "unit": "N",
+    "note": "two neighbouring rings (154 and 176 mm) that attract",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_sideways_force_2mm": {
+    "value": 81.7,
+    "unit": "N",
+    "note": "last ring 2 mm off centre, pushed further off",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_warmest": {
+    "value": 80,
+    "unit": "C",
+    "note": "largest reverse field inside any cube of the finished array stays below 0.8 of the least HcJ",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_magnet_time_constant": {
+    "value": 4470.0,
+    "unit": "s",
+    "note": "assumed frame 35 kJ/K and 12 W/K to the air",
+    "tag": "computed",
+    "source": "companion/ch26/magnet.py",
+    "retrieved": "2026-12-24"
+  }
+}

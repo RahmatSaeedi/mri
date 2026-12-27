@@ -1,0 +1,23 @@
+litres of helium to 4.22 K; share of the gas heat used 0, 0.25, 0.5, 0.75, 1
+  from 293 K:    149617      14141       7541       5147       3909
+  from 77 K:     10151       2379       1366        961        741
+  from 25 K:       230        119         82         63         51
+nitrogen 293 to 77 K: 2227, 1723, 1429 L (share 0, 0.5, 1)
+order: (1366 + 1500) / 0.8 = 3583 L; limits 2802 to 14563 L; from 25 K 1977 L
+leak during two days at 1.3 W: 0.22 MJ, 0.86 percent of 26.0 MJ
+gas circuit: 383 MJ in 7 days = 633 W; from 25 K 0.591 MJ
+small cooler alone, 50 W mean: 89 days
+half of all helium (full use, from 77 K) is spent below 56 K
+copper only, L per kg: 293 K 30.27 / 0.795; 77 K 2.12 / 0.152
+second route, copper from NSRDS 18: 77 K 2.12 / 0.152
+lower limit, all gas leaves at the starting temperature: 293 K 2015 L, 77 K
+    513 L, 25 K 35 L
+  copper only: 293 K 0.41, 77 K 0.11 L/kg; aluminium 1000 kg from 77 K 173 L
+blocks in series from 77 K, litres until 99 percent of the heat is out: 1:
+    713, 3: 576, 10: 523, 40: 509
+share of the ideal gas heat used by 1366 L: 0.34; mass +20 percent: 1640 L;
+    0.29 L/kg
+laboratories: 170/850 = 0.20 L/kg from about 100 K, 300/907 = 0.33 L/kg; model
+    at 850 kg from 100 K, share 1: 211 L, ideal 140 L
+ladder: 221010, 149617, 10151, 1366; factors 1.48, 14.74, 7.43
+leak of two days, evaporation only: 88 L

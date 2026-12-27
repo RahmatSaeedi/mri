@@ -2,23 +2,20 @@
 % Theme: a stylized MRI scanner bore (concentric rings) framing an axial brain,
 % with a precessing-spin motif and RF/gradient waveform accents, on a deep
 % navy->teal gradient. Persian title set with Vazirmatn (Script=Arabic) + bidi.
-\documentclass[border=0pt]{standalone}
-\usepackage{fontspec}
-\setmainfont{Vazirmatn}[Path=../fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold, Script=Arabic, Language=Default]
-\usepackage{tikz}
-\usepackage{bidi}
-\usetikzlibrary{arrows.meta, decorations.pathmorphing, shadings}
+% Same engine as the figures (LuaLaTeX + babel bidi=basic); tools/build_cover.py crops the page.
+\input{../diagrams/_preamble}
+\usetikzlibrary{decorations.pathmorphing, shadings}
+\providecommand{\RL}[1]{#1}
 
-\definecolor{navy}{HTML}{0A1A3A}
-\definecolor{deepteal}{HTML}{0E3A4F}
-\definecolor{cyanx}{HTML}{36D1DC}
-\definecolor{softcyan}{HTML}{8FE3EE}
-\definecolor{gold}{HTML}{F4C56B}
-\definecolor{paleink}{HTML}{EAF6FA}
+\definecolor{navy}{HTML}{0B2A17}
+\definecolor{deepteal}{HTML}{1F6B35}
+\definecolor{cyanx}{HTML}{FFD166}
+\definecolor{softcyan}{HTML}{DDF2C4}
+\definecolor{gold}{HTML}{FF9F6B}
+\definecolor{paleink}{HTML}{F6FBEF}
 
 \begin{document}
-\setRTL
-\begin{tikzpicture}[remember picture]
+\babelsublr{\begin{tikzpicture}
   % ---- canvas 16 x 23 cm ----
   \def\W{16} \def\H{23}
   \shade[top color=navy, bottom color=deepteal] (0,0) rectangle (\W,\H);
@@ -69,7 +66,7 @@
         \node[gold, font=\bfseries] at (0.46,1.45) {$B_0$};
         \draw[softcyan!90, line width=1.1pt] (0,0) ellipse (0.98 and 0.34); % precession circle
         \draw[-{Stealth[length=3.2mm]}, cyanx, line width=2.2pt] (0,0) -- (0.66,0.98); % spin vector
-        \draw[-{Stealth[length=2.6mm]}, softcyan, line width=1.1pt] (0.98,0.06) arc (0:135:0.98 and 0.34);
+        \draw[-{Stealth[length=2.6mm]}, softcyan, line width=1.1pt] (-0.98,0.06) arc (180:45:0.98 and 0.34); % protons: clockwise seen from the tip of B0
       \end{scope}
     \end{scope}
   \end{scope}
@@ -79,17 +76,17 @@
   % global \setRTL), and the acronym MRI is on its OWN emphasized line, so the
   % Latin never interrupts the Persian flow at a script boundary.
   \node[anchor=north] at (8,22.75)
-    {\color{paleink}\fontsize{26}{30}\selectfont\bfseries\RL{ساختِ دستگاهِ پیشرفتهٔ}};
+    {\color{paleink}\fontsize{26}{30}\selectfont\bfseries\RL{ساخت دستگاه پیشرفته}};
   \node[anchor=north] at (8,21.35)
     {\color{cyanx}\fontsize{46}{50}\selectfont\bfseries {\addfontfeature{LetterSpace=10.0}MRI}};
   \draw[cyanx, line width=1.2pt] (3.5,19.35) -- (12.5,19.35);
-  \node[anchor=north, align=center] at (8,19.05)
-    {\color{softcyan}\fontsize{15}{19}\selectfont \RL{از دبیرستان تا مهندسی}};
+  \node[anchor=north, align=center] at (8,19.2)
+    {\color{softcyan}\fontsize{21}{25}\selectfont\bfseries \RL{کتاب همراه}};
 
   % ============ subtitle + author (bottom) ============
   \node[anchor=south, align=center, text width=15cm] at (8,3.05)
     {\color{paleink}\fontsize{14.5}{19}\selectfont\bfseries
-     \RL{یک رسالهٔ جامعِ مهندسی}\\[4pt]
+     \RL{آموزش گام‌به‌گام با مسئله، مثال حل‌شده و برنامه}\\[4pt]
      {\normalfont\fontsize{12}{17}\selectfont\color{paleink}\RL{فیزیک · الکترونیک · نرم‌افزار · پزشکی · ساخت · ایمنی · نگه‌داری}}};
 
   \draw[softcyan!55, line width=0.8pt] (4.5,2.2) -- (11.5,2.2);
@@ -101,5 +98,5 @@
     \draw[cyanx!55, line width=1pt] plot[domain=-6.2:6.2, samples=220, smooth]
       ({\x}, {0.34*exp(-0.16*(\x+6.2))*sin(200*\x)});
   \end{scope}
-\end{tikzpicture}
+\end{tikzpicture}}
 \end{document}

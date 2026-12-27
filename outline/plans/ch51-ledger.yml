@@ -1,0 +1,10 @@
+- {id: A-1020, chapter: 51, date: "2026-12-24", text: "Two sets of 25 holders: r.m.s. deviation 0.10 mm from 22.00 mm, limits +-0.25 mm. A: random, total length right. B: common part 0.098 mm, scatter 0.020 mm. Each example is the set nearest to the median of 2000, seed 51, read in steps of 0.01 mm."}
+- {id: A-1021, chapter: 51, date: "2026-12-24", text: "Holders stacked face to face, middle ring in the centre of the sphere; thickness of a holder equals the pitch of 22 mm; no other error in the opening question."}
+- {id: A-1022, chapter: 51, date: "2026-12-24", text: "Readings of the printer test part (199.35, 20.01, 12.06 mm) are invented for the exercise of the group; not a measurement."}
+- {id: A-1023, chapter: 51, date: "2026-12-24", text: "Cause of set B: first layer 0.30 mm, other layers 0.20 mm, rounded up to 22.10 mm."}
+- {id: A-1024, chapter: 51, date: "2026-12-24", text: "Side of a cube 12.00 +-0.05 mm (value quoted by zanovello2025real), pocket 12.10 +0.07/0 mm; cubes pressed to two walls and glued."}
+- {id: A-1025, chapter: 51, date: "2026-12-24", text: "Table of wrong decisions: parts normal with standard deviation of half the limit, error of the instrument uniform between its limits."}
+- {id: A-1026, chapter: 51, date: "2026-12-24", text: "Frame of the bench magnet leaves 551 mm between its end plates."}
+- {id: A-1027, chapter: 51, date: "2026-12-24", text: "Swapped holders: thickness known with a standard deviation of 0.02 mm."}
+- {id: A-1028, chapter: 51, date: "2026-12-24", text: "Rods 10.00 mm, holes 10.20 to 10.40 mm (uniform), position zone 0.10 mm. Each holder rests on the rods in a random direction, or all rest downwards; the play is the place of the ring across the bore."}
+- {id: A-1029, chapter: 51, date: "2026-12-24", text: "Shrinkage of the height of a printed holder taken as zero; the factor k is measured in the plane only."}

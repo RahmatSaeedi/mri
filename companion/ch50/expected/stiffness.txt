@@ -1,0 +1,16 @@
+bar 0.5 m, 98 N in the middle, sag 0.5 mm
+aluminium 6061-T6    side  17.3 mm  mass  0.403 kg (1.00)  stress  14.3 MPa
+    of 276
+titanium grade 2     side  15.6 mm  mass  0.550 kg (1.37)  stress  19.3 MPa
+    of 275
+glass composite      side  19.2 mm  mass  0.360 kg (0.89)  stress  10.4 MPa
+    of 1730
+carbon composite     side  17.3 mm  mass  0.236 kg (0.59)  stress  14.1 MPa
+    of 827
+PEEK                 side  35.2 mm  mass  0.804 kg (2.00)  stress   1.7 MPa
+    of 98
+PLA, data sheet      side  42.6 mm  mass  1.139 kg (2.83)  stress   1.0 MPa
+PLA, after a week    side  49.3 mm  mass  1.523 kg (3.78)  stress   0.6 MPa
+only strength, one third of it: aluminium 6061-T6 9.3 mm, 0.116 kg, sag 6.0 mm
+only strength, one third of it: titanium grade 2 9.3 mm, 0.195 kg, sag 4.0 mm
+only strength, one third of it: carbon composite 6.4 mm, 0.033 kg, sag 26.4 mm

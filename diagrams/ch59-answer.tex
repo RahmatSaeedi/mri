@@ -1,0 +1,12 @@
+% Share of discs found against their contrast, both packages.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=108mm, height=64mm, xmin=3, xmax=31, ymin=0, ymax=112, xtick={5,12,20,30}, xticklabels={$5$,$12$,$20$,$30$}, ytick={0,50,100}, xlabel={کنتراست لکه $6$ میلی‌متری (درصد)}, ylabel={لکه‌های پیداشده (درصد)}]
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=c, y=a] {data/ch59-found.csv};
+    \addplot[s2, mark=square*, mark options={solid}] table[col sep=comma, x=c, y=b] {data/ch59-found.csv};
+    \draw[sLimit] (axis cs:12,0) -- (axis cs:12,104) node[above, text=cInk] {خواسته};
+    \node[anchor=east] at (axis cs:7.6,68) {بسته $A$}; \node[anchor=west] at (axis cs:17.2,66) {بسته $B$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

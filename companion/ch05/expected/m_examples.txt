@@ -1,0 +1,18 @@
+magnet 88.45 H, 500 A, 11.06 MJ; 1 ohm: tau 88.5 s, 500 V; to 5 A 407 s
+  2 ohm: 44.2 s, 1000 V; charge with 10 V: 4422 s = 73.7 min
+  energy left after one tau 0.135
+  0.1 ppm per hour: R = 2.457e-09 ohm
+runaway: 20 W tau 474 s end 47.4 K; limit 128 W; 200 W rate 0.001400 1/s,
+    doubling 495 s; 60 K after 58 s; 100 W end 909 K tau 1818 s
+aluminium-like plate 5 mm, dx 0.5 mm: limit 1.14 s; delay 22.6 s
+T1 800 ms, 500 ms: 0.465; null of 1200 ms: 0.832 s
+RLC 100 nH 10 pF 2 ohm: f0 159.2 MHz zeta 0.0100 Q 50
+settling 2 kHz, 2 %: zeta 0.5: 643 us, overshoot 16.3 %, zeta 0.7: 476 us,
+    overshoot 4.6 %, zeta 1: 464 us, overshoot 0.0 %
+copper, D 1.145e-04, 1 mm: 4.37 ms, 13741 steps a minute; field in copper
+    1/(mu0 sigma) with 5.80e+07: 0.0137 m2/s, 10 mm: 2.95 ms
+radiation, 20 K above 293 K: exact / linear 1.107; heated 400 s, then off, at
+    800 s: 9.30 K
+groove for 5 s: 2.06 mm
+root x: midpoint of y' = -y^2 from 1: exact at 1: 0.5; Euler h=.5: 0.3750,
+    h=.25: 0.4498, h=.125: 0.4768

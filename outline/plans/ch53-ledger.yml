@@ -1,0 +1,9 @@
+- {id: A-960, chapter: 53, date: "2026-12-24", text: "Table board on paper: skins 3 mm, core 44 mm, width 0.45 m, span 1.8 m, design load 250 kg; chosen for teaching, for no person."}
+- {id: A-961, chapter: 53, date: "2026-12-24", text: "Damping ratio 0.036 from one published table (0.2 s at 22 Hz), used for every board; other values printed in j."}
+- {id: A-962, chapter: 53, date: "2026-12-24", text: "Support motion follows the diffusion pulse pair and returns; size unknown, results per micrometre; repeat times 80 to 250 ms, worst kept."}
+- {id: A-963, chapter: 53, date: "2026-12-24", text: "Amplitude of the shear wave in the brain taken equal to the motion of the head; limit 36 um is an order of magnitude."}
+- {id: A-964, chapter: 53, date: "2026-12-24", text: "Two bonded rubber strips 50 x 25 mm at 45 degrees, shear modulus 1.94 MPa, incompressible: 35 MN/m2 upward; liner rigid, its beam estimate 166 Hz; rubber 1.5 times stiffer at 833 Hz as a check."}
+- {id: A-965, chapter: 53, date: "2026-12-24", text: "Bench stand: two aluminium box beams 40 x 80 x 3 mm, 1 m between the ends; end stiffness 2 MN/m as soft case."}
+- {id: A-966, chapter: 53, date: "2026-12-24", text: "Cross-section for swing: one rigid slice, trunk as an ellipse 36 x 20 cm at 57 kg/m that keeps its shape, 0.73 of the mass per metre, upper face of the board 15.5 cm below the axis."}
+- {id: A-967, chapter: 53, date: "2026-12-24", text: "Limit of the difference between neighbours turned into an amplitude with constant wave speed 1.36 m/s, so it falls as 1/f (36 um at 22 Hz only)."}
+- {id: A-968, chapter: 53, date: "2026-12-24", text: "Clamped laminate: modulus through the thickness 10 GPa, assumed; friction of the board on rubber 0.3 to 0.6; lock at one end 20 MN/m."}

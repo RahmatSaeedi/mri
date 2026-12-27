@@ -1,0 +1,21 @@
+weekly means [20.4, 21.5, 22.7, 24.0, 25.0, 26.3, 27.7, 28.5], scatter of a
+    mean 0.224
+five weeks: mean 22.72, slope 1.170, sxx 10, slope error 0.071
+    0.5  20.4  -2.0  -2.32   4.64    4  line 20.38
+    1.5  21.5  -1.0  -1.22   1.22    1  line 21.55
+    2.5  22.7   0.0  -0.02  -0.00    0  line 22.72
+    3.5  24.0   1.0   1.28   1.28    1  line 23.89
+    4.5  25.0   2.0   2.28   4.56    4  line 25.06
+after 3 weeks: 8.9 (7.3 to 11.7)
+after 4 weeks: 8.5 (7.6 to 9.9)
+after 5 weeks: 8.7 (8.0 to 9.6)
+after 6 weeks: 8.7 (8.2 to 9.3)
+after 7 weeks: 8.5 (8.2 to 8.9)
+model reaches the limit at 8.06 weeks, failure near 12.0
+past module 2: [20.0, 21.6, 22.5, 23.6, 25.2, 26.4, 27.7, 28.7, 30.4, 31.7,
+    33.0]; line says 8.5, reached 8.3, late by 0.2
+past module 3: [20.2, 21.3, 22.7, 23.2, 25.1, 26.0, 27.9, 29.0, 30.5, 31.4,
+    33.1]; line says 8.9, reached 8.2, late by 0.7
+without noise the line is late by 0.52 weeks
+share of 1000 bands that hold the true date: 0.67
+early end 8.03 - late 0.74 = 7.29; wait 0.93 weeks; order before 6.36

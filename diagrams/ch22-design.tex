@@ -1,0 +1,27 @@
+% Top: cells chosen by the linear program. Bottom: the final windings (one quarter of the section).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=top, width=120mm, height=52mm, xmin=0, xmax=84, ymin=46, ymax=100, xtick={0,20,40,60,80}, ytick={50,75,95},
+      ymajorgrids=false, ylabel={فاصله از محور ($\mathrm{cm}$)}]
+    \addplot[scatter, only marks, mark=square*, mark size=1.45pt, scatter src=explicit,
+       scatter/use mapped color={draw=mapped color, fill=mapped color},
+       colormap={cur}{color(0cm)=(c5!85) color(1cm)=(white) color(2cm)=(c1)}, point meta min=-1, point meta max=1]
+       table[col sep=comma, x=z, y=r, meta=share] {data/ch22-map.csv};
+    \node[anchor=west, text=cInk] at (axis cs:2,84) {نتیجه برنامه‌ریزی خطی: خانه‌های یک سانتی‌متری};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, anchor=north west, yshift=-7mm, width=120mm, height=52mm, xmin=0, xmax=84, ymin=46, ymax=100,
+      xtick={0,20,40,60,80}, ytick={50,75,95}, ymajorgrids=false,
+      xlabel={فاصله از صفحه میانی ($\mathrm{cm}$)}, ylabel={فاصله از محور ($\mathrm{cm}$)}]
+    \fill[c1!55, draw=c1] (axis cs:1.71,50.08) rectangle (axis cs:14.91,54.28);
+    \fill[c1!55, draw=c1] (axis cs:20.28,50.0) rectangle (axis cs:36.18,55.25);
+    \fill[c1!55, draw=c1] (axis cs:50.89,50.05) rectangle (axis cs:79.39,58.45);
+    \fill[c5!45, draw=c5] (axis cs:41.0,91.85) rectangle (axis cs:80.0,95.0);
+    \node[anchor=south] at (axis cs:8.3,54.5) {اصلی ۱};
+    \node[anchor=south] at (axis cs:28.2,55.6) {اصلی ۲};
+    \node[anchor=south] at (axis cs:65.1,58.8) {اصلی ۳};
+    \node[anchor=north] at (axis cs:60.5,91.4) {پوششی، جریان مخالف};
+    \node[anchor=west, text=cInk] at (axis cs:2,84) {طرح نهایی با دورهای کامل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

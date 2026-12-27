@@ -1,0 +1,23 @@
+one volume, machine alone: 2.06 %; with bottle: 0.85 %
+  machine alone, limit 1 %     change: u 2.91 %, reported from 5.8 % on,
+    decline of 5 % seen with 39 %
+  machine alone, limit 0.5 %   change: u 1.99 %, reported from 4.0 % on,
+    decline of 5 % seen with 69 %
+  machine alone, limit 0       change: u 1.57 %, reported from 3.1 % on,
+    decline of 5 % seen with 88 %
+  bottle                       change: u 1.20 %, reported from 2.4 % on,
+    decline of 5 % seen with 98 %
+accepted reading for a limit of 0.5 %: 0.1 %
+bottle lost 2 % water: true decline 5 % is read as 3.1 %; seen with 71 %
+u of the change 2.5 %: decline of 5 % seen with 50 %
+seen with at least 90 %: u of the change at most 1.52 %, of one volume 1.08 %,
+    edge scatter 0.76 %
+without the scatter of the scale reading: 2.6 %
+hours: chosen 5.0, all 9.0, budget 6.0
+six fruits, limit 1.1 %: true scatter 0.85 % accepted with 86 %, 1.5 % with 26
+    %
+exercise: edge 1.0 %, two images: u of the change 1.41 %, seen 94 %
+  edge scatter 0.4 %: change u 0.8 %, seen 100 %
+  edge scatter 0.6 %: change u 1.2 %, seen 98 %
+  edge scatter 1.0 %: change u 2.0 %, seen 69 %
+  edge scatter 1.5 %: change u 3.0 %, seen 37 %

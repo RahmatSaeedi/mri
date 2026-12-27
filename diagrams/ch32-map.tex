@@ -1,0 +1,12 @@
+% Chapter 32 map: signal over noise, and the lessons that find each part.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=126mm] (v) at (0,0) {نسبت سیگنال به نوفه در نقطه‌ای درون جسم};
+  \node[blkB, minimum width=60mm, minimum height=23mm] (s) at (33mm,-25mm) {سیگنال: $\omega\,\beta\,M\,V$\\{\footnotesize\color{cInkB}میدان حلقه بر آمپر، تقابل،}\\{\footnotesize\color{cInkB}دو مؤلفه چرخان}};
+  \node[blkD, minimum width=60mm, minimum height=23mm] (n) at (-33mm,-25mm) {نوفه: $\sqrt{4k_B(R_cT_c+R_bT_b)}$\\{\footnotesize\color{cInkB}مقاومت سیم‌پیچ، مقاومت بدن،}\\{\footnotesize\color{cInkB}اندازه‌گیری هر دو با $Q$}};
+  \node[blk, minimum width=126mm] (d) at (0,-48mm) {انتخاب برای هر دستگاه: شعاع، تعداد دور، تعداد قطعه};
+  \draw[flow] (s.north) -- (33mm,-5.8mm); \draw[flow] (n.north) -- (-33mm,-5.8mm);
+  \draw[flow] (s.south) -- (33mm,-42.2mm); \draw[flow] (n.south) -- (-33mm,-42.2mm);
+\end{tikzpicture}}
+\end{document}

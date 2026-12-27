@@ -1,0 +1,122 @@
+{
+  "load_shield": {
+    "value": 26.38,
+    "unit": "W",
+    "note": "heat on the shield, new 1.8 W cooler",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "load_4K": {
+    "value": 0.963,
+    "unit": "W",
+    "note": "heat on the cold mass with the cooler running, no scan",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "shield_temperature": {
+    "value": 42.9,
+    "unit": "K",
+    "note": "shield with the new cooler",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "cooler_margin_aged": {
+    "value": 0.39,
+    "unit": "W",
+    "note": "capacity at 4.2 K minus load after ageing and at high ambient temperature",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hold_days": {
+    "value": 10.2,
+    "unit": "day",
+    "note": "1000 usable litres, cooler stopped, half of the cold of the vapour reaches the shield",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hold_hours_7L": {
+    "value": 3.5,
+    "unit": "h",
+    "note": "same magnet with 7 litres, latent heat only, vapour stays inside",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hold_days_low": {
+    "value": 6,
+    "unit": "day",
+    "note": "only 600 litres usable; hold_days with one assumption changed",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hold_days_high": {
+    "value": 18,
+    "unit": "day",
+    "note": "bare clean foil on the cold mass and all of the cold of the vapour used",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "minimum_level": {
+    "value": 500,
+    "unit": "L",
+    "note": "ASSUMED lowest level at field",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "boiloff_cooler_off": {
+    "value": 98,
+    "unit": "L/day",
+    "note": "mean over the hold time, liquid; times 0.75 m3 of gas per litre",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "shield_temperature_cooler_off": {
+    "value": 72,
+    "unit": "K",
+    "note": "two days after the cooler stopped",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "cooler_margin_new": {
+    "value": 0.75,
+    "unit": "W",
+    "note": "heater power expected with a new cooler and no scan",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "vacuum_loss_heat": {
+    "value": 114,
+    "unit": "kW",
+    "note": "air enters the vacuum space, 10 layers on the cold mass",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "vacuum_loss_mass_flow": {
+    "value": 5.5,
+    "unit": "kg/s",
+    "note": "helium evaporated by that heat",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  },
+  "bore_collapse_pressure": {
+    "value": 169,
+    "unit": "kPa",
+    "note": "3 mm bore tube pressed inwards",
+    "tag": "computed",
+    "source": "companion/ch25/cryostat.py",
+    "retrieved": "2026-12-24"
+  }
+}

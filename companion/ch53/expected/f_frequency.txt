@@ -1,0 +1,22 @@
+damping from a decay in 0.2 s at 22 Hz: 0.0362
+sag    0.05 mm: mass on spring  70.48 Hz
+sag    0.10 mm: mass on spring  49.84 Hz
+sag    0.50 mm: mass on spring  22.29 Hz
+sag    1.00 mm: mass on spring  15.76 Hz
+sag    4.00 mm: mass on spring   7.88 Hz
+sag    7.60 mm: mass on spring   5.72 Hz
+sag    9.90 mm: mass on spring   5.01 Hz
+sag  250.00 mm: mass on spring   1.00 Hz
+even beam on two supports: factor 1.1262
+board with 0 kg spread evenly: sag 0.36 mm, rule 26.25 Hz, times 1.127 29.59,
+    exact 29.52 Hz
+board with 75 kg spread evenly: sag 2.64 mm, rule 9.70 Hz, times 1.127 10.93,
+    exact 10.90 Hz
+board with 250 kg spread evenly: sag 7.97 mm, rule 5.58 Hz, times 1.127 6.29,
+    exact 6.28 Hz
+elements, head in the middle, 15 kg: sag 0.86 mm, f 18.64, 75.4 Hz
+elements, head in the middle, 30 kg: sag 1.19 mm, f 15.89, 64.9 Hz
+elements, head in the middle, 60 kg: sag 1.69 mm, f 13.46, 54.6 Hz
+elements, head in the middle, 75 kg: sag 1.89 mm, f 12.77, 52.0 Hz
+elements, head in the middle, 135 kg: sag 3.12 mm, f 9.92, 41.4 Hz
+elements, head in the middle, 250 kg: sag 5.47 mm, f 7.48, 31.7 Hz

@@ -1,0 +1,14 @@
+% Deviation along the bore: equal rings and optimised rings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=60mm, xmin=-15, xmax=15, ymin=-80, ymax=20, xtick={-15,-10,-5,0,5,10,15}, ytick={-60,-40,-20,0,20},
+      xlabel={فاصله از مرکز، در امتداد تونل ($\mathrm{cm}$)}, ylabel={انحراف از میدان مرکز (در هزار)}]
+    \addplot[s2] table[col sep=comma, x=x, y=equal] {data/ch26-profile.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=design] {data/ch26-profile.csv};
+    \draw[sLimit] (axis cs:-10,-80) -- (axis cs:-10,16); \draw[sLimit] (axis cs:10,-80) -- (axis cs:10,16);
+    \node[text=cInk, font=\footnotesize, anchor=south] at (axis cs:0,2) {شعاع‌های بهینه};
+    \node[text=cInk, font=\footnotesize] at (axis cs:0,-20) {حلقه‌های هم‌شعاع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+- {id: ch30-b1, kind: bullet, text: "Fabricate wire patterns, potting, and water cooling.", sections: [sec-ch30-b-gap, sec-ch30-c-path, sec-ch30-d-water, sec-ch30-f-making]}
+- {id: ch30-b2, kind: bullet, text: "Manage Lorentz forces and acoustic noise.", sections: [sec-ch30-a-balance, sec-ch30-g-shapes, sec-ch30-h-two, sec-ch30-i-sound, sec-ch30-j-quiet]}
+- {id: ch30-x1, kind: audit, text: "Old chapter: layer stack and choice of conductor", sections: [sec-ch30-b-gap, sec-ch30-c-path]}
+- {id: ch30-x2, kind: audit, text: "Old chapter: resistance and temperature, thermal runaway, transient model", sections: [sec-ch30-e-cold, sec-ch30-derivations]}
+- {id: ch30-x3, kind: audit, text: "Old chapter: water flow, warming, film coefficient", sections: [sec-ch30-d-water]}
+- {id: ch30-x4, kind: audit, text: "Old chapter: cooling arrangements, resin as bottleneck", sections: [sec-ch30-c-path]}
+- {id: ch30-x5, kind: audit, text: "Old chapter: high-frequency loss in the copper", sections: [sec-ch30-c-path, sec-ch30-derivations]}
+- {id: ch30-x6, kind: audit, text: "Old chapter: Lorentz force, load cycles", sections: [sec-ch30-a-balance]}
+- {id: ch30-x7, kind: audit, text: "Old chapter: noise chain from current to pressure, one oscillator", sections: [sec-ch30-g-shapes, sec-ch30-h-two, sec-ch30-i-sound]}
+- {id: ch30-x8, kind: audit, text: "Old chapter: noise reduction at the source, on the path, at the ear; quiet sequences", sections: [sec-ch30-j-quiet]}
+- {id: ch30-x9, kind: audit, text: "Old chapter: impregnation steps, acceptance tests, joints and leads", sections: [sec-ch30-f-making]}
+- {id: ch30-x10, kind: audit, text: "Old chapter: Python laboratory", sections: [sec-ch30-tools]}
+- {id: ch30-x11, kind: audit, text: "Old chapter: low field and open source coils", sections: [sec-ch30-k-bench]}

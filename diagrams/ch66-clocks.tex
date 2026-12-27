@@ -1,0 +1,17 @@
+% Chapter 66: field after the button (chapter 24) and oxygen of the story of chapter 65
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, name=a, width=112mm, height=50mm, xmin=0, xmax=40, ymode=log, ymin=1e-3, ymax=5, ytick={1e-3,1e-2,1e-1,1}, yticklabels={$0.001$,$0.01$,$0.1$,$1$}, ylabel={میدان ($\mathrm T$)}, xticklabels={}]
+  \addplot[s1, line width=1.5pt] table[col sep=comma, x=t, y=b] {data/ch66-field.csv};
+  \draw[sLimit] (axis cs:0,.02) -- (axis cs:40,.02); \node[font=\footnotesize, anchor=south west] at (axis cs:28,.02) {$20\ \mathrm{mT}$};
+  \draw[c5, dashed, line width=.8pt] (axis cs:13,1e-3) -- (axis cs:13,5); \draw[c1, dashed, line width=.8pt] (axis cs:23,1e-3) -- (axis cs:23,5);
+\end{axis}
+\begin{axis}[bookplot, at={(0,-42mm)}, width=112mm, height=50mm, xmin=0, xmax=40, ymin=14, ymax=21.5, ytick={14,16,18,20}, ylabel={اکسیژن (\%)}, xlabel={زمان ($\mathrm s$)}]
+  \addplot[s5, line width=1.5pt] table[col sep=comma, x=t, y=nose] {data/ch65-room-story.csv};
+  \draw[sLimit] (axis cs:0,18) -- (axis cs:40,18); \node[font=\footnotesize, anchor=south west] at (axis cs:28,18) {$18\,\%$};
+  \draw[c5, dashed, line width=.8pt] (axis cs:13,14) -- (axis cs:13,21.5); \draw[c1, dashed, line width=.8pt] (axis cs:23,14) -- (axis cs:23,21.5);
+  \node[font=\footnotesize, anchor=south east] at (axis cs:12.8,14.2) {اکسیژن $18\,\%$: $13\ \mathrm s$}; \node[font=\footnotesize, anchor=south west] at (axis cs:23.2,14.2) {میدان $20\ \mathrm{mT}$: $23\ \mathrm s$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

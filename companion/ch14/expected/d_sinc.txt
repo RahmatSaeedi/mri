@@ -1,0 +1,9 @@
+TBW 2 Hann: 0.94 ms, peak 15.33 uT, area factor 0.407, width 6.98 mm, 90 to 10
+    % in 3.31 mm, beyond 5 mm at most 0.137, energy 65.9
+TBW 4 cut : 1.88 ms, peak 13.85 uT, area factor 0.226, width 5.02 mm, 90 to 10
+    % in 0.86 mm, beyond 5 mm at most 0.048, energy 85.5
+TBW 4 Hann: 1.88 ms, peak 12.34 uT, area factor 0.253, width 5.50 mm, 90 to 10
+    % in 1.98 mm, beyond 5 mm at most 0.020, energy 57.0
+TBW 8 Hann: 3.76 ms, peak 12.48 uT, area factor 0.125, width 5.10 mm, 90 to 10
+    % in 0.97 mm, beyond 5 mm at most 0.009, energy 65.7
+5 mm at 45 mT/m and TBW 4: 0.418 ms, peak 55.5 uT; 15 uT allows 1.55 ms

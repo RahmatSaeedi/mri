@@ -1,0 +1,16 @@
+% Digital down-conversion of the bench receiver: blocks and spectra.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={blkD, minimum width=25mm, minimum height=14mm, font=\footnotesize}}
+  \node[st] (a) at (102mm,0) {مبدل\\۱۲۵ میلیون\\نمونه در ثانیه}; \node[st] (b) at (68mm,0) {ضرب در\\نمایی مختلط}; \node[st] (c) at (34mm,0) {فیلتر $\mathrm{CIC}$\\یکی از هر ۶۲۵}; \node[st] (d) at (0,0) {فیلتر $\mathrm{FIR}$\\یکی از هر ۵};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d.west) -- ++(-9mm,0);
+  \node[blk, minimum width=25mm, minimum height=9mm, font=\footnotesize] (n) at (68mm,17mm) {نوسان‌ساز عددی}; \draw[flow] (n) -- (b);
+  \foreach \x in {102,68,34,0} {\draw[cInkB, line width=0.5pt] (\x mm-13mm,-32mm) -- (\x mm+13mm,-32mm); \draw[cInkB, line width=0.5pt] (\x mm,-33mm) -- (\x mm,-31mm); \node[anchor=north, font=\footnotesize] at (\x mm,-33mm) {$0$};}
+  \draw[c2, line width=2pt] (98mm,-32mm) -- (98mm,-18mm); \draw[c5, line width=2pt] (106mm,-32mm) -- (106mm,-18mm);
+  \draw[c2, line width=2pt] (68mm,-32mm) -- (68mm,-18mm); \draw[c5, line width=2pt] (76mm,-32mm) -- (76mm,-18mm);
+  \draw[c2, fill=c2!25] (29mm,-32mm) .. controls (32mm,-32mm) and (31.5mm,-19mm) .. (34mm,-19mm) .. controls (36.5mm,-19mm) and (36mm,-32mm) .. (39mm,-32mm); \draw[cInkB, densely dashed] (32mm,-32mm) -- (32mm,-17mm) -- (36mm,-17mm) -- (36mm,-32mm);
+  \draw[c2, fill=c2!25] (-8mm,-32mm) .. controls (-3mm,-32mm) and (-4mm,-19mm) .. (0mm,-19mm) .. controls (4mm,-19mm) and (3mm,-32mm) .. (8mm,-32mm);
+  \node[note] at (102mm,-41mm) {سیگنال و قرینه آن}; \node[note] at (68mm,-41mm) {هر دو جابه‌جا شده}; \node[note] at (34mm,-41mm) {قرینه حذف شده}; \node[note] at (0,-41mm) {فقط باند تصویر};
+\end{tikzpicture}}
+\end{document}

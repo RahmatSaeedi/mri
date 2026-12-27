@@ -1,0 +1,18 @@
+two angles 4 and 20 degrees, TR 10 ms, white matter T1 840, T2 70 ms
+ideal spoiling, true angles 3.6 and 18: S 0.05391 0.06075; T1 679
+nominal: y 0.77280 0.17762  x 0.77092 0.16690
+true:    y 0.85854 0.19659  x 0.85684 0.18696
+f     angle only   f^2*T1   angle + 117 deg step   angle + 50 deg step
+0.80       536       538          555                   556
+0.85       605       607          630                   633
+0.90       679       680          709                   715
+0.95       757       758          793                   804
+1.00       840       840          881                   899
+1.05       927       926          973                  1001
+1.10      1019      1016         1068                  1111
+signal at 20 degrees, 117 deg step over ideal: 0.9712; at 4 degrees 1.0026
+hospital B: T1 709; after B1 map 877; f^2 rule 875; after spoiling table 840
+double angle: sin(108)/sin(54) = 1.1756; angle 54.0
+correction with a wrong input: map 0.87 -> 899; map 0.90 -> 840; map 0.93 ->
+    787
+table with another T2: T2 50 -> 853; T2 70 -> 840; T2 90 -> 829

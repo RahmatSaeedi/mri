@@ -1,0 +1,17 @@
+feet sag   0.1 mm: f  49.8 Hz, floor at 25 Hz passes 1.335, with damping 0.3
+    1.295
+feet sag   0.5 mm: f  22.3 Hz, floor at 25 Hz passes 3.577, with damping 0.3
+    1.672
+feet sag   4.0 mm: f   7.9 Hz, floor at 25 Hz passes 0.116, with damping 0.3
+    0.232
+feet sag   9.9 mm: f   5.0 Hz, floor at 25 Hz passes 0.047, with damping 0.3
+    0.131
+-80 dB(g) at 5 Hz: 0.994 um
+-80 dB(g) at 10 Hz: 0.248 um
+-80 dB(g) at 20 Hz: 0.062 um
+-80 dB(g) at 22 Hz: 0.051 um
+-80 dB(g) at 50 Hz: 0.010 um
+ratio 3.0: 0.128
+ratio 4.0: 0.069
+ratio 5.0: 0.044
+1 Hz needs a sag of 248 mm

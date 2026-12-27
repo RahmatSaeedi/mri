@@ -1,0 +1,5 @@
+disc 3 cm: area 28.274 cm^2
+B on the axis at 9.5, 10.5 cm: 1.1972, 1.0305 mT, difference 0.1667
+closed cylinder 9.5 to 10.5 cm (from the current): ends -463.896 nWb, side
+    463.894 nWb, sum -0.0013
+side field from the axis alone: 0.2499 mT; from the current 0.2459 mT

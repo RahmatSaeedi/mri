@@ -22,18 +22,12 @@
 [CmdletBinding()]
 param([string]$Filter = '*')
 
-# Pick a real CPython (the bare `python` may be the MS Store stub).
+# Pick a real CPython (the bare `python` may be the Microsoft Store stub).
 $py = $null
-foreach ($cand in @('C:\Program Files\Python\python.exe',
-                    'C:\Program Files\Python313\python.exe',
-                    'C:\Program Files\Python312\python.exe')) {
-  if (Test-Path $cand) { $py = $cand; break }
+foreach ($cmd in @(Get-Command python, python3 -All -ErrorAction SilentlyContinue)) {
+  if ($cmd.Source -notmatch 'WindowsApps') { $py = $cmd.Source; break }
 }
-if (-not $py) {
-  $cmd = Get-Command python -ErrorAction SilentlyContinue
-  if ($cmd) { $py = $cmd.Source }
-}
-if (-not $py) { throw "No Python found. Install Python 3 and PyMuPDF (pip install pymupdf)." }
+if (-not $py) { throw "No Python found. Run tools\setup_windows.ps1 (or install Python 3 and: pip install -r requirements.txt)." }
 
 # Make sure TinyTeX's lualatex is reachable.
 $tex = Join-Path $env:APPDATA 'TinyTeX\bin\windows'

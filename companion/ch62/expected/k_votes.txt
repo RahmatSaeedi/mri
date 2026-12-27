@@ -1,0 +1,4 @@
+one channel: dead 3.0e-03, needless stop 1.0e-02
+one of two: dead 3.07e-04, needless 2.0e-02
+two of two: dead 5.69e-03, needless 1.0e-04
+two of three: dead 3.22e-04, needless 3.0e-04

@@ -1,0 +1,3 @@
+steel pipe 293 to 4 K: 3.0 mm per m; 5 m 15 mm, 20 m 60 mm; if held at both
+    ends 200 GPa x strain = 600 MPa
+wall at 3 m below 80 K after 8.2 s

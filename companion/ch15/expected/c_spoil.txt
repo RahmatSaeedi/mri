@@ -1,0 +1,16 @@
+0.25 turns across the pixel: |sinc| 0.900, bound 1/(pi n) 1.273
+0.5 turns across the pixel: |sinc| 0.637, bound 1/(pi n) 0.637
+1 turns across the pixel: |sinc| 0.000, bound 1/(pi n) 0.318
+1.5 turns across the pixel: |sinc| 0.212, bound 1/(pi n) 0.212
+2 turns across the pixel: |sinc| 0.000, bound 1/(pi n) 0.159
+4 turns across the pixel: |sinc| 0.000, bound 1/(pi n) 0.080
+4.5 turns across the pixel: |sinc| 0.071, bound 1/(pi n) 0.071
+4 turns in 5 mm: k 800 /m, area 18.79 mT ms/m; T 0.6425 ms, peak 45.00 mT/m,
+    ramp 0.2250, flat 0.1925
+4 turns in 2 mm: k 2000 /m, area 46.97 mT ms/m, T 1.2688 ms, peak 45.00 mT/m,
+    ramp 0.2250, flat 0.8188
+left after TR 1 s with T2 150 ms: 1.3e-03; TR 10 ms, T2 90 ms: 0.89
+170 deg pulse, 0 turns each side: echo 0.9924, not refocused 0.0076, new from
+    Mz 0.1736
+170 deg pulse, 4 turns each side: echo 0.9924, not refocused 0.0000, new from
+    Mz 0.0000

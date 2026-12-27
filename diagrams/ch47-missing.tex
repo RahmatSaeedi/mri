@@ -1,0 +1,38 @@
+% Lesson g: whole pictures (top) and their unrecorded parts (bottom): orange, C, D.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{pic/.style={width=42mm, height=42mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true}}
+  \begin{axis}[pic, at={(92mm,50mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-ref.csv};
+    \draw[c2, fill=white, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+    \node at (axis cs:36.38,28.30) {؟};
+  \end{axis}
+  \begin{axis}[pic, at={(92mm,0mm)}, point meta min=-0.3, point meta max=0.3]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-missing-ref.csv};
+    \draw[c2, fill=white, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+    \node at (axis cs:36.38,28.30) {؟};
+  \end{axis}
+  \node[anchor=south] at (113mm,93mm) {پرتقال};
+  \begin{axis}[pic, at={(46mm,50mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-C.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+  \end{axis}
+  \begin{axis}[pic, at={(46mm,0mm)}, point meta min=-0.3, point meta max=0.3]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-missing-C.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+  \end{axis}
+  \node[anchor=south] at (67mm,93mm) {تصویر $C$};
+  \begin{axis}[pic, at={(0mm,50mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-D.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+  \end{axis}
+  \begin{axis}[pic, at={(0mm,0mm)}, point meta min=-0.3, point meta max=0.3]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-missing-D.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.7mm];
+  \end{axis}
+  \node[anchor=south] at (21mm,93mm) {تصویر $D$};
+  \node[rotate=90, anchor=south] at (-1.5mm,71mm) {کل تصویر};
+  \node[rotate=90, anchor=south] at (-1.5mm,21mm) {بخش ثبت‌نشده};
+\end{tikzpicture}}
+\end{document}

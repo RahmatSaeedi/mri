@@ -1,0 +1,7 @@
+- {id: A-300, chapter: 15, date: "2026-12-24", text: "Largest dB/dt inside the body taken as slew rate times an effective radius of 0.34 m. From the published threshold of an older whole-body coil, swing 20.9 mT/m + 59.5 T/m/s x ts (front-back, quoted by Lee 2016): 20/59.5 = 0.34 m. Not a property of every coil; the maker declares the real value. The answer for 0.20 to 0.34 m is tabulated."}
+- {id: A-301, chapter: 15, date: "2026-12-24", text: "Residual field error in the head after shimming: 25 Hz; an image is called usable if this moves no point by more than one pixel and the ghost stays below 5 % of the head. Design choice."}
+- {id: A-302, chapter: 15, date: "2026-12-24", text: "Delay between gradient and receiver: 2 us in the examples (Speier 2006 measured offsets of 1.6 to 3.6 us); short eddy term 2 % with 100 us. Chosen for teaching."}
+- {id: A-303, chapter: 15, date: "2026-12-24", text: "Numerical head: disc of 170 mm, density 1, five tubes of 8 to 40 mm, densities 0.4 to 1.8; noise 2 % of the largest pixel in the delay measurement. Chosen for teaching."}
+- {id: A-304, chapter: 15, date: "2026-12-24", text: "Quiet readout of the comparison: 500 Hz per pixel, 2 ms. Design choice."}
+- {id: A-305, chapter: 15, date: "2026-12-24", text: "Gradient field 5 % too small at 20 cm from the centre, error growing with the cube of the distance. Chosen for teaching; chapter 29 gives the coil."}
+- {id: A-306, chapter: 15, date: "2026-12-24", text: "Gradient raster of 10 us. Common choice in open sequence tools; chosen for teaching."}

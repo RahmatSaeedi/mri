@@ -1,0 +1,19 @@
+fat - water at 50 mT: 7.24 Hz; 1/gap = 138 ms
+T = 69 ms: middle 1.273, at the centre of a line 1.185, largest 1.273
+T = 138 ms: middle 0.000, at the centre of a line 1.000, largest 1.092
+T = 414 ms: middle 0.000, at the centre of a line 1.000, largest 1.015
+in-phase points, distance 1/(2 kmax): middle 1.273, at a point 1.000; distance
+    1.5: middle 0.600, at a point 0.788
+needed T2* for width = gap: 44 ms; line width now 42.7 Hz
+record 0.2 s: 1.21/T = 6.0 Hz; 60 ms: 20.1; e^-(T/T2*) at 30 ms 0.018
+record 1/gap: in phase at [-0.68  0.68], opposite at [0.]; two peaks for 45 of
+    72 phases, largest middle 1.00
+record 1.5/gap: in phase at [-0.5  0.5], opposite at [-0.5  0.5]; two peaks
+    for 72 of 72 phases, largest middle 0.76
+record 3/gap: in phase at [-0.53  0.53], opposite at [-0.46  0.46]; two peaks
+    for 72 of 72 phases, largest middle 0.42
+example, 4 Hz, T2* 150 ms, record 0.256 s: two peaks for 44 of 72; apart 1.72
+    to 5.60 Hz
+example, 4 Hz, T2* 150 ms, record 0.512 s: two peaks for 72 of 72; apart 2.96
+    to 4.76 Hz
+nearest distance to the water 93.9 ppm; line width 20.1 ppm

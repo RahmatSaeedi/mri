@@ -1,0 +1,32 @@
+Je of the whole wire (A/mm2) at 4.2 K
+  3: NbTi 4.2 K 1798, Bi-2212 2188, Bi-2223 555, REBCO 1796
+  5.12: NbTi 4.2 K 1187, MgB2 542, Bi-2212 1885, Bi-2223 518, REBCO 1167,
+    REBCO parallel 4588
+  6: NbTi 4.2 K 941, MgB2 389, Bi-2212 1804, Bi-2223 509, REBCO 1034, REBCO
+    parallel 4509
+  7: NbTi 1.9 K 1430, MgB2 275, Bi-2212 1729, Bi-2223 499, REBCO 957, REBCO
+    parallel 4434
+  8: NbTi 1.9 K 1196, MgB2 194, Bi-2212 1667, Bi-2223 491, REBCO 852, REBCO
+    parallel 4369
+  10: NbTi 1.9 K 703, NbTi MRI 104, MgB2 92, Bi-2212 1559, Bi-2223 477, REBCO
+    720, REBCO parallel 4264
+  12: Nb3Sn 1755, MgB2 43, Bi-2212 1473, Bi-2223 462, REBCO 626, REBCO
+    parallel 3860
+  14: Nb3Sn 1191, Bi-2212 1398, REBCO 563, REBCO parallel 3548
+  16: Nb3Sn 758, REBCO 517, REBCO parallel 3340
+  20: Nb3Sn 268, REBCO 433, REBCO parallel 3086
+our wire, critical, whole metal at 5.12 T: 316; with copper 1.65:1 1074
+factor of the sheets at 5 T, perpendicular: NbTi 8:1 326, NbTi 1.65:1 1106
+    (x3.40), tape 2011 1188 (x1.07), tape of the sheet 3400 (x2.86), whole
+    x10.4
+tape of 1360 A with 4.25 mm2 of copper: whole 4.49 mm2, Je 303 A/mm2
+bronze wire, copper 1:1, at 12 T: 326 A/mm2
+Nb3Sn (Godeke, bronze) at 4.2 K, layer: 5 T 2179, 7 T 1521, 12 T 653
+  strain -0.25 %: at 12 T 0.89, at 5 T 0.95
+  strain +0.25 %: at 12 T 0.87, at 5 T 0.94
+  strain +0.50 %: at 12 T 0.58, at 5 T 0.80
+  tape 4 mm at 5 T perpendicular, 4.2 K: 680 to 1360 A, whole 1700 to 3400
+    A/mm2
+  tape 4 mm at 5 T perpendicular, 20 K: 400 to 680 A, whole 1000 to 1700 A/mm2
+bending: strain of a filament core of 0.8 mm at radius 0.1 m 0.40 %; tape 50
+    um from the middle at 11 mm radius 0.45 %

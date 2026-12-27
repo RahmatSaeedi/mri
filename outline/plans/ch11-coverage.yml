@@ -1,0 +1,12 @@
+- {id: ch11-b1, kind: bullet, text: "Derive net magnetization, Larmor precession, and resonance", sections: [sec-ch11-c-polarization, sec-ch11-b-precession, sec-ch11-d-resonance]}
+- {id: ch11-b2, kind: bullet, text: "Establish the rotating-frame description used everywhere after", sections: [sec-ch11-e-frame, sec-ch11-f-flip, sec-ch11-g-offres, sec-ch11-h-signal]}
+- {id: ch11-x1, kind: audit, text: "Old chapter: gamma from the g factor, nuclear magneton, table of nuclei", sections: [sec-ch11-a-moment]}
+- {id: ch11-x2, kind: audit, text: "Old chapter: Curie's law for any spin", sections: [sec-ch11-derivations]}
+- {id: ch11-x3, kind: audit, text: "Old chapter: linear field, rotating-wave approximation, Bloch-Siegert shift", sections: [sec-ch11-d-resonance, sec-ch11-exercises]}
+- {id: ch11-x4, kind: audit, text: "Old chapter: Rabi formula and off-resonance", sections: [sec-ch11-g-offres, sec-ch11-derivations]}
+- {id: ch11-x5, kind: audit, text: "Old chapter: chemical shift, water and fat in hertz", sections: [sec-ch11-i-shift]}
+- {id: ch11-x6, kind: audit, text: "Old chapter: adiabatic condition and inversion", sections: [sec-ch11-j-adiabatic]}
+- {id: ch11-x7, kind: audit, text: "Old chapter: quadrature demodulation as rotating frame", sections: [sec-ch11-h-signal]}
+- {id: ch11-x8, kind: audit, text: "Old chapter: Ehrenfest theorem for spin", sections: [sec-ch11-derivations, sec-ch11-b-precession]}
+- {id: ch11-x9, kind: audit, text: "Old chapter: signal voltage against field; SNR only qualitatively, exponents in ch32", sections: [sec-ch11-h-signal]}
+- {id: ch11-x10, kind: audit, text: "Old chapter: nuclear against electronic susceptibility", sections: [sec-ch11-exercises]}

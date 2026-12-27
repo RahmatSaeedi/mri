@@ -1,0 +1,16 @@
+pump mean 0.0274: none 0.9730, one 0.0267, two or more 0.000369
+mean 0.03: at least 1, 2, 3, 4: 0.0296 0.0004 0.0000 0.0000; stock for 95 %:
+    0, 99 %: 1
+mean 0.2: at least 1, 2, 3, 4: 0.1813 0.0175 0.0011 0.0001; stock for 95 %: 1,
+    99 %: 2
+mean 1: at least 1, 2, 3, 4: 0.6321 0.2642 0.0803 0.0190; stock for 95 %: 3,
+    99 %: 4
+mean 3: at least 1, 2, 3, 4: 0.9502 0.8009 0.5768 0.3528; stock for 95 %: 6,
+    99 %: 8
+pump, 0 on the shelf: formula 240.0, 50000 years simulated 239.9
+pump, 1 on the shelf: formula 3.3, 50000 years simulated 3.2
+RF loop, 1 on the shelf: formula 172.9, 50000 years simulated 172.0
+board: none 336, one shared 6.4 (+2 h of travel), one in each of 4 hospitals
+    1.6
+RF module: new one bought 144 h: 1.8; the same one repaired in 1440 h, mean
+    0.205: shelf empty 19 %, lost 173, with two 11

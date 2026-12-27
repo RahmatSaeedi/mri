@@ -1,0 +1,13 @@
+% Chapter 76: payments for one machine around its delivery
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \draw[->, cInkB, line width=0.7pt] (-6,0) -- (125,0); 
+  \foreach \x/\t in {15/{دو ماه پیش},45/{یک ماه پیش},75/{ماه تحویل},105/{یک ماه پس}} {\draw[cInkB] (\x,-1) -- (\x,1);}
+  \draw[->, c5, line width=2.2pt] (15,0) -- (15,-15); \node[anchor=north, align=center] at (15,-15.5) {قطعه و ضایعات: $-21$};
+  \draw[->, c5, line width=2.2pt] (75,0) -- (75,-11); \node[anchor=north, align=center] at (75,-11.5) {کار، حمل، ضمانت: $-15$};
+  \draw[->, c1, line width=2.2pt] (105,0) -- (105,30); \node[anchor=east] at (103,25) {پول خریدار: $+60$};
+  \node[anchor=south, font=\footnotesize] at (15,1) {دو ماه پیش از تحویل}; \node[anchor=south, font=\footnotesize] at (75,1) {ماه تحویل};
+  \node[anchor=south west, font=\footnotesize] at (107,1) {یک ماه بعد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 47 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkD, minimum width=46mm, minimum height=19mm] (a) at (52mm,0mm) {آموزش\\{\footnotesize\color{cInkB}یک عدد، سپس پنج هزار عدد}};
+  \node[blkA, minimum width=46mm, minimum height=19mm] (b) at (0mm,0mm) {دو بخش تصویر\\{\footnotesize\color{cInkB}ثبت‌شده و ثبت‌نشده}};
+  \node[blkC, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0mm) {آزمون شبکه عصبی\\{\footnotesize\color{cInkB}جسم تازه، شرط تازه}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (d) at (-52mm,-28mm) {راه‌های دیگر\\{\footnotesize\color{cInkB}بی تصویر مرجع؛ چند تصویر}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (e) at (0mm,-28mm) {پاسخ\\{\footnotesize\color{cInkB}یک پرونده، دو تصویر}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

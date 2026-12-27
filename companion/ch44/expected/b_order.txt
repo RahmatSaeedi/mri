@@ -1,0 +1,15 @@
+4 numbers, k = -2 -1 0 1; one point of amount 1
+point at x = 0: file [1.+0.j 1.+0.j 1.+0.j 1.+0.j]
+  none              [1. 0. 0. 0.]
+  after only        [0. 0. 1. 0.]
+  before and after  [0. 0. 1. 0.]
+point at x = 1: file [-1.+0.j  0.+1.j  1.+0.j  0.-1.j]
+  none              [ 0. -1. -0.  0.]
+  after only        [-0.  0.  0. -1.]
+  before and after  [-0.  0.  0.  1.]
+5 numbers [-2 -1  0  1  2]: ifftshift [ 0  1  2 -2 -1], fftshift [ 1  2 -2 -1
+    0]
+4 numbers [-2 -1  0  1]: ifftshift [ 0  1 -2 -1], fftshift [ 0  1 -2 -1]
+phantom, shift after only: magnitude differs by 0.0e+00, real part has the
+    sign (-1)^(m+n): 0.0e+00
+mean of 2 x 2 complex pixels, water: right order 1.000, wrong order 0.002

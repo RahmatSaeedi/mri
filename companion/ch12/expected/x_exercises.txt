@@ -1,0 +1,20 @@
+muscle 3 T (1250, 29): 50 ms 0.178; 95 % after 3745 ms
+water length minimum 0.7071 at 2.08 s
+0.05 ppm: 3 T half width 6.39 Hz T2' 24.9 T2* 18.4; 1.5 T 3.19 Hz 49.8 30.7 ms
+20 deg, TR 5, T1 1330: a 0.93617, 2 % after 60 pulses = 300 ms; 40 deg: a
+    0.76317, 15
+30 mT/m, 15, 40 ms: b 507; free water 0.218, white 0.701
+b = 1000, gap 10 ms: 45 mT/m delta 17.8 ms, echo 45.5 ms; 80 mT/m 11.2, 32.4
+    ms; gain 1.21
+two pools k = 2 and 18 1/s, T1 = 1 s: rates [np.float64(1.0),
+    np.float64(21.0)]
+fat 1.5 T example: null 201; at that time white -0.468, grey -0.666
+liver 1.5 T, 0.55 T (T2 46, 65; T2* 31, 43): T2' 95, 127 ms; 30 ms: 0.521
+    0.380; 0.630 0.498
+20 mT/m, 60 ms constant gradient free water 37 C: b 515, factor 0.2131
+90 deg repeated: S/sqrt(TR) at 1.2564 T1 0.3684, at 9 s 0.3167 per sqrt(s);
+    optimum 1.26 T1
+liquid with tau 10 ns: 50 mT T1 1.66 T2 1.60 ms; 3 T 255, 5.1 ms
+Euler limit, water, 21.3 Hz: 37.3 us
+1 ppm: T2* 72.9 ms; Gauss 21.29 Hz: 1/e after 10.57 ms
+5 mT/m, 60 ms: b 32.2, factor 0.908

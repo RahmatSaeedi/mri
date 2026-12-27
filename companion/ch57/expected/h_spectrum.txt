@@ -1,0 +1,10 @@
+RBW (kHz)  noise (dBm), noise figure 20 dB
+       1     -124.0
+      10     -114.0
+     100     -104.0
+line of -110 dBm in RBW 1 kHz: display -109.8 dBm
+line of -110 dBm in RBW 10 kHz: display -108.5 dBm
+line of -110 dBm in RBW 100 kHz: display -103.0 dBm
+mean of decibels below mean power: 2.507 dB; simulated 2.498
+chain of chapter 34: 0.57 dB, read with mean of decibels -1.94 dB
+two readings 1 and 100: mean 17.0 dB, mean of decibels 10.0 dB

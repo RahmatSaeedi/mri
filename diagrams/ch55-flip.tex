@@ -1,0 +1,11 @@
+% Chapter 55: flip
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=60mm, xmin=0, xmax=4.2, ymin=0, ymax=1.2, xtick={0,1,2,3,4}, ytick={0,0.5,1}, xlabel={ولتاژ پالس نسبت به ۹۰ درجه در مرکز}, ylabel={اندازه سیگنال}]
+    \addplot[s2, solid] table[col sep=comma, x=u, y=a] {data/ch55-flip.csv};
+    \draw[densely dashed, cInkB] (axis cs:1.04,0) -- (axis cs:1.04,1); \draw[densely dashed, c5] (axis cs:3.12,0) -- (axis cs:3.12,0.97);
+    \node at (axis cs:1.04,1.1) {بیشینه اول}; \node[text=c5] at (axis cs:3.12,1.1) {بیشینه دوم، نزدیک ۲۷۰ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

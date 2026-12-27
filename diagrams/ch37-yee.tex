@@ -1,0 +1,17 @@
+% Leapfrog on a slice: E at the grid points, H half a cell beside; the time line of one step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, step=14mm] (-1mm,-1mm) grid (43mm,43mm);
+  \foreach \x in {0,14,28,42} \foreach \y in {0,14,28,42} {\draw[c2, fill=white, line width=0.8pt] (\x mm,\y mm) circle (1.5mm); \fill[c2] (\x mm,\y mm) circle (0.5mm);}
+  \foreach \x in {0,14,28,42} \foreach \y in {7,21,35} \draw[c1, ->, line width=0.9pt] ({\x mm-3mm},\y mm) -- ({\x mm+3mm},\y mm);
+  \foreach \x in {7,21,35} \foreach \y in {0,14,28,42} \draw[c1, ->, line width=0.9pt] (\x mm,{\y mm-3mm}) -- (\x mm,{\y mm+3mm});
+  \draw[dimline] (14mm,-6mm) -- (28mm,-6mm) node[midway, below] {$h$};
+  \draw[cInkB, line width=0.6pt, ->] (58mm,16mm) -- (118mm,16mm) node[midway, below=6mm] {زمان};
+  \foreach \x/\n in {62/n-1,86/n,110/n+1} {\draw[c2, fill=white, line width=0.8pt] (\x mm,16mm) circle (1.7mm); \fill[c2] (\x mm,16mm) circle (0.6mm); \node[below] at (\x mm,13.5mm) {$\n$};}
+  \foreach \x in {74,98} \draw[c1, line width=1.6pt] (\x mm,13.5mm) -- (\x mm,18.5mm);
+  \draw[->, cInk] (62mm,19mm) to[bend left=50] (74mm,20mm); \draw[->, cInk] (74mm,20mm) to[bend left=50] (86mm,19mm); \draw[->, cInk] (86mm,19mm) to[bend left=50] (98mm,20mm); \draw[->, cInk] (98mm,20mm) to[bend left=50] (110mm,19mm);
+  \draw[c2, fill=white, line width=0.8pt] (64mm,38mm) circle (1.5mm); \fill[c2] (64mm,38mm) circle (0.5mm); \node[anchor=west] at (68mm,38mm) {$E$، رو به بیرون صفحه};
+  \draw[c1, ->, line width=0.9pt] (61mm,31mm) -- (67mm,31mm); \node[anchor=west] at (68mm,31mm) {$H$، نیم خانه کنار آن};
+\end{tikzpicture}}
+\end{document}

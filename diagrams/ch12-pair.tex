@@ -1,0 +1,17 @@
+% Timing of the pulsed-gradient echo and 2 pi k with the sign change of the 180 pulse included.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t in {36/{RF}, 18/{$G$}, 0/{$2\pi k$}} { \draw[cRule, line width=0.6pt] (0,\y mm) -- (112mm,\y mm); \node[anchor=east, text=cInk] at (-2mm,\y mm) {\t}; }
+  \draw[c2, line width=2pt] (4mm,36mm) -- ++(0,8mm); \node[anchor=south, text=cInk] at (4mm,44mm) {$90^\circ$};
+  \draw[c2, line width=2pt] (52mm,36mm) -- ++(0,10mm); \node[anchor=south, text=cInk] at (52mm,46mm) {$180^\circ$};
+  \draw[s2, solid] plot[domain=88:112, samples=61] (\x mm, {(36+9*exp(-abs(\x-100)/3.5))*1mm}); \node[anchor=south, text=cInk] at (100mm,45.5mm) {اکو};
+  \draw[c3, line width=1pt, fill=c3!15] (10mm,18mm) rectangle (38mm,26mm);
+  \draw[c3, line width=1pt, fill=c3!15] (58mm,18mm) rectangle (86mm,26mm);
+  \draw[dimline] (10mm,28mm) -- (38mm,28mm) node[midway, above, text=cInk] {$\delta$};
+  \draw[dimline] (10mm,16mm) -- (58mm,16mm) node[midway, below, text=cInk] {$\Delta$};
+  \draw[c4, line width=1.2pt, fill=c4!10] (10mm,0) -- (38mm,8mm) -- (58mm,8mm) -- (86mm,0);
+  \node[text=cInk] at (48mm,4mm) {$\gamma G\delta$};
+  \draw[flow, draw=cInkB, line width=0.6pt] (0,-4mm) -- (112mm,-4mm) node[midway, below, text=cInkB] {زمان};
+\end{tikzpicture}}
+\end{document}

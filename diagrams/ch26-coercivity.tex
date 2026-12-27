@@ -1,0 +1,16 @@
+% Reverse field and least coercivity against temperature.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=20, xmax=142, ymin=0, ymax=1450, xtick={20,40,60,80,100,120,140}, ytick={0,300,600,900,1200},
+      xlabel={دما ($^\circ\mathrm{C}$)}, ylabel={میدان وارونه ($\mathrm{kA/m}$)}]
+    \addplot[s3] table[col sep=comma, x=t, y=c45] {data/ch26-coercivity.csv};
+    \addplot[s5] table[col sep=comma, x=t, y=c48] {data/ch26-coercivity.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=h45] {data/ch26-coercivity.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=h48] {data/ch26-coercivity.csv};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:52,1190) {وادارندگی ذاتی $\mathrm{N45H}$};
+    \node[anchor=north east, text=cInk, font=\footnotesize] at (axis cs:112,270) {وادارندگی ذاتی $\mathrm{N48}$};
+    \node[anchor=north west, text=cInk, font=\footnotesize] at (axis cs:21,455) {میدان وارونه، بالا $\mathrm{N48}$ و پایین $\mathrm{N45H}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,6 @@
+f0 at 50 mT 2128874 Hz; angle in 100 ns 76.64 deg
+250 Hz, t = 0.00 ms: clockwise +1.000 -0.000 i; other sense +1.000 +0.000 i
+250 Hz, t = 0.25 ms: clockwise +0.924 -0.383 i; other sense +0.924 +0.383 i
+250 Hz, t = 0.50 ms: clockwise +0.707 -0.707 i; other sense +0.707 +0.707 i
+250 Hz, t = 1.00 ms: clockwise +0.000 -1.000 i; other sense +0.000 +1.000 i
+decay in 0.5 ms with T2 = 80 ms: 0.9938; at 40 ms 0.607

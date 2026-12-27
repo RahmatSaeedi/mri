@@ -1,0 +1,5 @@
+conductor 3143 kg, other 1571 kg; c at 293 K: copper 389.1, steel 470.5 J/(kg
+    K)
+constant heat capacity: 566.6 MJ; latent 2563.7 J/L; 221010 L
+  copper part 353.1, steel part 213.5 MJ
+stored magnetic energy 11.06 MJ, share 0.0288 of the true heat

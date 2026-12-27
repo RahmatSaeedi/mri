@@ -1,0 +1,13 @@
+% Chapter 63: strength-duration curves (companion/ch63)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=80mm, xmode=log, ymode=log, xmin=0.1, xmax=10, ymin=5, ymax=700, xtick={0.1,0.3,1,3,10}, xticklabels={$0.1$,$0.3$,$1$,$3$,$10$}, ytick={5,10,20,50,100,200,500}, yticklabels={$5$,$10$,$20$,$50$,$100$,$200$,$500$},
+      xlabel={مدت مؤثر تغییر ($\mathrm{ms}$)}, ylabel={آهنگ تغییر میدان ($\mathrm{T/s}$)}, restrict x to domain=-2.303:2.303]
+    \addplot[s5] table[col sep=comma, x=ts, y=heart] {data/ch63-strength.csv}; \addplot[s1] table[col sep=comma, x=ts, y=mean] {data/ch63-strength.csv}; \addplot[s1, dash pattern=on 2pt off 2pt] table[col sep=comma, x=ts, y=normal] {data/ch63-strength.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c3] table[col sep=comma, x=ts, y=d] {data/ch63-points.csv};
+    \node[anchor=west, text=cInk] at (axis cs:0.36,215) {حد قلب}; \node[anchor=south west, text=cInk] at (axis cs:3.2,33) {آستانه میانگین عصب}; \draw[cInkB, line width=0.4pt] (axis cs:5,34) -- (axis cs:5,21.8); \node[anchor=north east, text=cInk] at (axis cs:1.15,20) {۸۰ درصد آن};
+    \node[anchor=south west, text=cInk] at (axis cs:0.175,96) {توقف سخت}; \node[anchor=north east, text=cInk] at (axis cs:0.32,37) {رشته پالس}; \node[anchor=west, text=cInk] at (axis cs:2.7,6.7) {توقف نرم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

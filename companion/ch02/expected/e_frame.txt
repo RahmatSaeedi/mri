@@ -1,0 +1,9 @@
+offset from readings 0 and 0.5 ms: +249.8 Hz
+candidates: -1750, +250, +2250 Hz
+their turn in 0.1 ms: +63, -9, -81 deg
+measured turn in 0.1 ms: -9.02 deg
+next candidates: -9749 and 10251 Hz
+250 Hz = 5.87 uT = 117 ppm; magnet cooler by 0.10 K at -1200 ppm/K
+new reference 2.128874 MHz is right if the old was 2.128624 MHz
+offset after moving the wrong way: 500 Hz
+demodulated 2 cos at 20250 Hz with 20000 Hz, phase 0, 0.5 ms: -44.64 deg

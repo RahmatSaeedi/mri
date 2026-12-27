@@ -1,0 +1,35 @@
+story: chosen five save 1077, best 1078 (spent 45) {'fan': 2, 'supply': 1, 'RF
+    module': 1, 'pump': 1, 'control board': 1}
+board arrives in 144 h: chosen five save 819, best 820 (spent 45) {'fan': 2,
+    'supply': 1, 'RF module': 1, 'pump': 1, 'control board': 1}
+board price 30: chosen five save 1077, best 902 (spent 45) {'fan': 1,
+    'supply': 2, 'pump': 1, 'control board': 1}
+coil stops all work: chosen five save 1077, best 1396 (spent 44) {'fan': 3,
+    'receive coil': 1, 'supply': 1, 'pump': 1, 'control board': 2}
+coil stops half of the work: chosen five save 1077, best 1151 (spent 44)
+    {'fan': 3, 'receive coil': 1, 'supply': 1, 'pump': 1, 'control board': 2}
+all delivery times halved: chosen five save 542, best 542 (spent 45) {'fan':
+    2, 'supply': 1, 'RF module': 1, 'pump': 1, 'control board': 1}
+one failure of the table controller: chosen five save 1077, best 1151 (spent
+    45) {'fan': 3, 'supply': 2, 'pump': 1, 'control board': 1, 'table
+    controller': 1}
+two failures of the table controller: chosen five save 1077, best 1392 (spent
+    45) {'fan': 3, 'supply': 2, 'pump': 1, 'control board': 1, 'table
+    controller': 1}
+RF module 3 counted: chosen five save 1006, best 1007 (spent 45) {'fan': 2,
+    'supply': 1, 'RF module': 1, 'pump': 1, 'control board': 1}
+RF module price 27: chosen five save 1077, best 1004 (spent 44) {'fan': 3,
+    'receive coil': 1, 'supply': 1, 'pump': 1, 'control board': 2}
+share 0.1 of the events takes two parts: chosen five save 980, best 992 (spent
+    45) {'fan': 2, 'supply': 1, 'RF module': 1, 'pump': 1, 'control board': 1}
+share 0.15 of the events takes two parts: chosen five save 938, best 954
+    (spent 45) {'fan': 2, 'supply': 1, 'RF module': 1, 'pump': 1, 'control
+    board': 1}
+share 0.2 of the events takes two parts: chosen five save 900, best 932 (spent
+    45) {'fan': 2, 'receive coil': 1, 'supply': 2, 'pump': 2, 'control board':
+    1}
+four parts, 36 units: chosen five save 1077, best 998 (spent 36) {'fan': 3,
+    'receive coil': 1, 'supply': 1, 'pump': 1, 'control board': 1}
+table controller enters from 0.18 a year: {'fan': 3, 'supply': 2, 'pump': 1,
+    'control board': 1, 'table controller': 1}
+coil enters from share 0.36

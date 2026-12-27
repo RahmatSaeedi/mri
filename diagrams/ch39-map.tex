@@ -1,0 +1,12 @@
+% Chapter 39: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {مدار چگونه کار می‌کند؟\\{\footnotesize\color{cInkB}همه با هم، در هر لبه ساعت؛}\\{\footnotesize\color{cInkB}شمارنده، حافظه}};
+  \node[blkB, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {توالی‌ساز درست است؟\\{\footnotesize\color{cInkB}مدار کامل، خطای عمدی،}\\{\footnotesize\color{cInkB}بهای یک گام}};
+  \node[blkWarn, minimum width=40mm, minimum height=20mm] (c) at (0,0) {بیرون از شبیه‌سازی\\{\footnotesize\color{cInkB}طولانی‌ترین مسیر،}\\{\footnotesize\color{cInkB}شروع از بیرون}};
+  \node[blk, minimum width=128mm] (d) at (44mm,-21mm) {پالسی که هر چند ساعت یک بار از میانه شکلش آغاز می‌شود از کجاست؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

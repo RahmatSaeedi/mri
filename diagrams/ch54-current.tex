@@ -1,0 +1,23 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{face/.style={width=56mm, height=33mm, scale only axis, axis equal image, xmin=-9, xmax=9, ymin=-6, ymax=4.6, xtick=\empty, ytick=\empty, axis line style={draw=cRule}, axis lines=box, unbounded coords=jump, title style={font=\small, text=cInk}}}
+  \begin{axis}[face, at={(64mm,42mm)}, title={شکاف $10\times0.5\ \mathrm{cm}$، سمت بیرون}]
+    \addplot[color=c2, line width=.7pt] table[col sep=comma] {data/ch54-slot-out.csv};
+    \fill[cInk] (axis cs:-5,-.25) rectangle (axis cs:5,.25);
+  \end{axis}
+  \begin{axis}[face, at={(0mm,42mm)}, title={همان شکاف، سمت درون}]
+    \addplot[color=c5, line width=.7pt] table[col sep=comma] {data/ch54-slot-in.csv};
+    \fill[cInk] (axis cs:-5,-.25) rectangle (axis cs:5,.25);
+  \end{axis}
+  \begin{axis}[face, at={(64mm,0mm)}, title={۲۰ روزنه با همان مساحت، سمت بیرون}]
+    \addplot[color=c2, line width=.7pt] table[col sep=comma] {data/ch54-holes-out.csv};
+    \pgfplotsinvokeforeach{-4,-2,0,2,4}{\foreach \y in {-3,-1,1,3} {\edef\t{\noexpand\fill[cInk] (axis cs:#1-.25,\y-.25) rectangle (axis cs:#1+.25,\y+.25);}\t}}
+  \end{axis}
+  \begin{axis}[face, at={(0mm,0mm)}, title={همان روزنه‌ها، سمت درون}]
+    \addplot[draw=none] coordinates {(0,0)};
+    \pgfplotsinvokeforeach{-4,-2,0,2,4}{\foreach \y in {-3,-1,1,3} {\edef\t{\noexpand\fill[cInk] (axis cs:#1-.25,\y-.25) rectangle (axis cs:#1+.25,\y+.25);}\t}}
+    \node[text=cInkB, align=center] at (axis cs:0,-4.7) {جریان کوچک‌تر از آن است که خطی رسم شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

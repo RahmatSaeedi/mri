@@ -1,0 +1,36 @@
+SNR against a loop of 5 cm, point 5 cm from the plane, 127.7 MHz
+  load only, static, loop on the surface: 0.50 cm 0.88, 1.00 cm 1.19, 1.50 cm
+    1.36, 1.80 cm 1.41, 2.24 cm 1.44, 3.00 cm 1.38, 5.00 cm 1.00
+  load only, static, gap 1 cm: 0.50 cm 1.92, 1.00 cm 1.91, 1.50 cm 1.86, 1.80
+    cm 1.81, 2.24 cm 1.73, 3.00 cm 1.53, 5.00 cm 1.00
+  load only, full wave, gap 1 cm: 0.50 cm 1.62, 1.00 cm 1.62, 1.50 cm 1.60,
+    1.80 cm 1.58, 2.24 cm 1.52, 3.00 cm 1.39, 5.00 cm 1.00
+  tube, both, gap 1 cm: 0.50 cm 0.94, 1.00 cm 1.38, 1.50 cm 1.50, 1.80 cm
+    1.51, 2.24 cm 1.49, 3.00 cm 1.38, 5.00 cm 1.00
+capacitor Q 300: tube / wire 1.72 and 1.020; share of capacitors in the tube
+    loop at 127.7 MHz 0.81
+capacitor Q 1000: tube / wire 1.88 and 1.013; share of capacitors in the tube
+    loop at 127.7 MHz 0.56
+capacitor Q 2000: tube / wire 1.93 and 1.011; share of capacitors in the tube
+    loop at 127.7 MHz 0.39
+capacitor Q 3000: tube / wire 1.94 and 1.011; share of capacitors in the tube
+    loop at 127.7 MHz 0.30
+radius 2 cm, 3 T: SNR against 1 mm wire: 2 mm wire 1.043, tube 1.083; share of
+    the coil in the noise 0.22, 0.15, 0.08
+3 T, wire radius 0.5 mm, twice the resistance of the coil: best radius 2.49 cm
+3 T, wire radius 3.0 mm, twice the resistance of the coil: best radius 1.99 cm
+bench, tube of 4 cm, copper resistance raised by proximity: x 1: 1.97, x 1.5:
+    1.75, x 2: 1.58
+90 degrees on the axis; y = -3, 0, 3 cm: angles 57.6, 90.0, 97.0; signal 2.26,
+    2.48, 1.58; small angle: 4.24, 6.15, 4.24
+  salt water: B1+ / B1- at 3 cm 1.68; resistance of the load 13 ohm
+  water without salt: B1+ / B1- at 3 cm 1.46; resistance of the load 10.3 ohm
+  conductivity only: B1+ / B1- at 3 cm 1.39; resistance of the load 8.03 ohm
+  neither: B1+ / B1- at 3 cm 1.00; resistance of the load 2.78e-05 ohm
+0.3 T, 12.77 MHz, wire: radius 5 cm Rc 0.119, Rb 0.155 ohm, share of load
+    0.57; best radius 3.6 cm, C 0.78 nF, circumference 0.227 m
+0.3 T, 12.77 MHz, tube: radius 5 cm Rc 0.030, Rb 0.155 ohm, share of load
+    0.84; best radius 2.8 cm, C 1.88 nF, circumference 0.178 m
+0.3 T: wavelength in air / 20 = 1.17 m; 3 T 0.117 m; drop of the current for
+    1/20: 0.0123
+tube, conductor at 2.129 MHz: skin depth 45.3 um

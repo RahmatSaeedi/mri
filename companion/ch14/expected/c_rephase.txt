@@ -1,0 +1,5 @@
+half area 9.40 mT ms/m = 400 turns/m: 2.00 turns across 5 mm
+signal (mm): none 0.091, half area 5.339, best 5.413 at factor 1.039; at 5 deg
+    1.001
+bench: ramp 1.67, rephaser 11.07 mT ms/m, flat 0.77, total 1.44 ms
+clinic 1.6 ms: G 11.74 mT/m, area 9.74, triangle peak 44.1 mT/m, 0.44 ms

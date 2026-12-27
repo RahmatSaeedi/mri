@@ -1,0 +1,52 @@
+% The same arrow seen from the laboratory and by an observer who turns.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=48mm]
+    \draw[cRule] (0,0) circle (10mm);
+    \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (0:14mm) node[pos=1.18, text=cInk] {$x'$};
+    \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (0:10mm);
+    \begin{scope}[yshift=-40mm]
+      \draw[cRule] (0,0) circle (10mm);
+      \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (14mm,0) node[pos=1.18, text=cInk] {$x'$};
+      \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (0:10mm);
+    \end{scope}
+    \node at (0,-60mm) {لحظه آغاز};
+  \end{scope}
+  \begin{scope}[xshift=16mm]
+    \draw[cRule] (0,0) circle (10mm);
+    \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (-30:14mm) node[pos=1.18, text=cInk] {$x'$};
+    \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-45:10mm);
+    \begin{scope}[yshift=-40mm]
+      \draw[cRule] (0,0) circle (10mm);
+      \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (14mm,0) node[pos=1.18, text=cInk] {$x'$};
+      \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-15:10mm);
+    \end{scope}
+    \node at (0,-60mm) {پس از ۱ گام};
+  \end{scope}
+  \begin{scope}[xshift=-16mm]
+    \draw[cRule] (0,0) circle (10mm);
+    \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (-60:14mm) node[pos=1.18, text=cInk] {$x'$};
+    \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-90:10mm);
+    \begin{scope}[yshift=-40mm]
+      \draw[cRule] (0,0) circle (10mm);
+      \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (14mm,0) node[pos=1.18, text=cInk] {$x'$};
+      \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-30:10mm);
+    \end{scope}
+    \node at (0,-60mm) {پس از ۲ گام};
+  \end{scope}
+  \begin{scope}[xshift=-48mm]
+    \draw[cRule] (0,0) circle (10mm);
+    \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (-90:14mm) node[pos=1.18, text=cInk] {$x'$};
+    \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-135:10mm);
+    \begin{scope}[yshift=-40mm]
+      \draw[cRule] (0,0) circle (10mm);
+      \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (0,0) -- (14mm,0) node[pos=1.18, text=cInk] {$x'$};
+      \draw[-{Stealth[length=2.8mm]}, c2, line width=1.7pt] (0,0) -- (-45:10mm);
+    \end{scope}
+    \node at (0,-60mm) {پس از ۳ گام};
+  \end{scope}
+  \node[anchor=east] at (68mm,17mm) {از دید آزمایشگاه: در هر گام، مغناطش ۴۵ درجه و محور $x'$ به اندازه ۳۰ درجه ساعتگرد می‌چرخد};
+  \node[anchor=east] at (68mm,-24.5mm) {از دید ناظر چرخان: محور $x'$ ساکن است و مغناطش در هر گام ۱۵ درجه ساعتگرد می‌چرخد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Correlated noise of two channels before and after whitening.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(70mm,0)}, width=52mm, height=52mm, scale only axis, axis lines=middle, xmin=-34, xmax=34, ymin=-34, ymax=34, xtick=\empty, ytick=\empty, ymajorgrids=false]
+    \addplot[only marks, mark=*, mark size=0.9pt, c4] table[col sep=comma, x=x, y=y] {data/ch06-cloud-pair.csv};
+    \draw[c5, line width=1.2pt, rotate around={45:(axis cs:0,0)}] (axis cs:0,0) ellipse [x radius=25.3, y radius=12.65];
+    \node[anchor=north east] at (axis cs:35,-1) {کانال ۱}; \node[anchor=east] at (axis cs:-1,31) {کانال ۲};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0,0)}, width=52mm, height=52mm, scale only axis, axis lines=middle, xmin=-3.4, xmax=3.4, ymin=-3.4, ymax=3.4, xtick=\empty, ytick=\empty, ymajorgrids=false]
+    \addplot[only marks, mark=*, mark size=0.9pt, c4] table[col sep=comma, x=x, y=y] {data/ch06-cloud-white.csv};
+    \draw[c5, line width=1.2pt] (axis cs:0,0) circle [radius=2];
+  \end{axis}
+  \node at (96mm,58mm) {نوفه دو کانال}; \node at (26mm,58mm) {پس از سفیدسازی};
+  \draw[flow] (68mm,14mm) -- (56mm,14mm) node[midway, above] {$\mathbf L^{-1}$};
+\end{tikzpicture}}
+\end{document}

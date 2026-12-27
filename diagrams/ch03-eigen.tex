@@ -1,0 +1,23 @@
+% What the matrix of the close coils does to arrows of length 1.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=-36mm, x=17mm, y=17mm]
+    \draw[cRule] (0,0) circle (1);
+    \draw[-{Stealth[length=2.6mm]}, cInkB, line width=1pt] (0,0) -- (1,0) node[right] {۱};
+    \draw[-{Stealth[length=2.6mm]}, cInkB, line width=1pt] (0,0) -- (0,1) node[above] {۲};
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (45:1) node[above right, text=cInk] {جمع};
+    \draw[-{Stealth[length=3mm]}, c5, line width=1.7pt] (0,0) -- (-45:1) node[below right, text=cInk] {تفاضل};
+    \node at (0,-1.75) {بردارهای ورودی};
+  \end{scope}
+  \draw[flow] (-12mm,0) -- (2mm,0) node[midway, above] {$\mathbf S$};
+  \begin{scope}[xshift=22mm, x=17mm, y=17mm]
+    \draw[cRule, rotate=45] (0,0) ellipse (1.9 and 0.1);
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (45:1.9) node[above right, text=cInk] {جمع: $1.9$ برابر};
+    \draw[-{Stealth[length=2mm]}, cInkB, line width=1pt] (0,0) -- (1,0.9) node[right=1mm] {۱};
+    \draw[-{Stealth[length=2mm]}, cInkB, line width=1pt] (0,0) -- (0.9,1) node[left=1mm] {۲};
+    \draw[c5, line width=2.4pt] (0,0) -- (-45:0.1); \draw[c5, line width=0.5pt] (-45:0.14) -- (-45:0.55) node[right, text=cInk] {تفاضل: $0.1$ برابر};
+    \node at (0,-1.75) {بردارهای خروجی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 77: signal over fluctuation in time against signal over noise of one image
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=108mm, height=66mm, xmin=0, xmax=200, ymin=0, ymax=70, xlabel={نسبت سیگنال به نوفه یک تصویر}, ylabel={نسبت سیگنال به نوسان زمانی}]
+    \addplot[s5, domain=0:70, samples=2] {x};
+    \addplot[s1] table[col sep=comma, x=snr, y=all] {data/ch77-temporal.csv};
+    \addplot[sLimit, domain=0:200, samples=2] {50};
+    \node[anchor=west, font=\footnotesize] at (axis cs:66,63) {فقط نوفه گرمایی};
+    \node[anchor=north, font=\footnotesize] at (axis cs:150,43) {با نوسان بدن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+steepest at z = 5.00 cm: -26.975 mT/m, field 2.2479 mT
+z =    0 cm  B' =    0.000 mT/m  B'' =   -942.48 mT/m^2
+z =    5 cm  B' =  -26.975 mT/m  B'' =      0.00 mT/m^2
+z =   10 cm  B' =  -16.661 mT/m  B'' =    249.91 mT/m^2
+z =   15 cm  B' =   -7.424 mT/m  B'' =    121.83 mT/m^2
+z =   20 cm  B' =   -3.372 mT/m  B'' =     50.58 mT/m^2
+sin(x)/x: 0.5: 0.9588511, 0.1: 0.9983342, 0.01: 0.9999833
+50 Hz hum: amplitude 1 uT in the search coil: 24.67 uV

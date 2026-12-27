@@ -1,0 +1,15 @@
+head 64 x 64 pixels of 3.5 mm; it moves after 20 lines; difference of the
+    magnitude from the still head without noise (%)
+  good: 4.7
+  moved: 39.2
+  moved-fixed: 4.8
+  turned: 21.5
+  turned-fixed: 8.8
+  other: 37.9
+  turned, best of 49 shifts instead of the turn: 21.5 at 0, 0 mm
+  turned: against a head that stood turned from the beginning 8.3; that head
+    against the still one 23.5
+  moved, corrected with the wrong sign of y: 49.7
+  moved 4 and 6 mm, phase in the line k_y = 143 per m at k_x = 0: 0.86 turns
+  turn 8 deg: at the end of a line (k_x = 143 per m) the samples are 4.5 steps
+    from their row

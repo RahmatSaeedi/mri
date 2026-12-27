@@ -1,0 +1,14 @@
+% Projection of the two tubes at the start and after four scans.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=150mm, height=58mm, xmin=-100, xmax=100, ymin=0, ymax=1.35, xtick={-80,-40,0,40,80}, ytick=\empty, xlabel={جای نوشته‌شده در تصویر، در راستای تونل ($\mathrm{mm}$)}, ylabel={سیگنال}]
+    \addplot[s4, line width=1.2pt] table[col sep=comma, x=x, y=cold, restrict x to domain=-100:100] {data/ch58-profile.csv};
+    \addplot[s1, line width=1.2pt] table[col sep=comma, x=x, y=warm, restrict x to domain=-100:100] {data/ch58-profile.csv};
+    \draw[cRule, densely dashed] (axis cs:-80,0) -- (axis cs:-80,1.08); \draw[cRule, densely dashed] (axis cs:80,0) -- (axis cs:80,1.08);
+    \draw[dimline] (axis cs:-80,1.14) -- (axis cs:80,1.14); \node[anchor=south] at (axis cs:0,1.15) {فاصله درست دو لوله: $160.0\ \mathrm{mm}$};
+    \draw[s4, line width=1.2pt] (axis cs:-32,0.78) -- (axis cs:-20,0.78); \node[anchor=west] at (axis cs:-19,0.78) {دقیقه اول: $159.2\ \mathrm{mm}$};
+    \draw[s1, line width=1.2pt] (axis cs:-32,0.56) -- (axis cs:-20,0.56); \node[anchor=west] at (axis cs:-19,0.56) {پس از چهار اسکن: $154.1\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

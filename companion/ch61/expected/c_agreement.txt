@@ -1,0 +1,14 @@
+water 82 110 135 160 188 215 240 270
+image 93 117 148 168 194 229 249 282
+r = 0.9990; mean difference 10.0 mL; s 2.93 mL; limits 4.3 to 15.7 mL; allowed
+    8 mL
+image taken twice as large: r = 0.9990
+same differences, true volumes from 180 to 196 mL: r = 0.90
+relative differences (over the mean of both): s 3.2 %
+mean difference taken away: -5.7 to 5.7 mL
+  n = 8: doubt of a limit 4.2 mL, limit with doubt 10.0 mL
+  n = 16: doubt of a limit 2.7 mL, limit with doubt 8.4 mL
+  n = 20: doubt of a limit 2.4 mL, limit with doubt 8.1 mL
+  n = 24: doubt of a limit 2.1 mL, limit with doubt 7.9 mL
+  n = 30: doubt of a limit 1.9 mL, limit with doubt 7.6 mL
+  n = 40: doubt of a limit 1.6 mL, limit with doubt 7.4 mL

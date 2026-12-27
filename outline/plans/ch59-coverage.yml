@@ -1,0 +1,8 @@
+- {id: ch59-b1, kind: bullet, text: "Measure SNR/CNR, resolution, geometric accuracy/distortion, ghosting, stability.", sections: [sec-ch59-a-ratio, sec-ch59-b-grain, sec-ch59-c-sharp, sec-ch59-d-shape, sec-ch59-e-ghost, sec-ch59-f-even, sec-ch59-g-weak, sec-ch59-k-table]}
+- {id: ch59-b2, kind: bullet, text: "Run acceptance and performance protocols.", sections: [sec-ch59-h-many, sec-ch59-i-answer, sec-ch59-j-magnet, sec-ch59-k-table]}
+- {id: ch59-x1, kind: audit, text: "Old chapter: SNR and its scaling with voxel, time and bandwidth", sections: [sec-ch59-a-ratio]}
+- {id: ch59-x2, kind: audit, text: "Old chapter: edge response, resolution", sections: [sec-ch59-c-sharp]}
+- {id: ch59-x3, kind: audit, text: "Old chapter: geometric accuracy, ghosting, uniformity", sections: [sec-ch59-d-shape, sec-ch59-e-ghost, sec-ch59-f-even]}
+- {id: ch59-x4, kind: audit, text: "Old chapter: low-contrast detectability, CNR, Rose", sections: [sec-ch59-b-grain, sec-ch59-g-weak]}
+- {id: ch59-x5, kind: audit, text: "Old chapter: acceptance protocol, limits of ACR, NEMA, IEC", sections: [sec-ch59-h-many, sec-ch59-k-table]}
+- {id: ch59-x6, kind: audit, text: "Old chapter: evaluation of denoising and AI reconstruction", sections: [sec-ch59-i-answer]}

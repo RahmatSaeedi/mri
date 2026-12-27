@@ -1,0 +1,3 @@
+45 mT/m, 20 cm beside the axis: B_rho = 4.50 mT; size of the 3 T field grows
+    by 3.37 uT
+middle plane, 3 cm: +7.37 % (current), +6.75 % (axis)

@@ -1,0 +1,14 @@
+% Chapter 33 map: from the current pattern to the angle in the body.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{bx/.style={minimum width=38mm, minimum height=22mm}}
+  \node[blkB, bx] (a) at (92mm,0) {\textbf{سیم‌پیچ خالی}\\جریان کسینوسی\\مدها و خازن‌ها\\ربعی و پوشش};
+  \node[blkD, bx] (b) at (46mm,0) {\textbf{توان}\\میکروتسلا بر ریشه وات\\ولتاژ خازن‌ها\\کابل و تطبیق};
+  \node[blk, bx] (c) at (0,0) {\textbf{آزمون}\\روی میز\\نقشه زاویه\\در دستگاه};
+  \node[blkA, minimum width=64mm, minimum height=14mm] (d) at (76mm,-27mm) {\textbf{بدن}: موج‌ها در بافت};
+  \node[blkC, minimum width=56mm, minimum height=14mm] (e) at (9mm,-27mm) {\textbf{چند کانال}: شیم‌بندی $B_1$ و پاسخ};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (d) -- (e);
+  \draw[flow] (c.south) -- ++(0,-4mm) -| (d.north);
+\end{tikzpicture}}
+\end{document}

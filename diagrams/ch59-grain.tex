@@ -1,0 +1,16 @@
+% Same scatter in one pixel, other grain; three discs, one ringed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(60mm,0mm)}, width=56mm, height=56mm, scale only axis, xmin=-59, xmax=59, ymin=-59, ymax=59, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0.7, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=59, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch59-texture-p.csv};
+    \draw[c2, line width=1pt] (axis cs:-22,12) circle [radius=4.6mm];
+  \end{axis}
+  \node[align=center, anchor=north] at (88mm,-1.5mm) {تصویر $P$};
+  \begin{axis}[at={(0mm,0mm)}, width=56mm, height=56mm, scale only axis, xmin=-59, xmax=59, ymin=-59, ymax=59, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0.7, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=59, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch59-texture-q.csv};
+    \draw[c2, line width=1pt] (axis cs:-22,12) circle [radius=4.6mm];
+  \end{axis}
+  \node[align=center, anchor=north] at (28mm,-1.5mm) {تصویر $Q$};
+\end{tikzpicture}}
+\end{document}

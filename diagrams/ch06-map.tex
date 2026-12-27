@@ -1,0 +1,11 @@
+% Chapter 6 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=126mm] (q) at (0,0) {درون قطعه آب هست؟ با چه احتمالی؟ و چه اندازه‌گیری‌ای تصمیم را روشن می‌کند؟};
+  \node[blkD, minimum width=40mm, minimum height=25mm] (a) at (43mm,-24mm) {نوفه چیست\\و چقدر است؟\\{\footnotesize\color{cInkB}واریانس، توزیع گاوسی،}\\{\footnotesize\color{cInkB}میانگین‌گیری، نوفه گرمایی}};
+  \node[blkD, minimum width=40mm, minimum height=25mm] (b) at (0,-24mm) {در تصویر چه\\می‌شود؟\\{\footnotesize\color{cInkB}توزیع رایس، سنجش}\\{\footnotesize\color{cInkB}نسبت سیگنال به نوفه، کانال‌ها}};
+  \node[blkD, minimum width=40mm, minimum height=25mm] (c) at (-43mm,-24mm) {از عددها چه\\نتیجه‌ای بگیریم؟\\{\footnotesize\color{cInkB}برآورد، اکوی دوم،}\\{\footnotesize\color{cInkB}آزمون و قاعده بیز}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c.north) -- (c.north |- q.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Hardest picture: motion of the head that reaches the phase, against the natural frequency.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmode=log, ymode=log, xmin=4, xmax=300, ymin=0.01, ymax=30, xtick={5,10,20,50,100,200}, xticklabels={$5$,$10$,$20$,$50$,$100$,$200$}, ytick={0.01,0.1,1,10}, yticklabels={$0.01$,$0.1$,$1$,$10$}, xlabel={بسامد طبیعی تخته با شخص ($\mathrm{Hz}$)}, ylabel={اختلاف جای سر، نسبت به جابه‌جایی تکیه‌گاه}, minor tick style={draw=none}]
+    \addplot[s1, restrict y to domain=-4.7:4] table[col sep=comma, x=f, y=d] {data/ch53-sense.csv};
+    \draw[sLimit] (axis cs:50,0.01) -- (axis cs:50,30);
+    \node[note, anchor=south] at (axis cs:50,30) {$1/\delta=50\ \mathrm{Hz}$};
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, c5, line width=1.2pt] (axis cs:7.5,17) -- (axis cs:18.6,17);
+    \node[note, anchor=south] at (axis cs:11.8,17) {تخته روی دو تکیه‌گاه};
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, c3, line width=1.2pt] (axis cs:49,3) -- (axis cs:225,3);
+    \node[note, anchor=south] at (axis cs:105,3) {تخته روی نوار، هر راستا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

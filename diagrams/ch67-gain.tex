@@ -1,0 +1,12 @@
+% Chapter 67: hours saved by one change of drawing A, and by purchases without a new drawing
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=100mm, height=68mm, xmin=0, xmax=880, ymin=-4.3, ymax=5.6, bar width=3.6mm, ytick={-3.6,-2.6,-1.6,0,1,2,3,4,5}, yticklabels={یک قطعه یدکی برای یکی از سه نوع,قطعه کارخانه در ۳۰ ساعت,سه قطعه یدکی از سه نوع,تعویض در نصف زمان,مقدارهای تنظیم در ماژول,دسترسی آزاد,فن‌ها با نصف نرخ خرابی,دانستن ماژول خراب پیش از سفر,یک نوع ماژول و یک قطعه یدکی}, yticklabel style={text=cInk}, ymajorgrids=false, xmajorgrids=true, xlabel={کاهش زمان ازکارافتادگی در ده سال (ساعت)}, point meta=x, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, anchor=west, /pgf/number format/fixed, /pgf/number format/precision=0}]
+    \addplot[xbar, bar shift=0pt, draw=cInk, fill=c1!45] table[col sep=comma, x=h, y=i] {data/ch67-gain.csv};
+    \addplot[xbar, bar shift=0pt, draw=cInk, fill=c3!45] table[col sep=comma, x=h, y=i] {data/ch67-gain-shelf.csv};
+    \node[anchor=east, font=\footnotesize\bfseries] at (axis cs:870,1.6) {با نقشه تازه}; \node[anchor=east, font=\footnotesize\bfseries] at (axis cs:870,-3.6) {بدون نقشه تازه};
+    \draw[cRule] (axis cs:0,-0.8) -- (axis cs:880,-0.8);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

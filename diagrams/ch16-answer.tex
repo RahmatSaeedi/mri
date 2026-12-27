@@ -1,0 +1,18 @@
+% The four clinical images and two of the bench.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (84mm,46mm) {\includegraphics[width=39mm]{data/ch16-im-mprage.png}};
+  \node[anchor=north, align=center] at (103.5mm,45.5mm) {توالی MPRAGE};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (42mm,46mm) {\includegraphics[width=39mm]{data/ch16-im-flair.png}};
+  \node[anchor=north, align=center] at (61.5mm,45.5mm) {توالی FLAIR};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (0mm,46mm) {\includegraphics[width=39mm]{data/ch16-im-t2.png}};
+  \node[anchor=north, align=center] at (19.5mm,45.5mm) {اکوی اسپینی توربو، $T_E=100$};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (84mm,-6mm) {\includegraphics[width=39mm]{data/ch16-im-gre.png}};
+  \node[anchor=north, align=center] at (103.5mm,-6.5mm) {اکوی گرادیانی، $T_E=20$};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (42mm,-6mm) {\includegraphics[width=39mm]{data/ch16-im-bench.png}};
+  \node[anchor=north, align=center] at (61.5mm,-6.5mm) {$50\ \mathrm{mT}$، وارونگی، $T_I=90$};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (0mm,-6mm) {\includegraphics[width=39mm]{data/ch16-im-bench-t2.png}};
+  \node[anchor=north, align=center] at (19.5mm,-6.5mm) {$50\ \mathrm{mT}$، $T_R=4000$، $T_E=100$};
+\end{tikzpicture}}
+\end{document}

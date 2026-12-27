@@ -1,0 +1,12 @@
+% Chapter 40: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {چه لازم است؟\\{\footnotesize\color{cInkB}فهرست، بهره گیرنده،}\\{\footnotesize\color{cInkB}پله گرادیان}};
+  \node[blkB, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {چه می‌دانیم؟\\{\footnotesize\color{cInkB}پروانه، مرز کار،}\\{\footnotesize\color{cInkB}چه کسی چه سنجیده}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (c) at (0,0) {چه می‌سنجیم؟\\{\footnotesize\color{cInkB}آزمون کوتاه و طولانی،}\\{\footnotesize\color{cInkB}نوفه و توقف}};
+  \node[blk, minimum width=128mm] (d) at (44mm,-21mm) {چرا خطای نصف شدن پالس پنهان ماند؟ هشت آزمون روی میز};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

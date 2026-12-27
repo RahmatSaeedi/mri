@@ -1,0 +1,44 @@
+% Chapter 76: lowest price when one assumption changes by one third
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % 1000 EUR = 4.4 mm, from 38
+  \def\k{4.4}
+  \foreach \v in {40,45,50,55,60} {\draw[cGridline] ({(\v-38)*\k},4) -- ({(\v-38)*\k},-51); \node[anchor=north, font=\footnotesize, text=cInkB] at ({(\v-38)*\k},-51) {\v};}
+  \draw[cInkB, line width=0.9pt] ({(41-38)*\k},-3) -- ({(55-38)*\k},-3);
+  \fill[c1] ({(41-38)*\k},-3) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(55-38)*\k},-3) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(41-38)*\k-1.6},-3) {۴۱٫۰}; \node[anchor=west, font=\footnotesize] at ({(55-38)*\k+1.6},-3) {۵۵٫۰};
+  \node[anchor=east, font=\footnotesize] at (-1,-3) {قیمت قطعه و ضایعات};
+  \draw[cInkB, line width=0.9pt] ({(43.333-38)*\k},-9) -- ({(52.667-38)*\k},-9);
+  \fill[c1] ({(43.333-38)*\k},-9) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(52.667-38)*\k},-9) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(43.333-38)*\k-1.6},-9) {۴۳٫۳}; \node[anchor=west, font=\footnotesize] at ({(52.667-38)*\k+1.6},-9) {۵۲٫۷};
+  \node[anchor=east, font=\footnotesize] at (-1,-9) {دستمزد هر ساعت};
+  \draw[cInkB, line width=0.9pt] ({(45.231-38)*\k},-15) -- ({(53.143-38)*\k},-15);
+  \fill[c1] ({(45.231-38)*\k},-15) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(53.143-38)*\k},-15) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(45.231-38)*\k-1.6},-15) {۴۵٫۲}; \node[anchor=west, font=\footnotesize] at ({(53.143-38)*\k+1.6},-15) {۵۳٫۱};
+  \node[anchor=east, font=\footnotesize] at (-1,-15) {تعداد فروش: ۱۳ یا ۷};
+  \draw[cInkB, line width=0.9pt] ({(44.667-38)*\k},-21) -- ({(51.333-38)*\k},-21);
+  \fill[c1] ({(44.667-38)*\k},-21) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(51.333-38)*\k},-21) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(44.667-38)*\k-1.6},-21) {۴۴٫۷}; \node[anchor=west, font=\footnotesize] at ({(51.333-38)*\k+1.6},-21) {۵۱٫۳};
+  \node[anchor=east, font=\footnotesize] at (-1,-21) {ساعت کار هر دستگاه};
+  \draw[cInkB, line width=0.9pt] ({(44.8-38)*\k},-27) -- ({(51.2-38)*\k},-27);
+  \fill[c1] ({(44.8-38)*\k},-27) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(51.2-38)*\k},-27) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(44.8-38)*\k-1.6},-27) {۴۴٫۸}; \node[anchor=west, font=\footnotesize] at ({(51.2-38)*\k+1.6},-27) {۵۱٫۲};
+  \node[anchor=east, font=\footnotesize] at (-1,-27) {آماده‌سازی};
+  \draw[cInkB, line width=0.9pt] ({(47-38)*\k},-33) -- ({(49-38)*\k},-33);
+  \fill[c1] ({(47-38)*\k},-33) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(49-38)*\k},-33) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(47-38)*\k-1.6},-33) {۴۷٫۰}; \node[anchor=west, font=\footnotesize] at ({(49-38)*\k+1.6},-33) {۴۹٫۰};
+  \node[anchor=east, font=\footnotesize] at (-1,-33) {حمل و راه‌اندازی};
+  \draw[cInkB, line width=0.9pt] ({(47.2-38)*\k},-39) -- ({(48.8-38)*\k},-39);
+  \fill[c1] ({(47.2-38)*\k},-39) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(48.8-38)*\k},-39) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(47.2-38)*\k-1.6},-39) {۴۷٫۲}; \node[anchor=west, font=\footnotesize] at ({(48.8-38)*\k+1.6},-39) {۴۸٫۸};
+  \node[anchor=east, font=\footnotesize] at (-1,-39) {اتاق و بیمه};
+  \draw[cInkB, line width=0.9pt] ({(47.333-38)*\k},-45) -- ({(48.667-38)*\k},-45);
+  \fill[c1] ({(47.333-38)*\k},-45) circle (1.15); \draw[c2, fill=white, line width=1.1pt] ({(48.667-38)*\k},-45) circle (1.15);
+  \node[anchor=east, font=\footnotesize] at ({(47.333-38)*\k-1.6},-45) {۴۷٫۳}; \node[anchor=west, font=\footnotesize] at ({(48.667-38)*\k+1.6},-45) {۴۸٫۷};
+  \node[anchor=east, font=\footnotesize] at (-1,-45) {ضمانت};
+  \draw[cInk, line width=1pt] ({(48-38)*\k},4) -- ({(48-38)*\k},-51); \node[anchor=south, font=\footnotesize] at ({(48-38)*\k},4) {فرض‌های داستان: ۴۸};
+  \draw[sLimit] ({(58-38)*\k},4) -- ({(58-38)*\k},-51); \node[anchor=south, font=\footnotesize] at ({(58-38)*\k},4) {قیمت گروه: ۵۸};
+  \node[anchor=north, text=cInkB] at (44,-56) {کمترین قیمت هر دستگاه (هزار یورو)};
+\end{tikzpicture}}
+\end{document}

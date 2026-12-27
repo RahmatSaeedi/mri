@@ -1,0 +1,12 @@
+flux quantum 2.0678e-15 Wb
+B 0.05: vortices per um2 24, spacing 218.5 nm
+B 1: vortices per um2 484, spacing 48.9 nm
+B 3: vortices per um2 1451, spacing 28.2 nm
+B 5.12: vortices per um2 2476, spacing 21.6 nm
+across a filament of 60 um: 2778; in its section 7.00e+06
+Jc(5.12 T, 4.2 K) 2846 A/mm2, pinning force 14.6 GN/m3, over weight 2.44e+05
+force on one vortex per metre 5.89e-06 N/m
+vortices moving 1 mm/s at 5.12 T: E 5.12 mV/m, magnet 389 V, heat 14.6 MW/m3
+coherence length for 14.5 T: 4.8 nm
+largest pinning force 14.9 GN/m3 at 4.15 T = 0.39 Bc2 (alpha/(alpha+beta) =
+    0.39); Bc2(4.2) 10.68 T

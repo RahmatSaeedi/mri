@@ -1,0 +1,15 @@
+body/cm      tissue        spread  lowest  highest (over the mean)
+38 x 24  3 T muscle         0.33    0.43    1.91
+38 x 24  3 T, 0.5 S/m, 50   0.25    0.53    1.65
+38 x 24  3 T, 0.3 S/m, 40   0.21    0.55    1.35
+34 x 22  3 T thin body      0.28    0.52    1.74
+44 x 30  3 T large body     0.40    0.33    2.10
+38 x 24  1.5 T muscle       0.17    0.74    1.51
+38 x 24  3 T oil            0.03    0.92    1.05
+round body of the same area: lowest on the way out at 0, 15 ... 90 degrees:
+    0.70 0.71 0.70 0.70 0.70 0.70 0.70
+ellipse: lowest on the way out at 0, 15 ... 90 degrees: 0.83 0.83 0.80 0.69
+    0.57 0.48 0.44
+wrong sense: mean 0.73, centre 0.485
+with the mean at 30 degrees: lowest 13, highest 57 degrees
+  darkest point: x = -1.0, y = 6.0 cm

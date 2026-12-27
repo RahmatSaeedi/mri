@@ -1,0 +1,18 @@
+% Chapter 75: one machine, four sentences about its purpose
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % magnet on a bench, seen from the end
+  \draw[cInkB, line width=0.8pt, fill=cFill] (-21,-24) rectangle (21,-20);
+  \draw[cInkB, line width=0.8pt] (-19,-24) -- (-19,-36) (19,-24) -- (19,-36);
+  \draw[c1, line width=1pt, fill=c1!12] (0,-5) circle (15); \draw[c1, line width=1pt, fill=white] (0,-5) circle (9.5);
+  \draw[cInkB, fill=c3!18] (0,-5) circle (5); \node[font=\footnotesize] at (0,-5) {فانتوم};
+  \draw[cInkB, line width=0.8pt, fill=cFill] (-12,-20) rectangle (12,-18.6);
+  \node[anchor=north, align=center] at (0,-25) {دستگاه رومیزی،\\ ۵۰ میلی‌تسلا};
+  \tikzset{card/.style={blk, text width=43mm, minimum height=17mm, fill=white, draw=c4}}
+  \node[card] (a) at (48,2) {\textbf{جمله ۱}\\ وسیله آموزش دانشگاه،\\ فقط با فانتوم};
+  \node[card] (b) at (48,-26) {\textbf{جمله ۲}\\ پژوهش روی داوطلب};
+  \node[card] (c) at (-48,2) {\textbf{جمله ۳}\\ تصویر برای تشخیص\\ در بیمارستان};
+  \node[card] (d) at (-48,-26) {\textbf{جمله ۴}\\ فقط نرم‌افزار بهتر کردن\\ تصویر بیمار از دستگاه دیگر،\\ برای رادیولوژیست};
+\end{tikzpicture}}
+\end{document}

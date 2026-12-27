@@ -1,0 +1,22 @@
+% Chapter 56: answer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \foreach \m in {1,...,10} { \foreach \p in {1,...,25} {
+      \pgfmathtruncatemacro{\r}{25*(\m-1)+\p}
+      \pgfmathtruncatemacro{\d}{\r>160 ? 3 : (\r>80 ? 2 : 1)}
+      \pgfmathtruncatemacro{\g}{\r>140 ? 1 : 0}
+      \pgfmathtruncatemacro{\z}{(\d==3 || (\m==3 && \p==9)) ? 1 : 0}
+      \pgfmathtruncatemacro{\w}{(\d==2 && \g==1) ? 1 : 0}
+      \ifnum\z=1 \fill[c5!60] (\m*10,\p*2) rectangle ++(8,2);\else\fill[cFill] (\m*10,\p*2) rectangle ++(8,2);\fi
+      \ifnum\w=1 \fill[pattern=north east lines, pattern color=c4] (\m*10,\p*2) rectangle ++(8,2);\fi
+      \draw[white, line width=0.3pt] (\m*10,\p*2) rectangle ++(8,2); } }
+
+  \foreach \m in {1,...,10} {\draw[cInkB, line width=0.6pt] (\m*10,2) rectangle ++(8,50); \node[anchor=north] at (\m*10+4,1) {$\m$};}
+  \foreach \m/\n in {3/1,7/15,8/25,9/25,10/25} \node[anchor=south, text=cInk] at (\m*10+4,52.5) {$\n$};
+  \node[anchor=south, text=cInkB] at (59,58) {تعداد حلقه با مکعب د};
+  \node[anchor=north, text=cInkB] at (59,-5) {شماره آهنربا};
+  \fill[c5!60] (4,-19) rectangle ++(6,4); \node[anchor=west] at (11,-17) {مکعب د: حلقه عوض می‌شود};
+  \fill[pattern=north east lines, pattern color=c4] (58,-19) rectangle ++(6,4); \node[anchor=west] at (65,-17) {مکعب ج با چسب دوم: حلقه می‌ماند};
+\end{tikzpicture}}
+\end{document}

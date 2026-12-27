@@ -1,0 +1,16 @@
+% Chapter 73 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=36mm, minimum height=20mm] (a) at (114mm,0) {بافت\\{\footnotesize\color{cInkB}آب، بخش‌ها، تبادل}\\{\footnotesize\color{cInkB}خون و اکسیژن}};
+  \node[blkC, minimum width=42mm, minimum height=20mm] (b) at (66mm,0) {چهار اندام\\{\footnotesize\color{cInkB}مغز، قلب}\\{\footnotesize\color{cInkB}شکم، مفصل}};
+  \node[blkB, minimum width=36mm, minimum height=20mm] (c) at (18mm,0) {انسان\\{\footnotesize\color{cInkB}پراکندگی میان آدم‌ها}\\{\footnotesize\color{cInkB}بیمار روی تخت}};
+  \node[blkD, minimum width=44mm, minimum height=15mm] (d) at (66mm,-28mm) {پاسخ مچ پا\\{\footnotesize\color{cInkB}سه اندازه‌گیری}};
+  \node[blkWarn, minimum width=36mm, minimum height=15mm] (e) at (18mm,-28mm) {درس تکمیلی\\{\footnotesize\color{cInkB}فلز کنار بافت}};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) |- (d.east);
+  \draw[flow] (b.south) -- (d.north);
+  \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

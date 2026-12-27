@@ -1,0 +1,11 @@
+window, FWHM and first zero in units of 1/(2kmax), ratio to rect, largest side
+    lobe dB, overshoot of a step
+rect      1.207 1 1.00  -13.3   8.95 %
+hann      2.000 2 1.66  -31.5   0.64 %
+hamming   1.815 2 1.50  -42.7   0.20 %
+blackman  2.299 3 1.90  -58.1   0.02 %
+Si(pi) = 1.8519; 1/2 + Si(pi)/pi = 1.0895; then 0.9514
+edge at kmax 0.5 /mm: x = 1 mm 1.0895, 2 mm 0.9514, 3 mm 1.0331
+edge at kmax 1 /mm: x = 0.5 mm 1.0895, x = 1 mm 0.9514
+Hann, kmax 0.5: 0.5 mm 0.737, 1 mm 0.908
+10-90 % width of the edge: rect 0.89, hann 1.94

@@ -1,0 +1,16 @@
+white: T2/T1 0.083, best angle 32, signal at 45: 0.095, top 0.5 sqrt(T2/T1) M0
+    0.101
+grey: T2/T1 0.068, best angle 29, signal at 45: 0.096, top 0.5 sqrt(T2/T1) M0
+    0.107
+CSF: T2/T1 0.465, best angle 69, signal at 45: 0.303, top 0.5 sqrt(T2/T1) M0
+    0.341
+fat: T2/T1 0.179, best angle 46, signal at 45: 0.190, top 0.5 sqrt(T2/T1) M0
+    0.190
+lesion: T2/T1 0.092, best angle 34, signal at 45: 0.119, top 0.5 sqrt(T2/T1)
+    M0 0.125
+50 mT, TR 10, 60 deg: white 0.205  grey 0.225  CSF 0.326  fat 0.350  lesion
+    0.224
+band spacing: TR 5 200 Hz, TR 10 100 Hz; white at the band 0.005, at 60 Hz
+    0.071
+largest of two: lowest 0.080 against 0.095; one image lowest 0.005
+spoiled, same TR, best angle: white 0.038; CSF 0.024

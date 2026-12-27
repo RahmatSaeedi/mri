@@ -1,0 +1,18 @@
+% Band of the pulse, line of the Larmor frequency, slab.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=112mm, height=72mm, xmin=-30, xmax=30, ymin=-14, ymax=14, xlabel={$z$ ($\mathrm{mm}$)}, ylabel={بسامد لارمور نسبت به مرجع ($\mathrm{kHz}$)}, clip=false]
+    \fill[c2!18] (axis cs:-30,7.45) rectangle (axis cs:30,9.58);
+    \fill[c3!25] (axis cs:17.5,-14) rectangle (axis cs:22.5,14);
+    \addplot[sInk, domain=-30:30, samples=2] {0.42577*x};
+    \draw[c2, densely dashed, line width=0.8pt] (axis cs:-30,8.515) -- (axis cs:20,8.515);
+    \node[anchor=south, text=cInk] at (axis cs:-13,9.6) {باند پالس، $2.13\ \mathrm{kHz}$};
+    \node[anchor=south, text=cInk] at (axis cs:20,14.2) {برش، $5\ \mathrm{mm}$};
+    \node[anchor=west, text=cInk] at (axis cs:-12,-9) {شیب خط: $\bar\gamma G=0.426\ \mathrm{kHz/mm}$};
+    \node[anchor=north, text=cInk] at (axis cs:-13,6) {بسامد حامل: $+8.5\ \mathrm{kHz}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:-15,6.2) -- (axis cs:-13,8.4);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

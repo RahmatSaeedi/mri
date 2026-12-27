@@ -1,0 +1,15 @@
+% Chapter 72: chance that one, two, three parts are on order
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=104mm, height=41mm, scale only axis, xmin=0, xmax=3, ymin=0, ymax=100, xtick={0,.5,1,1.5,2,2.5,3}, xticklabels={۰,۰٫۵,۱,۱٫۵,۲,۲٫۵,۳}, ytick={0,20,40,60,80,100},
+    xlabel={میانگین تعداد قطعه در راه}, ylabel={احتمال، درصد}]
+    \addplot[s1] table[col sep=comma, x=mu, y=one] {data/ch72-copies.csv};
+    \addplot[s2] table[col sep=comma, x=mu, y=two] {data/ch72-copies.csv};
+    \addplot[s3] table[col sep=comma, x=mu, y=three] {data/ch72-copies.csv};
+    \node[note, anchor=south east] at (axis cs:.98,68) {دست‌کم یک};
+    \node[note, anchor=south east] at (axis cs:1.75,54) {دست‌کم دو};
+    \node[note, anchor=north west] at (axis cs:2.15,33) {دست‌کم سه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

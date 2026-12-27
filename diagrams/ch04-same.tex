@@ -1,0 +1,12 @@
+% Two oscillations with the same samples.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=58mm, xmin=0, xmax=10, ymin=-1.15, ymax=1.3, xtick={0,1,...,10}, ytick={-1,0,1}, xlabel={زمان ($\mathrm{ms}$)}, ylabel={بخش حقیقی}]
+    \addplot[s1, line width=0.8pt, dash pattern=on 3pt off 1.5pt] table[col sep=comma, x=t, y=fast] {data/ch04-same.csv};
+    \addplot[s4, solid, line width=1.4pt] table[col sep=comma, x=t, y=slow] {data/ch04-same.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, cInk] table[col sep=comma, x=t, y=s] {data/ch04-same-points.csv};
+    \legend{$-820\ \mathrm{Hz}$, $180\ \mathrm{Hz}$, نمونه‌ها}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

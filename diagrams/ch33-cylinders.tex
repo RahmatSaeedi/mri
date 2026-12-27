@@ -1,0 +1,19 @@
+% Two shifted cylinders with opposite currents: a uniform field in the common part, a cosine layer at the rim.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\r{17}\def\s{3.2}
+
+  \fill[c2!35, even odd rule] (\s mm,0) circle (\r mm) (-\s mm,0) circle (\r mm);
+  \begin{scope} \clip (\s mm,0) circle (\r mm); \fill[white] (-\s mm,0) circle (\r mm); \end{scope}
+  \draw[c2, line width=1pt] (\s mm,0) circle (\r mm); \draw[c1, line width=1pt, densely dashed] (-\s mm,0) circle (\r mm);
+  \fill[c2] (\s mm,0) circle (0.8mm); \fill[c1] (-\s mm,0) circle (0.8mm);
+  \foreach \x in {-8,0,8} \draw[->, cInk, line width=1pt] (\x mm,10.5mm) -- (\x mm,3mm);
+  \node at (0,-9mm) {$\mathbf B$ یکسان};
+  \foreach \y in {-6,0,6} {\draw[cInk, fill=white, line width=0.6pt] (17mm,\y mm) circle (1.3mm); \fill[cInk] (17mm,\y mm) circle (0.45mm);
+    \draw[cInk, fill=white, line width=0.6pt] (-17mm,\y mm) circle (1.3mm); \draw[cInk, line width=0.6pt] (-17.9mm,\y mm-0.9mm) -- ++(1.8mm,1.8mm) (-17.9mm,\y mm+0.9mm) -- ++(1.8mm,-1.8mm);}
+  \draw[cInkB, line width=0.4pt] (18.5mm,3mm) -- (26mm,3mm) node[right, align=right] {جریان باقی‌مانده\\به سوی شما};
+  \draw[cInkB, line width=0.4pt] (-18.5mm,3mm) -- (-26mm,3mm) node[left, align=right] {جریان باقی‌مانده\\به سوی مقابل};
+  \draw[cInkB, line width=0.4pt] (\s mm,0) -- (12mm,-21mm) node[below right, inner sep=0.5mm] {محور استوانه اول}; \draw[cInkB, line width=0.4pt] (-\s mm,0) -- (-12mm,-21mm) node[below left, inner sep=0.5mm] {محور استوانه دوم};
+\end{tikzpicture}}
+\end{document}

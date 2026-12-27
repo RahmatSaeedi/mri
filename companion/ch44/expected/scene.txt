@@ -1,0 +1,5 @@
+file 1: (64, 128), file 2: (101, 128); noise of one part of a sample / s(0):
+    1.82e-03
+big tube / water: lines 1.496; spokes rounded and added 1.039
+empty tube / water: lines 0.095; spokes rounded and added 0.829
+largest number of samples in one cell 303

@@ -1,0 +1,14 @@
+% SNR against the readout time in units of T2*.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=100mm, height=58mm, xmin=0, xmax=3, ymin=0, ymax=1.7, xtick={0,0.5,1,1.5,2,2.5,3}, ytick={0,0.5,1,1.5}, xlabel={مدت ثبت تقسیم بر $T_2^{*}$}, ylabel={نسبت سیگنال به نوفه}, clip=true]
+    \addplot[sLimit] table[col sep=comma, x=u, y=r] {data/ch15-best.csv};
+    \addplot[s1] table[col sep=comma, x=u, y=s] {data/ch15-best.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, c2] coordinates {(0.449,0.883)};
+    \node[anchor=west, text=cInk] at (axis cs:0.52,0.8) {جعبه آب، $3.2\ \mathrm{ms}$};
+    \node[anchor=west, text=cInk] at (axis cs:1.0,1.55) {بدون افت سیگنال};
+    \node[anchor=north, text=cInk] at (axis cs:2.4,0.72) {با افت سیگنال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

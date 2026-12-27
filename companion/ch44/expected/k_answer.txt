@@ -1,0 +1,19 @@
+lines   big 1.496, empty 0.095, rim 1.015, water 1.001, noise 0.0400
+   noise of the ratio: exact 0.0083, 150 new noisy files 0.0083, as if pixels
+    were independent 0.0083
+spokes  big 1.509, empty 0.070, rim 0.993, water 0.997, noise 0.0289
+   noise of the ratio: exact 0.0034, 150 new noisy files 0.0031, as if pixels
+    were independent 0.0060
+   difference of the two files 0.014, expected spread 0.0089
+   at equal total time: spokes 0.0042, lines 0.0083
+   region of 4 mm, no noise: lines 1.506, spokes 1.512
+   region of 6 mm, no noise: lines 1.497, spokes 1.500
+   region of 8 mm, no noise: lines 1.505, spokes 1.504
+   region of 10 mm, no noise: lines 1.499, spokes 1.501
+   region of 11 mm, no noise: lines 1.508, spokes 1.509
+the same without noise: lines 1.505, spokes 1.504; drawn by Zohreh 1.5
+pixels in the two regions: 46, 107
+root mean square difference of the two pictures without corners 0.0467 per
+    part; noise alone predicts 0.0457
+centre of the big tube, lines: x -20.0, y 18.0 mm
+centre of the big tube, spokes: x -20.0, y 18.0 mm

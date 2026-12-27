@@ -1,0 +1,8 @@
+- {id: ch71-b1, kind: bullet, text: "Author structured symptom -> cause -> remedy repair entries and a corrective-action workflow.", sections: [sec-ch71-a-finished, sec-ch71-h-entry, sec-ch71-i-finding, sec-ch71-j-answer, sec-ch71-k-samples]}
+- {id: ch71-b2, kind: bullet, text: "Cover part replacement and post-repair re-verification.", sections: [sec-ch71-b-touched, sec-ch71-c-allgood, sec-ch71-d-healthy, sec-ch71-e-rare, sec-ch71-g-part]}
+- {id: ch71-x1, kind: audit, text: "Old chapter: anatomy and life of an entry", sections: [sec-ch71-h-entry, sec-ch71-i-finding, sec-ch71-k-samples]}
+- {id: ch71-x2, kind: audit, text: "Old chapter: repair against workaround against corrective action", sections: [sec-ch71-f-temporary, sec-ch71-j-answer]}
+- {id: ch71-x3, kind: audit, text: "Old chapter: Poisson test of a repeated fault", sections: [sec-ch71-examples]}
+- {id: ch71-x4, kind: audit, text: "Old chapter: comparison before and after, error kinds, number of readings", sections: [sec-ch71-d-healthy, sec-ch71-derivations]}
+- {id: ch71-x5, kind: audit, text: "Old chapter: confidence interval of an entry's success", sections: [sec-ch71-i-finding, sec-ch71-derivations]}
+- {id: ch71-x6, kind: audit, text: "Old chapter: state of the field", sections: [sec-ch71-l-outside]}

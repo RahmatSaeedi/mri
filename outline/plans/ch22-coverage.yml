@@ -1,0 +1,11 @@
+- {id: ch22-b1, kind: bullet, text: "Design solenoid and actively-shielded coil sets; optimize homogeneity", sections: [sec-ch22-a-solenoid, sec-ch22-b-zonal, sec-ch22-c-pairs, sec-ch22-d-optimize, sec-ch22-e-shield]}
+- {id: ch22-b2, kind: bullet, text: "Simulate the field with an FEM/Biot-Savart solver", sections: [sec-ch22-d-optimize, sec-ch22-j-fem, sec-ch22-tools]}
+- {id: ch22-x1, kind: audit, text: "Old chapter: loop field, Gegenbauer series, finite solenoid", sections: [sec-ch22-a-solenoid, sec-ch22-c-pairs, sec-ch22-derivations]}
+- {id: ch22-x2, kind: audit, text: "Old chapter: the axis determines the volume; ppm over the sphere", sections: [sec-ch22-b-zonal, sec-ch22-derivations]}
+- {id: ch22-x3, kind: audit, text: "Old chapter: Helmholtz condition, cancelling Z2 with a pair", sections: [sec-ch22-c-pairs, sec-ch22-examples]}
+- {id: ch22-x4, kind: audit, text: "Old chapter: least squares, sensitivity matrix, conditioning, regularization", sections: [sec-ch22-d-optimize, sec-ch22-i-tolerance]}
+- {id: ch22-x5, kind: audit, text: "Old chapter: active shielding, dipole cancellation, price of the shield", sections: [sec-ch22-e-shield, sec-ch22-derivations, sec-ch22-examples]}
+- {id: ch22-x6, kind: audit, text: "Old chapter: peak field and load line", sections: [sec-ch22-f-peak]}
+- {id: ch22-x7, kind: audit, text: "Old chapter: magnetic pressure, hoop stress, axial force", sections: [sec-ch22-g-forces]}
+- {id: ch22-x8, kind: audit, text: "Old chapter: energy, inductance, charging", sections: [sec-ch22-h-energy]}
+- {id: ch22-x9, kind: audit, text: "Old chapter: FEM cross-check and its pitfalls", sections: [sec-ch22-j-fem]}

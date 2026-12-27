@@ -1,0 +1,14 @@
+% Chapter 14 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \node[blkC, minimum width=46mm, minimum height=19mm] (a) at (52mm,0) {انتخاب برش\\{\footnotesize\color{cInkB}باند پالس، گرادیان، بسامد حامل}};
+  \node[blkB, minimum width=46mm, minimum height=19mm] (b) at (0,0) {زاویه‌های کوچک\\{\footnotesize\color{cInkB}تبدیل فوریه، بازفازسازی،}\\{\footnotesize\color{cInkB}سینک پنجره‌دار}};
+  \node[blkB, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0) {زاویه‌های بزرگ\\{\footnotesize\color{cInkB}دو چندجمله‌ای، پالس ۱۸۰ درجه}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (d) at (-52mm,-28mm) {خطای مکان\\{\footnotesize\color{cInkB}چربی، دما، چند برش}};
+  \node[blkWarn, minimum width=46mm, minimum height=19mm] (e) at (0,-28mm) {گرما و حد آن\\{\footnotesize\color{cInkB}انرژی پالس، SAR}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (f) at (52mm,-28mm) {پالس نهایی\\{\footnotesize\color{cInkB}برای هر دو دستگاه}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,5 @@
+- {id: A-280, chapter: 14, date: "2026-12-24", text: "Body transmit coil of the clinical design gives at most 15 uT (rotating component). Design assumption, below the 24 uT cap of the conditioned mode at 3 T (MHRA 2026, table A2.5)."}
+- {id: A-281, chapter: 14, date: "2026-12-24", text: "Water tubes 100 mm long; plastic plug of 10 mm in the middle of one tube, no signal. Chosen for teaching."}
+- {id: A-282, chapter: 14, date: "2026-12-24", text: "Clinical protocol: 20 slices of 5 mm, 16 refocusing pulses, TR 4 s, design limit B1+rms 2 uT (Yao 2021, simulated models at 3 T). Design choice, no approval."}
+- {id: A-283, chapter: 14, date: "2026-12-24", text: "Specific heat of the body 3.5 kJ/kg/K, no cooling, for the feeling of 2 W/kg only. Rounded teaching value."}
+- {id: A-284, chapter: 14, date: "2026-12-24", text: "Crosstalk: 9 slices, Hann sinc 90 degrees, TBW 4, T1 840 ms, transverse magnetization destroyed before each pulse."}

@@ -1,0 +1,7 @@
+round long body, B1+ = 1.82 uT turning, E = w B1 r;  muscle and 0.5 S/m
+r =    0 cm:    0.0 V/m,   0.00 W/kg,   0.00 W/kg
+r =    5 cm:   73.0 V/m,   1.76 W/kg,   1.22 W/kg
+r =   10 cm:  146.1 V/m,   7.04 W/kg,   4.89 W/kg
+r =   15 cm:  219.1 V/m,  15.83 W/kg,  11.01 W/kg
+with waves, over the hand value for the same field in the middle: 5 cm 0.87,
+    10 cm 0.66, 15 cm 0.69

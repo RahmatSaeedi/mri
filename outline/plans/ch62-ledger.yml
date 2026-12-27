@@ -1,0 +1,5 @@
+- {id: A-940, chapter: 62, date: "2026-12-24", text: "Story: log of 500 mornings of the bench stop channels (A 5, B 6, both 4; two stuck pulses). Invented for teaching, labelled in the data table."}
+- {id: A-941, chapter: 62, date: "2026-12-24", text: "Group's own criterion for the bench machine: both channels found dead on fewer than 1 in 10,000 mornings; says nothing about people."}
+- {id: A-942, chapter: 62, date: "2026-12-24", text: "Common share 0.1 (0.05 staggered) from NUREG/CR-5485 screening values for power plants; 90 % self-revealing is assumed separately for own and for common failures; the goal needs more than two thirds of the common ones (66.7 %)."}
+- {id: A-943, chapter: 62, date: "2026-12-24", text: "Inputs of the risk estimate (0.1, 0.005, 0.5, 0.1; times and over 10) are assumed; matrix colours are an example."}
+- {id: A-944, chapter: 62, date: "2026-12-24", text: "Supply limited to 1 kW at 3 T: DC to RF efficiency 0.73, twelve modules of chapter 35, 1 dB cable loss, 0.6 into a body of 75 kg; whole body mean only."}

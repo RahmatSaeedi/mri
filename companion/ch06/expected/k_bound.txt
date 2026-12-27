@@ -1,0 +1,18 @@
+equal repeats: best dt/T2 1.1089, error*SNR 2.878; bound at SNR 10: 0.288
+free repeats: best dt/T2 1.2785, first echo gets 0.218, error*SNR 2.539
+dt 20 ms, T2 100, SNR 10: 0.789
+dt 50 ms, T2 100, SNR 10: 0.386
+dt 110 ms, T2 100, SNR 10: 0.288
+dt 200 ms, T2 100, SNR 10: 0.373
+dt 300 ms, T2 100, SNR 10: 0.670
+SNR for 5 %: 57.6, repeats x 33
+dt 110, true T2 20: 4.4;  T2 300: 0.479
+simulation / bound at SNR 100, dt 20..250: 1.024 1.008 1.006 1.002 1.000 1.001
+    1.001 1.006
+SNR 5: no answer 0.0568; median 107; middle 68 % from 61 to 230; bound +- 58
+SNR 10: no answer 0.0004; median 100; middle 68 % from 75 to 135; bound +- 29
+SNR 20: no answer 0.0000; median 100; middle 68 % from 87 to 116; bound +- 14
+8 echoes, T2 60, first echo 10 ms: uniform 10..200 115.5; uniform 10..140
+    108.5; 4+4 102.0; 2+6 90.2 (units sigma/S0 ms)
+0.8 times the mean, error^2 / sigma^2: A=0 0.64, A=sigma 0.68, 2 sigma 0.80, 3
+    sigma 1.00

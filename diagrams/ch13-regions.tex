@@ -1,0 +1,33 @@
+% Used part of k-space (top) and the image from it (bottom): all data, centre only, outer part only.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(0mm,51mm)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-4, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-data.csv};
+  \end{axis}
+  \begin{axis}[at={(0mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=2]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-reg-all.csv};
+  \end{axis}
+  \draw[flow] (22.5mm,50.5mm) -- (22.5mm,45.5mm);
+  \node at (22.5mm,-5mm) {همه داده‌ها};
+  \begin{axis}[at={(50mm,51mm)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-4, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-data.csv};
+    \fill[white, even odd rule] (axis cs:-65,-65) rectangle (axis cs:63,63) (axis cs:-17,-17) rectangle (axis cs:15,15);
+  \end{axis}
+  \begin{axis}[at={(50mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=2]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-reg-in.csv};
+  \end{axis}
+  \draw[flow] (72.5mm,50.5mm) -- (72.5mm,45.5mm);
+  \node at (72.5mm,-5mm) {فقط مرکز};
+  \begin{axis}[at={(100mm,51mm)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-4, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-data.csv};
+    \fill[white] (axis cs:-17,-17) rectangle (axis cs:15,15);
+  \end{axis}
+  \begin{axis}[at={(100mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-1, point meta max=1]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-reg-out.csv};
+  \end{axis}
+  \draw[flow] (122.5mm,50.5mm) -- (122.5mm,45.5mm);
+  \node at (122.5mm,-5mm) {فقط کناره‌ها};
+  \node[anchor=east] at (-2mm,73.5mm) {داده}; \node[anchor=east] at (-2mm,22.5mm) {تصویر};
+\end{tikzpicture}}
+\end{document}

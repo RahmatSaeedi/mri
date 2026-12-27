@@ -1,0 +1,51 @@
+50 mT: coil 26.6 mohm, head 4.46 mohm; equal noise at 0.159 T
+  sigma halved: 0.25 T; doubled 0.10 T
+   0.05 T: ['0.02665', '0.004457'] ohm, exponent 1.64, SNR/SNR(3T) 0.00650
+   0.20 T: ['0.05329', '0.07131'] ohm, exponent 1.31, SNR/SNR(3T) 0.05134
+   1.50 T: ['0.1459', '4.011'] ohm, exponent 1.02, SNR/SNR(3T) 0.49460
+   3.00 T: ['0.2064', '16.04'] ohm, exponent 1.01, SNR/SNR(3T) 1.00000
+  SNR ratio 3 T / 50 mT: 154; per root time 90
+with capacitors (Q 1000): coil 0.037 and 0.82 ohm, equal noise 0.24 T, ratio
+    175
+readout pixel: 213 and 1703 Hz, noise ratio 2.83
+field: time for the same image (min), SAR ratio, fat-water (Hz)
+  1.5 T: 12.00  1.0  217
+  3.0 T: 3.88  4.0  434
+  7.0 T: 0.97  21.8  1013
+  smallest field for 5 min: 2.57 T
+deviation of the clinical design: diameter, p-p, RMS surface, RMS volume,
+    ratio
+  20 cm:    0.128   0.028   0.018   7.3
+  30 cm:    0.547   0.119   0.060   9.1
+  40 cm:    3.300   1.077   0.414   8.0
+  45 cm:    9.298   3.236   1.203   7.7
+  50 cm:   31.418   8.959   3.282   9.6
+  single term of order 2: p-p/RMS 3.35 surface, 5.12 volume
+  single term of order 4: p-p/RMS 4.29 surface, 8.21 volume
+  single term of order 8: p-p/RMS 5.81 surface, 14.63 volume
+  slope on the axis at 10.0 cm:     3.4 ppm/m, 3 mm: 1.32 Hz, sinc at 30 ms
+    0.997
+  slope on the axis at 20.0 cm:   -76.7 ppm/m, 3 mm: 29.39 Hz, sinc at 30 ms
+    0.131
+  slope on the axis at 22.5 cm:  -296.3 ppm/m, 3 mm: 113.50 Hz, sinc at 30 ms
+    0.089
+0.1 ppm/h: resistance 2.46 nohm; 12.8 Hz/h; one year 877 ppm
+ghost for phase 0.02 rad: 0.0200 (alternating) 0.0100 (sine)
+  0.02 rad at TE 30 ms: 0.106 Hz = 0.83 ppb
+screening: main coils alone S=0.031 (m=4.962e+06, W=7.68 MJ); shielded S=0.987
+    (m=9.525e+04, W=11.06 MJ)
+bench: 0.1 pixel = 4000 nT, 3.1 m; 1000 nT at 6 m gives 18.1 m; moment of the
+    lift 625 A m2
+field of the magnet on its axis at 6, 10, 15 m: 173, 25, 6 uT
+echo train: 15.6 Hz per pixel; 0.1 pixel = 37 nT; lift beyond 15.0 m
+stray field of the clinical design (read from Ch 22)
+  0.5 mT, axis: 4.71 m
+  0.5 mT, middle plane: 2.742 m
+  0.9 mT, axis: 4.161 m
+  0.9 mT, middle plane: 2.558 m
+  0.9 mT: ends 1.64 m above the lower floor (1.26 m below its ceiling), rises
+    0.36 m above the upper floor
+  0.5 mT: ends 1.46 m above the lower floor (1.44 m below its ceiling), rises
+    0.54 m above the upper floor
+  main coils alone: 0.9 mT at 10.3 m, 0.5 mT at 12.6 m
+bench, all magnets parallel: m=10345 A m2, 0.5 mT 1.61 m, 0.9 mT 1.32 m

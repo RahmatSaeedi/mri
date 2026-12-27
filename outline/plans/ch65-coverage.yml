@@ -1,0 +1,11 @@
+- {id: ch65-b1, kind: bullet, text: "Cover quench behavior, the emergency rundown unit (ERDU), oxygen-deficiency monitoring.", sections: [sec-ch65-a-silent, sec-ch65-c-warm, sec-ch65-g-monitor, sec-ch65-i-button]}
+- {id: ch65-b2, kind: bullet, text: "Manage asphyxiation/cold hazards, quench venting, and field labeling.", sections: [sec-ch65-b-short, sec-ch65-d-leak, sec-ch65-e-mix, sec-ch65-f-room, sec-ch65-h-cold, sec-ch65-j-answer, sec-ch65-l-bench]}
+- {id: ch65-x1, kind: audit, text: "Old chapter: gas from liquid, expansion ratio, vent rate", sections: [sec-ch65-b-short, sec-ch65-k-small, sec-ch65-data]}
+- {id: ch65-x2, kind: audit, text: "Old chapter: pressure loss of the vent pipe, choked flow, size", sections: [sec-ch65-b-short, sec-ch65-c-warm, sec-ch65-derivations]}
+- {id: ch65-x3, kind: audit, text: "Old chapter: mixing model, transient oxygen, ventilation balance", sections: [sec-ch65-f-room, sec-ch65-g-monitor]}
+- {id: ch65-x4, kind: audit, text: "Old chapter: physiology table, ODH classes", sections: [sec-ch65-f-room, sec-ch65-g-monitor]}
+- {id: ch65-x5, kind: audit, text: "Old chapter: sensors, lag, alarm levels, fail safe, two sensors", sections: [sec-ch65-g-monitor]}
+- {id: ch65-x6, kind: audit, text: "Old chapter: cold burns, brittleness, contraction, enriched air", sections: [sec-ch65-h-cold]}
+- {id: ch65-x7, kind: audit, text: "Old chapter: emergency unit, loop, battery, test, three buttons", sections: [sec-ch65-i-button]}
+- {id: ch65-x8, kind: audit, text: "Old chapter: failure table, fault tree, repair entries", sections: [sec-ch65-a-silent, sec-ch65-j-answer, sec-ch65-examples]}
+- {id: ch65-x9, kind: audit, text: "Old chapter: field zones and labels", sections: [sec-ch65-j-answer, sec-ch65-l-bench]}

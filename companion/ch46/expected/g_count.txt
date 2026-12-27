@@ -1,0 +1,13 @@
+share of 100 objects found again (error under 1 %), 64 pixels
+2 pixels not zero: 8 samples 94, 12 samples 100, 16 samples 100, 24 samples
+    100, 32 samples 100, 40 samples 100, 48 samples 100
+4 pixels not zero: 8 samples 11, 12 samples 70, 16 samples 99, 24 samples 100,
+    32 samples 100, 40 samples 100, 48 samples 100
+8 pixels not zero: 8 samples 0, 12 samples 0, 16 samples 7, 24 samples 95, 32
+    samples 100, 40 samples 100, 48 samples 100
+16 pixels not zero: 8 samples 0, 12 samples 0, 16 samples 0, 24 samples 0, 32
+    samples 42, 40 samples 99, 48 samples 100
+every second sample (32), 1 pixels not zero: 0
+every second sample (32), 2 pixels not zero: 0
+every second sample (32), 4 pixels not zero: 0
+8 pixels not zero, 16 samples, program told that the object is real: 90

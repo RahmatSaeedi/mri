@@ -1,0 +1,12 @@
+- {id: ch15-b1, kind: bullet, text: "Explain frequency/phase encoding and Cartesian/radial/spiral/EPI trajectories.", sections: [sec-ch15-b-timing, sec-ch15-e-zigzag, sec-ch15-h-paths]}
+- {id: ch15-b2, kind: bullet, text: "Relate trajectory to sampling and image properties.", sections: [sec-ch15-e-zigzag, sec-ch15-g-delay, sec-ch15-h-paths]}
+- {id: ch15-x1, kind: audit, text: "Old chapter: amplitude and slew limits, shortest trapezoid or triangle, critical area", sections: [sec-ch15-a-pulse]}
+- {id: ch15-x2, kind: audit, text: "Old chapter: readout budget with ramps, prephasing area, phase-encoding pulse", sections: [sec-ch15-b-timing]}
+- {id: ch15-x3, kind: audit, text: "Old chapter: bandwidth, chemical shift, SNR", sections: [sec-ch15-d-bandwidth]}
+- {id: ch15-x4, kind: audit, text: "Old chapter: gradient moments and flow compensation", sections: [sec-ch15-j-moment]}
+- {id: ch15-x5, kind: audit, text: "Old chapter: nerve stimulation", sections: [sec-ch15-f-nerve]}
+- {id: ch15-x6, kind: audit, text: "Old chapter: eddy currents, delay, trajectory measurement, half-field ghost", sections: [sec-ch15-g-delay]}
+- {id: ch15-x7, kind: audit, text: "Old chapter: spiral regimes, radial and spiral density, point spread of a disc", sections: [sec-ch15-h-paths, sec-ch15-derivations]}
+- {id: ch15-x8, kind: audit, text: "Old chapter: concomitant field, acoustic noise, duty cycle", sections: [sec-ch15-i-field]}
+- {id: ch15-x9, kind: audit, text: "New: spoiler, crusher and rewinder gradients", sections: [sec-ch15-c-spoil]}
+- {id: ch15-x10, kind: audit, text: "Old chapter: three-dimensional encoding, order of lines", sections: [sec-ch15-exercises, sec-ch15-h-paths]}

@@ -1,0 +1,16 @@
+% Unrolled ladder, high-pass: mesh currents.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{circuitikz}[>=Stealth, font=\small, line width=0.6pt]
+  \ctikzset{bipoles/length=8mm, inductors/scale=0.8}
+  \foreach \k in {0,1,2} {\pgfmathsetmacro{\x}{3.6*\k}
+    \draw (\x,0) to[C] (\x+1.8,0) to[L] (\x+3.6,0); \draw (\x,3) to[C] (\x+1.8,3) to[L] (\x+3.6,3);}
+  \foreach \k in {0,1,2,3} \draw (3.6*\k,3) to[L] (3.6*\k,0);
+  \draw[densely dashed] (-0.9,0) -- (0,0) (-0.9,3) -- (0,3) (10.8,0) -- (11.7,0) (10.8,3) -- (11.7,3);
+  \foreach \k/\n in {0/{J_{n-1}},1/{J_n},2/{J_{n+1}}} {\draw[->, c2, line width=1pt] (3.6*\k+1.8,1.5) ++(210:0.72) arc (210:-90:0.72); \node at (3.6*\k+1.8,1.5) {$\n$};}
+  \node[anchor=south] at (4.5,3.35) {$C$}; \node[anchor=south] at (6.3,3.35) {$L_e$}; \node[anchor=west] at (7.4,1.5) {$L_r$};
+  \node[anchor=north] at (6.6,-0.45) {حلقه انتهایی پایین}; \node[anchor=south] at (9.4,3.45) {حلقه انتهایی بالا};
+  \draw[->, c2, line width=1pt] (3.95,2.5) -- (3.95,0.5); 
+  \draw[cInkB, line width=0.4pt] (3.95,0.7) -- (2.6,-0.55) node[anchor=north] {$I_n=J_{n-1}-J_n$};
+\end{circuitikz}}
+\end{document}

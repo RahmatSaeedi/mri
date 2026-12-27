@@ -1,0 +1,28 @@
+3R = 24.94 J/(mol K) = 392.5 J/(kg K) for copper
+T (K)  c copper   c steel   c aluminium   heat from 4.2 K: copper  steel
+    (J/kg)
+   4.2    0.1093     2.065     0.307         0.00          0.0
+   6.0    0.2304     2.858     0.605         0.30          4.3
+   8.0    0.4642     4.087     1.048         0.97         11.2
+  10.0    0.8566     5.275     1.573         2.26         20.6
+  20.0    7.5061    13.452     8.854        35.96        109.1
+  40.0   57.8445    58.687    81.957       607.42        757.3
+  77.4  197.0309   205.789   350.585      5444.57       5672.6
+ 150.0  324.1122   362.093   713.031     25336.18      27372.8
+ 293.0  389.0857   470.540   942.911     77612.02      88889.8
+cold mass 4.22 to 293 K: 383.6 MJ; below 77.36 K 26.02 MJ = 0.0678; latent
+    only 149617 L
+stored energy spread over the whole cold mass: 58.2 K; after boiling 1500 L:
+    51.1 K
+  electrons 0.0109 + lattice 0.0007 = 0.0117 J/(kg K) at 1 K
+  electrons 0.0437 + lattice 0.0479 = 0.0916 J/(kg K) at 4 K
+  electrons 0.0459 + lattice 0.0554 = 0.1014 J/(kg K) at 4.2 K
+  electrons 0.1094 + lattice 0.7482 = 0.8575 J/(kg K) at 10 K
+  equal at 3.82 K
+second route NSRDS 18: copper 77.36 to 293 K 71.36 (fit 72.17); below 5.439
+    (fit 5.445) kJ/kg
+1 J/kg from 4.2 K: copper reaches 8.07 K (fit), 8.07 K (NSRDS)
+wire 8:1, 4.2 to 7.5 K: 10.6 mJ/cm3; 1 cm of our wire 0.509 mJ; copper at 293
+    K, 3.3 K: 11.5 J/cm3; same energy gives 3.05 mK
+to 6.04 K (sharing temperature of ch 22), alloy scaled with T^4: 4.3 mJ/cm3, 1
+    cm of our wire 0.20 mJ

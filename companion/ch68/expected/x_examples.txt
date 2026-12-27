@@ -1,0 +1,9 @@
+example fuse: sum 200; [(0, 10, 4, 84), (10, 20, 3, 48), (20, 1000000, 3,
+    68)]; exchange at 10: (4, 6, 84)
+exercise battery: sum 520, [(0, 36, 0, 360), (36, 48, 3, 107), (48, 1000000,
+    7, 53)], at 36 (0, 10, 360)
+example level: 1500 L, 72 to 70 % in 20 days: 1.50 L a day, 0.045 W; to 500 L
+    from 1050: 367 days if nothing changes
+fan, failure 16.5 h, planned 3 h, shape 4, mean 40: after failure 5.15
+   best 24.2 months, 2.44 h a year
+bench: field -1200 ppm/K, 2.129 MHz, 1 K: -2555 Hz

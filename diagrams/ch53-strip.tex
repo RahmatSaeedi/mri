@@ -1,0 +1,30 @@
+% Cross-section of the patient tunnel: board on two elastic strips at 45 degrees, and the swing that remains.
+\input{_preamble}
+\newcommand{\liner}{\draw[c3, line width=2.4pt] (0,0) circle (35.8);
+  \draw[c5, line width=7pt] (-25.6,-22.2) -- (-22.2,-25.6); \draw[c5, line width=7pt] (25.6,-22.2) -- (22.2,-25.6);}
+\newcommand{\board}{\fill[cFill, draw=cInkB] (-22.5,-20.5) rectangle (22.5,-15.5);
+  \fill[cInkB!45, draw=cInkB] (-22.5,-20.5) -- (-17,-20.5) -- (-21.2,-24.7) -- (-24.7,-21.2) -- (-22.5,-19) -- cycle;
+  \fill[cInkB!45, draw=cInkB] (22.5,-20.5) -- (17,-20.5) -- (21.2,-24.7) -- (24.7,-21.2) -- (22.5,-19) -- cycle;}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.92mm,y=0.92mm]
+    \liner \board
+    \draw[cInkB, densely dashed] (-23,-23) -- (0,0) -- (23,-23);
+    \fill[cInk] (0,0) circle (1);
+    \draw[flow, draw=c5, line width=1.4pt] (-19,-19) -- (-10,-10);
+    \draw[flow, draw=c5, line width=1.4pt] (19,-19) -- (10,-10);
+    \node[note, anchor=south] at (0,2) {دو خط نیرو در اینجا\\به هم می‌رسند};
+    \node[note, anchor=north] at (0,-38) {نوار فشرده می‌شود: سخت};
+  \end{scope}
+  \begin{scope}[xshift=84mm, x=0.92mm,y=0.92mm]
+    \liner
+    \begin{scope}[rotate=9]\board\end{scope}
+    \draw[cInkB, densely dashed] (0,0) -- (0,-18);
+    \draw[cInkB, densely dashed] (0,0) -- (2.8,-17.8);
+    \fill[cInk] (0,0) circle (1);
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, c5, line width=1.4pt] (-12,-9) arc[start angle=217, end angle=323, radius=15];
+    \node[note, anchor=south] at (0,2) {تخته حول همین نقطه\\تاب می‌خورد};
+    \node[note, anchor=north] at (0,-38) {نوار فقط برش می‌خورد: نرم};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

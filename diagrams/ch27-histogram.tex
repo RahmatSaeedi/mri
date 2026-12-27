@@ -1,0 +1,12 @@
+% Simulated magnets before and after shimming.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=64mm, ybar interval, xmin=0, xmax=5000, ymin=0, ymax=34, xtick={0,1000,2000,3000,4000,5000}, x tick label as interval=false, xticklabels={0,1000,2000,3000,4000,5000}, xlabel={انحراف قله‌به‌قله ($\mathrm{ppm}$)}, ylabel={تعداد آهنربا از ۴۰}]
+    \addplot[fill=c1!40, draw=c1] table[col sep=comma, x=x, y=before] {data/ch27-histogram.csv};
+    \addplot[fill=c2!45, draw=c2] table[col sep=comma, x=x, y=after] {data/ch27-histogram.csv};
+    \draw[s5] (axis cs:1600,0) -- (axis cs:1600,30); \node[font=\footnotesize, anchor=west] at (axis cs:1650,29) {حد ۱۶۰۰};
+    \node[font=\footnotesize, anchor=south] at (axis cs:680,29) {پس از شیم}; \node[font=\footnotesize, anchor=south] at (axis cs:3500,15) {پیش از شیم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 64: direct
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[font=\footnotesize\bfseries, align=center] at (102,16) {متناوب};
+  \draw[cRule, line width=.6pt, ->] (85,0) -- (119,0); \draw[cRule, line width=.6pt] (85,-9) -- (85,10);
+  \draw[s1] plot[domain=0:32, samples=80] ({85+\x},{8*sin(\x*22.5)});
+  \node[note, text=cInk, anchor=north, align=center] at (102,-11) {نوع‌های مناسب این شکل:\\$\mathrm{AC,\ A,\ F,\ B}$};
+  \node[font=\footnotesize\bfseries, align=center] at (58,16) {یکسوی تپنده};
+  \draw[cRule, line width=.6pt, ->] (41,0) -- (75,0); \draw[cRule, line width=.6pt] (41,-9) -- (41,10);
+  \draw[s2] plot[domain=0:32, samples=160] ({41+\x},{max(0,8*sin(\x*22.5))});
+  \node[note, text=cInk, anchor=north, align=center] at (58,-11) {نوع‌های مناسب این شکل:\\$\mathrm{A,\ F,\ B}$};
+  \node[font=\footnotesize\bfseries, align=center] at (14,16) {مستقیم هموار};
+  \draw[cRule, line width=.6pt, ->] (-3,0) -- (31,0); \draw[cRule, line width=.6pt] (-3,-9) -- (-3,10);
+  \draw[s5] plot[domain=0:32, samples=80] ({-3+\x},{6+0.5*sin(\x*135)});
+  \node[note, text=cInk, anchor=north, align=center] at (14,-11) {نوع‌های مناسب این شکل:\\$\mathrm{B}$};
+\end{tikzpicture}}
+\end{document}

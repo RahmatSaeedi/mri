@@ -1,0 +1,25 @@
+% Chapter 55: chain
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=25mm, minimum height=12mm, inner sep=1.5pt}}
+  \node[blkB,b] (c) at (120mm,0) {کنسول};
+  \node[blkB,b] (a) at (80mm,0) {تقویت‌کننده};
+  \node[blkB,b] (s) at (40mm,0) {سیم‌پیچ};
+  \node[blkA,b] (w) at (0mm,0) {آب};
+  \node[blkD,b] (p) at (40mm,-33mm) {پیش‌تقویت‌کننده\\و کابل};
+  \node[blkD,b] (g) at (80mm,-33mm) {بقیه گیرنده};
+  \node[blkD,b] (v) at (120mm,-33mm) {مبدل};
+  \draw[flow] (c) -- (a); \draw[flow] (a) -- (s); \draw[flow] (s) -- (w);
+  \draw[flow] (w.south) |- (p.west); \draw[flow] (p) -- (g); \draw[flow] (g) -- (v);
+  \node[note] at (100mm,-10.5mm) {دامنه $113\ \mathrm{mV}$};
+  \node[note] at (60mm,-10.5mm) {دامنه $8.0\ \mathrm{V}$};
+  \node[note] at (20mm,-10.5mm) {میدان $19.6\ \mathrm{\mu T}$};
+  \node[note] at (16mm,-39.5mm) {دامنه $67\ \mathrm{\mu V}$};
+  \node[note] at (60mm,-43.5mm) {دامنه $1.2\ \mathrm{mV}$};
+  \node[note] at (100mm,-43.5mm) {دامنه $67\ \mathrm{mV}$};
+  \node[note] at (120mm,-22.5mm) {۵۵۱ پله، نوفه ۰٫۶ پله};
+  \foreach \x/\y in {100mm/-1mm,60mm/-1mm,20mm/-1mm} \draw[cRule, line width=0.5pt] (\x,\y) -- (\x,-7.5mm);
+  \foreach \x in {60mm,100mm} \draw[cRule, line width=0.5pt] (\x,-34mm) -- (\x,-40.5mm);
+\end{tikzpicture}}
+\end{document}

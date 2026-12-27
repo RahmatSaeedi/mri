@@ -1,0 +1,17 @@
+% The passive bench switch: crossed diodes and a lumped quarter-wave line.
+\input{_preamble}
+\newcommand{\crossedh}[2]{\draw (#1+6mm,0) -- (#1+6mm,3mm) to[D, color=c2] (#1-6mm,3mm) -- (#1-6mm,0); \draw (#1-6mm,0) -- (#1-6mm,-3mm) to[D, color=c2] (#1+6mm,-3mm) -- (#1+6mm,0);}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=20mm, minimum height=9mm] (A) at (66mm,0) {تقویت‌کننده};
+  \node[blkD, minimum width=20mm, minimum height=9mm] (P) at (-66mm,0) {پیش‌تقویت‌کننده};
+  \draw (A.west) -- (48mm,0); \crossedh{42mm}{} \draw (36mm,0) -- (8mm,0) to[L, l_={$3.74\ \mu\mathrm H$}, color=cInk] (-14mm,0) -- (P.east);
+  \draw (28mm,0) to[L, color=cInk] (28mm,-17mm) node[ground]{}; \node[anchor=west] at (31mm,-10mm) {سیم‌پیچ};
+  \draw (8mm,0) to[C, color=cInk, l={$1.5\ \mathrm{nF}$}] (8mm,-17mm) node[ground]{};
+  \draw (-14mm,0) to[C, color=cInk, l_={$1.5\ \mathrm{nF}$}] (-14mm,-17mm) node[ground]{};
+  \draw (-43mm,0) -- (-43mm,-3mm); \draw (-43mm,-3mm) -- (-47mm,-3mm) to[D, color=c2] (-47mm,-14mm) -- (-43mm,-14mm);
+  \draw (-43mm,-14mm) -- (-39mm,-14mm) to[D, color=c2] (-39mm,-3mm) -- (-43mm,-3mm); \draw (-43mm,-14mm) -- (-43mm,-17mm) node[ground]{};
+  \draw[boundary] (-31mm,9mm) rectangle (23mm,-23mm); \node at (0,13mm) {به جای ۲۳ متر کابل};
+  \foreach \x in {28,8,-14,-43} \fill (\x mm,0) circle (0.7mm);
+\end{tikzpicture}}
+\end{document}

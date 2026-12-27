@@ -1,0 +1,22 @@
+first picture: A 0.77, B 0.77, C 0.78; liver 0.52
+  partner of B at y = -64.7 mm: 0.60, muscle on the other side 0.36
+test swap: 176 lines, 21.1 s, noise 0.017, liver 0.52
+   A: real (-95, 35) 0.77; ghost (-53, 4) 0.52; fat (-86, 26) 0.54
+   B: real (-30, -3) 0.52; ghost (12, -34) 0.60; fat (-21, -12) 0.52
+   C: real (-65, 53) 0.56; ghost (-23, 22) 0.52; fat (-56, 44) 0.77
+test tr150: 128 lines, 19.2 s, noise 0.020, liver 0.52
+   A: real (-95, 35) 0.77; ghost (-95, 43) 0.65; fat (-95, 35) 0.77
+   B: real (-30, -3) 0.62; ghost (-30, 4) 0.76; fat (-30, -3) 0.62
+   C: real (-65, 53) 0.78; ghost (-65, 61) 0.65; fat (-65, 53) 0.78
+test band400: 128 lines, 15.4 s, noise 0.040, liver 0.52
+   A: real (-95, 35) 0.77; ghost (-95, 35) 0.77; fat (-88, 35) 0.66
+   B: real (-30, -3) 0.77; ghost (-30, -3) 0.77; fat (-23, -3) 0.69
+   C: real (-65, 53) 0.70; ghost (-65, 53) 0.70; fat (-58, 53) 0.77
+swap with a fat-selective pulse that leaves 0.10: C at (-56, 44) 0.55, A 0.77
+swap: the arm at 206 mm folds to -146 mm; without folding 233 lines are
+    needed; 240 lines last 29 s
+peak of the pulse 0.00 of a period away from the central line: value at B 0.77
+peak of the pulse 0.25 of a period away from the central line: value at B 0.57
+peak of the pulse 0.50 of a period away from the central line: value at B 0.28
+every line at the same time of the beat, 400 Hz: A 0.77, B 0.52, C at (-58,
+    53) 0.77; one line per beat: 128 s

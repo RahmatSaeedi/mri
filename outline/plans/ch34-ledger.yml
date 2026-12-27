@@ -1,0 +1,12 @@
+- {id: A-680, chapter: 34, date: "2026-12-24", text: "Ball of 9 cm radius (chapter 20), conductivity 0.7 S/m, permittivity 78, loops on a sphere of 10.5 cm: a stand-in for the head."}
+- {id: A-681, chapter: 34, date: "2026-12-24", text: "Loops of the arrays: round, one turn, wire 1.3 mm thick (thickness reported for a 64-channel array), half-angle from the area of the sphere at 1.5 radii between centres."}
+- {id: A-682, chapter: 34, date: "2026-12-24", text: "Resistance of a real loop = twice the model of chapter 32 (there 1.4 to 2 against published loops); the table with once the model is printed too."}
+- {id: A-683, chapter: 34, date: "2026-12-24", text: "Preamplifier of the chapter: 0.5 dB, 28 dB, input 1.5 ohm, best source 50 ohm (reported: 0.4 to 0.5 dB, 1 to 2 ohm, 50 ohm)."}
+- {id: A-684, chapter: 34, date: "2026-12-24", text: "Cable 3 dB, receiver 8 dB, short cable 0.5 dB: chosen for the exercise of the chain."}
+- {id: A-685, chapter: 34, date: "2026-12-24", text: "Noise resistance R_n = 5 ohm of the preamplifier, chosen; gives the rise of the noise figure away from 50 ohm."}
+- {id: A-686, chapter: 34, date: "2026-12-24", text: "Height of 3 mm between the two wires where two loops cross; 1 mm changes the critical distance by 0.5 %."}
+- {id: A-687, chapter: 34, date: "2026-12-24", text: "Transmit field 15 uT rotating (limit assumed in chapter 14, A-280, read from its program) and duty of 5 % for the current in a loop that stays tuned."}
+- {id: A-688, chapter: 34, date: "2026-12-24", text: "Trap: 47 pF, total resistance 0.5 ohm (coil and diode); gives 40 dB, as reported."}
+- {id: A-689, chapter: 34, date: "2026-12-24", text: "Bench example: ball of 4 cm in a sphere of wires of 5 cm, five turns of 2 mm wire, noise figure 1.3 dB (measured at 3 MHz)."}
+- {id: A-690, chapter: 34, date: "2026-12-24", text: "Four squares of 5 cm against one of 10 cm, 1 cm above the tank, long waves."}
+- {id: A-691, chapter: 34, date: "2026-12-24", text: "The story's measurements at 3 T (phantom, hospital scanner) are invented: their numbers come from the chapter's model, and the text says so. The two loops of lesson c are an exercise on paper; the group builds no array for people."}

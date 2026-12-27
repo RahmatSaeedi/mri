@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-# The toolchain the book was last built and validated with (2026-11-13).
+# The toolchain this workflow was last built and validated with (2026-11-13).
 TESTED = {
     "quarto": "1.11.9",
     "texlive": "TeX Live 2026 (TinyTeX), LuaHBTeX 1.24.0",
@@ -188,7 +188,7 @@ def check(quick: bool) -> Report:
     code, out = run(["git", "rev-parse", "--is-inside-work-tree"])
     if code != 0 or "true" not in out:
         r.add("warn", "git repository", "this folder is not a git checkout",
-              "git clone https://github.com/RahmatSaeedi/mri.git")
+              "git init   (or clone your book's repository)")
     else:
         for key in ("user.name", "user.email"):
             code, out = run(["git", "config", key])

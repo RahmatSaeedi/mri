@@ -1,0 +1,15 @@
+% Three images of one drawn head.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (84mm,0mm) {\includegraphics[width=39mm]{data/ch16-im-t2.png}};
+  \node[anchor=north, align=center] at (103.5mm,-1mm) {الف\\$T_R=4000$، $T_E=100$};
+  \draw[c5, line width=1pt, -{Stealth[length=2mm]}] (120mm,31mm) -- (113mm,27mm);
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (42mm,0mm) {\includegraphics[width=39mm]{data/ch16-im-se.png}};
+  \node[anchor=north, align=center] at (61.5mm,-1mm) {ب\\$T_R=800$، $T_E=23$};
+  \draw[c5, line width=1pt, -{Stealth[length=2mm]}] (78mm,31mm) -- (71mm,27mm);
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (0mm,0mm) {\includegraphics[width=39mm]{data/ch16-im-mprage.png}};
+  \node[anchor=north, align=center] at (19.5mm,-1mm) {پ\\پس از پالس وارونگی};
+  \draw[c5, line width=1pt, -{Stealth[length=2mm]}] (36mm,31mm) -- (29mm,27mm);
+\end{tikzpicture}}
+\end{document}

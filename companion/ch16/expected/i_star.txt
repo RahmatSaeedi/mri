@@ -1,0 +1,15 @@
+B0 3 TE 5 gradient echo: pixels below 80 %: 4, smallest 0.59
+B0 3 TE 10 gradient echo: pixels below 80 %: 4, smallest 0.46
+B0 3 TE 20 gradient echo: pixels below 80 %: 12, smallest 0.33
+B0 3 TE 40 gradient echo: pixels below 80 %: 16, smallest 0.20
+B0 3 TE 20 spin echo: pixels below 80 %: 4, smallest 0.79
+B0 0.05 TE 20 gradient echo: pixels below 80 %: 4, smallest 0.79
+B0 1.5 TE 20 gradient echo: pixels below 80 %: 4, smallest 0.46
+B0 1.5 TE 40 gradient echo: pixels below 80 %: 12, smallest 0.33
+edge of the sphere at the pole: 170 Hz at 3 T, 2.8 Hz at 50 mT
+change of 1 /s in 1/T2*, TE 20: 1.29 % of the starting signal
+change of 1 /s in 1/T2*, TE 30: 1.56 % of the starting signal
+change of 1 /s in 1/T2*, TE 46: 1.69 % of the starting signal
+change of 1 /s in 1/T2*, TE 70: 1.53 % of the starting signal
+EPI: half of the reading 16.6 ms
+T2* 46 with T2 70: extra rate 7.5 /s

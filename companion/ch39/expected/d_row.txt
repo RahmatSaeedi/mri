@@ -1,0 +1,8 @@
+1887 rows of 16 bytes = 30.2 kB; end row at address 1886 = 11101011110
+outputs 1796 changes; every one at the wanted tick + 2 after the start: True
+gain on 40788, off 278154; pulse 43288 to 278154; end at 1132476 = 9.060 ms;
+    faults 00
+64 rows unrolled 1.93 MB; memory of the circuit 8192 rows = 128 KiB = 32
+    blocks of 32 Kibit
+a counter that stands still for one tick in each event: end 1886 ticks = 15.1
+    us late, pulse 15.0 us longer

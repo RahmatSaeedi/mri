@@ -1,0 +1,55 @@
+rule                               false/year  days until the alarm after a
+    change of
+                                             0.50 s   1.25 s   3.00 s
+single 2 s                          11.24 (   22)     13.9      4.5      1.2
+single 3 s                           0.69 (  365)    155.2     25.3      2.0
+single 3 s, or 8 on one side         1.65 (  151)     44.7     10.4      2.0
+running sum, limit 4 s               1.46 (  171)     27.1      6.1      2.2
+running sum, limit 5 s               0.52 (  476)     38.2      7.5      2.6
+running sum 5 s, or single 3 s       1.14 (  220)     34.9      7.0      1.8
+moving average 0.2, limit 2.95       0.52 (  485)     40.9      7.3      2.4
+
+exact: single 3 s 370.4 155.2 25.0 2.0
+exact: running sum, one side, 5 s 930.8 38.0 7.4 2.6; both sides, healthy 465
+exact: running sum, one side, 4 s 335.36 26.68 6.06 2.19; both sides, healthy
+    168
+
+chance of seeing 1.25 s within n days, running sum 5 s:
+  median 7, 10 to 90 % 4 to 12
+
+scatter of the readings doubled and more: a change of 2.5 units
+  s = 1: change 2.50 s, single 3 days, running sum 3 days
+  s = 2: change 1.25 s, single 25 days, running sum 7 days
+  s = 3: change 0.83 s, single 66 days, running sum 14 days
+  s = 5: change 0.50 s, single 155 days, running sum 38 days
+
+n pairs of images a day, bottle placed once: scatter, days until the running
+    sum sees 2.5
+   1: 1.96, change 1.27 s, 7.2 days
+   4: 1.23, change 2.04 s, 3.9 days
+  16: 0.96, change 2.61 s, 3.0 days
+
+readings that keep a share of the day before: running sum, both sides, false
+    alarms a year 0.0: 0.5, 0.3: 2.6, 0.5: 5.0
+
+limit from 20 images in one hour: 2.71 s, 1.7 false alarms a year
+
+m numbers a day, each with single 3 s: false alarms a year
+   1: 0.7
+   5: 3.4
+   8: 5.3
+  20: 13.2
+
+days of baseline: estimated s (10 to 90 %), false alarms a year single 3 s,
+    running sum (10, 50, 90 %)
+    5: 0.52 to 1.42   0.01 2.49 37.21    0.05 4.53 26.29
+   10: 0.68 to 1.29   0.04 1.35 12.93    0.08 2.48 13.15
+   20: 0.78 to 1.20   0.10 0.99 5.63    0.20 1.30 5.55
+   40: 0.85 to 1.13   0.19 0.78 3.06    0.23 0.86 2.92
+
+loss of a few hundredths of s a day, 250 days: median day of the alarm (share
+    with an alarm)
+  0.00: fixed inf (0.39)   moving inf (0.35)
+  0.01: fixed 56 (1.00)   moving 184 (0.60)
+  0.02: fixed 35 (1.00)   moving 94 (0.86)
+  0.05: fixed 20 (1.00)   moving 30 (1.00)

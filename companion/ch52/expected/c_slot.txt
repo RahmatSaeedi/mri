@@ -1,0 +1,15 @@
+board          L input, nH  R12, uohm    M, pH  |Z12|, mohm
+A                    23.88         58       79         1.06
+B                    27.17       2605     4061        54.39
+strap supply         26.09        347      292         3.92
+strap input          24.03        933      879        11.79
+strap both           23.98        144      123         1.66
+slot  0 mm from the edge: M      79 pH, |Z12|   1.06 mohm
+slot 10 mm from the edge: M     104 pH, |Z12|   1.39 mohm
+slot 20 mm from the edge: M     253 pH, |Z12|   3.39 mohm
+slot 30 mm from the edge: M     858 pH, |Z12|  11.51 mohm
+slot 34 mm from the edge: M    2475 pH, |Z12|  33.15 mohm
+slot 37 mm from the edge: M    4061 pH, |Z12|  54.39 mohm
+       50 Hz: Z12 A 0.342, B 1.902 mohm
+    10000 Hz: Z12 A 0.264, B 1.868 mohm
+  2128874 Hz: Z12 A 1.056, B 54.385 mohm

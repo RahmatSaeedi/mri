@@ -1,0 +1,8 @@
+middle 2.50e-05 per machine and year = 1 in 40000; lowest 2.5e-08, highest
+    2.5e-02
+draws, even on a logarithmic scale: 5 % 5.5e-07, 95 % 1.1e-03, ratio 2080,
+    mean 2.5e-04 = 10 times the middle
+only stuck times and over 10: 2.5e-06 to 2.5e-04
+only hidden times and over 10: 2.5e-06 to 2.5e-04
+only harm times and over 10: 2.5e-06 to 2.5e-04
+1000 machines, 10 years: middle 0.25, 90 % range 0.0055 to 11.4

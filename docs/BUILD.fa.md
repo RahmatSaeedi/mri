@@ -55,6 +55,41 @@ git push
 
 ---
 
+### دو کتاب
+
+مخزن دو کتاب دارد. این راهنما برای هر دو به کار می‌رود؛ دستورها را در پوشه همان کتاب اجرا کنید:
+
+- **کتاب همراه** (بازنویسی): ریشه مخزن؛ نسخه کیندل آن `MRI-companion-kindle.epub` است.
+- **کتاب نخست**: پوشه `editions/first/`، پروژه‌ای مستقل؛ نسخه کیندل آن `MRI-kindle.epub` است (در `_release/`: `MRI-first-book-kindle.epub`).
+
+**همه نسخه‌های انتشار هر دو کتاب، با یک دستور:**
+
+```powershell
+python tools\build_release.py              # همه چیز؛ نتیجه در _release\first\، _release\companion\ و _site\
+python tools\build_release.py companion    # یک کتاب؛ گزینه‌ها: --whole، --volumes، --reuse، --app
+```
+
+| در `_release\<book>\` | کتاب نخست | کتاب همراه |
+|---|---|---|
+| همه کتاب: `.pdf`، `.epub`، `-kindle.epub`، `-kindle-cover.jpg/.tif` | `MRI-first-book…` | `MRI-companion…` |
+| هر یک از یازده جلد، همان پنج پرونده، در `volumes\` | `MRI-first-book-volume-NN…` | `MRI-companion-volume-NN…` |
+| برنامه ویندوز (`--app`) | `MRIFirstBook_….msix` | `MRICompanion_….msix` |
+
+این برنامه در رونوشت‌هایی زیر `_render\` کار می‌کند، هر EPUB را با epubcheck و هر نسخه کیندل را با `kindle_audit.py`
+می‌سنجد، و اگر یکی رد شود هیچ پرونده‌ای را در `_release\` نمی‌گذارد. ساختن یک جلد به‌تنهایی:
+`python tools\build_volume.py 3 --book first` (نتیجه در `_volumes\`).
+
+**شماره جلد** روی جلد کتاب، در عنوان (صفحه عنوان، فروشگاه و برنامه کتاب‌خوان) و در صفحه آغاز هر جلد نوشته می‌شود. روی
+جلد هر مجلد همان طرح تأییدشده کتاب است که `cover/volume.tex` شماره، عنوان و فصل‌ها را روی آن چاپ می‌کند. هر مجلد شناسه
+ثابت خود را دارد (`ident` در `tools/build_volume.py`).
+
+برنامه `python tools/build_site.py` نسخه وب و پرونده‌های هر دو کتاب را همراه صفحه فرود `site/index.html` در `_site/`
+می‌گذارد. GitHub Pages هر دو سایت و همه پرونده‌ها را دارد؛ GitLab Pages هر دو سایت را دارد و برای پرونده‌ها به GitHub Pages
+پیوند می‌دهد. هر کتاب جلد و `identifier` ثابت خود را در `_quarto.yml` دارد. این شناسه را هرگز
+تغییر ندهید، چون فروشگاه‌ها کتاب را با آن می‌شناسند.
+
+---
+
 ## ۳. زنجیرهٔ ابزار
 
 ### ۳٫۱ نسخه‌هایی که کتاب با آن‌ها راستی‌آزمایی شد

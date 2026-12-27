@@ -1,0 +1,10 @@
+wire 0.3 ns: row to address 5.91 ns, slack +2.09; cut in two: 4.59 and 2.26,
+    slack +3.41; register to register 0.94, slack 7.06
+wire 0.5 ns: row to address 7.31 ns, slack +0.69; cut in two: 5.59 and 2.86,
+    slack +2.41; register to register 1.14, slack 6.86
+wire 0.6 ns: row to address 8.01 ns, slack -0.01; cut in two: 6.09 and 3.16,
+    slack +1.91; register to register 1.24, slack 6.76
+wire 0.8 ns: row to address 9.41 ns, slack -1.41; cut in two: 7.09 and 3.76,
+    slack +0.91; register to register 1.44, slack 6.56
+start register to address, two logic tables: wire 0.5 ns gives 2.86 ns, margin
+    5.14; margin 0.10 ns needs three wires of 2.18 ns

@@ -1,0 +1,14 @@
+% Chapter 48: work after the last line and during the scan
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i in {0,...,15} {\filldraw[draw=c3, fill=c3!35, line width=.4pt] (\i*5mm,24mm) rectangle +(4mm,6mm); \filldraw[draw=c3, fill=c3!35, line width=.4pt] (\i*5mm,0mm) rectangle +(4mm,6mm); \filldraw[draw=c4, fill=c4!60, line width=.3pt] (\i*5mm+4mm,-7mm) rectangle +(1mm,5mm);}
+  \filldraw[draw=c1, fill=c1!35, line width=.4pt] (80mm,17mm) rectangle +(12mm,5mm); \filldraw[draw=c4, fill=c4!25, line width=.4pt] (92mm,17mm) rectangle +(20mm,5mm); \filldraw[draw=c4, fill=c4!60, line width=.4pt] (112mm,17mm) rectangle +(16mm,5mm);
+  \node[font=\footnotesize] at (86mm,13mm) {کابل}; \node[font=\footnotesize] at (102mm,13mm) {وزن‌ها}; \node[font=\footnotesize] at (120mm,13mm) {تبدیل‌ها و جمع};
+  \filldraw[draw=c4, fill=c4!60, line width=.4pt] (81mm,-7mm) rectangle +(6mm,5mm);
+  \filldraw[draw=c4, fill=c4!25, line width=.4pt] (-24mm,-7mm) rectangle +(20mm,5mm); \node[font=\footnotesize] at (-14mm,-11mm) {وزن‌ها، پیش از اسکن};
+  \node[font=\footnotesize] at (40mm,-11mm) {ارسال و تبدیل هر سطر}; \node[font=\footnotesize, anchor=west] at (83mm,-11mm) {تبدیل دوم و جمع};
+  \node[anchor=south west] at (0,31mm) {همه کار پس از سطر آخر}; \node[anchor=south west] at (0,7mm) {کار هنگام ثبت};
+  \draw[sLimit] (80mm,33mm) -- (80mm,-13mm); \node[note, anchor=south] at (80mm,33mm) {پایان ثبت};
+\end{tikzpicture}}
+\end{document}

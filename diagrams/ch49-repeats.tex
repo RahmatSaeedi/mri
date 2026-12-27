@@ -1,0 +1,14 @@
+% Chapter 49: twelve repeated scans of one unchanged gel, two processings
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=64mm, xmin=-.7, xmax=11.7, ymin=20.6, ymax=23.6, xtick={0,...,11}, xticklabels={$1$,$2$,$3$,$4$,$5$,$6$,$7$,$8$,$9$,$10$,$11$,$12$}, xlabel={شماره اسکن در یک روز}, ylabel={حجم گزارش‌شده (میلی‌لیتر)}]
+    \addplot[c1, only marks, mark=*, mark size=2pt] table[col sep=comma, x=i, y=old] {data/ch49-repeats.csv};
+    \addplot[c2, only marks, mark=square*, mark size=2pt] table[col sep=comma, x=i, y=new] {data/ch49-repeats.csv};
+    \draw[sLimit] (axis cs:-.7,22.62) -- (axis cs:11.7,22.62);
+    \node[font=\footnotesize, anchor=south west] at (axis cs:-.5,23.1) {خط‌چین: حجم درست، $22.62$};
+    \node[font=\footnotesize, anchor=south east] at (axis cs:11.6,23.1) {دایره: بدون کاهش نوفه};
+    \node[font=\footnotesize, anchor=south east] at (axis cs:11.6,20.65) {مربع: با کاهش نوفه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

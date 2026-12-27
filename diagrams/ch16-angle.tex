@@ -1,0 +1,16 @@
+% Signals of two tissues against flip angle, TR 10 ms.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=110mm, height=62mm, xmin=0, xmax=60, ymin=-1.1, ymax=6, xlabel={زاویه چرخش (درجه)}, ylabel={سیگنال (درصد)}]
+    \addplot[s1] table[col sep=comma, x=a, y=W] {data/ch16-angle.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=G] {data/ch16-angle.csv};
+    \addplot[s4] table[col sep=comma, x=a, y=D] {data/ch16-angle.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:60,0);
+    \draw[cInkB, densely dotted] (axis cs:8.8,0) -- (axis cs:8.8,5.4) (axis cs:16.6,0) -- (axis cs:16.6,4.46);
+    \node[anchor=west, text=cInk] at (axis cs:20,4.3) {ماده سفید};
+    \node[anchor=north, text=cInk] at (axis cs:23.5,2.0) {ماده خاکستری};
+    \node[anchor=west, text=cInk] at (axis cs:20,-0.55) {ماده سفید منهای ماده خاکستری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

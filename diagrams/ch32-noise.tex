@@ -1,0 +1,18 @@
+% Loop and load: circles of electric field in the load; two noisy resistances in one circuit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \fill[c1!10] (-24mm,-24mm) rectangle (24mm,2mm); \draw[cInkB, line width=0.6pt] (-24mm,2mm) -- (24mm,2mm);
+    \draw[c2, line width=1.6pt] (0,9mm) ellipse (17mm and 4.5mm);
+    \foreach \y/\r/\o in {-3/17/1.3,-10/14/0.9,-17/10/0.6}{ \draw[c5, densely dashed, line width=\o pt] (0,\y mm) ellipse (\r mm and {0.27*\r mm}); }
+    \node[anchor=west] at (18mm,10mm) {حلقه}; \node[anchor=north] at (0,-24.5mm) {جریان گردابی در آب نمک};
+  \end{scope}
+  \begin{scope}[shift={(48mm,-20mm)}]
+    \draw (0,0) to[L, l_={$L$}] (0,26mm) to[R, l={$R_c$}] (18mm,26mm) to[sV, l={$v_c$}] (32mm,26mm) to[R, l={$R_b$}] (48mm,26mm) to[sV, l={$v_b$}] (62mm,26mm) -- (66mm,26mm);
+    \draw (0,0) -- (66mm,0); \draw[fill=white] (66mm,26mm) circle (0.9mm) (66mm,0) circle (0.9mm);
+    \draw[c2, densely dashed, line width=0.7pt, rounded corners=3pt] (3mm,19mm) rectangle (31.2mm,37mm); \draw[c5, densely dashed, line width=0.7pt, rounded corners=3pt] (32.8mm,19mm) rectangle (62mm,37mm);
+    \node[anchor=north, align=center] at (20mm,16.5mm) {سیم‌پیچ\\$T_c$}; \node[anchor=north, align=center] at (47mm,16.5mm) {بدن یا آب نمک\\$T_b$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

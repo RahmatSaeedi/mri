@@ -1,0 +1,12 @@
+% Chapter 42: who decides what
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=50mm, minimum height=27mm] (a) at (100mm,22mm) {\textbf{پرونده}\\{\footnotesize\color{cInkB}چه پالسی، چه گرادیانی، در چه لحظه‌ای}\\{\footnotesize\color{cInkB}هرتز، هرتز بر متر، رادیان}};
+  \node[blkB, minimum width=50mm, minimum height=27mm] (b) at (46mm,22mm) {\textbf{کالیبراسیون امروز}\\{\footnotesize\color{cInkB}بسامد مرجع، نانوتسلا در هر واحد عدد،}\\{\footnotesize\color{cInkB}میلی‌تسلا بر متر در هر آمپر}};
+  \node[blkA, minimum width=50mm, minimum height=27mm] (c) at (-8mm,22mm) {\textbf{مشخصات دستگاه}\\{\footnotesize\color{cInkB}گام ساعت، تأخیر مسیرها، حافظه،}\\{\footnotesize\color{cInkB}حد جریان، شیب و گرما}};
+  \node[blk, minimum width=60mm, minimum height=12mm] (d) at (46mm,-9mm) {مفسّر};
+  \node[blk, minimum width=60mm, minimum height=12mm] (e) at (46mm,-30mm) {جدول رویداد: لحظه، خروجی، عدد صحیح};
+  \draw[flow] (a.south) -- (100mm,-9mm) -- (d.east); \draw[flow] (b.south) -- (d.north); \draw[flow] (c.south) -- (-8mm,-9mm) -- (d.west); \draw[flow] (d.south) -- (e.north);
+\end{tikzpicture}}
+\end{document}

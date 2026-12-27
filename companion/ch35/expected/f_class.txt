@@ -1,0 +1,15 @@
+conduction angle 360 deg: 50.0%
+conduction angle 270 deg: 60.2%
+conduction angle 220 deg: 70.2%
+conduction angle 180 deg: 78.5%
+conduction angle 120 deg: 89.7%
+class B at half the voltage 39.3%, at a tenth 7.9%
+module at 100 W: gain 26.61 dB, efficiency 16.9%, supply 592 W, heat 492 W
+module at 500 W: gain 29.08 dB, efficiency 37.5%, supply 1332 W, heat 832 W
+module at 673 W: gain 29.43 dB, efficiency 43.5%, supply 1546 W, heat 873 W
+module at 1000 W: gain 29.79 dB, efficiency 52.9%, supply 1889 W, heat 889 W
+module at 2000 W: gain 29.26 dB, efficiency 72.9%, supply 2743 W, heat 743 W
+square root rule from 2000 W: at 500 W 36.5%
+heat largest at 930 W
+six modules at 2090 W: 12540 W, after 0.2 dB 11976 W; one dead: 0.694 = 8316 W
+in the balance resistors then: 1742 W

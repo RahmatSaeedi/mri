@@ -1,0 +1,13 @@
+- {id: A-7900, chapter: 72, date: "2026-12-24", text: "Story: four hospitals, eight scanners of one model, log of four years, shared store, 45 units of money; counts 16, 14, 6, 5, 4, 3, 2, 0, prices and delivery times 240, 672, 1008 h invented; 30 and 144 h from the story of chapter 67."}
+- {id: A-7901, chapter: 72, date: "2026-12-24", text: "Loss of a receive coil stops 0.2 of the work: assumed; above 0.35 the coil replaces the RF module in the best purchase (printed)."}
+- {id: A-7902, chapter: 72, date: "2026-12-24", text: "Independent failures, constant rate, one new part ordered at each use, calendar hours (8760)."}
+- {id: A-7903, chapter: 72, date: "2026-12-24", text: "Prices were chosen so that three simple rules give different purchases; the table of changed assumptions and 1000 random rates show what is robust: four parts nearly always, the RF module in 66 per cent (49 to 79 with other starting assumptions), not at a price of 27, not if one event in five takes two parts."}
+- {id: A-7904, chapter: 72, date: "2026-12-24", text: "Rate from few counts: gamma with k + 0.5 (Jeffreys); interval 95 per cent exact."}
+- {id: A-7905, chapter: 72, date: "2026-12-24", text: "300 h until a magnet is back after its field was taken down, cold head delivered in 30 h by contract: assumed."}
+- {id: A-7906, chapter: 72, date: "2026-12-24", text: "Stored board fails 0.05 a year; repair loop 1440 h; travel from the shared store 4 h: assumed."}
+- {id: A-7907, chapter: 72, date: "2026-12-24", text: "Last order: six years, board 8, adapter 60 + 5 each (six adapters, 90); repair 120, old 60 a year, new 1000 for ten years and 30 a year: assumed; no interest in the main sum, one sentence with 10 per cent. The letter is a supposition outside the purchase of 45 units. Stored boards that fail at 0.05 a year are found at once."}
+- {id: A-7908, chapter: 72, date: "2026-12-24", text: "Right part in the car 0.3 without and 0.8 with one hour of reading: assumed; no published number found."}
+- {id: A-7909, chapter: 72, date: "2026-12-24", text: "Mass of copper 2900 kg estimated from conductor 3143 kg, ratio 8 by area, densities 8.96 and about 6.0."}
+- {id: A-7910, chapter: 72, date: "2026-12-24", text: "Studio: three compact machines, faults, hours, eight proposals and prices invented."}
+- {id: A-7911, chapter: 72, date: "2026-12-24", text: "The thirteen-year-old scanner is the oldest revision of the model; its computer and gradient coil differ and its support ends in one year: story."}
+- {id: A-7912, chapter: 72, date: "2026-12-24", text: "Far field of the complete array from a moment of 24 A m2 (printed by the program of chapter 26): 0.52 microtesla at 2.1 m from the centre, dipole only."}

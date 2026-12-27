@@ -1,0 +1,14 @@
+% Chapter 65: cold
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\g/\c/\t in {0/2/cInk/{گرم، پیش از کوئنچ}, -26/8/c1/{سرد، هنگام کوئنچ}} {
+    \fill[\c!15] (0,\y mm-4mm) rectangle (60mm-\g mm/2,\y mm+4mm); \fill[\c!15] (60mm+\g mm/2,\y mm-4mm) rectangle (110mm,\y mm+4mm);
+    \draw[\c, line width=1pt] (0,\y mm-4mm) rectangle (60mm-\g mm/2,\y mm+4mm); \draw[\c, line width=1pt] (60mm+\g mm/2,\y mm-4mm) rectangle (110mm,\y mm+4mm);
+    \fill[c3!55] (51mm,\y mm+4mm) rectangle (69mm,\y mm+6mm); \fill[c3!55] (51mm,\y mm-6mm) rectangle (69mm,\y mm-4mm);
+    \node at (28mm,\y mm) {\t};
+    \fill[pattern=north east lines, pattern color=cInkB] (-4mm,\y mm-7mm) rectangle (0,\y mm+7mm); \fill[pattern=north east lines, pattern color=cInkB] (110mm,\y mm-7mm) rectangle (114mm,\y mm+7mm);
+  }
+  \node[anchor=south] at (60mm,7mm) {غلاف نارسانا}; \draw[flow, draw=c5] (60mm,-33mm) -- (60mm,-42mm); \node[text=c5, anchor=west] at (62mm,-39mm) {گاز، اگر غلاف جابه‌جا شود};
+\end{tikzpicture}}
+\end{document}

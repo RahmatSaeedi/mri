@@ -1,0 +1,22 @@
+% An x-gradient field points along B0 everywhere; only its size varies with x. The companion component Bx = G z.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \ox/\ti in {-46/{میدان گرادیان، $B_z=Gx$}, 46/{میدان همراه، $B_x=Gz$}} {
+    \begin{scope}[shift={(\ox mm,0)}]
+      \draw[cRule, ->] (-33mm,0) -- (34mm,0) node[right, text=cInkB] {$z$};
+      \draw[cRule, ->] (0,-20mm) -- (0,22mm) node[above, text=cInkB] {$x$};
+      \node[font=\small\bfseries] at (0,32mm) {\ti};
+    \end{scope}}
+  \begin{scope}[shift={(-46mm,0)}]
+    \foreach \z in {-24,-8,8,24} { \foreach \x in {-16,-8,8,16} {
+        \draw[c3, line width=1.1pt, -{Stealth[length=1.8mm]}] ({\z mm-\x*0.36mm},\x mm) -- ({\z mm+\x*0.36mm},\x mm); }
+        \fill[c3] (\z mm,0) circle (0.5mm); }
+  \end{scope}
+  \begin{scope}[shift={(46mm,0)}]
+    \foreach \x in {-16,0,16} { \foreach \z in {-24,-16,-8,8,16,24} {
+        \draw[c5, line width=1.1pt, -{Stealth[length=1.6mm]}] (\z mm,{\x mm-\z*0.2mm}) -- (\z mm,{\x mm+\z*0.2mm}); } }
+  \end{scope}
+  \draw[c1, line width=2pt, ->] (-14mm,-29mm) -- (14mm,-29mm) node[right, text=cInk] {$B_0$};
+\end{tikzpicture}}
+\end{document}

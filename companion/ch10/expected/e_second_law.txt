@@ -1,0 +1,15 @@
+least work for 1 J taken up at T and given off at 293 K
+     4.2 K: 68.762
+    20.0 K: 13.650
+    50.0 K: 4.860
+    77.4 K: 2.788
+   150.0 K: 0.953
+cooler 1.5 W at 4.2 K: 103.1 W; 35 W at 50 K: 170.1 W; sum 273.2 W of 6500 to
+    7200 W: 0.0420 to 0.0380
+1 W at 4.2 K at that share: 1636 to 1812 W; if the whole input is charged to
+    the second stage: 4333 to 4800 W
+entropy: 1 J from 293 to 4.2 K: 0.2381 - 0.00341 = 0.2347 J/K; times 293 K =
+    68.8 J
+cold mass, ideal work: above 77.36 K 247.4 MJ, below 117.5 MJ (0.322); all
+    heat taken at 4.2 K: 26376 MJ, 72.3 times
+copper, second route: T0 dS - dH = 74.08 kJ/kg; integral 74.61

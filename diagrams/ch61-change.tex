@@ -1,0 +1,14 @@
+% Chapter 61: change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=30mm] (c) at (118mm,0) {کابل گیرنده\\تعویض شد};
+  \node[blk, minimum width=34mm] (n) at (76mm,12mm) {نوفه گیرنده}; \node[blk, minimum width=34mm] (s) at (76mm,-12mm) {دامنه سیگنال};
+  \node[blkA, minimum width=44mm, minimum height=9mm] (a) at (24mm,24mm) {نسبت سیگنال به نوفه تصویر};
+  \node[blkA, minimum width=44mm, minimum height=9mm] (b) at (24mm,8mm) {نسبت سیگنال به نوسان زمانی};
+  \node[blkA, minimum width=44mm, minimum height=9mm] (d) at (24mm,-8mm) {پیدا شدن لکه};
+  \node[blkA, minimum width=44mm, minimum height=9mm] (e) at (24mm,-24mm) {مبنای خواندن روزانه};
+  \draw[flow] (c.west) -- (n.east); \draw[flow] (c.west) -- (s.east);
+  \foreach \t in {a,b,d,e} {\draw[flow] (n.west) -- (\t.east); \draw[flow] (s.west) -- (\t.east);}
+\end{tikzpicture}}
+\end{document}

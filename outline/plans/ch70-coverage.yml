@@ -1,0 +1,8 @@
+- {id: ch70-b1, kind: bullet, text: "Build fault trees and failure-mode catalogs per subsystem (magnet, cryo, gradient, RF, console, recon, cooling).", sections: [sec-ch70-a-sign, sec-ch70-c-table, sec-ch70-k-catalogue]}
+- {id: ch70-b2, kind: bullet, text: "Map symptoms to diagnoses.", sections: [sec-ch70-c-table, sec-ch70-d-minutes, sec-ch70-e-middle, sec-ch70-f-prior, sec-ch70-j-answer]}
+- {id: ch70-x1, kind: audit, text: "Old chapter: choice of the test by information", sections: [sec-ch70-c-table, sec-ch70-d-minutes]}
+- {id: ch70-x2, kind: audit, text: "Old chapter: Bayesian symptom engine", sections: [sec-ch70-f-prior, sec-ch70-tools]}
+- {id: ch70-x3, kind: audit, text: "Old chapter: reconstruction or acquisition", sections: [sec-ch70-e-middle]}
+- {id: ch70-x4, kind: audit, text: "Old chapter: integrated ghost example", sections: [sec-ch70-examples]}
+- {id: ch70-x5, kind: audit, text: "Old chapter: symptom tables per subsystem", sections: [sec-ch70-k-catalogue]}
+- {id: ch70-x6, kind: audit, text: "Old chapter: state of the field", sections: [sec-ch70-l-published]}

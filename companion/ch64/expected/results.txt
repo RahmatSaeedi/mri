@@ -1,0 +1,36 @@
+loop at the socket 0.625 ohm, at the enclosure 0.671 ohm
+fault current 343 A, touch voltage 55.0 V, line part 175 V
+extra       0 ohm:   342.74 A =  21.42 x 16 A, enclosure   55.0 V
+extra     0.5 ohm:   196.40 A =  12.28 x 16 A, enclosure  129.7 V
+extra       1 ohm:   137.64 A =   8.60 x 16 A, enclosure  159.7 V
+extra       2 ohm:    86.11 A =   5.38 x 16 A, enclosure  186.0 V
+extra      10 ohm:    21.55 A =   1.35 x 16 A, enclosure  219.0 V
+extra    1000 ohm:     0.23 A =   0.01 x 16 A, enclosure  229.9 V
+extra     inf ohm:     0.00 A =   0.00 x 16 A, enclosure  230.0 V
+broken, body 1000 ohm: 230 mA
+leak, load      1e+07 ohm:      114.9 V  0.0115 mA
+leak, load      1e+04 ohm:      3.395 V  0.3395 mA
+leak, load       1000 ohm:     0.3396 V  0.3396 mA
+leak, load     0.1605 ohm:  5.452e-05 V  0.3396 mA
+230 V over      300 ohm: 766.7 mA
+230 V over     1000 ohm: 230 mA
+230 V over   100000 ohm: 2.3 mA
+bleeder   5000 ohm: loss 1352 W, to 50 V 237 s
+bleeder  50000 ohm: loss 135 W, to 50 V 2371 s
+one resistor failed, 237 s: halves 25.0 V and 1300 V, sum 1325 V, 20280 J stay
+one supply for both, resistor open since 2 min: 2122 V and 478 V
+one supply for both, resistor open since 5 min: 2493 V and 107 V
+one supply for both, resistor open since 10 min: 2591 V and 9 V
+  energy of the open one at 2600 V: 81 kJ
+filter capacitors 20 % apart from nominal: 92 to 138 V
+core of a loaded cable: k 115; 1.89 mm2 for 0.4 s, 0.94 for 0.1 s; 1.5 mm2
+    bears it 0.25 s
+RF module 141 J, twelve 1693 J
+supply capacitor 330 uF at 325 V: 17.5 J
+conductor k 143; area for 343 A, 0.4 s: 1.52 mm2
+edge 1300 V/100 ns, 0.5 nF: 6.5 A; 50 nH: 3.25 V
+contact 0.5 ohm at 16 A: 128 W; 10 mohm at 280 A: 784 W
+         50 Hz: 3 m wire 0.01298 ohm, 4.7 nF 6.773e+05 ohm
+    1000000 Hz: 3 m wire 28.9 ohm, 4.7 nF 33.86 ohm
+  127700000 Hz: 3 m wire 3691 ohm, 4.7 nF 0.2652 ohm
+equal at 1.08 MHz

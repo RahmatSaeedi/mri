@@ -1,0 +1,7 @@
+bench: y = -3, 0, 3 cm; B1+ per A 1.959, 2.219, 1.983; B1- 1.983, 2.219,
+    1.959; phase of lateral against axial at 3 cm 0.9 deg
+   static at the point: 4.443, wave 4.438 uT/A
+clinical: y = -3, 0, 3 cm; B1+ per A 1.587, 2.480, 2.672; B1- 2.672, 2.480,
+    1.587; phase of lateral against axial at 3 cm 32.3 deg
+   static at the point: 4.443, wave 4.961 uT/A
+   3 T, 3 cm: axial 3.738, lateral 2.312 uT/A

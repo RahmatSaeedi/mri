@@ -1,0 +1,24 @@
+% Two quarter turns of the magnetization in two orders.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s in {-34,34} {
+    \begin{scope}[xshift=\s mm]
+      \draw[-{Stealth[length=2mm]}, cInkB, line width=0.6pt] (0,0) -- (-14mm,-11mm) node[left, text=cInk] {$x'$};
+      \draw[cRule, densely dashed] (0,0) -- (14mm,11mm);
+      \draw[-{Stealth[length=2mm]}, cInkB, line width=0.6pt] (0,0) -- (27mm,0) node[right, text=cInk] {$y'$};
+      \draw[-{Stealth[length=2mm]}, cInkB, line width=0.6pt] (0,0) -- (0,27mm) node[above, text=cInk] {$z$};
+      \draw[-{Stealth[length=2.6mm]}, c1, line width=1.3pt, densely dashed] (0,0) -- (0,20mm);
+    \end{scope}}
+  \begin{scope}[xshift=34mm]
+    \draw[-{Stealth[length=3mm]}, c2, line width=1.8pt] (0,0) -- (20mm,0) node[below, text=cInk] {$\mathbf M$};
+    \draw[flow, cInkB] (2mm,19mm) arc (84:8:19mm);
+    \node[align=center] at (4mm,-19mm) {نخست پالس $x'$، سپس پالس $y'$:\\مغناطش در سوی مثبت $y'$};
+  \end{scope}
+  \begin{scope}[xshift=-34mm]
+    \draw[-{Stealth[length=3mm]}, c2, line width=1.8pt] (0,0) -- (12mm,9.43mm) node[right, text=cInk] {$\mathbf M$};
+    \draw[flow, cInkB] plot[smooth, domain=6:82, samples=30] ({12*sin(\x)*1mm},{(20*cos(\x)+9.43*sin(\x))*1mm});
+    \node[align=center] at (4mm,-19mm) {نخست پالس $y'$، سپس پالس $x'$:\\مغناطش در سوی منفی $x'$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

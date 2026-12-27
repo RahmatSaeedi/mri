@@ -1,0 +1,20 @@
+% Cover of ONE volume: the approved cover of the book with the volume's number and title on it.
+% tools/build_cover.py --volume N writes cover/volume-data.tex (the five macros below) and builds this.
+%   \bookcover  the cover of the whole book (PDF)      \volnumber  the number, Persian digits
+%   \voltitle   the title of the volume                \volrange   its chapters
+%   \volaccent  colour of the number (HTML)
+\input{../diagrams/_preamble}
+\providecommand{\RL}[1]{#1}
+\input{volume-data}
+\definecolor{accent}{HTML}{\volaccent}
+\definecolor{paleink}{HTML}{F6FBEF}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \node[anchor=south west, inner sep=0pt] at (0,0) {\includegraphics[width=16cm]{\bookcover}};
+  \node[anchor=center] at (8,7.35)
+    {\color{accent}\fontsize{40}{44}\selectfont\bfseries \RL{جلد \volnumber}};
+  \node[anchor=north, align=center, text width=14.6cm] at (8,6.55)
+    {\color{paleink}\fontsize{14}{20}\selectfont\bfseries \RL{\voltitle}\\[1pt]
+     {\normalfont\fontsize{11}{15}\selectfont\color{paleink}\RL{\volrange}}};
+\end{tikzpicture}}
+\end{document}

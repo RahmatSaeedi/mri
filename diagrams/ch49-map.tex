@@ -1,0 +1,12 @@
+% Chapter 49: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (92mm,0) {از تصویر تا حجم\\{\footnotesize\color{cInkB}ناحیه‌بندی، جابه‌جایی مرز،}\\{\footnotesize\color{cInkB}شاخص هم‌پوشانی}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (b) at (46mm,0) {آنچه مرز را جابه‌جا می‌کند\\{\footnotesize\color{cInkB}کاهش نوفه، پیکسل ریزتر،}\\{\footnotesize\color{cInkB}داده آموزش}};
+  \node[blkC, minimum width=40mm, minimum height=20mm] (c) at (0,0) {تغییر یا خطا؟\\{\footnotesize\color{cInkB}تکرار اندازه‌گیری،}\\{\footnotesize\color{cInkB}مقایسه دو نوبت}};
+  \node[blk, minimum width=132mm] (d) at (46mm,-21mm) {آیا ژل کوچک شده است، و چقدر؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

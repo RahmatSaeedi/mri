@@ -1,0 +1,6 @@
+spark 5 lines and 12 samples from the centre, 1.5 times the largest number:
+    stripes 9.8 mm apart, amplitude 0.114
+tone, phase new in every line: column -20: mean 0.443, column beside it 0.0012
+the same tone in step with every line: one pixel of 3.895, the rest of the
+    column at most 0.0133
+difference from the right picture: spark 49.6 %, tone 27.9 %

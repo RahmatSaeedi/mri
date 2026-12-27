@@ -1,0 +1,18 @@
+% Chapter 76: cost of one bench machine and the proposed price
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % 1000 EUR = 3 mm
+  \def\k{3}
+  \draw[fill=c1!35, draw=cInk] (0,0) rectangle (20*\k,12); \node at (10*\k,6) {قطعه: ۲۰};
+  \draw[fill=c1!15, draw=cInk] (20*\k,0) rectangle (21*\k,12);
+  \draw[fill=c2!40, draw=cInk] (21*\k,0) rectangle (31*\k,12); \node at (26*\k,6) {کار: ۱۰};
+  \draw[fill=c3!35, draw=cInk] (31*\k,0) rectangle (34*\k,12); \node at (32.5*\k,6) {۳};
+  \draw[fill=c4!30, draw=cInk] (34*\k,0) rectangle (36*\k,12); \node at (35*\k,6) {۲};
+  \draw[cInkB] (20.5*\k,0) -- (20.5*\k,-4); \node[anchor=north, font=\footnotesize] at (19*\k,-4) {ضایعات: ۱};
+  \draw[cInkB] (32.5*\k,0) -- (32.5*\k,-4); \node[anchor=north, font=\footnotesize] at (30.5*\k,-4) {حمل و راه‌اندازی};
+  \draw[cInkB] (35*\k,0) -- (35*\k,-10); \node[anchor=north, font=\footnotesize] at (35*\k,-10) {ضمانت};
+  \draw[sLimit, draw=c5, line width=1.2pt] (24*\k,-2) -- (24*\k,20); \node[anchor=south] at (24*\k,20) {پیشنهاد زهره: ۲۴};
+  \draw[dimline] (24*\k,15.5) -- (36*\k,15.5); \node[anchor=south, font=\footnotesize] at (30.5*\k,15.5) {کمبود هر فروش: ۱۲};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+f = 2128874 Hz, omega = 1.33761e+07, area 3.1416e-04 m^2
+flux 2.8248e-11 Wb, numeric over the disc 2.8248e-11; voltage 377.85 uV
+numeric voltage 377.85 uV
+water of chapter 11: 0.5778 uV; current for the same: 15.29 uA
+ratio 10 mA / that = 654
+ECG loop: 200 T/m/s x 0.2 m x 0.01 m^2 = 0.40 V; ramp 45/200 = 0.225 ms
+twisted to 2 cm^2: 8.0 mV

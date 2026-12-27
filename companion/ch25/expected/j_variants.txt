@@ -1,0 +1,9 @@
+same cooler (1.8 W, aged)          shield K  shield W  cold W  margin W
+as designed                            45.1     26.4     1.06    +0.39
+steel supports, 150 MPa               110.0     75.6     9.56    -7.84
+no intercept at the shield             45.0     24.2     1.92    -0.46
+clean bare foil on the cold side       44.2     26.4     0.46    +0.99
+10 cm2 of open seams                   45.6     26.3     1.46    -0.01
+1e-3 Pa of helium                      46.0     26.3     1.79    -0.34
+gradient heat 1 W on the cold mass     46.4     26.3     2.12    -0.67
+copper leads left in, no current       82.3     25.7    36.15   -34.70

@@ -1,0 +1,13 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[c1, line width=1.4pt] (-30mm,-20mm) -- (-30mm,20mm) -- (30mm,20mm) (30mm,-20mm) -- (-30mm,-20mm);
+  \draw[c1, line width=1.4pt] (30mm,20mm) -- (30mm,10mm) -- (52mm,10mm) (30mm,-20mm) -- (30mm,-10mm) -- (52mm,-10mm);
+  \fill[c5!18, draw=c5] (-18mm,-4mm) rectangle (92mm,4mm);
+  \foreach \x in {-16,-10,-4,2,8} \draw[c2, line width=1.6pt] (\x mm,-8mm) -- (\x mm,8mm);
+  \node at (-4mm,13mm) {سیم‌پیچ گیرنده}; \node at (75mm,8.5mm) {لوله آب نمک یا بدن}; \node[anchor=south] at (0,20.5mm) {جعبه آلومینیومی};
+  \node[anchor=south] at (42mm,11mm) {تونل};
+  \draw[dimline] (30mm,-13mm) -- (52mm,-13mm); \node[anchor=west] at (53mm,-13mm) {$30\ \mathrm{cm}$؛ تونل خالی: $32\ \mathrm{dB}$};
+  \draw[c4, line width=1.4pt] (74mm,-23mm) circle (5mm); \node[anchor=west] at (80mm,-23mm) {گیرنده مرجع};
+\end{tikzpicture}}
+\end{document}

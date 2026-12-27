@@ -1,0 +1,13 @@
+M from the pair to the loop 2.82483e-09 H; from the loop to the pair
+    2.82477e-09 H; closed 2.82480e-09 H
+pair field per ampere 8.9918 uT/A times area = 2.82485e-09
+receive loop: 62.83 uT/A at its centre
+flux of the ball: 4.3197e-14 Wb; (2/3) mu0 M pi R^2 = 4.3197e-14
+mean of Bz over the ball / centre: 0.9994
+surface loop, relative sensitivity (1 + z^2/R^2)^-1.5
+z =  0.0 cm: R = 5 cm  12.566 uT/A, R = 10 cm   6.283 uT/A
+z =  2.0 cm: R = 5 cm  10.058 uT/A, R = 10 cm   5.924 uT/A
+z =  5.0 cm: R = 5 cm   4.443 uT/A, R = 10 cm   4.496 uT/A
+z =  7.7 cm: R = 5 cm   2.030 uT/A, R = 10 cm   3.125 uT/A
+z = 10.0 cm: R = 5 cm   1.124 uT/A, R = 10 cm   2.221 uT/A
+z = 15.0 cm: R = 5 cm   0.397 uT/A, R = 10 cm   1.072 uT/A

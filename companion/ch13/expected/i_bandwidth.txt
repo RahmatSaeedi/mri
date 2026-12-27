@@ -1,0 +1,7 @@
+BW kHz  dt us  Tread ms  G mT/m  Hz/pixel  noise  shift(100 Hz) mm
+   10   100.0     6.40     1.83     156.2   0.707    1.280
+   20    50.0     3.20     3.67     312.5   1.000    0.640
+   40    25.0     1.60     7.34     625.0   1.414    0.320
+field half width 21.3 Hz at 20 kHz: 0.068 pixel
+fat at 3 T: 434 Hz; 256 mm, 256 points, 64 kHz: 1.74 pixels; 128 kHz: 0.87
+fat at 50 mT: 7.2 Hz

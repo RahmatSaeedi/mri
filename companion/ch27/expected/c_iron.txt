@@ -1,0 +1,13 @@
+saturated iron: 1.713 MA/m, mu0 M = 2.15 T
+10 g: 2.175 A m2; at 0.41 m beside B0 -3.04 uT = -1.01 ppm
+nearest point of the 45 cm sphere: -31.7 uT = -10.6 ppm
+temperature coefficient of the moment: -9.51e-05 per K
+
+10 g at distance 0.415 m from the bore axis, moved along the bore: field at
+    the centre
+  z = 0.00 m: -1.014 ppm
+  z = 0.15 m: -0.551 ppm
+  z = 0.30 m: +0.016 ppm
+  z = 0.45 m: +0.196 ppm
+  z = 0.60 m: +0.192 ppm
+  the sign changes at z = 0.293 m (54.7 degrees from B0)

@@ -1,0 +1,44 @@
+400 draws of the drawing with spot, weight 0.0019: depth A 0.080 +- 0.016, B
+    0.027 +- 0.010, correlation 0.89
+nearest of 40 to both means: seed 26, 0.15 scatters away: A 0.077, B 0.026
+share of the 400 at least as far from the middle: 0.97
+story file: noise seed 26, program A stops after 5 rounds, beta 0.0019
+misfit A 0.84, B 1.00 of the noise
+total error: A 11.1 %, B 10.1 %
+depth at the ring: A 0.077, B 0.026; deepest of 214 places in A 0.077, 0.6 mm
+    from the spot
+deepest place farther than 6 mm from it: A 0.052, B 0.033
+object B as it is, 400 files: limit A 0.073; 0.077 or deeper somewhere in 14,
+    farther than 6 mm from the ring in 3; at the ring 0.034 +- 0.016
+object B, circle erased, 400 files: A here 0.010 +- 0.016, deepest anywhere
+    0.051 +- 0.009, limit 0.067; B here -0.006 +- 0.010, limit 0.062
+  A at least 0.077 deep somewhere in 4 of 400, at the ring in 0
+  first estimate of the depth (0.077 - 0.010) / 0.52 = 0.128; added 0.13
+object with this spot added, 400 files: A here 0.081 +- 0.017, found 319; B
+    here 0.032 +- 0.009, found 0
+share at this place 0.544: depth 0.123; scatter of A 0.017 / share = 0.031;
+    drawn 0.13
+nothing: limit A 0.059, spot shown 0.079, found 179 of 200; 0.077 or deeper
+    without spot 0 of 200; rounds 5, noise never reached in 0; B limit 0.040,
+    found 16
+segments differ by 5 %: limit A 0.061, spot shown 0.075, found 156 of 200;
+    0.077 or deeper without spot 0 of 200; rounds 5, noise never reached in 0
+pulp varies by 10 %, grains of 1 mm, 20 patterns: limit A 0.086, spot shown
+    0.079, found 80 of 200; 0.077 or deeper without spot 31 of 200; rounds 5,
+    noise never reached in 0
+spokes shifted by 0.1 sample: limit A 0.085, spot shown 0.084, found 93 of
+    200; 0.077 or deeper without spot 31 of 200; rounds 9, noise never reached
+    in 34
+spokes shifted by half a sample: limit A 0.091, spot shown 0.080, found 62 of
+    200; 0.077 or deeper without spot 53 of 200; rounds 13, noise never
+    reached in 200
+noise 1.5 times: limit A 0.084, spot shown 0.053, found 2 of 200; 0.077 or
+    deeper without spot 20 of 200; rounds 4, noise never reached in 0
+noise 1.5 times, always 5 rounds: limit A 0.084, spot shown 0.080, found 81 of
+    200; 0.077 or deeper without spot 27 of 200; rounds 5, noise never reached
+    in 0
+4 mm: limit A 0.099, spot shown 0.074, found 32 of 200; 0.077 or deeper
+    without spot 101 of 200; rounds 5, noise never reached in 0
+6 mm: limit A 0.058, spot shown 0.085, found 196 of 200; 0.077 or deeper
+    without spot 0 of 200; rounds 5, noise never reached in 0; B limit 0.044,
+    found 56

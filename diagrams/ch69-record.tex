@@ -1,0 +1,16 @@
+% Chapter 69: reading of all modules
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, scale only axis, width=112mm, height=50mm, xmin=-20, xmax=40, ymin=18, ymax=40, xtick={-20,-10,0,10,20,30,40}, ytick={20,30}, xlabel={هفته، از هفته آغاز نسخه تازه و کوره}, ylabel={گرم شدن (K)}]
+    \addplot[s4] table[col sep=comma, x=week, y=rise] {data/ch69-old.csv};
+    \addplot[s1] table[col sep=comma, x=week, y=rise] {data/ch69-life1.csv};
+    \addplot[s1] table[col sep=comma, x=week, y=rise] {data/ch69-life2.csv};
+    \addplot[s1] table[col sep=comma, x=week, y=rise] {data/ch69-life3.csv};
+    \addplot[s1] table[col sep=comma, x=week, y=rise] {data/ch69-life4.csv};
+    \draw[cInkB, line width=.6pt] (axis cs:0,18) -- (axis cs:0,37); \node[anchor=south, font=\footnotesize] at (axis cs:-1,37) {نسخه تازه و کوره};
+    \draw[c5, line width=1.2pt] (axis cs:9.2,18) -- (axis cs:9.2,37); \draw[c5, line width=1.2pt] (axis cs:21.6,18) -- (axis cs:21.6,37); \draw[c5, line width=1.2pt] (axis cs:33.6,18) -- (axis cs:33.6,37);
+    \node[anchor=south, font=\footnotesize] at (axis cs:9.2,37) {خرابی ۱}; \node[anchor=south, font=\footnotesize] at (axis cs:21.6,37) {خرابی ۲}; \node[anchor=south, font=\footnotesize] at (axis cs:33.6,37) {خرابی ۳};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

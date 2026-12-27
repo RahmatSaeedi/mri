@@ -1,0 +1,23 @@
+% Balanced bridge across two halves of the magnet; right: the signal of one normal wire.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \filldraw[fill=c1!25, draw=c1] (0,0) rectangle (10mm,18mm); \filldraw[fill=c1!25, draw=c1] (0,24mm) rectangle (10mm,42mm);
+    \node at (5mm,9mm) {$L_2$}; \node at (5mm,33mm) {$L_1$};
+    \draw[line width=1pt] (5mm,18mm) -- (5mm,24mm) (5mm,42mm) -- (5mm,48mm) -- (45mm,48mm) (5mm,0) -- (5mm,-6mm) -- (45mm,-6mm);
+    \filldraw[fill=white, draw=cInk] (41mm,2mm) rectangle (49mm,16mm) (41mm,26mm) rectangle (49mm,40mm);
+    \node at (45mm,9mm) {$R_2$}; \node at (45mm,33mm) {$R_1$};
+    \draw[line width=0.8pt] (45mm,-6mm) -- (45mm,2mm) (45mm,16mm) -- (45mm,26mm) (45mm,40mm) -- (45mm,48mm);
+    \draw[line width=0.8pt] (5mm,21mm) -- (20mm,21mm) (30mm,21mm) -- (45mm,21mm);
+    \filldraw[fill=c4!15, draw=c4, line width=1pt] (25mm,21mm) circle (5mm); \node at (25mm,21mm) {$U$};
+  \end{scope}
+  \begin{axis}[bookplot, at={(68mm,-6mm)}, anchor=south west, width=66mm, height=58mm, xmin=0, xmax=0.4, ymin=0, ymax=200, xtick={0,0.2,0.4}, ytick={0,100,200},
+      xlabel={زمان ($\mathrm{s}$)}, ylabel={ولتاژ پل ($\mathrm{mV}$)}]
+    \addplot[s1, color=c4, line width=1.5pt, domain=0:0.4, samples=2] {467*x};
+    \draw[sLimit] (axis cs:0,100) -- (axis cs:0.4,100);
+    \node[anchor=south west] at (axis cs:0.01,103) {آستانه};
+    \draw[densely dotted, cInk] (axis cs:0.214,0) -- (axis cs:0.214,100);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Steady temperatures on a square: every value is the mean of four neighbours.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cGridline, line width=0.6pt] (0,0) grid[step=14mm] (56mm,56mm);
+  \draw[cInkB, line width=0.9pt] (0,56mm) -- (0,0) -- (56mm,0) -- (56mm,56mm);
+  \draw[c2, line width=2.2pt] (0,56mm) -- (56mm,56mm);
+  \foreach \a/\b in {28/42,14/28,42/28,28/14} \draw[-{Stealth[length=2mm]}, c4, line width=0.9pt] ($(\a mm,\b mm)!0.42!(28mm,28mm)$) -- ($(\a mm,\b mm)!0.6!(28mm,28mm)$);
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (14mm,42mm) {$42.9$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (28mm,42mm) {$52.7$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (42mm,42mm) {$42.9$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (14mm,28mm) {$18.8$};
+  \node[circle, draw=c4, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (28mm,28mm) {$25.0$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (42mm,28mm) {$18.8$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (14mm,14mm) {$7.1$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (28mm,14mm) {$9.8$};
+  \node[circle, draw=cRule, fill=white, inner sep=0.6pt, minimum size=9.5mm] at (42mm,14mm) {$7.1$};
+  \node at (28mm,60mm) {این ضلع: $100^\circ\mathrm{C}$};
+  \node at (28mm,-4mm) {سه ضلع دیگر: $0^\circ\mathrm{C}$};
+\end{tikzpicture}}
+\end{document}

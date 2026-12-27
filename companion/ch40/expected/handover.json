@@ -1,0 +1,97 @@
+{
+  "bench_console_drive": {
+    "value": -8.8,
+    "unit": "dBm",
+    "note": "level into 50 ohm for 20 uT with the 37 dB amplifier of chapter 35",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "gain_range_14bit": {
+    "value": [
+      51.4,
+      68.4
+    ],
+    "unit": "dB",
+    "note": "allowed gain before the 14-bit board",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "gain_range_16bit": {
+    "value": [
+      25.7,
+      56.4
+    ],
+    "unit": "dB",
+    "note": "allowed gain before the 16-bit board; chip value of the data sheet, board not measured",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "gradient_range_needed": {
+    "value": 14.1,
+    "unit": "A",
+    "note": "bore axis at 10 mT/m; a 10 A stage is not enough",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "desk_test_long_rows": {
+    "value": 64,
+    "unit": "row",
+    "note": "the loop test lasts at least one whole scan, repeats included",
+    "tag": "assumed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "desk_tests": {
+    "value": [
+      "loop",
+      "long",
+      "scope",
+      "source",
+      "quiet",
+      "after",
+      "slow",
+      "power"
+    ],
+    "unit": "",
+    "note": "loop, long loop, 50 ohm oscilloscope, known generator, 50 ohm at the input, strong then weak, gradient outputs and gain signal, on/off/computer stops: all before amplifier and magnet, stop line of chapter 38 first",
+    "tag": "assumed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "pad_open_ratio": {
+    "value": [
+      1.98,
+      1.99,
+      2.0
+    ],
+    "unit": "",
+    "note": "voltage at the open end of a 20 dB, 50-ohm attenuator over the voltage in 50 ohm, for an output resistance of 0, 13 and 50 ohm",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "direct_open_ratio": {
+    "value": [
+      1.0,
+      1.26,
+      2.0
+    ],
+    "unit": "",
+    "note": "the same directly at the output, without attenuator",
+    "tag": "computed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  },
+  "desk_first_sample_limit": {
+    "value": 0.00021,
+    "unit": "s",
+    "note": "weak wave after a strong one: filter delay plus one sample of the image; own choice",
+    "tag": "assumed",
+    "source": "companion/ch40/desk.py",
+    "retrieved": "2026-12-24"
+  }
+}

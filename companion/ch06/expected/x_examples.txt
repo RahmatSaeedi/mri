@@ -1,0 +1,17 @@
+screening: per 10000: 95.7 true, 1316.7 false, ppv 0.0678, 1-npv 0.000501
+same test, prevalence 5 %: ppv 0.275
+T2 fit, true 60 ms, magnitude: mean 65.1 +- 0.1, spread 6.4
+T2 fit, true 60 ms, second moment: mean 57.7 +- 0.1, spread 5.9
+T2 fit, true 60 ms, complex: mean 60.4 +- 0.1, spread 5.9
+T2 fit, true 60 ms, first six: mean 61.9 +- 0.1, spread 8.1
+last echo: A 3.57, A/sigma 0.59, mean magnitude 8.17; sixth echo 96.4 ms
+    A/sigma 3.34
+bound 5.85 ms
+75 ohm, 290 K, 250 kHz: 548 nV
+rho between 25 repeats 0.1: 0.369; ideal 0.2
+A/sigma 2: bias exact 0.2724, approx 0.25
+ADC 14 bit, noise 3 steps: total 3.0139; noise 0.2 steps rounding
+thresholds for 1 %: 100 pixels 4.29 sigma, 10000 pixels 5.26; ratio 1.2247
+median of the largest of 100: 31.54
+window 1/4 1/2 1/4: variance 0.375, neighbours 0.667, second 0.167
+correlation 0.5: weight 0.5, noise 8.66

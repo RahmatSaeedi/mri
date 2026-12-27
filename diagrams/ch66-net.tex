@@ -1,0 +1,23 @@
+% Chapter 66: network of the first sheet; numbers = end times, tested against the program
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm,
+   k/.style={blkA, minimum width=22mm, minimum height=13mm, font=\footnotesize}, h/.style={k, draw=c5, fill=c5!10, line width=1.1pt}]
+  \newcommand{\job}[6]{\node[#1] (#2) at (#3,#4) {#5\\$#6$};}
+  \job{h}{call}{130}{20}{اعلام}{0+5=5}
+  \job{k}{check}{104}{36}{وارسی خود}{5+8=13}
+  \job{k}{table}{78}{36}{تخت بیرون}{13+15=28}
+  \job{h}{phone}{104}{20}{تلفن}{5+20=25}
+  \job{h}{travel}{78}{20}{رسیدن تیم}{25+75=100}
+  \job{h}{meet}{52}{20}{استقبال از تیم}{100+10=110}
+  \job{h}{trolley}{26}{20}{برانکار}{110+25=135}
+  \job{h}{transfer}{26}{0}{جابه‌جایی}{135+12=147}
+  \job{h}{out}{52}{0}{بیرون از اتاق}{147+10=157}
+  \job{k}{bag}{104}{4}{\footnotesize کیف احیا، دفیبریلاتور}{5+30=35}
+  \job{k}{connect}{78}{0}{وصل دفیبریلاتور}{157+15=172}
+  \draw[flow, c5] (call) -- (phone); \draw[flow, c5] (phone) -- (travel); \draw[flow, c5] (travel) -- (meet); \draw[flow, c5] (meet) -- (trolley);
+  \draw[flow, c5] (trolley) -- (transfer); \draw[flow, c5] (transfer) -- (out); \draw[flow] (out) -- (connect);
+  \draw[flow] (call.north) |- (check.east); \draw[flow] (check) -- (table); \draw[flow] (table.west) -| (8,18) |- (transfer.west);
+  \draw[flow] (call.south) |- (bag.east); \draw[flow] (bag.west) -- (connect.east |- bag.west);
+\end{tikzpicture}}
+\end{document}

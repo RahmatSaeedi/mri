@@ -1,0 +1,14 @@
+test                              right circuit | == instead of >= | memory
+    gets the old address | row counted one tick too early | end row plays its
+    own outputs | empty table not noticed | second start does not return to
+    row 0 | address with 13 bits
+ordinary table                    ok ok FOUND ok ok ok ok ok
+waits of 1                        ok ok FOUND ok ok ok ok ok
+a wait of 0 inside                ok FOUND FOUND ok ok ok ok ok
+nothing in the table              ok ok ok ok ok FOUND ok ok
+no end row                        ok ok FOUND ok ok FOUND ok ok
+end row with outputs on           ok ok FOUND ok FOUND ok ok ok
+stop in the middle                ok ok FOUND ok ok ok ok ok
+two runs, one after the other     ok ok FOUND ok ok ok FOUND ok
+rows written at the last moment   ok ok FOUND FOUND ok FOUND ok ok
+full memory, no end row           ok ok FOUND ok ok FOUND ok FOUND

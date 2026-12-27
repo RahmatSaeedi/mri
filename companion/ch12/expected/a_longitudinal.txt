@@ -1,0 +1,8 @@
+voltage right after the pulse 0.5778 uV; T1 of the water 3.0 s
+Mz 0.1 s after 90 deg: 0.0328; second 90 deg pulse gives 0.0189 uV
+  after 1 T1: distance left 0.3679, Mz 0.6321
+  after 2 T1: distance left 0.1353, Mz 0.8647
+  after 3 T1: distance left 0.0498, Mz 0.9502
+  after 5 T1: distance left 0.0067, Mz 0.9933
+95 % after 2.996 T1 = 8.99 s; 99 % after 4.605 T1 = 13.82 s
+white matter 3 T: 95 % after 2516 ms

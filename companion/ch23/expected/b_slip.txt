@@ -1,0 +1,16 @@
+I (A)  sharing T (K)  heat needed (mJ/m)  force (N/m)  slip limit (um), all,
+    half and a quarter of the work
+ 150  8.24  78.6  230  341.4  682.7  1365.4
+ 200  7.94  67.6  410  165.1  330.2  660.5
+ 250  7.63  57.7  640  90.1  180.2  360.5
+ 300  7.33  48.6  921  52.8  105.6  211.2
+ 350  7.02  40.5  1254  32.3  64.6  129.1
+ 400  6.70  33.1  1638  20.2  40.4  80.8
+ 450  6.37  26.5  2073  12.8  25.5  51.0
+ 500  6.04  20.5  2560  8.0  16.0  32.0
+40 um at 500 A: work 102.4 mJ/m, needed 20.5, share 0.20
+a slip of 40 um quenches above 328 A (share 1), 401 A (share 0.5), 476 A
+    (share 0.25)
+slip along the axis at the strongest place (radial field 0.96 T, chapter 22):
+    19.2 mJ/m
+smallest zone 0.605 mJ

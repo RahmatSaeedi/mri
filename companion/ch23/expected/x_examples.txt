@@ -1,0 +1,8 @@
+24 layers, 40 MPa load, 50 MPa tension: steel left 2.6e-4, aluminium -7.0e-4
+steel squeeze sum 0.800, stiffness 20.06, aluminium sum 1.485, stiffness 7.52
+main 3 sums: steel 1.239, aluminium 2.058
+loop 2e-7 H, 1.000 to 0.991 in 12 h: 4.19e-14 Ohm
+0.5 T head magnet, 20 H, 200 A, 12 joints of 5e-12: 0.0108 ppm/h
+5 V, 20 H, 200 A, 10 Ohm: 800 s, 2.5 W, 2000 J
+main 3 along the axis 0.3 mm and main 1 on the same side 0.2 mm, order 1: -42;
+    order 2: 10 ppm

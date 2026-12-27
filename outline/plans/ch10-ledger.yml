@@ -1,0 +1,8 @@
+- {id: A-203, chapter: 10, date: "2026-12-24", text: "Cryostat of the exercise: shield 21 m2 at 50 K, cold mass 19 m2, supports 14 cm2 by 0.2 m glass-epoxy, neck 100 mm x 0.5 mm steel. Rounded from the size published by Ch 22; chosen for teaching."}
+- {id: A-204, chapter: 10, date: "2026-12-24", text: "Cold mass: conductor counted as copper, the remaining 1571 kg as stainless steel 304. Simplification."}
+- {id: A-205, chapter: 10, date: "2026-12-24", text: "Share of the heat that the gas could take up to the temperature of the metal at that moment: 0.5. Assumed; compared with two laboratory magnets (0.20 and 0.33 L/kg against 0.29); limits 510 and 10,200 L are given."}
+- {id: A-206, chapter: 10, date: "2026-12-24", text: "Transfer efficiency of liquid helium 0.8, as in the talk of Gandla and Mortensen (2017) for their filling."}
+- {id: A-207, chapter: 10, date: "2026-12-24", text: "Residual helium 1e-4 Pa, accommodation 0.45 at the shield and 1 at 4 K. Read between values of Parma, table 4."}
+- {id: A-208, chapter: 10, date: "2026-12-24", text: "Emissivity of polished aluminium 0.20 at 293 K and 0.10 at 50 K (table: 0.10 at 80 K, 0.06 at 4 K)."}
+- {id: A-209, chapter: 10, date: "2026-12-24", text: "Studio: copper loops of radius 12 and 60 mm, wire radius 1 mm, insulating gap 8 mm, sample 0.5 S/m, amplifier noise temperature 30 K, threshold of a factor 2, effective emissivity 0.8 (glass or composite dewar), 3 W of supports and leads. Chosen for teaching."}
+- {id: A-210, chapter: 10, date: "2026-12-24", text: "Allowable stress of the supports: glass-epoxy 100 MPa (assumed), steel 150 MPa (Parma 2015, 304L with a safety factor of 1.5)."}

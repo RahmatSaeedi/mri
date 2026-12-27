@@ -1,0 +1,25 @@
+bench coil: turns x area 1.01 m2, R 94 ohm; wavelength 141 m; field equal to
+    coil noise in 20 kHz 4.5 uV/m; steady line allowed 0.088 uV/m
+  city: 12.3 uV/m = 2.7 x coil noise; total 2.9
+  residential: 7.5 uV/m = 1.7 x coil noise; total 1.9
+  rural: 4.1 uV/m = 0.9 x coil noise; total 1.4
+  city needs 18.8 dB for 5 % more noise; 1.6 mV/m station: 18087 x the line
+    limit, 85 dB, if it stood in the image band
+tunnel of 30 cm: 32 dB per 30 cm, empty; aluminium 1 mm 252 dB
+tube of salt water, 1 m x 10 cm, half outside: resistance of the half 42 ohm;
+    effective length 43 mm (coil in free space 45 mm); city: 2.6 x coil noise,
+    total 2.8; order of magnitude only
+interference 10 x coil noise, reference 3 x its own noise, one source: 3.33 x;
+    rule 3.32
+interference 10 x coil noise, reference 10 x its own noise, one source: 1.41
+    x; rule 1.41
+interference 10 x coil noise, reference 30 x its own noise, one source: 1.06
+    x; rule 1.05
+interference 10 x coil noise, reference 100 x its own noise, one source: 1.00
+    x; rule 1.00
+  1 reference(s), 2 sources, 30 x: 5.07 x
+  2 reference(s), 2 sources, 30 x: 1.06 x
+  3 reference(s), 2 sources, 30 x: 1.03 x
+  correlation 0.9: at most 7.2 dB
+  correlation 0.99: at most 17.0 dB
+  correlation 0.999: at most 27.0 dB

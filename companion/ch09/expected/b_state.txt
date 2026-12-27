@@ -1,0 +1,12 @@
+up              P(+) along x,y,z: 0.500 0.500 1.000  vector [0. 0. 1.]  theta
+    0.00
++x              P(+) along x,y,z: 1.000 0.500 0.500  vector [1. 0. 0.]  theta
+    90.00
+-x              P(+) along x,y,z: -0.000 0.500 0.500  vector [-1.  0.  0.]
+    theta 90.00
++y              P(+) along x,y,z: 0.500 1.000 0.500  vector [0. 1. 0.]  theta
+    90.00
+0.8,0.6i        P(+) along x,y,z: 0.500 0.980 0.640  vector [0.   0.96 0.28]
+    theta 73.74
+60 deg, phi 90  P(+) along x,y,z: 0.500 0.933 0.750  vector [0.    0.866 0.5
+    ]  theta 60.00

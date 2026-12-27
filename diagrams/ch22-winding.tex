@@ -1,0 +1,19 @@
+% Field strength inside the windings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0, xmax=84, ymin=36, ymax=100, xtick={0,20,40,60,80}, ytick={50,75,95}, ymajorgrids=false,
+      xlabel={فاصله از صفحه میانی ($\mathrm{cm}$)}, ylabel={فاصله از محور ($\mathrm{cm}$)},
+      colorbar, colormap={bf}{color(0cm)=(c1!12) color(1cm)=(c1) color(2cm)=(c5)}, point meta min=0, point meta max=5.1,
+      colorbar style={ytick={0,1,2,3,4,5}, ylabel={اندازه میدان ($\mathrm{T}$)}, ylabel style={font=\small}, width=3mm, axis line style={draw=none}, ymajorgrids=false}]
+    \addplot[scatter, only marks, mark=square*, mark size=1.6pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}]
+       table[col sep=comma, x=z, y=r, meta=b] {data/ch22-winding.csv};
+    \node[anchor=north] at (axis cs:68,43) {۵٫۱ تسلا};
+    \draw[flowinfo] (axis cs:68,43) -- (axis cs:68,49.2);
+    \node[anchor=north] at (axis cs:8.3,43) {۳٫۴ تسلا};
+    \draw[flowinfo] (axis cs:8.3,43) -- (axis cs:8.3,49.2);
+    \node[anchor=east] at (axis cs:37,88) {۲٫۸ تسلا};
+    \draw[flowinfo] (axis cs:37,88.4) -- (axis cs:42.3,91.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

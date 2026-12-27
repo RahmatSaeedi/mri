@@ -1,0 +1,11 @@
+manganese for T1 300 ms: 0.143 mM at 64 mT, 0.421 mM at 3 T; the second at 64
+    mT gives 111 ms
+nickel for T1 300 ms at 64 mT: 5.0 mM
+magnetization 0.34 % per K; 5.1 K for 1.73 %
+bottle of 4 cm radius: swirl decays with 109 s, to 1 % in 8 min; heat by
+    conduction alone 32 min, from 5 K to 0.1 K 2.4 h
+gain change of 1.73 % is 0.15 dB
+flip angle error 0.8 % at 90 degrees: signal 0.0079 % smaller; 1.7 % smaller
+    needs an angle wrong by 12 %
+with a refocusing pulse wrong by the same part: 6.8 %
+field error of a probe 0.1 mm out of place in 10 mT/m: 1.0 uT

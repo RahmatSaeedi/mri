@@ -1,0 +1,8 @@
+- {id: A-380, chapter: 19, date: "2026-12-24", text: "First sequence of the bench machine: spin echo, TR 300, TE 10 ms, 64 x 64, pixel 2 mm, no slice selection, 16 idle repetitions, 24 s."}
+- {id: A-381, chapter: 19, date: "2026-12-24", text: "Five upright tubes, diameter 20 mm, length 100 mm, uniform, with the water, T1 and T2 of chapter 16 at 50 mT."}
+- {id: A-382, chapter: 19, date: "2026-12-24", text: "Dead times: 100 us before and after a pulse, 10 us at the ADC (nothing built yet); rectangular pulses 0.3 and 0.6 ms at 19.6 uT."}
+- {id: A-383, chapter: 19, date: "2026-12-24", text: "Two turns of phase in a pixel for each crusher and for the spoiler (with the second half of the readout)."}
+- {id: A-384, chapter: 19, date: "2026-12-24", text: "Field error 1600 ppm over 20 cm, growing with the square of the distance, constant along the tubes; reference frequency 265 Hz higher."}
+- {id: A-385, chapter: 19, date: "2026-12-24", text: "Studio: slice 20 mm, difference at least 5 sigma and 10 percent of the brighter tube, 600 s."}
+- {id: A-386, chapter: 19, date: "2026-12-24", text: "Diffusion of the liquid and of the white tube: free water, 2.02e-9 m2/s (chapter 12); diffusion only in the plane of the static slope, spoiler and crushers of the file."}
+- {id: A-387, chapter: 19, date: "2026-12-24", text: "Field image with 23 spins in a pixel (field and spoiler together make up to about 18 turns), without diffusion."}

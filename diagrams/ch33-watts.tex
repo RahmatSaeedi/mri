@@ -1,0 +1,13 @@
+% Where the watts of the slice pulse go.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkD, minimum width=26mm, minimum height=14mm] (a) at (104mm,0) {تقویت‌کننده\\$7.7\ \mathrm{kW}$};
+  \node[blk, minimum width=26mm, minimum height=14mm] (b) at (66mm,0) {کابل و کلید\\$1\ \mathrm{dB}$};
+  \node[blkB, minimum width=26mm, minimum height=14mm] (c) at (28mm,0) {سیم‌پیچ\\$6.1\ \mathrm{kW}$};
+  \node[blkA, minimum width=30mm, minimum height=12mm] (d) at (-14mm,9mm) {فانتوم: $3.7\ \mathrm{kW}$};
+  \node[blkWarn, minimum width=30mm, minimum height=12mm] (e) at (-14mm,-9mm) {خود سیم‌پیچ: $2.5\ \mathrm{kW}$};
+  \node[blkWarn, minimum width=30mm, minimum height=9mm] (f) at (66mm,-17mm) {گرما: $1.6\ \mathrm{kW}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c.west) -- (d.east); \draw[flow] (c.west) -- (e.east); \draw[flow] (b) -- (f);
+\end{tikzpicture}}
+\end{document}

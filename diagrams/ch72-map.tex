@@ -1,0 +1,26 @@
+% Chapter 72: way of the chapter, right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=26mm, minimum height=12mm, font=\footnotesize}}
+  \node[st, draw=c1, fill=c1!9] (a) at (0,0) {یک قطعه چند ساعت\\صرفه‌جویی می‌کند؟};
+  \node[st, draw=c1, fill=c1!9] (b) at (-31,0) {قطعه دوم};
+  \node[st, draw=c1, fill=c1!9] (c) at (-62,0) {انبار مشترک};
+  \node[st, draw=c1, fill=c1!9] (d) at (-93,0) {نرخ خرابی\\از شمارش کم};
+  \node[st, draw=c1, fill=c1!9] (e) at (-124,0) {آیا قطعه انبار\\سالم است؟};
+  \node[st, draw=c3, fill=c3!9] (f) at (0,-20) {قطعه‌ای که دیگر\\ساخته نمی‌شود};
+  \node[st, draw=c3, fill=c3!9] (g) at (-31,-20) {پیش از سفر\\سرویس‌کار};
+  \node[st, draw=c3, fill=c3!9] (h) at (-62,-20) {تعمیر یا\\دستگاه تازه؟};
+  \node[st, draw=c3, fill=c3!9] (i) at (-93,-20) {پایان عمر};
+  \node[st, draw=c4, fill=c4!9] (j) at (-124,-20) {پاسخ: خرید\\و ساعت‌ها};
+  \draw[flow] (a)--(b);
+  \draw[flow] (b)--(c);
+  \draw[flow] (c)--(d);
+  \draw[flow] (d)--(e);
+  \draw[flow] (f)--(g);
+  \draw[flow] (g)--(h);
+  \draw[flow] (h)--(i);
+  \draw[flow] (i)--(j);
+  \draw[flow] (e.south) -- (-124,-10) -- (0,-10) -- (f.north);
+\end{tikzpicture}}
+\end{document}

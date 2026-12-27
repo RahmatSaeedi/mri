@@ -1,0 +1,26 @@
+% A loose cube turns in its pocket until two corners touch.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=62mm]
+    \draw[line width=1pt, cInkB, fill=cFill] (-22mm,-18mm) rectangle (22mm,18mm);
+    \draw[line width=0.8pt, cInkB, fill=white] (-12mm,-12mm) rectangle (12mm,12mm);
+    \draw[line width=0.8pt, cInk, fill=c1!15] (-12mm,-12mm) rectangle (10mm,10mm);
+    \draw[->, line width=1.2pt, cInk] (-1mm,-7mm) -- (-1mm,6mm);
+    \draw[->, line width=1.6pt, c3] (18mm,-1mm) -- (10.4mm,-1mm);
+    \draw[->, line width=1.6pt, c3] (-1mm,17mm) -- (-1mm,10.4mm);
+    \node[anchor=north] at (0,-20mm) {فشرده به دو دیواره حفره};
+  \end{scope}
+  \begin{scope}
+    \draw[line width=1pt, cInkB, fill=cFill] (-22mm,-18mm) rectangle (22mm,18mm);
+    \draw[line width=0.8pt, cInkB, fill=white] (-12mm,-12mm) rectangle (12mm,12mm);
+    \begin{scope}[rotate=5.4]
+      \draw[line width=0.8pt, cInk, fill=c5!12] (-11mm,-11mm) rectangle (11mm,11mm);
+      \draw[->, line width=1.2pt, cInk] (0,-7mm) -- (0,7mm);
+    \end{scope}
+    \draw[densely dashed, cInkB, line width=0.5pt] (0,-7mm) -- (0,8.5mm);
+    \draw[->, line width=1.1pt, c5] (5mm,5.5mm) arc (48:100:7.5mm);
+    \node[anchor=north] at (0,-20mm) {لق در حفره};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

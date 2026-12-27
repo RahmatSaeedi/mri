@@ -1,0 +1,11 @@
+- {id: ch73-b1, kind: bullet, text: "Cover the anatomy/physiology an MRI engineer must understand.", sections: [sec-ch73-b-compartments, sec-ch73-c-blood, sec-ch73-d-brain, sec-ch73-e-heart, sec-ch73-f-abdomen, sec-ch73-g-joint, sec-ch73-h-spread, sec-ch73-i-person]}
+- {id: ch73-b2, kind: bullet, text: "Link tissue properties to contrast.", sections: [sec-ch73-a-water, sec-ch73-b-compartments, sec-ch73-c-blood, sec-ch73-g-joint, sec-ch73-h-spread, sec-ch73-j-answer]}
+- {id: ch73-x1, kind: audit, text: "Old chapter: tissue types, water, relaxation table", sections: [sec-ch73-a-water, sec-ch73-b-compartments]}
+- {id: ch73-x2, kind: audit, text: "Old chapter: bound water, two-pool magnetization transfer", sections: [sec-ch73-b-compartments, sec-ch73-derivations]}
+- {id: ch73-x3, kind: audit, text: "Old chapter: brain, iron, sinus field", sections: [sec-ch73-d-brain]}
+- {id: ch73-x4, kind: audit, text: "Old chapter: heart cycle, gating, voltage of flowing blood", sections: [sec-ch73-e-heart, sec-ch73-derivations]}
+- {id: ch73-x5, kind: audit, text: "Old chapter: liver, breathing, scan time", sections: [sec-ch73-f-abdomen]}
+- {id: ch73-x6, kind: audit, text: "Old chapter: tendon, cartilage, magic angle", sections: [sec-ch73-g-joint, sec-ch73-derivations]}
+- {id: ch73-x7, kind: audit, text: "Old chapter: haemorrhage and stroke, mechanism only", sections: [sec-ch73-b-compartments, sec-ch73-c-blood]}
+- {id: ch73-x8, kind: audit, text: "Old chapter and promise of chapter 45: metal beside tissue", sections: [sec-ch73-k-implant]}
+- {id: ch73-x9, kind: audit, text: "Old chapter: patient, bore, children", sections: [sec-ch73-i-person]}

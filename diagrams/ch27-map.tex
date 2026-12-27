@@ -1,0 +1,11 @@
+% Map of chapter 27.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=38mm, minimum height=24mm] (a) at (100mm,0) {نقشه میدان\\{\footnotesize\color{cInkB}چند نقطه، کدام هارمونیک}\\{\footnotesize\color{cInkB}خطای اندازه‌گیری}};
+  \node[blk, minimum width=46mm, minimum height=16mm] (b) at (42mm,10mm) {اصلاح با قطعه‌های ثابت\\{\footnotesize\color{cInkB}مکعب آهنربا، تکه آهن}};
+  \node[blkC, minimum width=46mm, minimum height=16mm] (c) at (42mm,-10mm) {اصلاح با جریان\\{\footnotesize\color{cInkB}سیم‌پیچ شیم، پایش میدان}};
+  \node[blkD, minimum width=34mm, minimum height=16mm] (d) at (-14mm,10mm) {آهنربای رومیزی\\پس از شیم};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (a.west) -- (c.east); \draw[flow] (b.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+raw short -0.7682, open 1.0500, load 0.0500; found d 0.050, t 0.900, s 0.100
+coil with 0.10: raw 0.1409, corrected 0.1000
+rounded: raw 0.141 corrected 0.1001
+check 100 ohm: 0.3333; raw 0.3603
+left directivity 40 dB: 0.10 is read -19.2 to -20.9 dB; 0.02 -30.5 to -40.0 dB
+3 m cable, 2.129 MHz: turn 23.2 deg (rest 23.2); 92.9 ohm is read as 84.5
+    -22.0j, size 0.30
+3 m cable, 127.732 MHz: turn 1394.4 deg (rest 314.4); 92.9 ohm is read as 67.9
+    +32.0j, size 0.30
+cable 0 dB: true 0.50 (-6.0 dB) is read 0.500 (-6.0 dB); open 1.000
+cable 0.5 dB: true 0.50 (-6.0 dB) is read 0.446 (-7.0 dB); open 0.891
+cable 1 dB: true 0.50 (-6.0 dB) is read 0.397 (-8.0 dB); open 0.794
+cable 2 dB: true 0.50 (-6.0 dB) is read 0.315 (-10.0 dB); open 0.631
+cable 3 dB: true 0.50 (-6.0 dB) is read 0.251 (-12.0 dB); open 0.501

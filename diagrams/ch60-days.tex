@@ -1,0 +1,13 @@
+% Mean number of readings until the alarm against the size of the change.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=112mm, height=70mm, ymode=log, xmin=0, xmax=4.05, ymin=0.9, ymax=700, xtick={0,1,2,3,4}, ytick={1,3,10,30,100,300}, yticklabels={$1$,$3$,$10$,$30$,$100$,$300$}, xlabel={اندازه تغییر، بر حسب انحراف معیار مبنا}, ylabel={میانگین تعداد خواندن تا هشدار}]
+    \addplot[s1] table[col sep=comma, x=shift, y=single] {data/ch60-days.csv}; \addplot[s2] table[col sep=comma, x=shift, y=total] {data/ch60-days.csv};
+    \node[anchor=west] at (axis cs:0.85,75) {حد یک خواندن}; \node[anchor=north east] at (axis cs:1.2,6.2) {مجموع انباشته};
+    \draw[cInkB, line width=0.5pt, dash pattern=on 1pt off 1.5pt] (axis cs:1.25,1) -- (axis cs:1.25,25); \node[anchor=south west] at (axis cs:1.27,1.0) {افت $1.25$};
+    \addplot[only marks, mark=*, mark size=1.8pt, c1] coordinates {(1.25,25)}; \addplot[only marks, mark=*, mark size=1.8pt, c2] coordinates {(1.25,7.4)};
+    \node[anchor=south west] at (axis cs:1.27,24) {$25$}; \node[anchor=south west] at (axis cs:1.27,7.2) {$7.4$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

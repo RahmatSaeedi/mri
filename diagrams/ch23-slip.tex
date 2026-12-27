@@ -1,0 +1,17 @@
+% Slip that is enough for the sharing temperature, against the current.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=70mm, xmin=150, xmax=505, ymode=log, ymin=6, ymax=1000, xtick={200,300,400,500}, ytick={10,100,1000}, yticklabels={10,100,1000},
+      xlabel={جریان ($\mathrm{A}$)}, ylabel={کوچک‌ترین لغزش زیان‌آور ($\mathrm{\mu m}$)}]
+    \addplot[s1] table[col sep=comma, x=i, y=half] {data/ch23-slip.csv};
+    \addplot[s2] table[col sep=comma, x=i, y=all] {data/ch23-slip.csv};
+    \draw[sLimit] (axis cs:150,40) -- (axis cs:505,40);
+    \node[anchor=south west] at (axis cs:152,41) {لغزش سیم گزارش زهره};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(401,40)};
+    \node[anchor=south west] at (axis cs:310,140) {نیمی از کار به سیم می‌رسد};
+    \node[anchor=north east] at (axis cs:300,34) {همه کار به سیم می‌رسد};
+    \draw[flowinfo] (axis cs:301,30) -- (axis cs:352,30);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

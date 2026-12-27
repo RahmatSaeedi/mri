@@ -1,0 +1,290 @@
+{
+  "preamp_noise_figure": {
+    "value": 0.5,
+    "unit": "dB",
+    "note": "Assumed preamplifier of the chapter, at a source of 50 ohm (reported 0.4 to 0.5 dB at 3 T)",
+    "tag": "assumed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "preamp_gain": {
+    "value": 28.0,
+    "unit": "dB",
+    "note": "Assumed gain of the preamplifier of the chapter",
+    "tag": "assumed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "chain_noise_figure": {
+    "value": 0.571,
+    "unit": "dB",
+    "note": "Preamplifier 0.5 dB / 28 dB, cable 3 dB, receiver 8 dB, in this order",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "noise_power_200khz": {
+    "value": -120.5,
+    "unit": "dBm",
+    "note": "Noise of the same loop with the preamplifier, referred to its input, 290 K, bandwidth 200 kHz; stands beside signal_power_max",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "signal_power_max": {
+    "value": -17.4,
+    "unit": "dBm",
+    "note": "Largest free signal of a ball of water of 9 cm radius at 3 T, 90 degree pulse, available from one of 32 loops",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "tuned_loop_current": {
+    "value": 7.0,
+    "unit": "A",
+    "note": "Worst case: loop of 5 cm radius beside the tank stays tuned with nothing else in its path, 3 T, rotating field 15 uT (limit assumed in chapter 14); peak value",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "tuned_loop_body_power": {
+    "value": 319,
+    "unit": "W",
+    "note": "Same worst case: heat in the tank during the pulse (5 % duty: a twentieth)",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "trap_isolation": {
+    "value": 40.4,
+    "unit": "dB",
+    "note": "Active trap, 47 pF and 0.5 ohm in all, loop of 13.5 ohm; bias assumed 100 mA",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "channels_head_3t": {
+    "value": 64,
+    "unit": "channels",
+    "note": "9 cm ball, wires 1.5 cm away, 2 cm depth, rule: doubling must add 20 %; 128 add 12 % (16 % with the model resistance), nothing at the centre. Depth 1, 3, 4 cm: 128, 32, 16; ball of 7.5 cm or wires 2.5 cm away: 32",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_64_over_32_2cm": {
+    "value": 1.271,
+    "unit": "",
+    "note": "64 against 32 loops on the ball, 2 cm below the surface, 3 T",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "noise_correlation_neighbours": {
+    "value": 0.28,
+    "unit": "",
+    "note": "Example: two loops of 5 cm radius at the critical distance, 1 cm above salt water, 3 T; real part, noise covariance [[1, rho], [rho, 1]]",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "array8_covariance": {
+    "value": [
+      [
+        1.0,
+        0.189,
+        0.191,
+        0.075,
+        -0.307,
+        0.075,
+        -0.532,
+        -0.532
+      ],
+      [
+        0.189,
+        1.0,
+        -0.307,
+        0.075,
+        0.191,
+        -0.532,
+        0.076,
+        -0.532
+      ],
+      [
+        0.191,
+        -0.307,
+        1.0,
+        -0.532,
+        0.189,
+        0.076,
+        -0.532,
+        0.075
+      ],
+      [
+        0.075,
+        0.075,
+        -0.532,
+        1.0,
+        -0.532,
+        0.189,
+        0.191,
+        -0.307
+      ],
+      [
+        -0.307,
+        0.191,
+        0.189,
+        -0.532,
+        1.0,
+        -0.532,
+        0.075,
+        0.075
+      ],
+      [
+        0.075,
+        -0.532,
+        0.076,
+        0.189,
+        -0.532,
+        1.0,
+        -0.307,
+        0.191
+      ],
+      [
+        -0.532,
+        0.076,
+        -0.532,
+        0.191,
+        0.075,
+        -0.307,
+        1.0,
+        0.189
+      ],
+      [
+        -0.532,
+        -0.532,
+        0.075,
+        -0.307,
+        0.075,
+        0.191,
+        0.189,
+        1.0
+      ]
+    ],
+    "unit": "",
+    "note": "Noise covariance of 8 loops on the 9 cm ball, 3 T, divided by the variance of one channel; loop, load and preamplifier; same phase reference in all channels",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  },
+  "array8_sensitivity": {
+    "value": [
+      [
+        [
+          -1.008,
+          -1.505
+        ],
+        [
+          -0.239,
+          3.19
+        ],
+        [
+          2.908,
+          -2.751
+        ],
+        [
+          -4.104,
+          0.666
+        ],
+        [
+          3.678,
+          1.939
+        ],
+        [
+          -1.878,
+          -3.531
+        ],
+        [
+          -0.788,
+          3.094
+        ],
+        [
+          1.431,
+          -1.103
+        ]
+      ],
+      [
+        [
+          -1.628,
+          -1.533
+        ],
+        [
+          -0.477,
+          1.508
+        ],
+        [
+          3.76,
+          -1.242
+        ],
+        [
+          -1.546,
+          0.628
+        ],
+        [
+          -0.728,
+          2.294
+        ],
+        [
+          1.815,
+          -5.317
+        ],
+        [
+          -0.514,
+          1.461
+        ],
+        [
+          -0.017,
+          0.635
+        ]
+      ],
+      [
+        [
+          -0.888,
+          -1.391
+        ],
+        [
+          -2.657,
+          -0.646
+        ],
+        [
+          5.525,
+          -0.604
+        ],
+        [
+          -1.643,
+          -0.158
+        ],
+        [
+          2.733,
+          3.088
+        ],
+        [
+          -1.106,
+          -0.985
+        ],
+        [
+          -2.335,
+          -0.953
+        ],
+        [
+          1.438,
+          -1.766
+        ]
+      ]
+    ],
+    "unit": "uT/A",
+    "note": "Same 8 loops: (Bx + i By)/2 as [real, imaginary], rows: centre, (7, 0, 0) cm, (0, 7, 0) cm; columns: loops",
+    "tag": "computed",
+    "source": "companion/ch34/array.py",
+    "retrieved": "2026-12-24"
+  }
+}

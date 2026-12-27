@@ -1,0 +1,18 @@
+% Chapter 56: window
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=104mm, height=62mm, xmin=20, xmax=90, ymin=0, ymax=11, xtick={20,35,50,65,80}, ytick={0,2,4,6,8,10}, xmajorgrids=true,
+      xlabel={دمای حلقه (درجه سلسیوس)}, ylabel={زمان در این دما (ساعت)}]
+    \fill[c3!20] (axis cs:35,4) rectangle (axis cs:50,8);
+    \draw[c3, line width=1pt] (axis cs:35,4) rectangle (axis cs:50,8);
+    \draw[c5, line width=1pt, dash pattern=on 6pt off 3pt] (axis cs:80,0) -- (axis cs:80,9.6);
+    \node[anchor=east, text=cInk, align=center] at (axis cs:79,5) {حد مکعب در\\آهنربای کامل};
+    \addplot[only marks, mark=square*, mark size=2.6pt, c2] coordinates {(35,4) (35,8) (50,4) (50,8)};
+    \addplot[only marks, mark=*, mark size=2.8pt, c1] coordinates {(45,6)};
+    \node[anchor=south, text=cInk] at (axis cs:44,8.4) {چهار گوشه‌ای که آزموده می‌شوند};
+    \node[anchor=east, text=cInk] at (axis cs:44,6) {تنظیم};
+    \draw[flowinfo] (axis cs:35,2.4) -- (axis cs:35,3.6); \node[anchor=north, text=cInk] at (axis cs:46,2.4) {سردترین و کوتاه‌ترین: خطر پختن ناقص};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+f 2.1289 MHz; rho 293 16.92, 77 2.081 nohm m
+small warm: R 4.525 mohm, sample 0.01027 mohm, R(T+30) 1.462, sample part
+    0.0033 ohm K, delta 44.9 um, Q 114, width 18.67 kHz
+small cold: R 2.645 mohm, sample 0.00370 mohm, R(T+30) 0.284, sample part
+    0.0012 ohm K, delta 15.7 um, Q 390, width 5.45 kHz
+large warm: R 22.625 mohm, sample 1.28418 mohm, R(T+30) 7.308, sample part
+    0.4148 ohm K, delta 44.9 um, Q 176, width 12.09 kHz
+large cold: R 8.992 mohm, sample 0.99979 mohm, R(T+30) 0.965, sample part
+    0.3229 ohm K, delta 15.7 um, Q 492, width 4.33 kHz
+small: gain without the sample 1.361, with it 1.360; time factor 1.85
+large: gain without the sample 2.428, with it 2.160; time factor 4.67
+nitrogen: 0.05 m2, emissivity 0.8: 16.64 W; with 3 W of supports and leads
+    19.64 W = 0.440 L/h; 8 h 3.52 L; gas at 293 K 692 times
+large cold, gap 8, 20, 30 mm: 2.16, 1.78, 1.53
+gain 2: gap 12.7 mm; noise limit 1.503, R 10.99 mohm, lowest Q with the sample
+    409.7, empty 447.0

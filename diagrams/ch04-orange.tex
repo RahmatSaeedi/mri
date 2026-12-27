@@ -1,0 +1,18 @@
+% A disc in a field of view that is large enough, and in one that is not.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\disc}[2]{ \fill[c4, opacity=0.45] (#1,#2) circle (18mm); \fill[c3, opacity=0.75] (#1+14mm,#2+5mm) circle (2.6mm); }
+  \begin{scope}[xshift=-40mm]
+    \begin{scope} \clip (-24mm,-22mm) rectangle (24mm,22mm); \fill[cFill] (-24mm,-22mm) rectangle (24mm,22mm); \disc{0mm}{0mm} \end{scope}
+    \draw[cInk, line width=1pt] (-24mm,-22mm) rectangle (24mm,22mm);
+    \draw[dimline] (-24mm,-26mm) -- (24mm,-26mm) node[midway, below] {$1/\Delta k$}; \node at (0,27mm) {گام کوچک};
+  \end{scope}
+  \begin{scope}[xshift=40mm]
+    \foreach \c in {-24mm,24mm} \draw[cMuted, densely dashed, line width=0.8pt] (\c,0) circle (18mm);
+    \begin{scope} \clip (-12mm,-22mm) rectangle (12mm,22mm); \fill[cFill] (-12mm,-22mm) rectangle (12mm,22mm); \disc{0mm}{0mm} \disc{24mm}{0mm} \disc{-24mm}{0mm} \end{scope}
+    \draw[cInk, line width=1pt] (-12mm,-22mm) rectangle (12mm,22mm);
+    \draw[dimline] (-12mm,-26mm) -- (12mm,-26mm) node[midway, below] {$1/\Delta k$}; \node at (0,27mm) {گام بزرگ};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

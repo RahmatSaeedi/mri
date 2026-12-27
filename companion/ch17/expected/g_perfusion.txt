@@ -1,0 +1,14 @@
+dM/M0 for 60: 0.695 %; for 48: 0.556 %
+flow from 0.695 %: 60.0; from 0.556 %: 48.0
+factors: exp(1.8/1.65) 2.9770; 1-exp(-1.8/1.65) 0.6641
+arrival (s)  flow found for a true 60
+  1.0   60.0   with delay 2.5 s: 60.0
+  1.8   60.0   with delay 2.5 s: 60.0
+  2.0   49.7   with delay 2.5 s: 60.0
+  2.2   40.5   with delay 2.5 s: 60.0
+  2.5   28.8   with delay 2.5 s: 60.0
+alpha 0.85 believed, 0.68 true: 48; T1 blood 1.65 believed, 1.55 true: 54.3
+SNR 100 in one image: difference SNR 0.49 per pair; pairs for 5: 103; at 8.4 s
+    per pair 14.5 min; pairs in 5 min 36, SNR 2.9
+limits for a change, Chen 2011 (SD of difference over mean): same session 6.9
+    %, one hour 10.8 %, one week 16.7 %

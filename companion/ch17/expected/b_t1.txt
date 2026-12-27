@@ -1,0 +1,13 @@
+white matter T1 840, TR 5000 ms
+TI   perfect   q=0.95
+  100  -0.7729  -0.7287
+  400  -0.2397  -0.2088
+  800   0.2310   0.2501
+ 1600   0.7049   0.7122
+ 3200   0.9583   0.9593
+zero crossing: q=1 580.1, q=0.95 558.9 ms
+T1 from the zero crossing if the inversion is believed perfect: 809 ms (-3.7
+    %)
+three times, three unknowns: a 1.0025, b 1.9500, T1 840.0
+MP2RAGE ratio, readouts neglected, TI 700/2500: q=1 0.1449; q=0.95 0.1667 ->
+    T1 814

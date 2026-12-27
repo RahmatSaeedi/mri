@@ -1,0 +1,4 @@
+ten readings: mean 100.0, sum of squares 776, s = 9.29 (N-1), 8.81 (N)
+2000 readings: mean 99.90, s 10.07
+usual relative error of s: 10 readings 0.24, 2000 readings 0.016
+share between 90 and 110: Gaussian 0.683, counted 0.681

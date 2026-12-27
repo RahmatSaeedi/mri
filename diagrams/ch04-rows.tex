@@ -1,0 +1,16 @@
+% Candidates of the two files on one axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[c1, line width=5pt, opacity=0.25] (61.04mm,14mm) -- (61.04mm,-24mm);
+  \foreach \y/\ttl in {5mm/۱۰۰۰ نمونه در ثانیه, -13mm/۱۲۵۰ نمونه در ثانیه} {
+    \draw[cRule, line width=0.8pt] (-70mm,\y) -- (70mm,\y); \node[anchor=south west] at (-74mm,\y+5.5mm) {\ttl};}
+  \foreach \v in {-1820,-820,1180,2180} { \draw[c4, fill=white, line width=1.2pt] ({\v*0.028mm},5mm) circle (1.6mm); \node[above=1.5mm] at ({\v*0.028mm},5mm) {$\v$}; }
+  \fill[c4] ({180*0.028mm},5mm) circle (1.8mm); \node[above=1.5mm] at ({180*0.028mm},5mm) {$180$};
+  \foreach \v in {-1570,930,2180} { \draw[c4, fill=white, line width=1.2pt] ({\v*0.028mm},-13mm) circle (1.6mm); \node[above=1.5mm] at ({\v*0.028mm},-13mm) {$\v$}; }
+  \fill[c4] ({-320*0.028mm},-13mm) circle (1.8mm); \node[above=1.5mm] at ({-320*0.028mm},-13mm) {$-320$};
+  \draw[-{Stealth[length=2mm]}, cInkB] (-72mm,-25mm) -- (75mm,-25mm);
+  \foreach \v in {-2500,0,2500} { \draw[cInkB] ({\v*0.028mm},-24mm) -- ({\v*0.028mm},-26mm) node[below] {$\v$}; }
+  \node at (35mm,-30mm) {بسامد ($\mathrm{Hz}$)};
+\end{tikzpicture}}
+\end{document}

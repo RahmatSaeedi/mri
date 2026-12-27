@@ -1,0 +1,48 @@
+tension 60 MPa = 287 N; one layer presses 0.19 MPa
+former, tension, coil: grip, loss cooling, loss current, remains (1e-4); outer
+    layer at 500 A (MPa)
+steel 40 main 1: 4.7  0.1  4.5  0.1   70
+steel 40 main 2: 5.0  0.1  3.9  1.0   69
+steel 40 main 3: 5.6  0.1  2.8  2.7   64
+steel 40 shield: 4.4  0.1  6.4  -2.1   91
+steel 60 main 1: 7.1  0.1  4.5  2.5   90
+steel 60 main 2: 7.4  0.1  3.9  3.4   89
+steel 60 main 3: 8.4  0.1  2.8  5.6   84
+steel 60 shield: 6.6  0.1  6.4  0.1   97
+steel 80 main 1: 9.4  0.1  4.5  4.8   110
+steel 80 main 2: 9.9  0.1  3.9  5.9   109
+steel 80 main 3: 11.2  0.1  2.8  8.4   104
+steel 80 shield: 8.8  0.1  6.4  2.3   117
+aluminium 40 main 1: 6.2  11.6  4.5  -9.8   77
+aluminium 40 main 2: 6.7  11.6  3.9  -8.9   72
+aluminium 40 main 3: 7.6  11.6  2.8  -6.8   62
+aluminium 40 shield: 5.8  11.6  6.4  -12.2   99
+aluminium 60 main 1: 9.4  11.6  4.5  -6.7   88
+aluminium 60 main 2: 10.0  11.6  3.9  -5.5   84
+aluminium 60 main 3: 11.4  11.6  2.8  -3.0   75
+aluminium 60 shield: 8.6  11.6  6.4  -9.3   108
+aluminium 80 main 1: 12.5  11.6  4.5  -3.6   98
+aluminium 80 main 2: 13.3  11.6  3.9  -2.2   95
+aluminium 80 main 3: 15.2  11.6  2.8  0.9   90
+aluminium 80 shield: 11.5  11.6  6.4  -6.5   117
+glass-epoxy 40 main 1: 9.0  -5.3  4.5  9.9   97
+glass-epoxy 40 main 2: 9.6  -5.3  3.9  11.0   90
+glass-epoxy 40 main 3: 10.8  -5.3  2.8  13.3   76
+glass-epoxy 40 shield: 8.3  -5.3  6.4  7.3   118
+glass-epoxy 60 main 1: 13.5  -5.3  4.5  14.4   117
+glass-epoxy 60 main 2: 14.4  -5.3  3.9  15.7   110
+glass-epoxy 60 main 3: 16.2  -5.3  2.8  18.7   96
+glass-epoxy 60 shield: 12.5  -5.3  6.4  11.4   138
+glass-epoxy 80 main 1: 18.0  -5.3  4.5  18.9   137
+glass-epoxy 80 main 2: 19.1  -5.3  3.9  20.5   130
+glass-epoxy 80 main 3: 21.6  -5.3  2.8  24.1   116
+glass-epoxy 80 shield: 16.7  -5.3  6.4  15.6   158
+shield, steel, 60 MPa, steel band 5 mm: 6.6  0.1  5.0  1.5   93
+shield, steel, 60 MPa, steel band 10 mm: 6.6  0.1  4.1  2.4   89
+shield, glass-epoxy, 40 MPa, steel band 10 mm: 8.3  -5.3  4.1  9.5   92
+main 3 on steel, stress after winding: layer 1 -11, 12 14, 24 34, 48 60 MPa;
+    layers under half: 21
+strain of the former 5.9e-4, stress 119 MPa, pressure 4.8 MPa
+layers of main 3 that are pressed, not pulled: 5
+long steel tube 20 mm, radius 490 mm, buckles under a fluid pressure of 3.7
+    MPa

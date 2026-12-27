@@ -1,0 +1,6 @@
+- {id: A-1400, chapter: 64, date: "2026-12-24", text: "Story installation: 230 V, 50 Hz, neutral joined to earth at the source; 0.35 ohm outside the building, 20 m of 2.5 mm2 and 2 m of 1.5 mm2 copper at 20 C; breaker C16; resistances only."}
+- {id: A-1401, chapter: 64, date: "2026-12-24", text: "Filter of the bench cabinet: 4.7 nF from each conductor to the enclosure; meters of 10 megohm and 10 kilohm; readings are invented and agree with this circuit."}
+- {id: A-1402, chapter: 64, date: "2026-12-24", text: "Body 1000 ohm in the examples, with 300 ohm and 100 kilohm as alternatives."}
+- {id: A-1403, chapter: 64, date: "2026-12-24", text: "Each half has its OWN supply (chapter 31). The other circuit, one supply across both, is calculated as a warning. The 5 kilohm discharge resistor of chapter 31 is taken as two of 2.5 kilohm, one at each 24 mF half; self-discharge neglected."}
+- {id: A-1404, chapter: 64, date: "2026-12-24", text: "Storage capacitor inside a bought supply: 330 uF at the peak of the mains."}
+- {id: A-1405, chapter: 64, date: "2026-12-24", text: "Switching edge: 1300 V in 100 ns through 0.5 nF of stray capacitance; shared lead 50 nH; earth wire 3 m, 4.6 uH, 4 mm2."}

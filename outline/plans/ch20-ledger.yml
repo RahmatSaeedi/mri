@@ -1,0 +1,10 @@
+- {id: A-400, chapter: 20, date: "2026-12-24", text: "Receive loop of copper: radius 14 cm, wire radius 2 mm, 293 K; head as a sphere of radius 9 cm, 0.5 S/m, 310 K. Chosen for teaching."}
+- {id: A-401, chapter: 20, date: "2026-12-24", text: "Reference examination: 12 min at 1.5 T, wanted in at most 5 min with the same 1 mm voxel. Chosen for teaching."}
+- {id: A-402, chapter: 20, date: "2026-12-24", text: "Weakest readout gradient 5 mT/m and allowed displacement 3 mm (clinical); 10 mT/m and 4 mm (bench). Chosen for teaching; 3 mm equals the ACR limit for the large phantom."}
+- {id: A-403, chapter: 20, date: "2026-12-24", text: "Echo train: 64 lines, 1 ms spacing, TE 30 ms; series of 30 min; allowed displacement half a pixel (drift) and 0.1 pixel (lift); ghost at most 1 %. Chosen for teaching."}
+- {id: A-404, chapter: 20, date: "2026-12-24", text: "Building: room 7 m long, isocentre 1 m above the floor, slab 0.3 m, every storey 2.9 m from floor to ceiling. Chosen for teaching."}
+- {id: A-405, chapter: 20, date: "2026-12-24", text: "Base page of the price study: 3 T, 70 cm bore, first turn 15 cm outside the bore, windings 1.60 m, outer radius 0.95 m, 45 cm sphere, 8 ppm on paper, 0.49 mT at 3 x 5 m, 95.2 A/mm2."}
+- {id: A-406, chapter: 20, date: "2026-12-24", text: "Bench: 75 kg of magnet, remanence 1.3 T, density 7500 kg/m3, all parallel as the worst case; required 0.5 mT line within 1 m."}
+- {id: A-407, chapter: 20, date: "2026-12-24", text: "Tuning capacitors of the receive loop: quality factor 1000, as in Ch 32; no radiation, because the loop is inside the RF screen of the bore."}
+- {id: A-408, chapter: 20, date: "2026-12-24", text: "Lift: worst case, all of the measured change along the axis and nothing cancels it. Bench: at least 5 m, the nearest measured distance (the rule alone gives 3.2 m)."}
+- {id: A-409, chapter: 20, date: "2026-12-24", text: "Longest winding 1.60 m, taken from the total length 1.6 to 1.8 m of commercial 3 T magnets (cosmus2011advances, table I)."}

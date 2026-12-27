@@ -1,0 +1,19 @@
+% Chapter 55: order
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{r/.style={minimum width=46mm, minimum height=10mm, inner sep=2pt}}
+  \node[blkWarn,r] (a) at (100mm,0) {زنجیره توقف};
+  \node[blk,r] (b) at (100mm,-16mm) {منبع‌ها و اتصال زمین};
+  \node[blkD,r] (c) at (100mm,-32mm) {کنسول روی میز};
+  \node[blkB,r] (d) at (100mm,-48mm) {فرستنده با مقاومت آزمون};
+  \node[blkA,r] (e) at (28mm,-16mm) {آهنربا: پذیرش و\\عدد میدان میانگین};
+  \node[blkD,r] (f) at (28mm,-32mm) {گیرنده: نوفه با\\مقاومت ۵۰ اهمی};
+  \node[blkB,r] (g) at (28mm,-48mm) {سیم‌پیچ در آهنربا: تنظیم،\\نوفه، حلقه آزمون};
+  \node[blkC,r, minimum width=118mm] (h) at (64mm,-66mm) {فانتوم آب: جست‌وجو، زاویه چرخش، اکو، یک گرادیان، تصویر};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flow] (c)--(f); \draw[flow] (d)--(g); \draw[flow] (f)--(g);
+  \draw[flow] (e.west) -- ++(-5mm,0) |- (g.west);
+  \draw[flow] (g.south) -- (g.south |- h.north);
+\end{tikzpicture}}
+\end{document}

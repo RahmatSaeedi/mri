@@ -1,0 +1,21 @@
+% Chapter 67: one visit instead of two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % 1 h = 1.6 mm ; RF module of drawing A, first 50 h
+  \def\k{1.9}
+  \node[anchor=south west, font=\footnotesize] at (0,42) {ماژول خراب معلوم نیست: دو سفر};
+  \draw[fill=c2!45, draw=cInk] (0,32) rectangle (12*\k,41); \node[font=\footnotesize] at (6*\k,36.5) {سرویس‌کار};
+  \draw[fill=c1!45, draw=cInk] (12*\k,32) rectangle (17*\k,41); \node[font=\footnotesize] at (14.5*\k,36.5) {یافتن};
+  \draw[fill=c2!45, draw=cInk] (17*\k,32) rectangle (47*\k,41); \node[font=\footnotesize] at (32*\k,36.5) {قطعه: ۳۰ ساعت};
+  \draw[fill=c1!45, draw=cInk] (47*\k,32) rectangle (48*\k,41);
+  \node[anchor=west, font=\footnotesize] at (48*\k+1,36.5) {$48\ \mathrm h$};
+  \node[anchor=south west, font=\footnotesize] at (0,20) {ماژول خراب از پیش معلوم است: یک سفر};
+  \draw[fill=c1!45, draw=cInk] (0,0) rectangle (0.5*\k,19);
+  \draw[fill=c2!45, draw=cInk] (0.5*\k,10) rectangle (30.5*\k,19); \node[font=\footnotesize] at (15.5*\k,14.5) {قطعه: ۳۰ ساعت};
+  \draw[fill=c2!20, draw=cInk, densely dashed] (18.5*\k,0) rectangle (30.5*\k,9); \node[font=\footnotesize] at (24.5*\k,4.5) {سرویس‌کار};
+  \draw[fill=c1!45, draw=cInk] (30.5*\k,0) rectangle (31.5*\k,19);
+  \node[anchor=west, font=\footnotesize] at (31.5*\k+1,9.5) {$31.5\ \mathrm h$};
+  \draw[dimline] (31.5*\k,26.5) -- (48*\k,26.5); \node[font=\footnotesize, anchor=north] at (39.75*\k,26) {$16.5\ \mathrm h$};
+\end{tikzpicture}}
+\end{document}

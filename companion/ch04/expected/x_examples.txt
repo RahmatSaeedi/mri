@@ -1,0 +1,13 @@
+3 T at 50 M/s: -22.268 MHz; band +-250 kHz: -22.518 to -22.018
+3 T at 64 M/s: -0.268 MHz; at 51.1 M/s 25.532
+jitter for 1 degree: 21.7 ps
+175 Hz at 120/s: 55 Hz
++-62.5 kHz, 512: step 8 us, record 4.096 ms, 244 Hz per point
+half power: |sinc|^2 half width 0.443
+8 Hz apart need 1/8 s = 125 ms; 2 Hz detail 0.5 s; 600 Hz wide 600/s, 300
+    samples
+-3.92 dB: 0.363 loss; Hann 0.151
+sum 1/n^2 odd = 1.23370, pi^2/8 = 1.23370
+Gauss: sd product 0.07958, 1/(4 pi) 0.07958
+wheel: 24 pictures/s, 8 spokes, 2.875 turns/s: -1 spoke steps/s = -0.125
+    turns/s

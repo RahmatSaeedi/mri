@@ -1,0 +1,30 @@
+route 1, inductance of rings: 11.0559 MJ
+route 2, finite elements, 20 mm, 9792 unknowns: 11.0090 MJ, centre 2.9791 T,
+    difference -0.424 %
+route 2, finite elements, 10 mm, 25092 unknowns: 11.0421 MJ, centre 2.9939 T,
+    difference -0.125 %
+route 2, finite elements, 5 mm, 72520 unknowns: 11.0518 MJ, centre 2.9983 T,
+    difference -0.037 %
+route 3, forces (virial): 11.0561 MJ, difference +0.0011 %
+L = 2W/I^2 = 88.45 H at 500 A
+bore cylinder r = 0.45 m, 1.6 m long: 3.65 MJ, L 29.2 H; W/estimate 3.03
+effective volume 2 mu0 W/B0^2 = 3.09 m3
+charging at 5 V: 0.0565 A/s, 2.46 h; per 10 V: 1.23 h
+main coils alone 13.23 MJ, shield alone 4.28, interaction -6.45
+conductor mass 3143 kg (copper 2896, NbTi 246); cold mass estimate 4714 kg
+energy per conductor mass 3.52 J/g
+r < 0.45 m (bore): 3.85 MJ, 35 %
+0.45 to 0.60 m (main windings): 2.31 MJ, 21 %
+0.60 to 0.95 m: 3.21 MJ, 29 %
+all the rest: 1.69 MJ, 15 %
+1.5 T case of the review, windings 160 cm: 2.43 MJ, 16.7 kA km, 20.1 ppm, peak
+    2.74 T
+1.5 T case of the review, windings 155 cm: 2.49 MJ, 16.6 kA km, 18.5 ppm, peak
+    2.97 T
+1.5 T case of the review, windings 150 cm: 2.63 MJ, 16.7 kA km, 20.1 ppm, peak
+    3.31 T
+Siemens demonstrator 2017: 4.47 MJ, 1.494 T, V_eff 5.03 m3, L 40.8 H
+compact 7 T head: 16.5 MJ, 7.0 T, V_eff 0.85 m3, L 164.4 H
+7 T Minnesota: 78.9 MJ, 7.0 T, V_eff 4.05 m3
+10.5 T Minnesota: 279 MJ, 10.5 T, V_eff 6.36 m3
+Iseult 11.7 T: 338 MJ, 11.72 T, V_eff 6.18 m3, L 312.8 H

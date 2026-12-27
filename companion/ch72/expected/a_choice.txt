@@ -1,0 +1,47 @@
+part              per year delivery price   mean   none    1st    2nd
+    1st/price
+fan                   4.00       30     1 0.0137  120.0  119.2   0.81
+    119.2
+receive coil          3.50      144    15 0.0575  100.8   98.0   2.79
+    6.5
+supply                1.50      144     4 0.0247  216.0  213.4   2.62
+    53.3
+RF module             1.25      144    25 0.0205  180.0  178.2   1.82
+    7.1
+pump                  1.00      240     6 0.0274  240.0  236.7   3.23
+    39.5
+gradient module       0.75      144    40 0.0123  108.0  107.3   0.66
+    2.7
+control board         0.50      672     8 0.0384  336.0  329.6   6.28
+    41.2
+table controller      0.00     1008    20 0.0000    0.0    0.0   0.00
+    0.0
+no stock: 1301 h a year, 163 per machine
+most failures: {'fan': 1, 'receive coil': 1, 'supply': 1, 'RF module': 1},
+    price 45, saved 609, left 692
+highest price: {'gradient module': 1, 'supply': 1, 'fan': 1}, price 45, saved
+    440, left 861
+chosen: {'fan': 1, 'supply': 1, 'RF module': 1, 'pump': 1, 'control board':
+    1}, price 44, saved 1077, left 224
+budget 10: saved 450, spent 10, {'supply': 1, 'pump': 1}
+budget 19: saved 899, spent 19, {'fan': 1, 'supply': 1, 'pump': 1, 'control
+    board': 1}
+budget 25: saved 902, spent 25, {'fan': 3, 'supply': 2, 'pump': 1, 'control
+    board': 1}
+budget 35: saved 998, spent 35, {'fan': 2, 'receive coil': 1, 'supply': 1,
+    'pump': 1, 'control board': 1}
+budget 45: saved 1078, spent 45, {'fan': 2, 'supply': 1, 'RF module': 1,
+    'pump': 1, 'control board': 1}
+budget 60: saved 1176, spent 60, {'fan': 2, 'receive coil': 1, 'supply': 1,
+    'RF module': 1, 'pump': 1, 'control board': 1}
+budget 75: saved 1185, spent 75, {'fan': 3, 'receive coil': 1, 'supply': 1,
+    'RF module': 1, 'pump': 2, 'control board': 2}
+budget 100: saved 1283, spent 100, {'fan': 2, 'receive coil': 1, 'supply': 1,
+    'RF module': 1, 'pump': 1, 'gradient module': 1, 'control board': 1}
+travel from the shared store 4 h: 33 h a year
+cold head: helium 134 h, part and visit 156.0 h; one failure in 4 years, 300 h
+    after the loss of the field: 75 h a year for a price of 30
+highest price in two halves: gradient module 107, the rest 333
+four cheap parts: price 19, saved 899
+9 units: by hours per unit 333, best 449
+second fan in one hospital: 4 h of travel a year

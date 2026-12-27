@@ -1,0 +1,7 @@
+P = 0.6561 W; V 1 % larger: 1.0201
+scope gain 1.15 %, resistor 0.58 %, scatter 0.50 %
+parts of P: 2.31, 0.58, 1.00 %; together 2.58 %, k = 2 5.2 %; 0.0169 W, 0.034
+    W
+resistor ten times better: 2.52 %; scope gain halved: 1.63 %
+two voltages, common 1.15 % and own 0.50 %: product 2.42 %, ratio 0.71 %,
+    naive root of squares 1.78 %

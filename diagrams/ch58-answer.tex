@@ -1,0 +1,13 @@
+% Four readings of the same gradient during four scans.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=126mm, height=66mm, xmin=0, xmax=46, ymin=9.55, ymax=10.12, xtick={0,10,20,30,40}, ytick={9.6,9.7,9.8,9.9,10.0}, xlabel={زمان از آغاز توالی (دقیقه)}, ylabel={گرادیان ($\mathrm{mT/m}$)}]
+    \fill[c3!14] (axis cs:0,9.94) rectangle (axis cs:46,10.06);
+    \addplot[s4] table[col sep=comma, x=minute, y=monitor, restrict x to domain=0:46] {data/ch58-warm.csv}; \addplot[s5] table[col sep=comma, x=minute, y=faulty, restrict x to domain=0:46] {data/ch58-warm.csv};
+    \fill[c4] (axis cs:1,10) circle (1mm) (axis cs:38.4,10) circle (1mm); \fill[c5] (axis cs:1,9.981) circle (1mm) (axis cs:38.4,9.662) circle (1mm);
+    \node[anchor=south] at (axis cs:23,10.0) {خروجی پایش خود تقویت‌کننده}; \node[anchor=east] at (axis cs:16.5,9.76) {مقاومت بیرونی}; \node[anchor=south west] at (axis cs:38.4,9.675) {$9.66$};
+    \node[anchor=south] at (axis cs:23,10.065) {نوار: بازه پذیرش، $\pm0.6$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

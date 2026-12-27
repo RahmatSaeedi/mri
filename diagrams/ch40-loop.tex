@@ -1,0 +1,13 @@
+% Chapter 40: wiring of the loop test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=40mm] (k) at (0,0) {کنسول};
+  \node[blkB, minimum width=32mm] (a) at (62mm,0) {تضعیف‌کننده\\{\footnotesize ۲۰ دسی‌بل}};
+  \draw[flow] (15mm,12mm) -- (62mm,12mm) -- (a.north); \draw[flow] (a.south) -- (62mm,-12mm) -- (15mm,-12mm);
+  \node[note, above] at (32mm,12mm) {خروجی: تا ۱ ولت}; \node[note, above] at (32mm,-12mm) {انتظار در ورودی: ۰٫۱ ولت};
+  \node[blkWarn, minimum width=30mm] (p) at (-58mm,12mm) {تقویت‌کننده\\{\footnotesize خاموش و جدا}};
+  \draw[sLimit] (-15mm,12mm) -- (-25mm,12mm); \draw[sLimit] (-33mm,12mm) -- (p.east);
+  \draw[c5, line width=1.2pt] (-31mm,9.5mm) -- (-27mm,14.5mm) (-31mm,14.5mm) -- (-27mm,9.5mm);
+\end{tikzpicture}}
+\end{document}

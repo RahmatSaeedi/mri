@@ -1,0 +1,6 @@
+30 layers 293-50 K: equation 1.08, installed about 1 W/m2
+10 layers 50-4.2 K: equation 0.018, installed about 0.050 W/m2
+60 layers as bad as 30: contact 38.1 instead of 5.8 W/m2 before division by
+    the number of layers
+bare pair 0.10/0.06 at 50 K: 13.8 mW/m2
+black opening: 418 W/m2 = 42 mW per cm2

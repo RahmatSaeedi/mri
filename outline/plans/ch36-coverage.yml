@@ -1,0 +1,11 @@
+- {id: ch36-b1, kind: bullet, text: "Design down-conversion, ADC sampling, decimation, and NCO/DDS.", sections: [sec-ch36-b-step, sec-ch36-c-bits, sec-ch36-f-zones, sec-ch36-g-clock, sec-ch36-h-convert, sec-ch36-i-delay]}
+- {id: ch36-b2, kind: bullet, text: "Compute the receiver noise-figure budget.", sections: [sec-ch36-a-levels, sec-ch36-c-bits, sec-ch36-d-gain, sec-ch36-j-choice]}
+- {id: ch36-x1, kind: audit, text: "Old chapter: three architectures, image frequency", sections: [sec-ch36-f-zones, sec-ch36-k-mixer]}
+- {id: ch36-x2, kind: audit, text: "Old chapter: coherent detection, I/Q imbalance and its correction", sections: [sec-ch36-h-convert, sec-ch36-k-mixer, sec-ch36-derivations]}
+- {id: ch36-x3, kind: audit, text: "Old chapter: bandpass sampling and its condition", sections: [sec-ch36-f-zones, sec-ch36-derivations]}
+- {id: ch36-x4, kind: audit, text: "Old chapter: clock jitter", sections: [sec-ch36-g-clock, sec-ch36-derivations]}
+- {id: ch36-x5, kind: audit, text: "Old chapter: phase accumulator, truncation lines", sections: [sec-ch36-h-convert, sec-ch36-l-tests]}
+- {id: ch36-x6, kind: audit, text: "Old chapter: CIC, FIR, droop, bit growth, process gain", sections: [sec-ch36-c-bits, sec-ch36-h-convert, sec-ch36-examples]}
+- {id: ch36-x7, kind: audit, text: "Old chapter: Friis, noise figure of the converter", sections: [sec-ch36-d-gain, sec-ch36-examples]}
+- {id: ch36-x8, kind: audit, text: "Old chapter: dynamic range, bits, gain steps", sections: [sec-ch36-e-centre, sec-ch36-j-choice]}
+- {id: ch36-x9, kind: audit, text: "Old chapter: data rate, digitising near the coil, state of the art", sections: [sec-ch36-m-many]}

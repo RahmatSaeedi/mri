@@ -1,0 +1,12 @@
+% Chapter 43: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkD, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {آیا همه عددها\\رسیده‌اند؟\\{\footnotesize\color{cInkB}برچسب، بافر، داده خام}};
+  \node[blk, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {مقدار پیکسل چیست؟\\{\footnotesize\color{cInkB}پرونده تصویر،}\\{\footnotesize\color{cInkB}ضریب مقیاس}};
+  \node[blkA, minimum width=40mm, minimum height=20mm] (c) at (0,0) {پیکسل کجای\\بدن است؟\\{\footnotesize\color{cInkB}سه برچسب در پرونده}};
+  \node[blkWarn, minimum width=128mm] (d) at (44mm,-21mm) {چرا کپسول در پرونده در سوی دیگر جسم است؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

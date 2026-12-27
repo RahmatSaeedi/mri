@@ -1,0 +1,20 @@
+% Heat of the gradient coil in the body of the bench magnet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=78mm, height=66mm, xmin=-90, xmax=90, xtick={-90,0,90}, xticklabels={پایین,کنار,بالا}, ymin=0, ymax=3.4, xlabel={جای نقطه روی سطح داخلی آهنربا}, ylabel={افزایش دما ($\mathrm K$)}]
+    \addplot[s2] table[col sep=comma, x=a, y=in] {data/ch28-heat-angle.csv};
+    \addplot[s1] table[col sep=comma, x=a, y=inalu] {data/ch28-heat-angle.csv};
+    \node[font=\footnotesize, anchor=east] at (axis cs:22,2.3) {فقط پلاستیک};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:-88,0.95) {با ۳ میلی‌متر آلومینیوم};
+  \end{axis}
+  \begin{scope}[shift={(105mm,26mm)}]
+    \fill[cFill, draw=cInkB, line width=0.7pt, even odd rule] (0,0) circle (23mm) circle (15mm);
+    \foreach \a in {30,50,70,90,110,130,150} \draw[flow, c2] (\a:10mm) -- (\a:15mm);
+    \foreach \a in {0,45,90,135,180,225,270,315} \draw[flowinfo] (\a:23mm) -- (\a:28mm);
+    \draw[c1, line width=1.6pt] (0,0) circle (15.6mm);
+    \node[note] at (0,-1mm) {تونل\\آهنربا};
+    \node[note, anchor=north] at (0,-29mm) {گرما از بخش بالایی\\سطح داخلی وارد می‌شود};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

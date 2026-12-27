@@ -1,0 +1,20 @@
+mean of G^2: 204.9 (mT/m)^2, rms 14.31
+  concomitant 3 T, z = 2 cm: 0.58 Hz, shift 0.019 px = 0.07 mm
+  concomitant 3 T, z = 5 cm: 3.64 Hz, shift 0.121 px = 0.42 mm
+  concomitant 3 T, z = 10 cm: 14.54 Hz, shift 0.484 px = 1.69 mm
+  bench 50 mT, readout, z = 5 cm: 14.3 Hz, along x 0.092 mm; the same train at
+    50 mT, 10 cm: 872 Hz
+  field 5 % low at 20 cm: x 5 cm -> image 49.84 mm, error 0.16 mm, local
+    gradient 0.9906, brightness 1.009
+  field 5 % low at 20 cm: x 10 cm -> image 98.75 mm, error 1.25 mm, local
+    gradient 0.9625, brightness 1.039
+  field 5 % low at 20 cm: x 20 cm -> image 190.00 mm, error 10.00 mm, local
+    gradient 0.8500, brightness 1.176
+sound: 962 Hz
+fat 14.45 px = 50.6 mm; Hz per pixel: y 30.0, x 2.78 k; dt <= 5.62 us; signal
+    left 0.485
+noise: 128 ms / train 3.846, root 1.961, uneven 1.109, product 2.18
+  36 lines: 18.7 ms
+  40 lines: 20.8 ms
+  48 lines: 25.0 ms
+answer: line 0.5200 ms, 64 lines 33.28 ms, shift 25 Hz 0.83 px

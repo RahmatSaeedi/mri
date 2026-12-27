@@ -1,0 +1,20 @@
+% A sharp cube corner against the round inner corner of a milled pocket.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(66mm,0)}]
+    \fill[cFill] (-6mm,-6mm) rectangle (36mm,30mm); \fill[white] (0,30mm) -- (0,12mm) arc[start angle=180, end angle=270, radius=12mm] -- (36mm,0) -- (36mm,30mm) -- cycle;
+    \draw[cInkB, line width=0.9pt] (0,30mm) -- (0,12mm) arc[start angle=180, end angle=270, radius=12mm] -- (36mm,0);
+    \fill[c1!22] (3.51mm,3.51mm) rectangle (36mm,30mm); \draw[c1, line width=1pt] (3.51mm,30mm) -- (3.51mm,3.51mm) -- (36mm,3.51mm);
+    \draw[<->, c5, line width=0.8pt] (0,24mm) -- (3.51mm,24mm); \draw[->, cInkB, line width=0.6pt] (12mm,12mm) -- (3.51mm,3.51mm); \node[text=cInk, anchor=west] at (9mm,8mm) {$r$};
+    \draw[cInkB, line width=0.4pt] (1.7mm,24mm) -- (-8mm,27mm); \node[text=cInk, anchor=east] at (-8mm,27mm) {$d$};
+    \node[text=cInk] at (22mm,20mm) {مکعب}; \node[text=cInk] at (16mm,-11mm) {گوشه گرد};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \fill[cFill] (-6mm,-6mm) rectangle (36mm,30mm); \fill[white] (0,0) rectangle (36mm,30mm); \fill[white] (2mm,2mm) circle (6mm);
+    \draw[cInkB, line width=0.9pt] (0,30mm) -- (0,7.66mm) arc[start angle=109.47, end angle=340.53, radius=6mm] -- (36mm,0);
+    \fill[c1!22] (0.4mm,0.4mm) rectangle (36mm,30mm); \draw[c1, line width=1pt] (0.4mm,30mm) -- (0.4mm,0.4mm) -- (36mm,0.4mm);
+    \node[text=cInk] at (22mm,20mm) {مکعب}; \node[text=cInk] at (16mm,-11mm) {گوشه با سوراخ گوشه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

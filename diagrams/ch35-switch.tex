@@ -1,0 +1,33 @@
+% The T/R switch with a passive limiter while sending (top) and while receiving (bottom).
+\input{_preamble}
+\newcommand{\swrow}[3]{% y shift, colour of the diodes, line style of the diodes
+  \begin{scope}[yshift=#1]
+    \node[blkB, minimum width=20mm, minimum height=9mm] (A) at (60mm,0) {تقویت‌کننده};
+    \node[blkD, minimum width=20mm, minimum height=9mm] (P) at (-70mm,0) {پیش‌تقویت‌کننده};
+    \node[blk, minimum width=14mm, minimum height=7mm] (L1) at (10mm,0) {ربع‌موج};
+    \node[blk, minimum width=14mm, minimum height=7mm] (L2) at (-16mm,0) {ربع‌موج};
+    \node[blk, minimum width=14mm, minimum height=7mm] (L3) at (-50mm,0) {ربع‌موج};
+    \draw (A.west) to[D, color=#2, #3] (29mm,0) -- (L1.east); \draw (L1.west) -- (L2.east); \draw (L2.west) -- (L3.east); \draw (L3.west) -- (P.east);
+    \draw (25mm,0) to[L, color=cInk] (25mm,-15mm) node[ground]{};
+    \draw (-3mm,0) to[D, color=#2, #3] (-3mm,-15mm) node[ground]{};
+    \draw (-28mm,0) to[D, color=#2, #3] (-28mm,-15mm) node[ground]{};
+    \draw (-38mm,0) -- (-38mm,-3mm); \draw (-38mm,-12mm) -- (-38mm,-15mm) node[ground]{};
+    \draw (-40.2mm,-3mm) -- (-35.8mm,-3mm) (-40.2mm,-12mm) -- (-35.8mm,-12mm);
+    \draw[color=c3] (-40.2mm,-3mm) to[D, bipoles/length=5mm] (-40.2mm,-12mm); \draw[color=c3] (-35.8mm,-12mm) to[D, bipoles/length=5mm] (-35.8mm,-3mm);
+    \foreach \x in {25,-3,-28,-38} \fill (\x mm,0) circle (0.7mm);
+    \node[anchor=west] at (28mm,-8mm) {سیم‌پیچ};
+  \end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[anchor=east] at (71mm,15mm) {\textbf{فرستادن:} هر سه دیود پین روشن};
+  \swrow{0}{c2}{line width=1pt}
+  \node at (25mm,5mm) {$773\ \mathrm V$}; \node at (-3mm,5mm) {$13\ \mathrm V$}; \node at (-28mm,5mm) {$0.2\ \mathrm V$};
+  \node[anchor=west] at (0mm,-9mm) {$15.4\ \mathrm A$}; \node[anchor=west] at (-25mm,-9mm) {$0.26\ \mathrm A$}; \node at (60mm,-8mm) {$6\ \mathrm{kW}$};
+  \node[anchor=east, align=center] at (-44mm,-9.5mm) {محدودکننده\\بدون تغذیه};
+  \begin{scope}[yshift=-39mm]
+  \node[anchor=east] at (71mm,11mm) {\textbf{دریافت:} هر سه دیود پین خاموش};
+  \swrow{0}{cMuted}{line width=0.5pt}
+  \draw[flow, draw=c4] (18mm,6.5mm) -- (-58mm,6.5mm); \node at (-65mm,10mm) {سیگنال}; \node at (60mm,-8mm) {بی‌پالس};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

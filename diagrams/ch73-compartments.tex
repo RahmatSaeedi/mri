@@ -1,0 +1,16 @@
+% Compartments of tissue.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=33mm, minimum height=22mm] (f) at (100mm,0) {آب آزاد\\{\footnotesize\color{cInkB}چرخش تند، راه بلند}\\{\footnotesize\color{cInkB}$T_1$ و $T_2$ بلند}};
+  \node[blkC, minimum width=35mm, minimum height=22mm] (b) at (54mm,0) {آب کنار مولکول بزرگ\\{\footnotesize\color{cInkB}چرخش کند و جهت‌دار}\\{\footnotesize\color{cInkB}$T_1$ و $T_2$ کوتاه}};
+  \node[blkD, minimum width=33mm, minimum height=22mm] (m) at (8mm,0) {پروتون‌های خود\\مولکول بزرگ\\{\footnotesize\color{cInkB}$T_2$: چند میکروثانیه}};
+  \node[blkB, minimum width=33mm, minimum height=16mm] (l) at (31mm,-29mm) {چربی\\{\footnotesize\color{cInkB}بسامد دیگر، $T_1$ کوتاه}};
+  \node[blkWarn, minimum width=33mm, minimum height=16mm] (h) at (77mm,-29mm) {خون\\{\footnotesize\color{cInkB}جریان، اکسیژن}};
+  \draw[<->, line width=1.6pt, cInk] (f.west) -- (b.east);
+  \draw[<->, line width=0.7pt, densely dashed, cInk] (b.west) -- (m.east);
+  \node[note, anchor=south] at (77mm,12mm) {تبادل تند: میانگین آهنگ‌ها};
+  \node[note, anchor=south] at (31mm,12mm) {تبادل کند: انتقال مغناطش};
+  \draw[boundary] (-11mm,-14mm) rectangle (119mm,20mm);
+\end{tikzpicture}}
+\end{document}

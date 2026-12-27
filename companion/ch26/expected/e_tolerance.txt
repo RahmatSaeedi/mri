@@ -1,0 +1,42 @@
+one kind of error at a time, 200 magnets, 20 cm sphere, ppm peak to peak
+error                                       median    95 % below
+none (the design)                              282
+strength 0.5 % of each cube                    810         1107
+strength 1 %                                  1441         2011
+angle 0.2 degree, two directions               621          818
+angle 1 degree, two directions                2432         3486
+place 0.1 mm, each direction                   660          851
+ring along the bore 0.2 mm                    1491         2396
+ring off centre 0.2 mm, two directions        1616         2977
+
+all cubes turned in the direction of their torque, no other error:
+  0.10 degree     1967
+  0.25 degree     4672
+  0.50 degree     9242
+  0.80 degree    14738
+  0.95 degree    17516
+  1.20 degree    22148
+  0.95 degree, all in the same sense: 303; each in a random sense: median 1874
+
+all errors together (0.5 %, 0.2 degree, 0.1 mm, ring 0.2 mm), and a systematic
+    turn:
+  turn 0.00 degree: 5 %   1676   median   2533   95 %   3698
+      of these 3 % meet 1600 ppm
+  turn 0.10 degree: 5 %   2470   median   3289   95 %   4207
+  turn 0.20 degree: 5 %   4088   median   4902   95 %   5774
+  turn 0.40 degree: 5 %   7568   median   8418   95 %   9349
+  turn 0.95 degree: 5 %  17427   median  18312   95 %  19328
+
+turn 0.1 degree, other assumptions:            5 %  median    95 %
+  pockets for 1.15, material 1.12              1681    2533    3705
+  pockets for 1.15, material 1.17              3518    4317    5161
+  pockets not turned back, material 1.12       6389    7255    8162
+  pockets not turned back, material 1.15       8124    8972    9915
+  pockets not turned back, material 1.17       9262   10122   11066
+  1 % strength, 0.7 degree                     2916    3843    5038
+  1 % strength, 0.7 degree, turn 0.2           4234    5355    6588
+
+two batches that differ by 0.5 %, one in each half of the length, no other
+    error: 3408
+share of the 200 magnets (turn 0.1 degree) that meet 1600 ppm: 0.0 %
+example magnet: number 16 of 60, the nearest to the median

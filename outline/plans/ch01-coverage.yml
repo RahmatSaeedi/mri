@@ -1,0 +1,10 @@
+- {id: ch01-b1, kind: bullet, text: "Build fluency with derivatives, integrals, and partial derivatives from high-school algebra.", sections: [sec-ch01-a-derivative, sec-ch01-b-rules, sec-ch01-d-integral, sec-ch01-e-gradient]}
+- {id: ch01-b2, kind: bullet, text: "Introduce grad/div/curl, line and surface integrals, and the geometry of fields.", sections: [sec-ch01-e-gradient, sec-ch01-f-flux, sec-ch01-g-divergence, sec-ch01-h-circulation, sec-ch01-i-curl]}
+- {id: ch01-x1, kind: audit, text: "Old chapter: limits, continuity, epsilon-delta, l'Hopital, sin x / x", sections: [sec-ch01-a-derivative, sec-ch01-c-taylor, sec-ch01-derivations, sec-ch01-exercises]}
+- {id: ch01-x2, kind: audit, text: "Old chapter: derivatives from the definition and the rules", sections: [sec-ch01-b-rules, sec-ch01-derivations]}
+- {id: ch01-x3, kind: audit, text: "Old chapter: Taylor expansion, Lagrange remainder, small angles", sections: [sec-ch01-c-taylor]}
+- {id: ch01-x4, kind: audit, text: "Old chapter: fundamental theorem, substitution, parts, Gaussian integral, numerical rules", sections: [sec-ch01-d-integral, sec-ch01-derivations]}
+- {id: ch01-x5, kind: audit, text: "Old chapter: total differential, error budget, moving spin, mixed partials", sections: [sec-ch01-e-gradient, sec-ch01-exercises]}
+- {id: ch01-x6, kind: audit, text: "Old chapter: identities, Helmholtz, vector potential, Laplacian", sections: [sec-ch01-j-potential, sec-ch01-derivations]}
+- {id: ch01-x7, kind: audit, text: "Old chapter: gradient, divergence and Stokes theorems", sections: [sec-ch01-h-circulation, sec-ch01-g-divergence, sec-ch01-i-curl]}
+- {id: ch01-x8, kind: audit, text: "Old chapter: cylindrical and spherical coordinates", sections: [sec-ch01-k-coordinates]}

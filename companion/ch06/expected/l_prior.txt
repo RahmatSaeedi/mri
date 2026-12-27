@@ -1,0 +1,4 @@
+posterior 14.80 +- 4.47; weight 0.20; beta = sigma/tau = 2.0
+r.m.s. error over volumes drawn from the prior: reading 9.992, with prior
+    4.479 (+- 0.01)
+block with true 40: average answer 17.6; r.m.s. error 22.5

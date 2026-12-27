@@ -1,0 +1,10 @@
+gamma = g muN / hbar = 2.675222e+08 rad/s/T; CODATA 2.675222e+08
+gamma / 2 pi = 42.5775 MHz/T
+largest z component gamma hbar / 2 = 1.4106e-26 J/T
+muN / muB = 1/1836.2; electron / proton moment = 658.2
+nucleus  frequency ratio   MHz/T   receptivity from g^3 I(I+1) abundance
+1H       1.000000     42.577   9.999e-01
+13C      0.251450     10.706   1.701e-04
+19F      0.940940     40.063   8.331e-01
+23Na     0.264519     11.263   9.254e-02
+31P      0.404807     17.236   6.634e-02

@@ -1,0 +1,14 @@
+% Samples on the k axis; the step sets the field of view, the range sets the pixel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[-{Stealth[length=2mm]}, cInkB] (-62mm,0) -- (64mm,0) node[right, text=cInk] {$k_x$};
+  \foreach \i in {-8,...,7} \draw[fill=c4, draw=c4] (\i*7mm,0) circle (1.1mm);
+  \draw[cInkB, line width=0.8pt] (0,-3mm) -- (0,3mm); \node at (0,-6mm) {$0$};
+  \draw[dimline] (14mm,6mm) -- (21mm,6mm); \draw[cRule] (14mm,2mm) -- (14mm,8mm) (21mm,2mm) -- (21mm,8mm);
+  \node[anchor=south] at (17.5mm,8mm) {$\Delta k=1/\mathrm{FOV}$};
+  \draw[dimline] (-59.5mm,-13mm) -- (52.5mm,-13mm); \draw[cRule] (-59.5mm,-2mm) -- (-59.5mm,-15mm) (52.5mm,-2mm) -- (52.5mm,-15mm);
+  \node[anchor=north] at (0,-14mm) {$N\,\Delta k=1/\Delta x$};
+  \node[anchor=south] at (-56mm,3mm) {$-k_{\max}$};
+\end{tikzpicture}}
+\end{document}

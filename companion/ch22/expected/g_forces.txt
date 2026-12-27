@@ -1,0 +1,15 @@
+coil    mean J Bz r (MPa)  on metal (MPa)  innermost turn J Bz r (MPa)  axial
+    force (MN, + = away from centre)
+main 1      50.8           55.7            160.5             -0.086
+main 2      44.5           48.8            177.3             -0.421
+main 3      31.6           34.7            242.6             -3.905
+shield      72.8           79.8            235.8              1.080
+end coil 398 tonnes-force, shield 110
+magnetic pressure at 3 T 3.581 MPa = 35.8 bar, on the end coil's inner surface
+    104 bar
+end coil: axial force from the main coils -4.80 MN, from the shielding coils
+    +0.90 MN
+shield: axial force from the main coils +1.70 MN, from the shielding coils
+    -0.62 MN
+layers pushed inwards (mean Bz over the length): main 1 25 %, main 2 31 %,
+    main 3 41 %, shield 26 %

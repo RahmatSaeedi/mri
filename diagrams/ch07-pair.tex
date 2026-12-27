@@ -1,0 +1,17 @@
+% Field on the axis of two loops for three gaps.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=-1.5, xmax=1.5, ymin=0, ymax=0.98, xtick={-1.5,-1,-0.5,0,0.5,1,1.5}, ytick={0,0.25,0.5,0.75}, xlabel={فاصله از وسط، $z/R$}, ylabel={میدان در یکای $\mu_0I/R$}]
+    \addplot[sLimit,cRule] table[col sep=comma,x=z,y=left] {data/ch07-pair.csv};
+    \addplot[sLimit,cRule] table[col sep=comma,x=z,y=right] {data/ch07-pair.csv};
+    \addplot[s2] table[col sep=comma,x=z,y=near] {data/ch07-pair.csv};
+    \addplot[s1,line width=2pt] table[col sep=comma,x=z,y=best] {data/ch07-pair.csv};
+    \addplot[s4] table[col sep=comma,x=z,y=far] {data/ch07-pair.csv};
+    \node[anchor=west,text=cInk] at (axis cs:0.52,0.86) {فاصله $0.6R$}; \draw[cInkB,line width=0.4pt] (axis cs:0.5,0.86) -- (axis cs:0.17,0.86);
+    \node[anchor=west,text=cInk] at (axis cs:0.74,0.70) {فاصله $R$}; \draw[cInkB,line width=0.4pt] (axis cs:0.72,0.70) -- (axis cs:0.3,0.70);
+    \node[anchor=west,text=cInk] at (axis cs:1.02,0.52) {فاصله $1.5R$};
+    \node[text=cInkB,align=center] at (axis cs:0,0.13) {هر حلقه به‌تنهایی}; \draw[cInkB,line width=0.4pt] (axis cs:-0.12,0.18) -- (axis cs:-0.24,0.245) (axis cs:0.12,0.18) -- (axis cs:0.24,0.245);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

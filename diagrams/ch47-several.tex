@@ -1,0 +1,29 @@
+% Lesson i: three pictures of one file, their spread, the true error of their mean.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{pic/.style={width=36mm, height=36mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true}}
+  \begin{axis}[pic, at={(152mm,0mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-ref.csv};
+    \draw[c2, fill=white, line width=1pt] (axis cs:36.38,28.30) circle [radius=3.2mm];
+    \node at (axis cs:36.38,28.30) {؟};
+  \end{axis}
+  \node[anchor=north] at (170mm,-1.5mm) {پرتقال};
+  \begin{axis}[pic, at={(114mm,0mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-several-1.csv};
+  \end{axis}
+  \node[anchor=north] at (132mm,-1.5mm) {تصویر ۱};
+  \begin{axis}[pic, at={(76mm,0mm)}, point meta min=0.4, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-several-2.csv};
+  \end{axis}
+  \node[anchor=north] at (94mm,-1.5mm) {تصویر ۲};
+  \begin{axis}[pic, at={(38mm,0mm)}, point meta min=0, point meta max=0.25]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-several-spread.csv};
+  \end{axis}
+  \node[anchor=north] at (56mm,-1.5mm) {پراکندگی ۴۰ تصویر};
+  \begin{axis}[pic, at={(0mm,0mm)}, point meta min=0, point meta max=0.25]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-several-off.csv};
+  \end{axis}
+  \node[anchor=north] at (18mm,-1.5mm) {خطای میانگین آن‌ها};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+slice z = -30 mm, 1689 voxels, SNR 50 in each echo
+true offset: -40 to 406 Hz
+
+echo      range      noise (Hz)          voxels    wrong after
+spacing   +-(Hz)   formula  measured     wrapped   unwrapping
+ 0.50 ms     1000      9.00      9.18           0           0
+ 1.00 ms      500      4.50      4.41           0           0
+ 2.30 ms      217      1.96      1.94          30           0
+ 4.60 ms      109      0.98      0.96          70           0

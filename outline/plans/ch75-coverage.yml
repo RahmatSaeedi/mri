@@ -1,0 +1,8 @@
+- {id: ch75-b1, kind: bullet, text: "Map FDA 510(k), CE/MDR, and Iran (IR-FDA) pathways with realistic cost/effort.", sections: [sec-ch75-c-class, sec-ch75-d-compare, sec-ch75-e-conform, sec-ch75-f-iran, sec-ch75-data]}
+- {id: ch75-b2, kind: bullet, text: "Plan post-market surveillance.", sections: [sec-ch75-h-clock, sec-ch75-i-count]}
+- {id: ch75-x1, kind: audit, text: "Old chapter: intended use, classes, product codes", sections: [sec-ch75-a-sentence, sec-ch75-c-class]}
+- {id: ch75-x2, kind: audit, text: "Old chapter: substantial equivalence, De Novo, PMA, predicate", sections: [sec-ch75-d-compare]}
+- {id: ch75-x3, kind: audit, text: "Old chapter: MDR rules, notified body, clinical evaluation, AI Act", sections: [sec-ch75-c-class, sec-ch75-e-conform, sec-ch75-data]}
+- {id: ch75-x4, kind: audit, text: "Old chapter: software, change control plan, cybersecurity", sections: [sec-ch75-g-change, sec-ch75-data]}
+- {id: ch75-x5, kind: audit, text: "Old chapter: Poisson watch of complaints with a control limit", sections: [sec-ch75-i-count, sec-ch75-derivations, sec-ch75-tools]}
+- {id: ch75-x6, kind: audit, text: "Old chapter: research use, ethics committee", sections: [sec-ch75-b-people]}

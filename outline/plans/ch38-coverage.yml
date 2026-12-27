@@ -1,0 +1,9 @@
+- {id: ch38-b1, kind: bullet, text: "Lay out the TX/RX chains, timing, and synchronization of a console.", sections: [sec-ch38-c-table, sec-ch38-d-clock, sec-ch38-e-pulse, sec-ch38-f-axis, sec-ch38-i-phase]}
+- {id: ch38-b2, kind: bullet, text: "Define interfaces between subsystems.", sections: [sec-ch38-g-contract, sec-ch38-h-stop]}
+- {id: ch38-x1, kind: audit, text: "Old chapter: slow and fast part, event table, loops, compile", sections: [sec-ch38-c-table, sec-ch38-j-data, sec-ch38-tools]}
+- {id: ch38-x2, kind: audit, text: "Old chapter: clock tree, several boards", sections: [sec-ch38-d-clock]}
+- {id: ch38-x3, kind: audit, text: "Old chapter: I/Q modulation and imbalance", sections: [sec-ch38-e-pulse]}
+- {id: ch38-x4, kind: audit, text: "Old chapter: latency compensation", sections: [sec-ch38-f-axis]}
+- {id: ch38-x5, kind: audit, text: "Old chapter: phase coherence between slices", sections: [sec-ch38-i-phase, sec-ch38-derivations]}
+- {id: ch38-x6, kind: audit, text: "Old chapter: interlock, watchdog, safe state", sections: [sec-ch38-g-contract, sec-ch38-h-stop]}
+- {id: ch38-x7, kind: audit, text: "Old chapter: data rate, open consoles, state of the art", sections: [sec-ch38-j-data]}

@@ -1,0 +1,22 @@
+change of Bz(100 mm) - Bz(0) on the bore axis, ppm for ONE holder 0.1 mm
+    thicker
+ring   -12  -11  -10   -9   -8   -7   -6   -5   -4   -3   -2   -1    0
+ppm      3   10   20   35   54   75   98  130  166  191  201  193  161
+ring     1    2    3    4    5    6    7    8    9   10   11   12
+ppm    100   14  -65 -137 -195 -220 -221 -192 -139  -88  -46  -14
+
+all 0.1 mm                length (mm)   field (ppm)
+the same sign               2.5             132
+random signs, r.s.s.        0.5             663
+the worst signs             2.5            2768
+left holders alone 1175, middle 161, right holders alone -1203
+
+group of holders     sum of the sensitivities   set A   set B (ppm)
+ -12 to  -8                    122              -18     129
+  -7 to  -3                    659             -306     605
+  -2 to   2                    669             -493     751
+   3 to   7                   -839              308    -846
+   8 to  12                   -478             -248    -471
+sum                            132             -758     169
+holder -2: field at 100 mm -129, at the centre -329 ppm
+holder 7: field at 100 mm -320, at the centre -99 ppm

@@ -1,0 +1,20 @@
+board limit 1000000: 10 failures  0 planned  240 months; one failure per
+    24.0; hours   540, per year  27.0
+board limit      24:  6 failures  4 planned  151 months; one failure per
+    25.2; hours   348, per year  27.7
+board limit      18:  5 failures  5 planned  126 months; one failure per
+    25.2; hours   300, per year  28.6
+board limit      15:  5 failures  5 planned  111 months; one failure per
+    22.2; hours   300, per year  32.4
+board limit      12:  4 failures  6 planned   94 months; one failure per
+    23.5; hours   252, per year  32.2
+pump  limit 1000000: 10 failures  0 planned  240 months; one failure per
+    24.0; hours   540, per year  27.0
+pump  limit      24:  5 failures  5 planned  213 months; one failure per
+    42.6; hours   300, per year  16.9
+pump  limit      18:  2 failures  8 planned  174 months; one failure per
+    87.0; hours   156, per year  10.8
+pump  limit      15:  1 failures  9 planned  148 months; one failure per
+    148.0; hours   108, per year   8.8
+pump  limit      12:  0 failures 10 planned  120 months; one failure per
+    0.0; hours    60, per year   6.0

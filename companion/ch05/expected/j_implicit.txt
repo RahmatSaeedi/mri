@@ -1,0 +1,12 @@
+method, 10 slices, step: delay of 1 K; largest value / 20 K
+  implicit         10.0 r 1.10:   83.97  1.000
+  implicit          5.0 r 0.55:   86.44  1.000
+  implicit          2.5 r 0.28:   87.69  1.000
+  implicit         30.0 r 3.30:   74.85  1.000
+  Crank-Nicolson   10.0 r 1.10:   89.12  1.000
+  Crank-Nicolson    5.0 r 0.55:   88.98  1.000
+  Crank-Nicolson    2.5 r 0.28:   88.96  1.000
+  Crank-Nicolson   30.0 r 3.30:   90.92  1.000
+  Crank-Nicolson 40 slices, 10 s, r 17.6: 90.59; after one step, first nodes
+    20.0, 28.6, 20.4, 14.6, 10.5; largest 1.430
+  implicit 40 slices, 10 s: 85.32; after one step 20.0, 15.8, 12.4, 9.8, 7.7

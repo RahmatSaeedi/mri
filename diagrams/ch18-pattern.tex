@@ -1,0 +1,23 @@
+% Sampling patterns and the places that fold together.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \X/\S in {72/0, 0/1} {
+    \begin{scope}[shift={(\X mm,40mm)}]
+      \foreach \i in {0,...,6} \foreach \j in {0,...,4} \draw[cRule] (\i*4mm,\j*4mm) circle (.7mm);
+      \foreach \i in {0,...,3} \foreach \j in {0,...,2} {
+        \pgfmathtruncatemacro{\q}{2*\i+\S*mod(\j,2)}
+        \ifnum\q<7 \fill[c4] (\q*4mm,\j*8mm) circle (1.1mm); \fi }
+      \draw[->, cInkB] (-4mm,-4mm) -- (8mm,-4mm) node[right, text=cInk] {$k_x$}; \draw[->, cInkB] (-4mm,-4mm) -- (-4mm,8mm) node[above, text=cInk] {$k_y$};
+    \end{scope}
+    \begin{scope}[shift={(\X mm+12mm,12mm)}]
+      \draw[cRule] (0,0) ellipse (11mm and 13.2mm);
+      \fill[c5] (0,0) circle (1.3mm);
+    \end{scope} }
+  \begin{scope}[shift={(84mm,12mm)}] \foreach \p in {(11mm,0),(0,16.4mm),(11mm,16.4mm)} \fill[c4] \p circle (1.1mm);
+    \draw[<->, cInkB] (1.6mm,0) -- (9.6mm,0); \end{scope}
+  \begin{scope}[shift={(12mm,12mm)}] \foreach \p in {(11mm,8.2mm),(11mm,-8.2mm),(0,16.4mm)} \fill[c4] \p circle (1.1mm);
+    \draw[<->, cInkB] (1.4mm,.9mm) -- (9.8mm,7.3mm); \end{scope}
+  \node at (84mm,-8mm) {بدون جابه‌جایی}; \node at (12mm,-8mm) {با جابه‌جایی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 40: phase of one pulse per row
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=58mm, xmin=0, xmax=130, ymin=-240, ymax=20, xtick={1,16,32,48,64,96,128}, ytick={-180,-90,0}, xlabel={شماره پالس (هر ۰٫۵ ثانیه یکی)}, ylabel={فاز (درجه)}]
+    \addplot[c2, only marks, mark=*, mark size=0.7pt] table[col sep=comma, x=row, y=deg] {data/ch40-long.csv};
+    \draw[c1, line width=1pt] (axis cs:-1.5,-9) rectangle (axis cs:4,9);
+    \draw[cInkB, ->] (axis cs:28,-12) -- (axis cs:5,-3); \node[anchor=west] at (axis cs:28,-13) {آزمون کوتاه};
+    \draw[c5, densely dashed] (axis cs:64,-240) -- (axis cs:64,20); \node[anchor=east] at (axis cs:62.5,-215) {پایان یک اسکن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

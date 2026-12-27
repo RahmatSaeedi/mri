@@ -1,0 +1,12 @@
+flow: mean 53.30, slope -0.90, 48 reached at 8.9; line error at that week
+    0.57, date error 0.6
+exercise line: mean 13.5, slope 2.20, 28 at 9.1
+coil screen: 892 examinations, 4 bad, all found, 2 % false: 18 false, right
+    0.18
+telemetry, 32 readings: 20 bytes each second 1.66 GB in 30 days; 60 bytes each
+    minute 83 MB
+peak 10 units, 2 s in 5 min: mean rises by 0.067
+reflected: 160 of 4000 W and 40 of 800 W: 0.040, 0.050
+twins: each scatter 1, correlation .9: difference has 0.45; +1 and -1 is 4.5
+    of it
+exercise effects (0.8500000000000001, 0.75)

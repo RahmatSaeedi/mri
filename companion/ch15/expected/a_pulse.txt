@@ -1,0 +1,11 @@
+head: kmax 142.86 /m, prephasing area 3.355 mT ms/m
+  clinical: T 0.2590 ms, peak 25.90 mT/m, ramp 0.1295, flat 0.0000
+  80 mT/m:  T 0.2590 ms, peak 25.90 mT/m, ramp 0.1295, flat 0.0000
+rectangle 30 mT/m for 0.1118 ms: reached 22.4 mT/m, area 2.502 = 0.746, k
+    106.5
+critical area bench: 3.333 mT ms/m, k 141.9 /m = pixel 3.52 mm; duration 0.667
+    ms
+critical area clinical: 10.125 mT ms/m, k 431.1 /m = pixel 1.16 mm; duration
+    0.450 ms
+20 mT ms/m clinical: T 0.6694 ms, peak 45.00 mT/m, ramp 0.2250, flat 0.2194;
+    bench: T 2.3333 ms, peak 10.00 mT/m, ramp 0.3333, flat 1.6667

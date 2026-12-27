@@ -1,0 +1,19 @@
+centre of k at 900 ms after inversion
+line 1: white -0.0466  grey -0.0476  CSF -0.0266  fat -0.0487  lesion -0.0481
+line 113: white 0.0330  grey 0.0238  CSF 0.0070  fat 0.0767  lesion 0.0245
+line 224: white 0.0434  grey 0.0371  CSF 0.0163  fat 0.0820  lesion 0.0377
+without preparation, steady state: white 0.0450  grey 0.0401  CSF 0.0200  fat
+    0.0822  lesion 0.0407
+white-grey with 0.0091, without 0.0049; best angle at TR 7 without:
+    (0.007295765570143414, np.float64(14.0))
+centre at 800 ms: white 0.0303  grey 0.0209  CSF 0.0054  fat 0.0744  lesion
+    0.0215; W-G 0.0093, part 0.31
+centre at 900 ms: white 0.0330  grey 0.0238  CSF 0.0070  fat 0.0767  lesion
+    0.0245; W-G 0.0091, part 0.28
+centre at 1100 ms: white 0.0376  grey 0.0290  CSF 0.0101  fat 0.0798  lesion
+    0.0297; W-G 0.0085, part 0.23
+centre at 1400 ms: white 0.0427  grey 0.0355  CSF 0.0146  fat 0.0822  lesion
+    0.0361; W-G 0.0072, part 0.17
+centre read first at 900 ms: white 0.0488  grey 0.0361  CSF 0.0110  fat 0.1059
+    lesion 0.0370
+decay constant of the train, white: 386 ms; grey 465

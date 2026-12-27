@@ -1,0 +1,4 @@
+1) 20 mT/m, 0.5 ms: k 425.8 /m, period 2.35 mm
+ramp of the readout: 0.224 mT ms/m of 5.872
+4) bipolar 10 mT/m, 2+2 ms, 0.10 m/s: turns +0.170
+5) both gradients 3.67 mT/m: |G| 5.19 mT/m

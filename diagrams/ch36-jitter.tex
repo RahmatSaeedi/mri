@@ -1,0 +1,14 @@
+% The same error of the instant on a slow and a fast wave.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=64mm]
+    \fill[c5!25] (10mm,-14mm) rectangle (12mm,14mm); \draw[cRule] (0,0) -- (50mm,0); \draw[s1] plot[domain=0:50, samples=80] (\x mm,{12*sin(\x*3.6)*1mm});
+    \draw[c5, line width=1.4pt] (13mm,{12*sin(36)*1mm}) -- (13mm,{12*sin(43.2)*1mm});
+    \node[anchor=north] at (25mm,-15mm) {دستگاه رومیزی: ۲٫۱۳ مگاهرتز};
+  \end{scope}
+  \fill[c5!25] (9mm,-14mm) rectangle (11mm,14mm); \draw[cRule] (0,0) -- (50mm,0); \draw[s2, solid] plot[domain=0:50, samples=200] (\x mm,{12*sin(\x*36)*1mm});
+  \draw[c5, line width=1.4pt] (12.2mm,{12*sin(324)*1mm}) -- (12.2mm,{12*sin(36)*1mm});
+  \node[anchor=north] at (25mm,-15mm) {۳ تسلا: ۱۲۷٫۷ مگاهرتز};
+\end{tikzpicture}}
+\end{document}

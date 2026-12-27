@@ -1,0 +1,21 @@
+n=1: c_n by average 0.00000-0.63662j; formula 0.00000-0.63662j; sine amplitude
+    1.2732
+n=2: c_n by average 0.00000+0.00000j; formula 0.00000+0.00000j; sine amplitude
+    0.0000
+n=3: c_n by average 0.00000-0.21221j; formula 0.00000-0.21221j; sine amplitude
+    0.4244
+n=5: c_n by average 0.00000-0.12732j; formula 0.00000-0.12732j; sine amplitude
+    0.2546
+n=21: c_n by average -0.00000-0.03032j; formula 0.00000-0.03032j; sine
+    amplitude 0.0606
+triangle n=1: 2|c_n| = 0.810569; 8/(pi n)^2 = 0.810569
+triangle n=3: 2|c_n| = 0.090063; 8/(pi n)^2 = 0.090063
+triangle n=5: 2|c_n| = 0.032423; 8/(pi n)^2 = 0.032423
+triangle n=21: 2|c_n| = 0.001838; 8/(pi n)^2 = 0.001838
+power of the first harmonic of the square wave: 0.8106; 1+3+5: 0.9331
+at u=0.25: 1 term 1.273, 3 terms 1.103, 11 terms 1.029
+largest value with harmonics up to 1: 1.2732
+largest value with harmonics up to 5: 1.1884
+largest value with harmonics up to 21: 1.1797
+largest value with harmonics up to 201: 1.1790
+harmonics of 101265 Hz: 19: 1924035 21: 2126565 23: 2329095

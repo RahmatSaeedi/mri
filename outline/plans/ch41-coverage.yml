@@ -1,0 +1,7 @@
+- {id: ch41-b1, kind: bullet, text: "Compile sequences to hardware events; design the hardware-abstraction layer and state machines.", sections: [sec-ch41-a-translate, sec-ch41-b-limits, sec-ch41-c-layer, sec-ch41-h-states, sec-ch41-i-orders]}
+- {id: ch41-b2, kind: bullet, text: "Use an RTOS / Linux-RT for deterministic control.", sections: [sec-ch41-d-deadline, sec-ch41-k-lock]}
+- {id: ch41-x1, kind: audit, text: "Old chapter: compiler, constraints, rounding, packing", sections: [sec-ch41-a-translate, sec-ch41-b-limits, sec-ch41-tools]}
+- {id: ch41-x2, kind: audit, text: "Old chapter: prescan, centre frequency, transmit gain", sections: [sec-ch41-f-ninety, sec-ch41-g-order]}
+- {id: ch41-x3, kind: audit, text: "Old chapter: buffer depth against feedback delay", sections: [sec-ch41-d-deadline, sec-ch41-e-react]}
+- {id: ch41-x4, kind: audit, text: "Old chapter: gating, navigator, prospective correction, latency chain", sections: [sec-ch41-e-react]}
+- {id: ch41-x5, kind: audit, text: "Old chapter: several periodic tasks, priority inversion and inheritance", sections: [sec-ch41-d-deadline, sec-ch41-k-lock]}

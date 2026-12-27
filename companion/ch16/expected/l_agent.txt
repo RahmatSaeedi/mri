@@ -1,0 +1,15 @@
+C 0: T1 1300, T2 120; SE 500/10 0.237; MPRAGE 0.0245
+C 0.1: T1 790, T2 112; SE 500/10 0.347; MPRAGE 0.0410
+C 0.2: T1 567, T2 105; SE 500/10 0.431; MPRAGE 0.0541
+C 0.5: T1 307, T2 88; SE 500/10 0.584; MPRAGE 0.0772
+C 1: T1 174, T2 70; SE 500/10 0.668; MPRAGE 0.0919
+C 5: T1 39, T2 26; SE 500/10 0.559; MPRAGE 0.1087
+C 20: T1 10, T2 8; SE 500/10 0.227; MPRAGE 0.1130
+white, SE 500/10 0.268
+largest signal SE 500/10 at 1.4 mM (0.678); at 20 mM 0.227
+50 mT with r1 5.2 (value at 0.55 T), 0.2 mM: T1 500 to 329 ms, rate x 1.52; 3
+    T rate x 2.29
+C that doubles the rate: 3 T 0.155 mM, 50 mT 0.385 mM
+gadoquatrane: per molecule 41 over 4 = 10.2 per Gd; dose x relaxivity 0.410;
+    gadobutrol 0.497; gadopiclenol 0.580
+r1 in blood 3.47: factor 0.70

@@ -1,0 +1,61 @@
+{
+  "board_transfer_whole_plane": {
+    "value": 1.056,
+    "unit": "mohm",
+    "note": "supply trace to input loop, 2.129 MHz, plane whole",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_transfer_slot": {
+    "value": 54.39,
+    "unit": "mohm",
+    "note": "the same, slot of 37 mm from the edge under both traces",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_line_over_noise": {
+    "value": [
+      0.16,
+      8.0
+    ],
+    "unit": "",
+    "note": "fifth harmonic of the converter over the noise of one column, boards A and B",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_line_frequency": {
+    "value": 2126400.0,
+    "unit": "Hz",
+    "note": "fifth harmonic of the assumed converter, 425.28 kHz, near the middle of one column",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_input_noise_column": {
+    "value": 18.4,
+    "unit": "nV",
+    "note": "rms emf in 312.5 Hz, 50 ohm, 290 K, noise figure 1.3 dB",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_supply_current": {
+    "value": 0.06,
+    "unit": "A",
+    "note": "direct current of the preamplifier board",
+    "tag": "assumed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  },
+  "board_coil_distance": {
+    "value": 0.05,
+    "unit": "m",
+    "note": "smallest distance of the plane from the end of the coil; edge-on where possible",
+    "tag": "computed",
+    "source": "companion/ch52/board.py",
+    "retrieved": "2026-12-24"
+  }
+}

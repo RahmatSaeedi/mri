@@ -1,0 +1,18 @@
+% Pictures after 2, 5 and 40 rounds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(84mm,0mm)}, width=40mm, height=40mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch46-round2.csv};
+  \end{axis}
+  \node[align=center, anchor=north] at (104.0mm,-1.5mm) {پس از ۲ دور};
+  \begin{axis}[at={(42mm,0mm)}, width=40mm, height=40mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch46-round5.csv};
+  \end{axis}
+  \node[align=center, anchor=north] at (62.0mm,-1.5mm) {پس از ۵ دور};
+  \begin{axis}[at={(0mm,0mm)}, width=40mm, height=40mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch46-round40.csv};
+  \end{axis}
+  \node[align=center, anchor=north] at (20.0mm,-1.5mm) {پس از ۴۰ دور};
+\end{tikzpicture}}
+\end{document}

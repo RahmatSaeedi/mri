@@ -1,0 +1,15 @@
+bore axis at 10 mT/m: 14.1 A, coil 5.1 V, transistor 351 W while the coil
+    takes 72 W
+3.67 mT/m without pause: 5.17 A, supply 155 W, coil 9.7 W, transistor 145 W
+STIR readouts: on 1.70 % of the time, supply 7.2 W, coil 1.12 W, transistor
+    6.1 W
+energy in the coil 44 mJ; ripple of a 30 V bridge, two halves, 100 kHz: 85 mA
+harmonic 11 of 200 kHz near 2.129 MHz: 2.2 MHz, voltage amplitude at most 1.74
+    V; receiver noise at its input 73 nV rms; ratio 144 dB
+heat limit of the magnet 3.6 W is reached with 3.14 A rms on the bore axis;
+    opa549: 10 A peak gives 7.1 mT/m
+a stage that loses 4.3 V (opa549 at 8 A) leaves 25.7 V; need 23.8 V, 40 K
+    warmer 24.6 V
+switching frequency that puts harmonic 11 of the doubled frequency on 2.129
+    MHz: 96.8 kHz; at 100 kHz it lies 71 kHz away; band of the image +-10 kHz
+linear stage, 30 nV/rtHz assumed at its output against 0.52: 35 dB

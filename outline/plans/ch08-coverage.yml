@@ -1,0 +1,14 @@
+- {id: ch08-b1, kind: bullet, text: "Treat magnetization, boundary conditions, skin effect, and eddy currents.", sections: [sec-ch08-a-magnetization, sec-ch08-c-boundary, sec-ch08-g-skin, sec-ch08-h-tube]}
+- {id: ch08-b2, kind: bullet, text: "Connect to gradient eddy currents and RF penetration.", sections: [sec-ch08-i-gradient, sec-ch08-j-preemphasis, sec-ch08-l-tissue]}
+- {id: ch08-x1, kind: audit, text: "Old chapter: polarization, D, bound charge", sections: [sec-ch08-f-electric, sec-ch08-derivations]}
+- {id: ch08-x2, kind: audit, text: "Old chapter: magnetization, bound current, H", sections: [sec-ch08-a-magnetization, sec-ch08-derivations]}
+- {id: ch08-x3, kind: audit, text: "Old chapter: susceptibility, classes of materials, Curie law", sections: [sec-ch08-b-susceptibility]}
+- {id: ch08-x4, kind: audit, text: "Old chapter: sphere field and demagnetizing factor", sections: [sec-ch08-d-shape, sec-ch08-derivations]}
+- {id: ch08-x5, kind: audit, text: "Old chapter: frequency jump at a tissue-air boundary", sections: [sec-ch08-e-cavity]}
+- {id: ch08-x6, kind: audit, text: "Old chapter: four boundary conditions and the perfect conductor", sections: [sec-ch08-c-boundary, sec-ch08-l-tissue]}
+- {id: ch08-x7, kind: audit, text: "Old chapter: criteria of quasistatics, charge relaxation", sections: [sec-ch08-f-electric, sec-ch08-l-tissue, sec-ch08-derivations]}
+- {id: ch08-x8, kind: audit, text: "Old chapter: diffusion equation, skin depth", sections: [sec-ch08-g-skin]}
+- {id: ch08-x9, kind: audit, text: "Old chapter: field entering a conducting slab", sections: [sec-ch08-g-skin]}
+- {id: ch08-x10, kind: audit, text: "Old chapter: exact pre-emphasis pair", sections: [sec-ch08-j-preemphasis]}
+- {id: ch08-x11, kind: audit, text: "Old chapter: surface resistance, R_ac/R_dc, Q, proximity, Litz", sections: [sec-ch08-k-wire]}
+- {id: ch08-x12, kind: audit, text: "Old chapter: complex wave number in tissue, dielectric effect", sections: [sec-ch08-l-tissue]}

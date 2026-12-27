@@ -1,0 +1,16 @@
+% Difference of place of brain tissue between the two pulses; two neighbouring voxels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=66mm, xmin=0, xmax=90, ymin=-50, ymax=50, xtick={0,20,40,60,80}, ytick={-40,-20,0,20,40}, xlabel={جای بافت در راستای موج ($\mathrm{mm}$)}, ylabel={اختلاف جای بافت در دو پالس ($\mathrm{\mu m}$)}]
+    \addplot[s2, solid, restrict x to domain=0:90] table[col sep=comma, x=x, y=d] {data/ch53-wave.csv};
+    \draw[dimline] (axis cs:15.5,0) -- (axis cs:15.5,36);
+    \node[note, anchor=west] at (axis cs:16.5,14) {$36\ \mathrm{\mu m}$};
+    \draw[cInk, line width=0.8pt] (axis cs:61,-7) rectangle (axis cs:63,8);
+    \draw[flow, draw=cInkB] (axis cs:70,-24) -- (axis cs:63.4,-6);
+    \node[note, anchor=north] at (axis cs:72,-24) {دو وکسل همسایه، $2\ \mathrm{mm}$:\\اختلاف $7.3\ \mathrm{\mu m}$، یعنی $90$ درجه فاز};
+    \draw[dimline] (axis cs:0,46) -- (axis cs:61.8,46);
+    \node[note, anchor=south] at (axis cs:31,46) {طول موج $62\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

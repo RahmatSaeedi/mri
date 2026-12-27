@@ -1,0 +1,13 @@
+% Chapter 40: allowed gain of two boards
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1.35mm]
+  \foreach \g in {20,30,40,50,60,70} { \draw[cGridline] (\g,-2mm) -- (\g,33mm); \node[note] at (\g,-5mm) {\g}; }
+  \node[note] at (45,-11mm) {بهره کل پیش از مبدل ($\mathrm{dB}$)};
+  \fill[c4!55] (51.4,20mm) rectangle (68.4,27mm); \fill[c4!55] (25.7,5mm) rectangle (56.4,12mm);
+  \node[anchor=west] at (73,23.5mm) {برد ۱۴ بیتی}; \node[anchor=west] at (73,8.5mm) {برد ۱۶ بیتی};
+  \node[note, anchor=east] at (50.5,23.5mm) {نوفه مبدل زیاد}; \node[note, anchor=east] at (24.8,8.5mm) {نوفه مبدل زیاد};
+  \draw[sLimit] (60,-2mm) -- (60,33mm); \node[anchor=south] at (60,33mm) {۶۰: کابل و تقویت‌کننده کنونی};
+  \node[note, anchor=west, text=cInk] at (61,8.5mm) {اشباع};
+\end{tikzpicture}}
+\end{document}

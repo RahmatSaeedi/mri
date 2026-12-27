@@ -1,0 +1,11 @@
+% Share of the ultimate intrinsic SNR in the ball against radius, 3 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, height=60mm, xmin=0, xmax=9, ymin=0, ymax=100, xtick={0,3,5,7,9}, xlabel={فاصله نقطه از مرکز گوی ($\mathrm{cm}$)}, ylabel={درصد حد ذاتی}, clip=true]
+    \addplot[s1] table[col sep=comma,x=r,y=n8] {data/ch34-ultimate.csv}; \addplot[s2] table[col sep=comma,x=r,y=n32] {data/ch34-ultimate.csv}; \addplot[s4] table[col sep=comma,x=r,y=n128] {data/ch34-ultimate.csv};
+    \node[anchor=east] at (axis cs:4.3,36) {۸ حلقه}; \node[anchor=west] at (axis cs:7.15,60) {۳۲ حلقه}; \draw[cInkB, line width=0.5pt] (axis cs:7.15,59) -- (axis cs:6.05,56); \node[anchor=west] at (axis cs:7.15,75) {۱۲۸ حلقه}; \draw[cInkB, line width=0.5pt] (axis cs:7.15,74) -- (axis cs:5.8,71);
+    \draw[cRule] (axis cs:7,0) -- (axis cs:7,100); \node[anchor=east] at (axis cs:6.95,5) {عمق ۲ سانتی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

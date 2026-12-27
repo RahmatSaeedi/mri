@@ -1,0 +1,11 @@
+seam 2 m, gap 1 mm, contacts every 1 cm: 102.7 dB at 3 m
+seam 2 m, gap 1 mm, contacts every 2 cm: 92.6 dB at 3 m
+seam 2 m, gap 1 mm, contacts every 5 cm: 78.8 dB at 3 m
+seam 2 m, gap 1 mm, contacts every 10 cm: 68.1 dB at 3 m
+  contacts every 1 cm, one missing: 102.5 dB; 10 cm missing: 91.3 dB; 30 cm
+    missing: 65.4 dB
+  strip under the door missing, 1 m: 23.8 dB with 1 mm, 20.9 dB with 5 mm
+net 2 mm, wires 0.5 mm: one layer 56.0 dB, two layers 5 cm apart 100.5 dB
+net 0.5 mm, wires 0.125 mm: one layer 68.0 dB, two layers 5 cm apart 124.5 dB
+net 20 mm, wires 5 mm: one layer 36.0 dB, two layers 5 cm apart 61.4 dB
+net 2 mm, wires 0.5 mm, logarithm not simplified: 55.7 dB

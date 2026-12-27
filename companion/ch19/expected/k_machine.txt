@@ -1,0 +1,39 @@
+liquid and white tube, finite pulses, random walk; field in ppm over the 20 cm
+    sphere
+     0 ppm, no diffusion: file 1 liquid 0.1904 white 0.4002 ratio 0.476; file
+    2 0.0710 0.4000 0.178; liquid differs by 7.9 times the noise of a pixel
+     0 ppm, with diffusion: file 1 liquid 0.1811 white 0.4001 ratio 0.453;
+    file 2 0.0666 0.3998 0.167; liquid differs by 7.6 times the noise of a
+    pixel
+   800 ppm, with diffusion: file 1 liquid 0.1374 white 0.3906 ratio 0.352;
+    file 2 0.0617 0.3904 0.158; liquid differs by 5.0 times the noise of a
+    pixel
+  1600 ppm, with diffusion: file 1 liquid 0.1011 white 0.3626 ratio 0.279;
+    file 2 0.0666 0.3625 0.184; liquid differs by 2.3 times the noise of a
+    pixel
+  1600 ppm, no diffusion: file 1 liquid 0.1912 white 0.3629 ratio 0.527; file
+    2 0.0713 0.3626 0.197; liquid differs by 8.0 times the noise of a pixel
+  2400 ppm, with diffusion: file 1 liquid 0.0857 white 0.3187 ratio 0.269;
+    file 2 0.0712 0.3187 0.223; liquid differs by 1.0 times the noise of a
+    pixel
+  3300 ppm, with diffusion: file 1 liquid 0.0791 white 0.2598 ratio 0.304;
+    file 2 0.0742 0.2598 0.285; liquid differs by 0.3 times the noise of a
+    pixel
+  other seed, 1600 ppm, file 1: ratio 0.279
+  slope of the field at 26.2 mm: 17.9 kHz/m = 0.42 mT/m; turns in a pixel in
+    290 ms 10.4
+  slope of the field at 39.4 mm: 26.9 kHz/m = 0.63 mT/m; turns in a pixel in
+    290 ms 15.6
+  B1 times 0.9: ratio file 1 0.472, file 2 0.160 (mean of the last 64
+    repetitions)
+  B1 times 1.0: ratio file 1 0.480, file 2 0.177 (mean of the last 64
+    repetitions)
+  B1 times 1.1: ratio file 1 0.503, file 2 0.216 (mean of the last 64
+    repetitions)
+  pixels in the mean of a tube: 26
+  phase step 0: first recorded lines over the steady state 1.13, 1.01, 1.01,
+    1.07, 1.07, 1.01, 1.01, 1.04, 1.04, 1.00; line of k = 0: 1.001
+  phase step 117: first recorded lines over the steady state 0.72, 1.04, 1.10,
+    0.79, 0.95, 1.28, 0.91, 1.06, 1.05, 0.88; line of k = 0: 1.000
+  time from the end of the 180 pulse to the first sample 4.06 ms; ringing of
+    the coil (chapter 35) 127 us

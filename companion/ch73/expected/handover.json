@@ -1,0 +1,66 @@
+{
+  "tendon_t2star_along_field": {
+    "value": 1.94,
+    "unit": "ms",
+    "note": "Achilles tendon, 3 T, five specimens, 0 degrees",
+    "tag": "document",
+    "source": "10.1016/j.mri.2008.09.003",
+    "retrieved": "2026-12-24"
+  },
+  "tendon_t2star_magic_angle": {
+    "value": 15.25,
+    "unit": "ms",
+    "note": "the same at 55 degrees",
+    "tag": "document",
+    "source": "10.1016/j.mri.2008.09.003",
+    "retrieved": "2026-12-24"
+  },
+  "vein_shift_parallel_3t": {
+    "value": 22.0,
+    "unit": "Hz",
+    "note": "vein along the field, hematocrit 0.43, saturation 0.65",
+    "tag": "computed",
+    "source": "companion/ch73/body.py",
+    "retrieved": "2026-12-24"
+  },
+  "cobalt_ball_pole_1p5t": {
+    "value": 38.7,
+    "unit": "kHz",
+    "note": "shift at the pole of a cobalt-chromium ball in tissue",
+    "tag": "computed",
+    "source": "companion/ch73/body.py",
+    "retrieved": "2026-12-24"
+  },
+  "liver_motion_mean": {
+    "value": 8.0,
+    "unit": "mm",
+    "note": "head-foot, 29 patients, range 0.1-18.8",
+    "tag": "document",
+    "source": "10.1016/j.ijrobp.2009.09.008",
+    "retrieved": "2026-12-24"
+  },
+  "liver_t2star_1p5t": {
+    "value": 25.5,
+    "unit": "ms",
+    "note": "R2* 39.2 +/- 9.0 1/s, 20 healthy people",
+    "tag": "document",
+    "source": "10.1002/jmri.20816",
+    "retrieved": "2026-12-24"
+  },
+  "liver_t2star_3t": {
+    "value": 14.5,
+    "unit": "ms",
+    "note": "R2* 69.1 +/- 21.9 1/s, 20 healthy people",
+    "tag": "document",
+    "source": "10.1002/jmri.20816",
+    "retrieved": "2026-12-24"
+  },
+  "false_alarm_two_sd": {
+    "value": 0.0228,
+    "unit": "",
+    "note": "share of a normal spread above mean + 2 sd",
+    "tag": "computed",
+    "source": "companion/ch73/body.py",
+    "retrieved": "2026-12-24"
+  }
+}

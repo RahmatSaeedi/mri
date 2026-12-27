@@ -1,0 +1,18 @@
+one spoke at 35 degrees, units of the grid step; point at (0, 48 mm) = 3/8 of
+    the field of view
+  m=1: (0.82, 0.57) -> (1, 1), moved (+0.18, +0.43), phase error +58 deg, at
+    (0, 8 mm) +10 deg
+  m=2: (1.64, 1.15) -> (2, 1), moved (+0.36, -0.15), phase error -20 deg, at
+    (0, 8 mm) -3 deg
+  m=3: (2.46, 1.72) -> (2, 2), moved (-0.46, +0.28), phase error +38 deg, at
+    (0, 8 mm) +6 deg
+rounded, sum: big 1.039 empty 0.828 rim 0.882, difference 37.0 %; outside the
+    phantom 0.716
+rounded, mean: big 1.481 empty 0.175 rim 0.890, difference 7.6 %; outside the
+    phantom 0.183
+samples in the central cell 303, 2.3 % of all; cells inside the circle 3205,
+    empty 6
+positions kept, weighted, exact sum: big 1.504 empty 0.069 rim 0.998,
+    difference 0.96 %
+grid without corners: big 1.503 empty 0.069 rim 0.999
+multiplications of the exact sum 53 million

@@ -1,0 +1,9 @@
+- {id: ch18-b1, kind: bullet, text: "Explain SENSE/GRAPPA/ESPIRiT, simultaneous multi-slice, and compressed sensing.", sections: [sec-ch18-a-fold, sec-ch18-b-sense, sec-ch18-c-geometry, sec-ch18-d-head, sec-ch18-e-maps, sec-ch18-f-kernel, sec-ch18-g-slices, sec-ch18-h-sparse]}
+- {id: ch18-b2, kind: bullet, text: "Set up the acceleration concepts deep-learning recon builds on.", sections: [sec-ch18-h-sparse, sec-ch18-i-trust, sec-ch18-k-market]}
+- {id: ch18-x1, kind: audit, text: "Old chapter: forward model, aliasing, degrees of freedom", sections: [sec-ch18-a-fold, sec-ch18-b-sense]}
+- {id: ch18-x2, kind: audit, text: "Old chapter: SENSE, whitening, g-factor, worked two-channel case, Monte Carlo g map", sections: [sec-ch18-b-sense, sec-ch18-c-geometry, sec-ch18-i-trust, sec-ch18-derivations]}
+- {id: ch18-x3, kind: audit, text: "Old chapter: GRAPPA, kernel, calibration lines, effective factor", sections: [sec-ch18-f-kernel, sec-ch18-exercises]}
+- {id: ch18-x4, kind: audit, text: "Old chapter: ESPIRiT, null space, several sets of maps", sections: [sec-ch18-e-maps, sec-ch18-derivations]}
+- {id: ch18-x5, kind: audit, text: "Old chapter: SMS, multiband pulses, CAIPIRINHA, slice-GRAPPA, leakage", sections: [sec-ch18-g-slices, sec-ch18-d-head]}
+- {id: ch18-x6, kind: audit, text: "Old chapter: compressed sensing, ISTA/FISTA, step size, combination with SENSE", sections: [sec-ch18-h-sparse, sec-ch18-derivations, sec-ch18-exercises]}
+- {id: ch18-x7, kind: audit, text: "Old chapter: state of the art 2023-2026, low field", sections: [sec-ch18-k-market, sec-ch18-j-answer]}

@@ -1,0 +1,9 @@
+example gradient: implant condition 5 T/m: centre line needs 4.55, radius .20
+    5.40, .35 8.83
+example nerve: swing 40 mT/m in .4 ms, radius .34: 34 T/s, mean 38, ratio
+    0.89; in .8 ms: 0.59; heart 160
+example sound: 112 with 20: 92; 2 min at 112 and 18 min at 100: mean 104.0;
+    over one hour 99.2
+exercise: gradient 2 T/m saturated 44 weights; rate 0.3 m/s x 6 = 1.8 T/s; 1.5
+    T to 3 T torque below saturation 4
+exercise 1/3 ball needs B 0.72 T to saturate; rod .02 43 mT

@@ -1,0 +1,22 @@
+apart: whole body 0.405 0.164, off 0.0000 W/kg per A2
+  contact    0.664   0.208  +0.038  +0.021i  largest eigenvalue 0.668
+  armpit     6.435   0.113  -0.218  -0.015i  largest eigenvalue 6.442
+  hip        0.245   1.268  +0.391  -0.004i  largest eigenvalue 1.400
+  quadrature hottest   23.1 at z   21, B1 1.83, spread 0.27
+  port 1     hottest   31.8 at z   21, B1 1.14, spread 0.52
+  port 2     hottest   15.5 at z  -16, B1 2.02, spread 0.29
+  drives more even than quadrature: 426 of 1476, hottest 12 to 29
+  all drives: 12 to 32
+  virtual observation points, 5 %: 16 for 62032 cells
+  virtual observation points, 10 %: 6 for 62032 cells
+touch: whole body 0.395 0.164, off 0.0000 W/kg per A2
+  contact   32.324   0.069  -0.015  -0.066i  largest eigenvalue 32.324
+  armpit     5.398   0.113  -0.195  -0.034i  largest eigenvalue 5.405
+  hip        0.262   1.268  +0.414  +0.067i  largest eigenvalue 1.420
+  quadrature hottest  116.4 at z  -19, B1 1.82, spread 0.26
+  port 1     hottest  163.7 at z  -19, B1 1.11, spread 0.52
+  port 2     hottest   15.5 at z  -16, B1 2.02, spread 0.29
+  drives more even than quadrature: 417 of 1476, hottest 15 to 146
+  all drives: 15 to 160
+  virtual observation points, 5 %: 2 for 62044 cells
+  virtual observation points, 10 %: 1 for 62044 cells

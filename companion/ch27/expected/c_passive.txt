@@ -1,0 +1,25 @@
+magnet of chapter 22 with windings out of place; 24 trays x 15 pockets at
+    0.415 m
+ppm peak to peak, 45 cm sphere; iron chosen on 600 points, result on 1500
+    others
+
+one end coil     before   pockets of            order 1 removed by
+along the bore            100 g  200 g  300 g   other means, 100 g
+0.5 mm             408        8      8      7            8
+       order 1 taken out: 88 ppm at the edge = 1.2 mT/m; iron 17, 35, 52 kg
+1.0 mm             809       18      8      7            8
+       order 1 taken out: 219 ppm at the edge = 2.9 mT/m; iron 20, 34, 47 kg
+2.0 mm            1612      533     27      8            9
+       order 1 taken out: 627 ppm at the edge = 8.4 mT/m; iron 19, 41, 50 kg
+
+all windings, 0.2 mm (standard deviation) along the bore, in radius and
+    sideways;
+8 magnets, pockets of 100 g:
+    before    497    297    367    525    427    502    420    443
+    after     8.9    8.5    8.5    9.5    9.5    8.9    8.7    9.0
+
+least iron for 10 ppm, one end coil 0.5 mm: 8.4 kg, mean field -260 ppm
+    per kelvin of the iron +0.0247 ppm = +3.16 Hz
+    pockets rounded to sheets of 1 g: 11.7 ppm
+    pockets rounded to sheets of 5 g: 16.5 ppm
+1600 ppm spread at random over orders 1 to 8, 100 g: 361 to 774 ppm (4 cases)

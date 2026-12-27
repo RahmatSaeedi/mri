@@ -1,0 +1,17 @@
+% Chapter 40: six connections of a console
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=52mm] (k) at (0,0) {کنسول\\{\footnotesize\color{cInkB}یک ساعت}\\{\footnotesize\color{cInkB}برای همه}};
+  \node[blkB, minimum width=38mm] (tx) at (-56mm,18mm) {تقویت‌کننده پالس};
+  \node[blkB, minimum width=38mm] (rx) at (-56mm,0) {زنجیره گیرنده};
+  \node[blkC, minimum width=38mm] (g) at (-56mm,-18mm) {سه تقویت‌کننده گرادیان};
+  \node[blkD, minimum width=38mm] (pc) at (56mm,18mm) {رایانه};
+  \node[blk, minimum width=38mm] (ga) at (56mm,0) {وصل و قطع بهره};
+  \node[blkWarn, minimum width=38mm] (st) at (56mm,-18mm) {زنجیره توقف};
+  \draw[flow] (-15mm,18mm) -- (tx.east); \draw[flow] (rx.east) -- (-15mm,0); \draw[flow] (-15mm,-18mm) -- (g.east);
+  \draw[flow, <->] (pc.west) -- (15mm,18mm); \draw[flow] (15mm,0) -- (ga.west); \draw[flow] (st.west) -- (15mm,-18mm);
+  \node[note, above] at (-26mm,18mm) {ولت}; \node[note, above] at (-26mm,0) {سیگنال}; \node[note, above] at (-26mm,-18mm) {آمپر};
+  \node[note, above] at (26mm,18mm) {جدول}; \node[note, above] at (26mm,0) {لحظه}; \node[note, above] at (26mm,-18mm) {قطع};
+\end{tikzpicture}}
+\end{document}

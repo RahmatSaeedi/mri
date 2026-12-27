@@ -1,0 +1,14 @@
+% Chapter 69: five weekly means and the line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=100mm, height=50mm, xmin=0, xmax=5.4, ymin=19, ymax=26.5, xtick={0.5,1.5,2.5,3.5,4.5}, xlabel={هفته}, ylabel={گرم شدن (K)}]
+    \addplot[s1, domain=0:5.2] {22.72+1.17*(x-2.5)};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] table[col sep=comma, x=week, y=rise] {data/ch69-means.csv};
+    \draw[sLimit] (axis cs:0,22.72) -- (axis cs:2.5,22.72) -- (axis cs:2.5,19);
+    \node[anchor=south, font=\footnotesize] at (axis cs:0.75,22.75) {میانگین $22.72$};
+    \draw[cInkB] (axis cs:2.5,22.72) -- (axis cs:4.5,22.72) -- (axis cs:4.5,25.0);
+    \node[anchor=north, font=\footnotesize] at (axis cs:3.5,22.7) {۲ هفته}; \node[anchor=west, font=\footnotesize] at (axis cs:4.53,23.7) {$2.34\ \mathrm K$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+ring 14: 126 cubes; one cube turned 0.95 degrees, largest change on the sphere
+    (ppm):
+  smallest 30, median 44, largest 82
+  share of cubes above 140 ppm: 0.00
+  neighbours of the inner row that turn together (15 in one quadrant): 1: 60,
+    2: 124, 4: 250, 6: 375, 8: 464, 10: 537
+noise of the difference of two readings: 28 ppm, five times: 141
+any six neighbours of the inner row: 145 to 410 ppm, median 365
+fit of the pattern of one cube to 200 points: 4.4 to 7.8 times the noise,
+    median 4.8
+stress from the largest force, 12.6 N on 144 mm2: 0.087 MPa
+torque on one cube (N m), middle ring / ring 14 / its inner row: 0.26 / 0.26 /
+    0.18
+edge stress 6 M / a^3 (MPa): 0.92 / 0.89 / 0.62
+fresh joint 10.4 MPa: 11 times; demand 4.0 MPa: 4.4 times

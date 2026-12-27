@@ -1,0 +1,9 @@
+cross-section 0.0491 m2, flow 11.8 kg/s
+10 K: density 4.88 kg/m3, speed 49 m/s, q 5.92 kPa, 3 m and 1 bend 12.1 kPa,
+    20 m and 4 bends 25.5 kPa
+20 K: density 2.44 kg/m3, speed 99 m/s, q 11.85 kPa, 3 m and 1 bend 24.2 kPa,
+    20 m and 4 bends 50.9 kPa
+50 K: density 0.98 kg/m3, speed 246 m/s, q 29.62 kPa, 3 m and 1 bend 60.4 kPa,
+    20 m and 4 bends 127.4 kPa
+factor of 3 m, 1 bend: 2.04; of 20 m, 4 bends: 4.30
+bore 200 mm instead of 250 mm, factor 1/S^2: 2.44

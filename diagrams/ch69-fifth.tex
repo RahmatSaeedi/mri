@@ -1,0 +1,14 @@
+% Chapter 69: fourth and fifth module
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, scale only axis, width=110mm, height=46mm, xmin=33, xmax=62, ymin=18, ymax=33, xtick={35,40,45,50,55,60}, ytick={20,25,30}, xlabel={هفته، از روز نصب نسخه تازه}, ylabel={گرم شدن (K)}]
+    \addplot[s2] table[col sep=comma, x=week, y=rise] {data/ch69-life4.csv};
+    \addplot[s1, mark=*, mark size=1pt] table[col sep=comma, x=week, y=rise] {data/ch69-life5.csv};
+    \draw[sLimit] (axis cs:33,30) -- (axis cs:62,30); \node[anchor=south east, font=\footnotesize] at (axis cs:62,30) {حد اقدام};
+    \draw[cInkB, line width=.6pt] (axis cs:39.6,18) -- (axis cs:39.6,29); \node[anchor=west, font=\footnotesize] at (axis cs:39.8,28.4) {تعویض برنامه‌ریزی‌شده};
+    \draw[cInkB, line width=.6pt] (axis cs:47.6,18) -- (axis cs:47.6,26.5); \node[anchor=west, font=\footnotesize] at (axis cs:47.8,26.6) {پایان آزمایش};
+    \node[anchor=south, font=\footnotesize] at (axis cs:35.6,25) {ماژول ۴}; \node[anchor=north, font=\footnotesize] at (axis cs:43.6,20.4) {ماژول ۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

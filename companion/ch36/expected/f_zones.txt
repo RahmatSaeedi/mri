@@ -1,0 +1,18 @@
+ 127.732 MHz at 100.00 MS/s: seen at  27.732, zone 3; same place: 72.268,
+    172.268 MHz; two resonators of Q 10: 43.3, 31.6 dB
+ 127.732 MHz at 125.00 MS/s: seen at   2.732, zone 3; same place: 122.268,
+    247.268 MHz; two resonators of Q 10: 4.9, 46.1 dB
+ 127.732 MHz at 122.88 MS/s: seen at   4.852, zone 3; same place: 118.028,
+    240.908 MHz; two resonators of Q 10: 10.9, 45.3 dB
+ 127.732 MHz at  50.00 MS/s: seen at  22.268, zone 6 reversed; same place:
+    122.268, 172.268 MHz; two resonators of Q 10: 4.9, 31.6 dB
+ 127.732 MHz at  85.00 MS/s: seen at  42.268, zone 4 reversed; same place:
+    127.268, 212.268 MHz; two resonators of Q 10: 0.0, 41.1 dB
+   2.129 MHz at 125.00 MS/s: seen in its own place, zone 1; the next frequency
+    on the same place is 122.871 MHz
+LTC2145: 15 zones of 50 MHz pass its input: noise 11.8 dB higher without a
+    filter, SNR 0.26
+AD9656: 13 zones of 50 MHz pass its input: noise 11.1 dB higher without a
+    filter, SNR 0.28
+centre field 0.8 % off: 1.02 MHz, two resonators 0.22 dB weaker
+phase over the band of two resonators of Q 10: 1.8 degree at the edge

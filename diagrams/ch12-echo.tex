@@ -1,0 +1,47 @@
+% Spin echo of the water ball: sum of 20001 isochromats, with the phases of five of them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=46mm, xmin=0, xmax=130, ymin=0, ymax=1.08, xtick={0,50,100}, ytick={0,0.5,1},
+      xlabel={زمان پس از پالس $90^\circ$ ($\mathrm{ms}$)}, ylabel={سیگنال نسبی}]
+    \addplot[sLimit] table[col sep=comma, x=t, y=t2] {data/ch12-echo.csv};
+    \addplot[s2, solid] table[col sep=comma, x=t, y=s] {data/ch12-echo.csv};
+    \draw[c4, line width=1.6pt] (axis cs:50,0) -- (axis cs:50,0.72);
+    \node[anchor=south, text=cInk, fill=white, inner sep=1pt] at (axis cs:50,0.74) {پالس $180^\circ$};
+    \node[anchor=west, text=cInk] at (axis cs:11,0.35) {افت با $T_2^{*}$};
+    \node[anchor=east, text=cInk] at (axis cs:91,0.45) {اکو};
+    \node[anchor=north, text=cInkB] at (axis cs:122,0.93) {$e^{-t/T_2}$};
+    \fill[c1] (axis cs:100,0.033) circle [radius=1mm];
+    \draw[cMuted, line width=0.5pt] (axis cs:98.5,0.04) -- (axis cs:84,0.12);
+    \node[anchor=south, text=cInk, font=\footnotesize, align=center, inner sep=1pt] at (axis cs:71,0.11) {با پالس $90^\circ$ دوم:\\۰٫۰۳};
+  \end{axis}
+  \draw[cRule, line width=0.5pt] (4mm,45mm) circle [radius=8mm];
+  \draw[c4, line width=1pt, -{Stealth[length=1.8mm]}] (4mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c1, line width=1pt, -{Stealth[length=1.8mm]}] (4mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[cInk, line width=1pt, -{Stealth[length=1.8mm]}] (4mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c3, line width=1pt, -{Stealth[length=1.8mm]}] (4mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c2, line width=1pt, -{Stealth[length=1.8mm]}] (4mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[cRule, line width=0.5pt] (33mm,45mm) circle [radius=8mm];
+  \draw[c4, line width=1pt, -{Stealth[length=1.8mm]}] (33mm,45mm) -- ++(-7.68mm,-1.35mm);
+  \draw[c1, line width=1pt, -{Stealth[length=1.8mm]}] (33mm,45mm) -- ++(-5.98mm,5.01mm);
+  \draw[cInk, line width=1pt, -{Stealth[length=1.8mm]}] (33mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c3, line width=1pt, -{Stealth[length=1.8mm]}] (33mm,45mm) -- ++(5.98mm,5.01mm);
+  \draw[c2, line width=1pt, -{Stealth[length=1.8mm]}] (33mm,45mm) -- ++(7.68mm,-1.35mm);
+  \draw[cRule, line width=0.5pt] (57mm,45mm) circle [radius=8mm];
+  \draw[c4, line width=1pt, -{Stealth[length=1.8mm]}] (57mm,45mm) -- ++(7.68mm,-1.35mm);
+  \draw[c1, line width=1pt, -{Stealth[length=1.8mm]}] (57mm,45mm) -- ++(5.98mm,5.01mm);
+  \draw[cInk, line width=1pt, -{Stealth[length=1.8mm]}] (57mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c3, line width=1pt, -{Stealth[length=1.8mm]}] (57mm,45mm) -- ++(-5.98mm,5.01mm);
+  \draw[c2, line width=1pt, -{Stealth[length=1.8mm]}] (57mm,45mm) -- ++(-7.68mm,-1.35mm);
+  \draw[cRule, line width=0.5pt] (86mm,45mm) circle [radius=8mm];
+  \draw[c4, line width=1pt, -{Stealth[length=1.8mm]}] (86mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c1, line width=1pt, -{Stealth[length=1.8mm]}] (86mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[cInk, line width=1pt, -{Stealth[length=1.8mm]}] (86mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c3, line width=1pt, -{Stealth[length=1.8mm]}] (86mm,45mm) -- ++(0.00mm,7.80mm);
+  \draw[c2, line width=1pt, -{Stealth[length=1.8mm]}] (86mm,45mm) -- ++(0.00mm,7.80mm);
+  \node[note] at (4mm,58mm) {پس از پالس $90^\circ$};
+  \node[note] at (31mm,58mm) {پیش از پالس $180^\circ$};
+  \node[note] at (59mm,58mm) {پس از پالس $180^\circ$};
+  \node[note] at (86mm,58mm) {زمان اکو};
+\end{tikzpicture}}
+\end{document}

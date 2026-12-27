@@ -1,0 +1,16 @@
+% After shimming against before shimming, with published magnets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=64mm, xmin=0, xmax=36, ymin=0, ymax=7.4, xtick={0,5,10,15,20,25,30,35}, ytick={0,1,2,3,4,5,6,7}, xlabel={پیش از شیم (هزار $\mathrm{ppm}$)}, ylabel={پس از شیم (هزار $\mathrm{ppm}$)}]
+    \addplot[s1, mark=*, mark size=1.3pt] table[col sep=comma, x expr=\thisrow{before}/1000, y expr=\thisrow{median}/1000] {data/ch27-start.csv};
+    \addplot[s1, line width=0.6pt, dash pattern=on 2pt off 2pt] table[col sep=comma, x expr=\thisrow{before}/1000, y expr=\thisrow{high}/1000] {data/ch27-start.csv};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(13,2.4) (9.361,0.888) (31.721,1.812) (34.143,1.602)};
+    \addplot[only marks, mark=triangle*, mark size=2.6pt, color=c4] coordinates {(7.6,5.1) (7.6,6.9)};
+    \draw[s5] (axis cs:0,1.6) -- (axis cs:36,1.6);
+    \node[font=\footnotesize, anchor=south] at (axis cs:24,1.62) {حد ۱٫۶};
+    \node[font=\footnotesize, anchor=west] at (axis cs:20.6,3.3) {میانه شبیه‌سازی}; \node[font=\footnotesize, anchor=west] at (axis cs:20.6,5.7) {صدک ۹۵ شبیه‌سازی};
+    \node[font=\footnotesize, anchor=north] at (axis cs:29.5,1.4) {اندازه‌گیری‌های منتشرشده}; \node[font=\footnotesize, anchor=west] at (axis cs:8.3,6.0) {تونل بیضوی، دو حالت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

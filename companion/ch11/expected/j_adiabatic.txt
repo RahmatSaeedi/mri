@@ -1,0 +1,8 @@
+sweep 10 kHz in 10 ms, nominal f1 = 1000 Hz (B1 = 23.5 uT); hard pulse 0.5 ms
+nominal: omega1^2 / rate = 6.28
+B1 / nominal    hard 180: Mz    sweep: Mz    endless sweep formula
+      0.70          -0.5878      -0.9946          -0.9841
+      1.00          -1.0000      -0.9398          -0.9999
+      1.30          -0.5878      -0.9620          -1.0000
+half of B1: Mz -0.706
+ten times faster (1 ms): Mz -0.590; formula -0.255

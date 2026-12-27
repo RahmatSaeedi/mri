@@ -1,0 +1,18 @@
+% GRAPPA: a missing point from its measured neighbours in all channels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \X/\N in {62/۱, 0/۲} { \begin{scope}[shift={(\X mm,0)}]
+    \fill[cRule!35] (-3mm,13mm) rectangle (43mm,35mm);
+    \foreach \r in {0,...,8} \foreach \i in {0,...,8} {
+      \pgfmathtruncatemacro{\m}{(\r==0||\r==2||\r==4||\r==6||\r==8||(\r>2&&\r<7))}
+      \ifnum\m=1 \fill[cInkB] (\i*5mm,\r*6mm) circle (.8mm); \else \draw[cInkB] (\i*5mm,\r*6mm) circle (.8mm); \fi }
+    \foreach \r in {0,2} \foreach \i in {2,...,6} \fill[c4] (\i*5mm,\r*6mm) circle (1.3mm);
+    \node at (20mm,-7mm) {کانال \N};
+  \end{scope} }
+  \fill[c5] (82mm,6mm) circle (1.5mm);
+  \draw[->, c4, line width=.8pt] (82mm,1.6mm) -- (82mm,4mm); \draw[->, c4, line width=.8pt] (82mm,10.4mm) -- (82mm,8mm);
+  \draw[->, c4, line width=.8pt] (31.6mm,1mm) -- (79.8mm,5.2mm); \draw[->, c4, line width=.8pt] (31.6mm,11mm) -- (79.8mm,6.8mm);
+  \draw[->, cInkB] (-7mm,0) -- (-7mm,14mm) node[above, text=cInk] {سطرها};
+\end{tikzpicture}}
+\end{document}

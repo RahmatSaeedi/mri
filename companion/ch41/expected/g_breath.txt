@@ -1,0 +1,35 @@
+breathing 27.3 mm end to end in 4.0 s: largest speed 21.4 mm/s, largest
+    acceleration 33.7 mm/s2
+chain ordinary: 5 + 1 + 5 + 44 + 50 + 6 = 111.0 ms; error at the largest speed
+    2.38 mm
+chain tuned: 5 + 1 + 5 + 0.16 + 2 + 6 = 19.2 ms; error at the largest speed
+    0.41 mm
+whole computer stands still, the buffer empties meanwhile: 67 ms, 1.44 mm
+same way with a rest at the end of expiration (cosine to the fourth): 27.9
+    mm/s, 3.09 mm at 111 ms; 15 mm in 4 s as a sine 11.8 mm/s; 37.5 mm in 3 s
+    39.3 mm/s
+delay    0 ms: last reading usual 0.50, 95 % 0.98, by hand 0.00; line usual
+    0.46, 95 % 0.89; without noise at most 0.00 and 0.06
+delay   20 ms: last reading usual 0.59, 95 % 1.17, by hand 0.43; line usual
+    0.52, 95 % 1.03; without noise at most 0.43 and 0.13
+delay   50 ms: last reading usual 0.91, 95 % 1.67, by hand 1.07; line usual
+    0.63, 95 % 1.23; without noise at most 1.07 and 0.27
+delay   80 ms: last reading usual 1.30, 95 % 2.18, by hand 1.72; line usual
+    0.77, 95 % 1.51; without noise at most 1.71 and 0.43
+delay  111 ms: last reading usual 1.74, 95 % 2.83, by hand 2.38; line usual
+    0.93, 95 % 1.84; without noise at most 2.37 and 0.63
+delay  150 ms: last reading usual 2.32, 95 % 3.62, by hand 3.22; line usual
+    1.14, 95 % 2.18; without noise at most 3.20 and 0.93
+delay  200 ms: last reading usual 3.06, 95 % 4.65, by hand 4.29; line usual
+    1.47, 95 % 2.83; without noise at most 4.26 and 1.39
+delay  300 ms: last reading usual 4.53, 95 % 6.65, by hand 6.43; line usual
+    2.31, 95 % 4.30; without noise at most 6.37 and 2.55
+delay  400 ms: last reading usual 5.99, 95 % 8.69, by hand 8.58; line usual
+    3.34, 95 % 6.03; without noise at most 8.42 and 4.01
+   noise 0.1 mm, delay 20 ms: last 0.32, line 0.14
+   noise 0.1 mm, delay 111 ms: last 1.69, line 0.48
+   noise 1.0 mm, delay 20 ms: last 1.05, line 1.03
+   noise 1.0 mm, delay 111 ms: last 1.96, line 1.63
+   noise 2.0 mm, delay 20 ms: last 2.01, line 2.04
+   noise 2.0 mm, delay 111 ms: last 2.61, line 3.22
+path figure: the late curve differs by up to 2.38 mm

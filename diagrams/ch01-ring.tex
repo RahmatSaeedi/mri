@@ -1,0 +1,25 @@
+% A disc cut into rings, and the volume element in cylindrical coordinates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=34mm]
+    \draw[cRule, line width=0.6pt] (0,0) circle (7mm) (0,0) circle (21mm);
+    \filldraw[even odd rule, fill=c1!22, draw=c1, line width=0.9pt] (0,0) circle (13mm) (0,0) circle (16mm);
+    \draw[dimline] (0,0) -- (200:13mm) node[midway, below, text=cInk] {$\rho$};
+    \draw[-{Stealth[length=1.8mm]}, cInkB, line width=0.5pt] (30:9.5mm) -- (30:13mm);
+    \draw[-{Stealth[length=1.8mm]}, cInkB, line width=0.5pt] (30:19.5mm) -- (30:16mm) node[pos=0, right, text=cInk] {$d\rho$};
+    \node[anchor=north] at (0,-23mm) {مساحت حلقه: $2\pi\rho\,d\rho$};
+  \end{scope}
+  \begin{scope}[xshift=-40mm, yshift=-14mm]
+    \coordinate (O) at (0,0);
+    \draw[cRule, line width=0.5pt] (0,0) -- (8:36mm) (0,0) -- (32:36mm);
+    \filldraw[fill=c1!22, draw=c1, line width=0.9pt] (8:22mm) arc (8:32:22mm) -- (32:32mm) arc (32:8:32mm) -- cycle;
+    \draw[cInkB, line width=0.5pt] (8:10mm) arc (8:32:10mm);
+    \node[anchor=west, text=cInk] at (18:10.3mm) {$d\phi$};
+    \node[anchor=north west, text=cInk] at (8:24mm) {$d\rho$};
+    \node[anchor=west, text=cInk] at (20:33mm) {$\rho\,d\phi$};
+    \fill[cInk] (0,0) circle (0.7mm);
+    \node[anchor=north, align=center] at (18mm,-9mm) {مساحت تکه: $\rho\,d\phi\,d\rho$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

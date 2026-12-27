@@ -1,0 +1,14 @@
+% Chapter 43: scene
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!14, draw=cInkB] (72mm,20mm) circle (15.6mm);
+  \foreach \x/\y/\r in {6.9/-7.5/2.2,-6.9/-7.5/2.2,5/9.4/1.6,-5/9.4/1.6} \draw[draw=cInkB, fill=white] ($(72mm,20mm)+(\x mm,\y mm)$) circle (\r mm);
+  \fill[c2, draw=cInkB] ($(72mm,20mm)+(9.4mm,3.8mm)$) circle (1.6mm);
+  \draw[flow] (100mm,31mm) node[anchor=west] {کپسول روغن} -- (84mm,24.4mm);
+  \draw[draw=cRule] (52mm,0) rectangle (92mm,40mm);
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (0,0) {\includegraphics[width=40mm]{data/ch43-story.png}};
+  \foreach \s in {0,52} {\node[note] at (\s mm+6mm,-3.5mm) {راست جسم}; \node[note] at (\s mm+35mm,-3.5mm) {چپ جسم};}
+  \node at (72mm,-9mm) {نقشه زهره}; \node at (20mm,-9mm) {پرونده بازشده};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 68: scene: two exchanged parts in one cabinet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \draw[draw=cInk, line width=0.8pt, rounded corners=1.5pt, fill=cFill] (0,0) rectangle (46,58);
+  \node[font=\footnotesize, text=cInkB] at (23,54) {کابینت};
+  \draw[draw=c1, line width=1pt, fill=c1!10] (15,16) circle (8);
+  \foreach \a in {0,60,...,300} \draw[c1, line width=1pt] (15,16) -- +(\a:6.5);
+  \draw[c1, line width=2pt] (-12,8) -- (15,8); \draw[c1, line width=2pt] (15,24) -- (-12,24);
+  \draw[draw=c2, line width=1pt, fill=c2!12] (24,32) rectangle (42,48);
+  \foreach \y in {35,38,41,44} \draw[c2] (26,\y) -- (34,\y);
+  \fill[c2!60] (36,35) rectangle (40,39); \fill[c2!60] (36,41) rectangle (40,45);
+  \node[blkA, minimum width=56mm] (p) at (88,16) {\textbf{پمپ آب}\\تعویض فقط پس از خرابی: ۵۲ خرابی\\تعویض در یک‌سالگی: ۸ خرابی};
+  \node[blkB, minimum width=56mm] (b) at (88,40) {\textbf{برد}\\تعویض فقط پس از خرابی: ۵۲ خرابی\\تعویض در یک‌سالگی: ۵۵ خرابی};
+  \draw[cInkB] (23,16) -- (p.west); \draw[cInkB] (42,40) -- (b.west);
+\end{tikzpicture}}
+\end{document}

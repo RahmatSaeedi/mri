@@ -1,0 +1,13 @@
+% The amplifier regulates and reports with one resistor; an outside resistor stands apart.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[boundary] (-4mm,-24mm) rectangle (74mm,20mm); \node[anchor=south] at (35mm,20mm) {جعبه تقویت‌کننده، گرم};
+  \node[blk, minimum width=24mm] (c) at (12mm,8mm) {مقایسه با فرمان}; \node[blk, minimum width=22mm] (a) at (54mm,8mm) {ترانزیستورها};
+  \node[blkWarn, minimum width=28mm] (r) at (54mm,-14mm) {سنجش جریان $R_s$}; \node[blk, minimum width=26mm] (m) at (12mm,-14mm) {خروجی پایش};
+  \node[blk, draw=c3, fill=c3!10, minimum width=26mm] (l) at (100mm,8mm) {سیم‌پیچ گرادیان}; \node[blkA, minimum width=30mm] (o) at (100mm,-14mm) {مقاومت بیرونی\\در جعبه بسته};
+  \draw[flow] (c.east) -- (a.west); \draw[flow] (a.east) -- (l.west); \draw[flow] (l.south) -- (o.north); \draw[flow] (o.west) -- (r.east);
+  \draw[flowinfo] (r.west) -- (m.east); \draw[flowinfo] (33mm,-14mm) -- (33mm,-3mm) -| (c.south);
+  \node[blkD, minimum width=26mm, minimum height=8mm] (v) at (100mm,-34mm) {ولت‌متر جدا}; \draw[flowinfo] (o.south) -- (v.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+Yosys 0.72
+10 modules read, warnings 0, no latch, no loop
+sequencer on a chip of series 7: 24 carry cells, 180 logic tables, 30 memory
+    blocks, 173 registers
+gates, initial values: before any tick out 2; 243 runs, 0 differences
+gates, random state 1: before any tick out 7da5f035cb6bda596509b4f4; 243 runs,
+    0 differences
+gates, random state 2: before any tick out 600c8882dfaffb7e903e7c68; 243 runs,
+    0 differences
+full memory without end row: as the rules say True; run 0, empty 1, address at
+    rest 8192
+gate.v: starts and lost flag as in h_gate: True
+proof after_stop, sequencer.v: proven
+proof after_stop, broken.v: NOT PROVEN
+proof after_loading, sequencer.v: proven
+proof start_length, gate.v: proven

@@ -1,0 +1,21 @@
+all switches off: coil against 2600 V, zero after 171 us, first slew 273
+    T/m/s, mean 264
+short across the coil by two switches: time constant 2.4 ms, first slew 18.4
+    T/m/s; 1 % left after 11 ms
+command stuck at full voltage: 6.81 A/us; from 0 to 1300 A in 191 us; from
+    1200 to 1300 A in 16 us
+bank separated, 10 uF left: 7.9 kV
+short in one half-bridge: 1300 V over 50 nH: 26 A/ns without limit; IGBT
+    sheet: 4000 A, at most 10 us; energy 1000 V x 4000 A x 10 us = 40 J
+field in the model body of chapter 29, y, over the mean threshold: all off
+    1.69; short 0.37 (threshold of a long ramp)
+swing 45 mT/m at 59 T/m/s: 0.80 of the mean threshold (not a permission)
+swing 45 mT/m at 100 T/m/s: 1.11 of the mean threshold (not a permission)
+swing 45 mT/m at 140 T/m/s: 1.31 of the mean threshold (not a permission)
+swing 45 mT/m at 200 T/m/s: 1.53 of the mean threshold (not a permission)
+swing 90 mT/m at 59 T/m/s: 0.95 of the mean threshold (not a permission)
+275 J returned to a full bank of 3.5 mF: 2630 V
+bank 3.5 mF at 2250 V: 8.9 kJ; through 5 kohm to 50 V: 67 s, first power 1012
+    W
+bank 12.0 mF at 2600 V: 40.6 kJ; through 5 kohm to 50 V: 237 s, first power
+    1352 W

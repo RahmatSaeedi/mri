@@ -1,0 +1,6 @@
+tau 400 s, end 40 K; half at 277.3 s; 39 K at 1476 s
+  t = 1 tau: 25.28 K, share 0.632
+  t = 2 tau: 34.59 K, share 0.865
+  t = 3 tau: 38.01 K, share 0.950
+  t = 5 tau: 39.73 K, share 0.993
+100 s: 8.85 K; start 60 K, 400 s: 47.36 K

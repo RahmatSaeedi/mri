@@ -1,0 +1,20 @@
+% Chapter 70: ten suspects in the plane of signal and noise
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=88mm, height=66mm, scale only axis, xmode=log, ymode=log, xmin=.08, xmax=4, ymin=.04, ymax=2.5,
+    xtick={.1,.2,.5,1,2}, xticklabels={$0.1$,$0.2$,$0.5$,$1$,$2$}, ytick={.05,.1,.2,.5,1,2}, yticklabels={$0.05$,$0.1$,$0.2$,$0.5$,$1$,$2$},
+    xlabel={نوفه نسبت به هفته پیش}, ylabel={سیگنال نسبت به هفته پیش}]
+    \addplot[sLimit, domain=.08:4, samples=2] {.5*x};
+    \addplot[only marks, mark=*, mark size=2.2pt, c2] coordinates {(1,.5) (.652,.327) (.874,.437) (2,1) (.134,.067)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, c3] coordinates {(1,1)};
+    \node[font=\footnotesize] at ([xshift=6mm,yshift=-3mm]axis cs:1.0,0.5) {۱ و ۲};
+    \node[font=\footnotesize] at ([xshift=4mm,yshift=-3mm]axis cs:0.652,0.327) {۳};
+    \node[font=\footnotesize] at ([xshift=-4mm,yshift=3mm]axis cs:0.874,0.437) {۴};
+    \node[font=\footnotesize] at ([xshift=13mm,yshift=-3mm]axis cs:2,1) {۵، ۶، ۷ و ۸};
+    \node[font=\footnotesize] at ([xshift=4mm,yshift=-3mm]axis cs:0.134,0.067) {۹};
+    \node[font=\footnotesize] at ([yshift=5mm]axis cs:.62,1) {هفته پیش، و مظنون ۱۰};
+    \node[note, anchor=west] at (axis cs:.2,.06) {روی این خط، نسبت نصف است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

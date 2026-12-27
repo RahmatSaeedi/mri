@@ -1,0 +1,14 @@
+turns 32, length 14362 /m, lines 18286 /m, at 45 mT/m 7.50 ms
+spiral 200 T/m/s: 17.38 ms, end gradient 25.90 mT/m; formula
+    (2/3)phi^1.5/sqrt: 17.36 ms, end 25.90
+nerve limit at each instant: slew 91.5 -> 91: 25.77 ms, end 17.47 mT/m, swing
+    34.9 mT/m, ts 0.384 ms; at 200 the output is 1.77 of the limit
+cautious, separate maxima added: slew 66.1, 30.3 ms
+time to half radius 9.13 ms = 0.354 (power 1.5 gives 0.354)
+  1 arms: 25.77 ms each, end 17.5 mT/m, total 25.8, 50 Hz phase 1.29 turns
+  2 arms: 12.92 ms each, end 17.5 mT/m, total 25.8, 50 Hz phase 0.65 turns
+  4 arms: 6.50 ms each, end 17.5 mT/m, total 26.0, 50 Hz phase 0.32 turns
+  8 arms: 3.30 ms each, end 17.5 mT/m, total 26.4, 50 Hz phase 0.17 turns
+radial spokes 101; sampling time 202 ms against 128 ms; noise factor radial
+    1.155, slew-limited spiral 1.033
+disc against sinc: first zero 1.220, half width 1.168

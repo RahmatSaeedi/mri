@@ -1,0 +1,6 @@
+40 mT/m, 20 ms, 30 ms: b = 1068.8 s/mm^2 (integral 1068.8); gamma G delta / 2
+    pi = 34062 turns/m, one turn in 29.4 um
+  white matter 0.70e-3: 0.473 (random walk 0.476); free water 37 C: 0.0405
+    (random walk 0.0395)
+  stroke example 0.50e-3: 0.586; ratio to 0.70: 1.238
+  moving 0.1 mm/s for 30 ms: phase 36.8 deg

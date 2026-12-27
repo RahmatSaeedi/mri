@@ -1,0 +1,13 @@
+% Chapter 67: share of fans still working
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=112mm, height=56mm, xmin=0, xmax=100, ymin=0, ymax=1.02, xtick={0,8.76,25,50,75,100}, xticklabels={$0$,$8.8$,$25$,$50$,$75$,$100$}, ytick={0,0.37,0.5,0.84,1}, yticklabels={$0$,$37$,$50$,$84$,$100$}, xlabel={ساعت کار ($\times1000$)}, ylabel={هنوز سالم (\%)}]
+    \addplot[s1] table[col sep=comma, x=t, y=random] {data/ch67-survive.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=wear] {data/ch67-survive.csv};
+    \draw[sLimit] (axis cs:50,0) -- (axis cs:50,0.368) -- (axis cs:0,0.368);
+    \node[anchor=west, font=\footnotesize] at (axis cs:56,0.42) {نرخ خرابی ثابت};
+    \node[anchor=west, font=\footnotesize, fill=white, inner sep=1pt] at (axis cs:33.5,0.12) {همان نرخ، همراه با فرسودگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

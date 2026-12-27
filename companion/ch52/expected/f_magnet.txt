@@ -1,0 +1,18 @@
+part            moment      1.0 cm      3.0 cm      6.0 cm     10.0 cm   (Hz)
+capacitor      3.4e-06        29.1        1.08       0.135      0.0291
+nickel         1.2e-03    1.03e+04         382        47.8        10.3
+ferrite        4.2e-03    3.61e+04    1.34e+03         167        36.1
+screw          1.5e-02    1.29e+05     4.8e+03         599         129
+ferrite, length/diameter 0.5: N 0.527, flux density inside 95 mT
+ferrite, length/diameter 1: N 0.333, flux density inside 150 mT
+ferrite, length/diameter 2: N 0.174, flux density inside 287 mT
+ferrite, length/diameter 3: N 0.109, flux density inside 458 mT
+coil: X 4492 ohm, R 95.6 ohm, 339 uT/A at the centre
+plane across the axis, 1 cm beyond the end: field 185 uT/A, +0.24 ohm, Q 46.9,
+    resonance +4.44 kHz
+plane across the axis, 3 cm beyond the end: field 132 uT/A, +0.12 ohm, Q 46.9,
+    resonance +2.26 kHz
+plane across the axis, 5 cm beyond the end: field 91 uT/A, +0.06 ohm, Q 47.0,
+    resonance +1.08 kHz
+plane across the axis, 10 cm beyond the end: field 38 uT/A, +0.01 ohm, Q 47.0,
+    resonance +0.18 kHz

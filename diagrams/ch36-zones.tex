@@ -1,0 +1,17 @@
+% Zones of 50 MHz: three input bands land on the same place.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt, -{Stealth[length=2mm]}] (0,0) -- (118mm,0); \node[anchor=north east] at (118mm,-5mm) {بسامد ورودی ($\mathrm{MHz}$)};
+  \foreach \x/\l in {0/0,25/50,50/100,75/150,100/200} {\draw[cInkB, densely dashed, line width=0.5pt] (\x mm,0) -- (\x mm,30mm); \node[anchor=north] at (\x mm,-0.5mm) {$\l$};}
+  \foreach \x/\n in {12.5/۱,37.5/۲,62.5/۳,87.5/۴} {\node[note] at (\x mm,32.5mm) {ناحیه \n};}
+  \draw[c4, line width=1.2pt] (50.5mm,2mm) .. controls (57mm,2mm) and (57mm,25mm) .. (63.87mm,25mm) .. controls (70mm,25mm) and (70mm,2mm) .. (76.5mm,2mm); \node[anchor=south] at (63.87mm,25.3mm) {\footnotesize فیلتر};
+  \draw[c2, line width=2.4pt] (63.87mm,0) -- (63.87mm,17mm); \draw[c5, line width=1.6pt] (36.13mm,0) -- (36.13mm,11mm); \draw[c5, line width=1.6pt] (86.13mm,0) -- (86.13mm,11mm);
+  \node[anchor=south] at (36.13mm,11mm) {$72.3$}; \node[anchor=south] at (86.13mm,11mm) {$172.3$}; \node[anchor=south, fill=white, inner sep=1pt] at (63.87mm,17.3mm) {\footnotesize$127.7$};
+  \draw[cInkB, line width=0.6pt, -{Stealth[length=2mm]}] (0,-32mm) -- (38mm,-32mm); \foreach \x/\l in {0/0,25/50} {\draw[cInkB, line width=0.5pt] (\x mm,-33mm) -- (\x mm,-31mm); \node[anchor=north] at (\x mm,-33mm) {$\l$};}
+  \draw[c2, line width=2.4pt] (13.87mm,-32mm) -- (13.87mm,-20mm); \node[anchor=west] at (15mm,-27mm) {$27.7$};
+  \draw[flow, c2] (63.87mm,-7mm) to[out=250,in=15] (15mm,-19mm); \draw[flowinfo, c5] (36.13mm,-7mm) to[out=250,in=40] (14.6mm,-18.5mm); \draw[flowinfo, c5] (86.13mm,-7mm) to[out=245,in=5] (15.5mm,-20.5mm);
+  \node[anchor=north] at (19mm,-38mm) {بسامد دیده‌شده ($\mathrm{MHz}$)};
+  \node[anchor=west, align=right] at (52mm,-31mm) {پس از نمونه‌برداری با ۱۰۰ میلیون\\نمونه در ثانیه، هر سه یکی می‌شوند};
+\end{tikzpicture}}
+\end{document}

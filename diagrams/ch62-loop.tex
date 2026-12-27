@@ -1,0 +1,14 @@
+% Chapter 62: loop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=20mm, minimum height=9mm] (v) at (118mm,0) {منبع حلقه}; \node[blkD, minimum width=24mm, minimum height=9mm] (r) at (8mm,0) {رله اجازه\\بهره};
+  \draw[line width=.8pt] (v.west) -- (92mm,0) (80mm,0) -- (52mm,0) (40mm,0) -- (r.east);
+  \draw[line width=1.1pt, c5] (92mm,0) -- (80mm,0.6mm) (52mm,0) -- (40mm,0.6mm); \fill (92mm,0) circle (.7mm) (80mm,0) circle (.7mm) (52mm,0) circle (.7mm) (40mm,0) circle (.7mm);
+  \node[note] at (86mm,7mm) {کنتاکت کانال توان}; \node[note] at (46mm,7mm) {کنتاکت کانال زمان};
+  \draw[line width=.8pt] (v.south) |- (63mm,-26mm) -| (r.south);
+  \node[blkWarn, minimum width=22mm, minimum height=8mm] at (63mm,-26mm) {دکمه توقف};
+  \draw[c5, line width=1.4pt] (64mm,-2mm) -- (68mm,2mm) (64mm,2mm) -- (68mm,-2mm); \node[font=\footnotesize, anchor=north, align=center] at (66mm,-3mm) {سیم قطع‌شده: جریان صفر،\\بهره قطع};
+  \draw[c5, densely dashed, line width=1.1pt] (112mm,4.5mm) -- (112mm,15mm) -- (28mm,15mm) -- (28mm,0); \node[font=\footnotesize, anchor=south] at (70mm,15mm) {اتصال به تغذیه: هر دو کنتاکت دور زده شده، بهره وصل می‌ماند};
+\end{tikzpicture}}
+\end{document}

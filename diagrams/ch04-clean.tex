@@ -1,0 +1,18 @@
+% All 5000 values a second, and the file of 1000 a second made with the filter before the reduction of the rate.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,0)}, width=128mm, height=40mm, xmin=-2500, xmax=2500, ymin=0, ymax=12.5, xtick={-2000,-1000,0,1000,2000}, ytick={0,5,10}, ylabel={اندازه طیف ($\mathrm{ms}$)}]
+    \fill[c1, opacity=0.12] (axis cs:-500,0) rectangle (axis cs:500,12.5);
+    \addplot[s4, solid] table[col sep=comma, x=f, y=s] {data/ch04-all.csv};
+    \node[anchor=south] at (axis cs:-120,8.1) {آب};
+    \node[anchor=south] at (axis cs:2130,8.6) {خط دوم};
+    \node[anchor=north west] at (axis cs:-2500,12.8) {همه ۵۰۰۰ عدد در ثانیه};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0,-42mm)}, width=128mm, height=40mm, xmin=-500, xmax=500, ymin=0, ymax=12.5, xtick={-400,-200,0,200,400}, ytick={0,5,10}, xlabel={بسامد ($\mathrm{Hz}$)}, ylabel={اندازه طیف ($\mathrm{ms}$)}]
+    \addplot[s4, solid] table[col sep=comma, x=f, y=s] {data/ch04-clean.csv};
+    \node[anchor=south] at (axis cs:-120,7.8) {آب};
+    \node[anchor=north east] at (axis cs:500,12.8) {فیلتر پایین‌گذر، سپس کاهش نرخ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

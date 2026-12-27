@@ -1,0 +1,9 @@
+- {id: A-520, chapter: 24, date: "2026-12-24", text: "Copper residual resistance ratio (273 K / 4 K) 100 for the winding wire"}
+- {id: A-521, chapter: 24, date: "2026-12-24", text: "Speed along the wire = 0.7 x formula (own heat-equation solution 0.60 to 0.73); 0.35 tested"}
+- {id: A-522, chapter: 24, date: "2026-12-24", text: "Passive protection: four pairs, two heater circuits of 200 ohm across each, each circuit on all eight coils; effective at 200 W in all, 0.1 s delay; 1 to 300 ohm, 1 s, 2 kW and one dead circuit tested"}
+- {id: A-523, chapter: 24, date: "2026-12-24", text: "Diode forward voltage 1 V while conducting; 4 V cold threshold from Guo 2009"}
+- {id: A-524, chapter: 24, date: "2026-12-24", text: "Vent pipe 20 m, four bends, friction factor 0.02, gas of one density; pressure drops are estimates"}
+- {id: A-525, chapter: 24, date: "2026-12-24", text: "Switch wire: copper-nickel, 62 m of 1 mm2 (gives 20 ohm at 3.2e-7 ohm m), 720 MJ/m3 from 4 to 300 K as copper"}
+- {id: A-526, chapter: 24, date: "2026-12-24", text: "Room example 100 m3 free volume, helium fully mixed with the air"}
+- {id: A-527, chapter: 24, date: "2026-12-24", text: "REBCO tape 4 mm, 40 um copper, 100 A, 3 cm/s, metal counted with the heat capacity of copper"}
+- {id: A-528, chapter: 24, date: "2026-12-24", text: "Eddy current in the cold shield: long uncut aluminium tube, 0.48 m, 3 mm, 250 MS/m at 50 K (values of chapters 8 and 25), own heating included"}

@@ -1,0 +1,10 @@
+4kTRB: 1.618e-16 V^2, r.m.s. 12.72 nV; density 0.1272 nV/sqrt(Hz)
+available power k T: -173.98 dBm/Hz at 290 K
+variances nV^2: total 302.8, coil 161.8, amplifier 20.4, outside 120.5
+shares: coil 0.534, amplifier 0.068, outside 0.398
+r.m.s.: amplifier 4.52, outside 10.98 nV
+noise-free amplifier: 16.80 nV (0.034 less); without outside part: 0.776 of
+    the total
+noise factor 1.126 = 0.52 dB with the source at 293 K; 1.128 at 290 K
+h f / k T at 127.7 MHz, 293 K: 2.09e-05
+coil 77 K: 6.52 nV

@@ -1,0 +1,36 @@
+% The two amplitudes turn half a Larmor frequency each, in opposite senses; the direction turns with the difference.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=0.85]
+  \node at (40mm,14mm) {$t=0$};
+  \draw[cRule] (40mm,0mm) circle [radius=8.5mm]; \draw[cGridline] (31.5mm,0mm) -- (48.5mm,0mm) (40mm,-8.5mm) -- (40mm,8.5mm);
+  \draw[c1, line width=1.6pt, -{Stealth[length=2.6mm]}] (40mm,0mm) -- (48.50mm,0.00mm);
+  \draw[cRule] (40mm,-22mm) circle [radius=8.5mm]; \draw[cGridline] (31.5mm,-22mm) -- (48.5mm,-22mm) (40mm,-30.5mm) -- (40mm,-13.5mm);
+  \draw[c3, line width=1.6pt, -{Stealth[length=2.6mm]}] (40mm,-22mm) -- (48.50mm,-22.00mm);
+  \draw[cRule] (40mm,-46mm) circle [radius=8.5mm]; \draw[cGridline] (31.5mm,-46mm) -- (48.5mm,-46mm) (40mm,-54.5mm) -- (40mm,-37.5mm);
+  \draw[cInk, line width=1.6pt, -{Stealth[length=2.6mm]}] (40mm,-46mm) -- (48.50mm,-46.00mm);
+  \node at (6mm,14mm) {یک‌چهارم دوره};
+  \draw[cRule] (6mm,0mm) circle [radius=8.5mm]; \draw[cGridline] (-2.5mm,0mm) -- (14.5mm,0mm) (6mm,-8.5mm) -- (6mm,8.5mm);
+  \draw[c1, line width=0.7pt, ->] (10.5mm,0mm) arc [start angle=0, end angle=45, radius=4.5mm];
+  \draw[c1, line width=1.6pt, -{Stealth[length=2.6mm]}] (6mm,0mm) -- (12.01mm,6.01mm);
+  \draw[cRule] (6mm,-22mm) circle [radius=8.5mm]; \draw[cGridline] (-2.5mm,-22mm) -- (14.5mm,-22mm) (6mm,-30.5mm) -- (6mm,-13.5mm);
+  \draw[c3, line width=0.7pt, ->] (10.5mm,-22mm) arc [start angle=0, end angle=-45, radius=4.5mm];
+  \draw[c3, line width=1.6pt, -{Stealth[length=2.6mm]}] (6mm,-22mm) -- (12.01mm,-28.01mm);
+  \draw[cRule] (6mm,-46mm) circle [radius=8.5mm]; \draw[cGridline] (-2.5mm,-46mm) -- (14.5mm,-46mm) (6mm,-54.5mm) -- (6mm,-37.5mm);
+  \draw[cInk, line width=0.7pt, ->] (10.5mm,-46mm) arc [start angle=0, end angle=-90, radius=4.5mm];
+  \draw[cInk, line width=1.6pt, -{Stealth[length=2.6mm]}] (6mm,-46mm) -- (6.00mm,-54.50mm);
+  \node at (-28mm,14mm) {نیم دوره};
+  \draw[cRule] (-28mm,0mm) circle [radius=8.5mm]; \draw[cGridline] (-36.5mm,0mm) -- (-19.5mm,0mm) (-28mm,-8.5mm) -- (-28mm,8.5mm);
+  \draw[c1, line width=0.7pt, ->] (-23.5mm,0mm) arc [start angle=0, end angle=90, radius=4.5mm];
+  \draw[c1, line width=1.6pt, -{Stealth[length=2.6mm]}] (-28mm,0mm) -- (-28.00mm,8.50mm);
+  \draw[cRule] (-28mm,-22mm) circle [radius=8.5mm]; \draw[cGridline] (-36.5mm,-22mm) -- (-19.5mm,-22mm) (-28mm,-30.5mm) -- (-28mm,-13.5mm);
+  \draw[c3, line width=0.7pt, ->] (-23.5mm,-22mm) arc [start angle=0, end angle=-90, radius=4.5mm];
+  \draw[c3, line width=1.6pt, -{Stealth[length=2.6mm]}] (-28mm,-22mm) -- (-28.00mm,-30.50mm);
+  \draw[cRule] (-28mm,-46mm) circle [radius=8.5mm]; \draw[cGridline] (-36.5mm,-46mm) -- (-19.5mm,-46mm) (-28mm,-54.5mm) -- (-28mm,-37.5mm);
+  \draw[cInk, line width=0.7pt, ->] (-23.5mm,-46mm) arc [start angle=0, end angle=-180, radius=4.5mm];
+  \draw[cInk, line width=1.6pt, -{Stealth[length=2.6mm]}] (-28mm,-46mm) -- (-36.50mm,-46.00mm);
+  \node[align=center] at (69mm,0) {دامنه $a$}; \node[align=center] at (69mm,-22mm) {دامنه $b$};
+  \node[align=center] at (69mm,-46mm) {بردار میانگین\\در صفحه $xy$};
+  \draw[cRule] (-40mm,-34mm) -- (82mm,-34mm);
+\end{tikzpicture}}
+\end{document}

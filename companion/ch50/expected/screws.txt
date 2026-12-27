@@ -1,0 +1,20 @@
+volume of head 406 mm3, thread 402 mm3, together 808 mm3
+four screws, peak to peak in the 20 cm sphere
+distance screw head to centre 136 mm
+annealed, data sheet     one     9.14  four     9.38 ppm   (-3 to 6)
+all 1.02                 one    45.44  four    46.62 ppm   (-17 to 30)
+all 1.2                  one   424.94  four   435.94 ppm   (-160 to 276)
+head 1.8, thread 1.2     one   833.34  four   862.56 ppm   (-320 to 542)
+all 1.8                  one  1401.36  four  1437.26 ppm   (-529 to 909)
+left after ideal removal of all orders up to 1: 852 ppm
+left after ideal removal of all orders up to 2: 797 ppm
+left after ideal removal of all orders up to 3: 735 ppm
+left after ideal removal of all orders up to 4: 716 ppm
+left after ideal removal of all orders up to 6: 598 ppm
+316 screw 1.015      35.030 ppm
+titanium              0.427 ppm
+brass 1e-3            2.348 ppm
+brass 1e-2           23.399 ppm
+brass 0.2           435.936 ppm
+plastic               0.023 ppm
+field of 50 mT: whole susceptibility 0.842 of the weak-field value; 3 T: 0.058

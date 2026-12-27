@@ -1,0 +1,18 @@
+least slip (um) that starts a growing zone, own heat equation; loose places
+    slip at 180, 320, 430, 480, 540 A
+length (cm), share: at 430 A, 480 A; successive charges with a slip of 40 um
+10, 1: 16, 10; 430, 480, 500
+10, 0.5: 32, 20; 430, 480, 500
+10, 0.25: 63, 39; 480, 500
+5, 1: 20, 12; 430, 480, 500
+5, 0.5: 41, 24; 480, 500
+5, 0.25: 82, 48; 500
+2, 1: 43, 23; 480, 500
+2, 0.5: 86, 47; 500
+2, 0.25: 173, 93; 500
+half as long a slip, 20 um, 10 cm, share 0.5: 480, 500
+10 cm, share 0.5, other currents: 180 A 2124 um, 320 A 211 um, 390 A 47 um,
+    410 A 38 um, 450 A 26 um, 490 A 18 um
+story, charge by charge (A): 430, 480, 500
+exercise, places at 250, 390, 410, 450, 490 A: 410, 450, 490, 500
+stored energy at 430 A: 8.2 MJ, at 480 A 10.2 MJ

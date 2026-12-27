@@ -1,0 +1,16 @@
+% Error of energy and of the field profile against the size of the cells.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=72mm, xmode=log, ymode=log, xmin=0.4, xmax=10, ymin=3, ymax=100000, xtick={0.5,1,2,4,8}, xticklabels={0.5,1,2,4,8}, xlabel={ضلع خانه‌ها ($\mathrm{cm}$)}, ylabel={خطا ($\mathrm{ppm}$)}]
+    \addplot[s3, mark=square*, mark options={solid, scale=.8}] table[col sep=comma, x=h, y=energy] {data/ch28-mesh.csv};
+    \addplot[s1, mark=*, mark options={solid, scale=.8}] table[col sep=comma, x=h, y=ppm] {data/ch28-mesh.csv};
+    \addplot[s5, domain=0.4:10] {10};
+    \addplot[sLimit, domain=0.4:10] {10000};
+    \node[font=\footnotesize, anchor=north west] at (axis cs:2.2,2600) {انرژی};
+    \node[font=\footnotesize, anchor=north west] at (axis cs:2.2,240) {انحراف در کره};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:3,10) {۱۰ ppm، برابر حد انحراف};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:0.42,10000) {یک درصد، کافی برای انرژی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

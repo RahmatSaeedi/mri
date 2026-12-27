@@ -1,0 +1,17 @@
+96 s, one spoke per second, 24 files each
+96 spokes x 1: least squares, stopped: error 7.3 %, depth 0.098, over its
+    scatter 9.7; edge penalty 0.00069: error 6.4 %, depth 0.067, over its
+    scatter 6.2;
+48 spokes x 2: least squares, stopped: error 7.6 %, depth 0.097, over its
+    scatter 7.6; edge penalty 0.00067: error 6.5 %, depth 0.069, over its
+    scatter 5.5;
+24 spokes x 4: least squares, stopped: error 9.8 %, depth 0.085, over its
+    scatter 9.8; edge penalty 0.00077: error 8.7 %, depth 0.057, over its
+    scatter 6.6;
+12 spokes x 8: least squares, stopped: error 13.1 %, depth 0.050, over its
+    scatter 8.8; edge penalty 0.00086: error 11.8 %, depth 0.026, over its
+    scatter 5.2;
+noise 2 times, 96 spokes x 1: edge penalty, error 9.0 %
+noise 2 times, 24 spokes x 4: edge penalty, error 10.2 %
+noise 4 times, 96 spokes x 1: edge penalty, error 12.2 %
+noise 4 times, 24 spokes x 4: edge penalty, error 12.4 %

@@ -1,0 +1,26 @@
+readout every 10 ms, 4 ms to save one, pause from 25 to 75 ms, 4 places
+time  readout  in the buffer after arrival  lost
+  10      1            1 
+  20      2            1 
+  30      3            1 
+  40      4            2 
+  50      5            3 
+  60      6            4 
+  70      7            4 LOST
+  80      8            4 
+  90      9            3 
+ 100     10            1 
+ 110     11            1 
+places needed for one pause of 50 ms: 6; to empty 5 waiting readouts: 33 ms
+3 T while reading 205 MB/s; 44 ms: 9.0 MB; 2 s: 410 MB; whole MPRAGE 6.17 GB;
+    during its train 32.8 MB/s
+bench 0.32 MB/s: 2 s 0.64 MB
+3 T during the train: one readout every 7 ms, one pause of 1.7 s alone would
+    need 56 MB
+emptying after 2 s with 300 MB/s against 205: 4.3 s
+emptying after 2 s with 250 MB/s against 205: 9.1 s
+emptying after 2 s with 220 MB/s against 205: 26.9 s
+measured: 229 blocks of 1 readout(s) of 64 channels, forced to the disk one by
+    one: median 47 ms, largest 1683 ms, on average 2 MB/s
+measured: 69 blocks of 64 readout(s) of 64 channels, forced to the disk one by
+    one: median 211 ms, largest 1375 ms, on average 40 MB/s

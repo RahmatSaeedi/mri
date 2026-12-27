@@ -4,7 +4,9 @@
      broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
      \text{...} use the surrounding page font (Vazirmatn), and the browser then
      shapes the connected Arabic letters correctly. (PDF already renders these
-     correctly via LaTeX + babel.) -->
+     correctly via LaTeX + babel.)
+     `linebreaks.inline: false`: MathJax 4 breaks short formulas such as N-1 at the
+     end of a line; inside right-to-left text the halves then read in the wrong order. -->
 <script>
 window.MathJax = {
   tex: {
@@ -14,7 +16,7 @@ window.MathJax = {
     tags: "ams",
     tagSide: "right"
   },
-  chtml: { mtextInheritFont: true },
-  svg: { mtextInheritFont: true }
+  chtml: { mtextInheritFont: true, linebreaks: { inline: false } },
+  svg: { mtextInheritFont: true, linebreaks: { inline: false } }
 };
 </script>

@@ -1,0 +1,5 @@
+set      Cp    Cpk   outside +-0.25 mm (per million)
+A                       0.83   0.83        12419
+B                       4.17   2.53            0
+B with spread 0.05      1.67   1.01         1183
+centred, 3 sigma = T    1.00   1.00         2700

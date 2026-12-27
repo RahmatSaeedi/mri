@@ -1,0 +1,12 @@
+% Chapter 56: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=42mm, minimum height=20mm] (a) at (96mm,0) {مسیر هر حلقه\\{\footnotesize\color{cInkB}آزمون نهایی، محموله،}\\{\footnotesize\color{cInkB}برگه همراه}};
+  \node[blkB, minimum width=42mm, minimum height=20mm] (b) at (48mm,0) {اعتماد پیش از ساخت\\{\footnotesize\color{cInkB}چسب، صفر عیب،}\\{\footnotesize\color{cInkB}توانایی فرایند}};
+  \node[blkD, minimum width=42mm, minimum height=20mm] (c) at (0,0) {پس از پیدا شدن عیب\\{\footnotesize\color{cInkB}علت، تغییر،}\\{\footnotesize\color{cInkB}آزمون دوباره}};
+  \node[blk, minimum width=138mm] (d) at (48mm,-21mm) {کدام آهنرباها باز شوند، چند حلقه عوض شود و کدام سطر این را نشان می‌دهد؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \foreach \x in {96,48,0} \draw[flow] (\x mm,-10mm) -- (\x mm,-15.3mm);
+\end{tikzpicture}}
+\end{document}

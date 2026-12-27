@@ -1,0 +1,17 @@
+% Three repetitions of the steady state: 15 degree pulse, TR 10 ms, white matter at 3 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=44mm, xmin=-2, xmax=34, ymin=0.248, ymax=0.2655, xtick={0,10,20,30}, ytick={0.251,0.260}, yticklabels={0.251,0.260}, scaled y ticks=false,
+      xlabel={زمان ($\mathrm{ms}$)}, ylabel={$M_z/M_0$}]
+    \addplot[s1] table[col sep=comma, x=t, y=mz] {data/ch12-repeat.csv};
+    \draw[c2, line width=2pt] (axis cs:0,0.26006) -- (axis cs:0,0.2512);
+    \draw[c2, line width=2pt] (axis cs:10,0.26006) -- (axis cs:10,0.2512);
+    \draw[c2, line width=2pt] (axis cs:20,0.26006) -- (axis cs:20,0.2512);
+    \draw[c2, line width=2pt] (axis cs:30,0.26006) -- (axis cs:30,0.2512);
+    \node[anchor=south, text=cInk] at (axis cs:10,0.2606) {پالس};
+    \node[anchor=north west, text=cInk] at (axis cs:10.6,0.2598) {واهلش};
+    \draw[dimline] (axis cs:20,0.2626) -- (axis cs:30,0.2626) node[midway, above, text=cInk] {$T_R$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+median ppm on the 20 cm sphere, 2000 sets, no other error
+deviation (mm)   scatter, stacked   scatter, from one face   the same for all
+     0.02                528                  378                  282
+     0.05                922                  554                  317
+     0.10               1616                  862                  375
+     0.15               2281                 1159                  436
+     0.20               2995                 1463                  503

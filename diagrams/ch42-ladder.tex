@@ -1,0 +1,8 @@
+% Chapter 42: ladder of tests
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i/\t/\c/\s in {0/{وارسی پرونده}/{قاعده‌های قالب، یکا، گام زمانی}/blkC, 1/{وارسی جدول}/{در رایانه: حدها، گرما و حافظه}/blkC, 2/{ثبت خروجی‌ها}/{کنسول تنها، در برابر خواسته پرونده}/blkA, 3/{مقاومت آزمون}/{تقویت‌کننده، بدون سیم‌پیچ}/blkB, 4/{جریان گرادیان}/{سیم‌پیچ گرادیان، بدون جسم}/blkB, 5/{فانتوم}/{فقط پس از پذیرش آهنربا و ایمنی}/blkWarn}
+    {\node[\s, minimum width=62mm, minimum height=12mm] (n\i) at ({(5-\i)*17mm},{\i*14mm}) {\textbf{\t}\\{\footnotesize\color{cInkB}\c}};}
+\end{tikzpicture}}
+\end{document}

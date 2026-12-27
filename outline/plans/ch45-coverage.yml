@@ -1,0 +1,10 @@
+- {id: ch45-b1, kind: bullet, text: "Diagnose motion, aliasing, ghosting, off-resonance, chemical shift.", sections: [sec-ch45-a-rows, sec-ch45-b-ghost, sec-ch45-c-breath, sec-ch45-e-readout, sec-ch45-f-epi, sec-ch45-g-added, sec-ch45-j-answer]}
+- {id: ch45-b2, kind: bullet, text: "Apply correction strategies.", sections: [sec-ch45-b-ghost, sec-ch45-c-breath, sec-ch45-d-move, sec-ch45-f-epi, sec-ch45-h-bench, sec-ch45-i-invent, sec-ch45-k-spiral]}
+- {id: ch45-x1, kind: audit, text: "Old chapter: periodic movement, ghost distance and strength, Jacobi-Anger", sections: [sec-ch45-b-ghost, sec-ch45-c-breath, sec-ch45-derivations]}
+- {id: ch45-x2, kind: audit, text: "Old chapter: translation and rotation, prospective and retrospective correction", sections: [sec-ch45-d-move, sec-ch45-derivations]}
+- {id: ch45-x3, kind: audit, text: "Old chapter: N/2 ghost and reference scan", sections: [sec-ch45-b-ghost]}
+- {id: ch45-x4, kind: audit, text: "Old chapter: off-resonance, EPI distortion, signal loss, field map, opposite traversals", sections: [sec-ch45-e-readout, sec-ch45-f-epi, sec-ch45-h-bench]}
+- {id: ch45-x5, kind: audit, text: "Old chapter: conjugate phase, multifrequency interpolation", sections: [sec-ch45-k-spiral]}
+- {id: ch45-x6, kind: audit, text: "Old chapter: spike, zipper, cross-talk", sections: [sec-ch45-g-added]}
+- {id: ch45-x7, kind: audit, text: "Old chapter: budget and troubleshooting tables", sections: [sec-ch45-i-invent, sec-ch45-j-answer]}
+- {id: ch45-x8, kind: audit, text: "Old chapter: lab program", sections: [sec-ch45-tools]}

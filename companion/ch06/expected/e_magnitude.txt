@@ -1,0 +1,19 @@
+no signal: mean 1.2533 sigma, std 0.6551 sigma, ratio 1.913
+A/sigma   0: mean 1.2533 (simulated 1.2539 +- 0.0007), std 0.6551, bias
+    1.2533, first term 1/(2A) nan, mean M^2 2.002
+A/sigma 0.5: mean 1.3304 (simulated 1.3291 +- 0.0007), std 0.6928, bias
+    0.8304, first term 1/(2A) 1.0000, mean M^2 2.246
+A/sigma   1: mean 1.5486 (simulated 1.5482 +- 0.0008), std 0.7758, bias
+    0.5486, first term 1/(2A) 0.5000, mean M^2 2.999
+A/sigma   2: mean 2.2724 (simulated 2.2748 +- 0.0009), std 0.9145, bias
+    0.2724, first term 1/(2A) 0.2500, mean M^2 6.011
+A/sigma   3: mean 3.1726 (simulated 3.1730 +- 0.0010), std 0.9668, bias
+    0.1726, first term 1/(2A) 0.1667, mean M^2 11.003
+A/sigma   5: mean 5.1011 (simulated 5.0997 +- 0.0010), std 0.9895, bias
+    0.1011, first term 1/(2A) 0.1000, mean M^2 26.987
+one empty pixel above 32: 0.00598; at least one of 100: 0.451
+water pixel (20) above 32: 0.159
+simulated dry blocks with a pixel above 32: 0.452 +- 0.004; median maximum
+    31.6
+16 averages: magnitudes: empty 12.53 +- 1.64, water 22.72; A=5: 13.30; complex
+    then magnitude: empty 3.13, water 20.16, A=5 5.68

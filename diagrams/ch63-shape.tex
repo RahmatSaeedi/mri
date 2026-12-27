@@ -1,0 +1,19 @@
+% Chapter 63: ball and rod in the same weak field; torque
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \foreach \y in {-12,-6,0,6,12} \draw[c1, line width=0.6pt, ->] (-34mm,\y mm) -- (-20mm,\y mm);
+    \node[text=cInk] at (-27mm,17mm) {میدان};
+    \fill[c2!15, draw=c2, line width=0.9pt] (0,0) circle (9mm); \node[text=c5] at (-11.5mm,0) {$-$}; \node[text=c5] at (11.5mm,0) {$+$};
+    \draw[c2, ->, line width=0.9pt] (-3mm,0) -- (3mm,0); \node[text=cInk, align=center] at (0,-17mm) {گوی، $N=1/3$\\اشباع از $0.72\ \mathrm T$};
+    \fill[c5!15, draw=c5, line width=0.9pt] (24mm,-2.5mm) rectangle (62mm,2.5mm); \node[text=c5] at (21.5mm,0) {$-$}; \node[text=c5] at (64.5mm,0) {$+$};
+    \draw[c5, ->, line width=0.9pt] (32mm,0) -- (54mm,0); \node[text=cInk, align=center] at (43mm,-17mm) {میله، $N\approx0.02$\\اشباع از $0.04\ \mathrm T$};
+  \end{scope}
+  \begin{scope}[shift={(96mm,0)}]
+    \draw[c1, line width=0.6pt, ->] (-16mm,-13mm) -- (16mm,-13mm);
+    \begin{scope}[rotate=40] \fill[c5!15, draw=c5, line width=0.9pt] (-17mm,-2.5mm) rectangle (17mm,2.5mm); \draw[c5, ->, line width=0.9pt] (-9mm,0) -- (9mm,0); \end{scope}
+    \draw[flow] (17mm,9mm) arc (28:-2:19mm); \node[text=cInk] at (0,-19mm) {میله می‌چرخد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

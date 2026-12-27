@@ -1,3 +1,5 @@
+# Both books behind one landing page (tools/build_site.py), web editions only: the PDF, EPUB and Kindle files
+# are built by the GitHub workflow, and the landing page links to them there. The two books render side by side.
 stages:
   - build
   - deploy
@@ -5,7 +7,7 @@ stages:
 variables:
   PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
 
-build_book:
+.book_tools:
   stage: build
   image: debian:bookworm-slim
   cache:
@@ -44,6 +46,12 @@ build_book:
       export PATH="$PWD/.venv/bin:$PATH"
       python -m pip install --upgrade pip
       python -m pip install -r requirements.txt
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+build_first:
+  extends: .book_tools
+  timeout: 3h
   script:
     - |
       set -euo pipefail
@@ -51,25 +59,43 @@ build_book:
       export PATH="$PWD/.venv/bin:$(dirname "$TLMGR"):$PATH"
       export QUARTO_PYTHON="$PWD/.venv/bin/python"
       export OSFONTDIR="$PWD/fonts"
-      make -C diagrams PYTHON="$PWD/.venv/bin/python"
+      PY="$PWD/.venv/bin/python"
+      cd editions/first
+      make -C diagrams PYTHON="$PY"
       quarto render --to html
-      rm -rf public && mkdir -p public
-      cp -r _book/* public/
-      test -f public/index.html
   artifacts:
     paths:
-      - public
+      - editions/first/_book
+    expire_in: 1 day
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+build_companion:
+  extends: .book_tools
+  timeout: 3h
+  script:
+    - |
+      set -euo pipefail
+      TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
+      export PATH="$PWD/.venv/bin:$(dirname "$TLMGR"):$PATH"
+      export QUARTO_PYTHON="$PWD/.venv/bin/python"
+      export OSFONTDIR="$PWD/fonts"
+      PY="$PWD/.venv/bin/python"
+      make -C diagrams PYTHON="$PY"
+      quarto render --to html
+  artifacts:
+    paths:
+      - _book
     expire_in: 1 day
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
 pages:
   stage: deploy
-  image: alpine:latest
-  dependencies:
-    - build_book
+  image: python:3.14-slim
+  needs: [build_first, build_companion]
   script:
-    - echo "Deploying public/ to GitLab Pages"
+    - python tools/build_site.py --out public --downloads https://rahmatsaeedi.github.io/mri/
   artifacts:
     paths:
       - public

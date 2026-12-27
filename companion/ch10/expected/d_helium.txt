@@ -1,0 +1,15 @@
+latent 20.56 kJ/kg, 2564 J/L; 1 W boils 1.404 L/h, 33.7 L/day
+gas 4.22 to 77.36 K: 386.4 kJ/kg; to 293 K: 1506.4 kJ/kg, 73.3 times the
+    latent heat, 190.4 kJ/L in all
+density at 293 K 0.1664, 77 K 0.6295 kg/m3: 1 L gives 749 L at 293 K, 198 L at
+    77 K, 7.38 L as cold vapour (101.325 kPa)
+1500 L: 1124 m3 at 293 K; 187 kg
+nitrogen: latent 199.2 kJ/kg, 160.6 kJ/L; gas to 293 K 226.7 kJ/kg
+1 kg copper, small step at 293 K: latent alone 151.8 mL/K; all of the gas
+    2.044 mL/K; ratio 74.3
+  gas at 10 K takes up 1.7 times the latent heat
+  gas at 20 K takes up 4.3 times the latent heat
+  gas at 50 K takes up 11.9 times the latent heat
+  gas at 77.36 K takes up 18.8 times the latent heat
+  gas at 150 K takes up 37.1 times the latent heat
+  gas at 293 K takes up 73.3 times the latent heat

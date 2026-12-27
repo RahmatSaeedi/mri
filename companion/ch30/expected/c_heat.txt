@@ -1,0 +1,36 @@
+EPI: 14.3 mT/m rms = 382 A; 70.6 W per metre of strip; 6.79 kW/m2 at the
+    closest turns
+direct current, one gap of 2 mm: 45 K at k = 0.3; three gaps 136 K
+962 Hz, strips of one width, 20 C: all layers 1.79 times the direct-current
+    heat; densest place, layers x, y, z: 1.16, 0.90, 0.85
+962 Hz, copper left between the turns, 20 C: all layers 2.43 times the direct-
+    current heat; densest place, layers x, y, z: 1.16, 0.90, 0.85
+962 Hz, strips, 80 C: all layers 1.55 times the direct-current heat; densest
+    place, layers x, y, z: 1.11, 0.67, 0.63
+order x, y, z, pipes outside z, k 0.3: rise 173 K at the resistance of 30 C;
+    500 K with the growing resistance, 530 C
+order x, y, z, pipes outside z, k 0.6: rise 87 K at the resistance of 30 C;
+    129 K with the growing resistance, 159 C
+order x, y, z, pipes outside z, k 1.0: rise 52 K at the resistance of 30 C; 65
+    K with the growing resistance, 95 C
+order x, y, z, pipes outside z, k 1.3: rise 40 K at the resistance of 30 C; 47
+    K with the growing resistance, 77 C
+order x, y, z, pipes outside z, k 1.5: rise 35 K at the resistance of 30 C; 40
+    K with the growing resistance, 70 C
+k 0.3: drops from x outwards 32.9, 58.1, 82.0 K; above the water x 173, y 140,
+    z 82 K
+k 1.3: drops from x outwards 7.6, 13.4, 18.9 K; above the water x 40, y 32, z
+    19 K
+3 gaps, k 0.3, direct current of x only: straight outwards 136 K; with heat
+    along the strip 118 K, mean 96 K
+3 gaps, k 1.3, direct current of x only: straight outwards 31 K; with heat
+    along the strip 30 K, mean 23 K
+k 1.3, 100 % of the time: 66.5 K, with the growing resistance 88.9 K, 119 C
+k 1.3, 80 % of the time: 53.2 K, with the growing resistance 66.7 K, 97 C
+k 1.3, 100 %, water inside z: 35.0 K, with the growing resistance 40.3 K, 70 C
+k 1.3, 60 %, water inside z: 21.0 K, with the growing resistance 22.8 K, 53 C
+k 0.3, 60 %, water inside z: 91 K at the resistance of 30 C; with the growing
+    resistance 169 C
+y shield, closest pitch 16.5 mm: 5.2 kW/m2, one gap 35 K at k = 0.3, three
+    gaps 104 K; 24 K at k = 1.3 (direct current)
+skin depth at 960 Hz 2.13 mm

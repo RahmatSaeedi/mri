@@ -1,0 +1,9 @@
+outline     volume error %   overlap   edge distance mm (95 %)   largest
+smaller         -13.1          0.930          7.8                  8.8
+larger          +15.1          0.930          2.8                  4.0
+moved            +0.0          0.926          2.0                  2.0
+by hand          -6.0          0.941          2.0                  4.5
+island           +8.0          0.962         39.5                 43.9
+
+false spot of 16 pixels: volume +1.4 %, overlap 0.993
+edge distance 0.0 mm (95 %), 34.1 mm (largest)

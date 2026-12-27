@@ -1,0 +1,11 @@
+% Chapter 41: layer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=92mm, minimum height=12mm] (u) at (0,24mm) {کامپایلر، کالیبراسیون، وضع برنامه\\{\footnotesize\color{cInkB}درجه، میلی‌تسلا بر متر، ثانیه}};
+  \node[blk, minimum width=92mm, minimum height=12mm, line width=1.1pt] (h) at (0,5mm) {لایه انتزاع سخت‌افزار\\{\footnotesize\color{cInkB}حدها؟ \ بار کن \ شروع \ توقف \ وضع؟ \ داده}};
+  \node[blkD, minimum width=42mm, minimum height=16mm] (s) at (25mm,-16mm) {کنسول شبیه‌سازی‌شده\\{\footnotesize\color{cInkB}جسم، نوفه و تأخیر پاسخ}\\{\footnotesize\color{cInkB}در یک برنامه}};
+  \node[blkB, minimum width=42mm, minimum height=16mm] (r) at (-25mm,-16mm) {کنسول واقعی\\{\footnotesize\color{cInkB}مدار، تقویت‌کننده،}\\{\footnotesize\color{cInkB}سیم‌پیچ}};
+  \draw[flow, <->] (u) -- (h); \draw[flow, <->] ([xshift=25mm]h.south) -- (s.north); \draw[flow, <->] ([xshift=-25mm]h.south) -- (r.north);
+\end{tikzpicture}}
+\end{document}

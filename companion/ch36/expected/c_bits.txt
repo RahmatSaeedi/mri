@@ -1,0 +1,11 @@
+                           bits    SNR   ENOB  3T band bench band
+ideal 14                     14   86.0  14.00    110.0      121.0
+LTC2145-14, sheet            14   73.1  11.85     97.1      108.0
+board, measured              14   63.0  10.17     87.0       97.9
+ideal 16                     16   98.1  16.00    122.1      133.0
+AD9656, sheet                16   80.1  13.01    104.1      115.0
+LTC2185, sheet               16   76.8  12.46    100.8      111.7
+process gain: 100 MS/s to 200 kHz 23.98 dB, 125 MS/s to 20 kHz 34.95 dB, 125
+    MS/s to 200 kHz 24.95 dB
+noise figure of the converters: chip 33.9 dB (100 MS/s), board 43.0 dB (125
+    MS/s)

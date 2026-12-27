@@ -1,0 +1,10 @@
+% Chapter 18 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=58mm, minimum height=19mm] (a) at (33mm,0) {جدا کردن نقطه‌های روی هم افتاده\\{\footnotesize\color{cInkB}دو نقطه، سه نقطه، ضریب هندسه،}\\{\footnotesize\color{cInkB}فاصله نقطه‌ها، نقشه حساسیت}};
+  \node[blkA, minimum width=58mm, minimum height=19mm] (b) at (-33mm,0) {راه‌های دیگر\\{\footnotesize\color{cInkB}درون‌یابی فضای $k$، چند برش با هم،}\\{\footnotesize\color{cInkB}حس‌گری فشرده}};
+  \node[blk, minimum width=124mm] (c) at (0,-20mm) {آزمون بازسازی و برنامه کوتاه‌شده معاینه سر};
+  \draw[flow] (a.south) -- (33mm,-15.2mm); \draw[flow] (b.south) -- (-33mm,-15.2mm); \draw[flow] (a.west) -- (b.east);
+\end{tikzpicture}}
+\end{document}

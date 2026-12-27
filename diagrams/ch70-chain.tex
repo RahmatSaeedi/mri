@@ -1,0 +1,19 @@
+% Chapter 70: receive chain, right to left, and where known things enter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=17mm, minimum height=14mm, font=\footnotesize}}
+  \node[st, draw=c1, fill=c1!9] (a) at (0,0) {فانتوم\\و پالس};
+  \node[st, draw=c2, fill=c2!9] (b) at (-22,0) {سیم‌پیچ};
+  \node[st, draw=c2, fill=c2!9] (c) at (-44,0) {کلید\\و کابل};
+  \node[st, draw=c2, fill=c2!9] (d) at (-66,0) {پیش‌تقویت‌\\کننده};
+  \node[st, draw=c2, fill=c2!9] (e) at (-88,0) {بهره\\و مبدل};
+  \node[st, draw=c4, fill=c4!8] (f) at (-110,0) {پرونده\\خام};
+  \node[st, draw=c4, fill=c4!8] (g) at (-132,0) {بازسازی};
+  \foreach \p/\q in {a/b,b/c,c/d,d/e,e/f,f/g} \draw[flow] (\p)--(\q);
+  \node[note] (k) at (-22,19) {سیگنال معلوم}; \draw[flow, draw=c3] (k)--(b.north);
+  \node[note] (o) at (-110,19) {پرونده هفته پیش}; \draw[flow, draw=c3] (o)--(f.north);
+  \draw[c3, line width=2pt] (-13,-12) -- (-119,-12); \node[note] at (-66,-16.5) {این آزمون، این بخش را می‌آزماید: از سیم‌پیچ تا پرونده خام};
+  \draw[c4, line width=2pt] (-101,-24) -- (-141,-24); \node[note] at (-121,-28.5) {فقط بازسازی};
+\end{tikzpicture}}
+\end{document}

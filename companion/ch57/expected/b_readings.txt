@@ -1,0 +1,6 @@
+coil 0.364 ohm, leads and contacts 0.200 ohm, scatter 0.003 ohm
+   n   two wires: usual error (mohm)   four wires (mohm)
+   1           200.02                   3.00
+   4           200.01                   1.50
+  25           200.00                   0.60
+ 100           200.00                   0.30

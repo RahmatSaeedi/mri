@@ -1,0 +1,38 @@
+long waves: a=0.4, b=0.44: 1-(a/b)^2 = 0.1736
+wavelength 10.0 m: m=0: shield/primary current density 0.825, field left
+    inside 0.184; m=1: shield/primary current density 0.905, field left inside
+    0.175;
+wavelength 4.0 m: m=0: shield/primary current density 0.818, field left inside
+    0.213; m=1: shield/primary current density 0.884, field left inside 0.198;
+wavelength 2.0 m: m=0: shield/primary current density 0.795, field left inside
+    0.276; m=1: shield/primary current density 0.831, field left inside 0.272;
+wavelength 1.4 m: m=0: shield/primary current density 0.767, field left inside
+    0.336; m=1: shield/primary current density 0.784, field left inside 0.340;
+wavelength 1.0 m: m=0: shield/primary current density 0.724, field left inside
+    0.415; m=1: shield/primary current density 0.728, field left inside 0.424;
+wavelength 0.8 m: m=0: shield/primary current density 0.685, field left inside
+    0.480; m=1: shield/primary current density 0.684, field left inside 0.489;
+x: alone 0.959 MVA, stray/G 38.5 cm, missing after ramp 50.6 %, 1 ms 43.6 %,
+    10 ms 40.0 %
+   shielded 2.356 MVA, stray/G 4.40 cm (1.98 mT at 45 mT/m), missing after
+    ramp 1.05 %, 1 ms 1.29 %, 10 ms 1.34 %, 50 ms 1.33 %; ampere-turns of one
+    eye 23953 and 16328
+   largest terms (%, ms): (3.89, 104.6), (-2.43, 58.0), (1.28, 0.1), (-1.16,
+    0.1), (-0.60, 0.1)
+y: alone 0.972 MVA, stray/G 40.2 cm, missing after ramp 53.0 %, 1 ms 45.6 %,
+    10 ms 41.8 %
+   shielded 2.448 MVA, stray/G 4.40 cm (1.98 mT at 45 mT/m), missing after
+    ramp 1.05 %, 1 ms 1.28 %, 10 ms 1.34 %, 50 ms 1.33 %; ampere-turns of one
+    eye 24270 and 16641
+   largest terms (%, ms): (3.89, 104.6), (-2.43, 58.0), (1.27, 0.1), (-1.15,
+    0.1), (-0.60, 0.1)
+z: alone 0.688 MVA, stray/G 19.8 cm, missing after ramp 57.7 %, 1 ms 50.3 %,
+    10 ms 46.5 %
+   shielded 2.258 MVA, stray/G 4.40 cm (1.98 mT at 45 mT/m), missing after
+    ramp 0.43 %, 1 ms 1.06 %, 10 ms 1.30 %, 50 ms 1.74 %; ampere-turns of one
+    eye 35905 and 29643
+   largest terms (%, ms): (4.97, 131.7), (-2.05, 72.0), (-1.77, 0.1), (-1.74,
+    47.1), (-0.62, 0.1)
+x with the limit at the cold shield but none on the eddy field: stray 1.98 mT,
+    1 ms 8.6 %
+x alone, steel bore only: after 1 ms 8.5 %

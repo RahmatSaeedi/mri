@@ -1,0 +1,14 @@
+% Gradient 1 ms after the ramp against the thickness of the aluminium wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=0, xmax=42, ymin=45, ymax=56, xlabel={ضخامت دیواره آلومینیومی ($\mathrm{mm}$)}, ylabel={گرادیان، درصد مقدار نهایی}]
+    \addplot[s2] table[col sep=comma, x=d, y=ring] {data/ch28-tube.csv};
+    \addplot[s1, mark=*, mark options={solid, scale=.7}] table[col sep=comma, x=d, y=many] {data/ch28-tube.csv};
+    \addplot[s4] table[col sep=comma, x=d, y=one] {data/ch28-tube.csv};
+    \node[font=\footnotesize, anchor=south east] at (axis cs:29,53) {مدل حلقه‌ها};
+    \node[font=\footnotesize, anchor=south east] at (axis cs:41,48.9) {هشت لایه مثلث در ضخامت};
+    \node[font=\footnotesize, anchor=north east] at (axis cs:34,46.6) {یک لایه مثلث};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

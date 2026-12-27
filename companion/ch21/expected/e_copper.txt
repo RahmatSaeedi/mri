@@ -1,0 +1,15 @@
+force 2560 N/m; 10 um over 1 cm: 0.256 mJ = 5.35 mJ/cm3
+wire 4.2 to T_share 6.04: 4.28 mJ/cm3, 1 cm 0.205 mJ, movement 8.0 um
+without copper: 4.2 to T_share 16.7 mJ/cm3
+copper only 6.76 mJ/cm3 to 7.5 K
+copper: J 117.6 A/mm2, R 0.0799 mohm/m, 20.0 W/m
+surface of the bare wire 9.10 mm; flux if all wetted 2196 W/m2
+cooling by film boiling to Tc(5.119) = 7.12: 15.9 W/m; alpha 1.25
+BEBC: alpha 0.53
+copper for alpha 1 at the same wetted surface: 5.33 mm2
+smallest zone: T 6.58 K, k 387 W/mK, length 19.8 mm, energy 0.61 mJ, movement
+    of the whole zone 12 um
+heat equals cooling at 6.79 K and 7.86 K
+T 5.0: Ic 1060 A, copper 0 A, heat 0.0 W/m
+T 6.5: Ic 276 A, copper 224 A, heat 8.9 W/m
+T 7.0: Ic 56 A, copper 444 A, heat 17.8 W/m

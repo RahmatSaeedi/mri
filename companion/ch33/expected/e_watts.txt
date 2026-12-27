@@ -1,0 +1,26 @@
+GE empty: measured 0.243 (used to find Q); -6 dB test: field at z = 22.5 cm is
+    0.52
+GE loaded: predicted 0.128, measured 0.154
+loaded: phantom 38.5, copper 0.86, rest 14.6 ohm (rung current)
+Q empty 145, loaded (from the measured pair) 58, bandwidth 2.2 MHz
+share of the patient (measured pair) 0.60
+B1+/uT  coil/kW  amplifier/kW  rung/A  ring/A  capacitor/V  W per capacitor
+ 4.03     0.68      0.86          6.3     9.7       286          1.4
+12.07     6.14      7.73         18.8    29.0       857         12.4
+15.00     9.49     11.94         23.3    36.0      1065         19.2
+20.00    16.87     21.23         31.1    48.1      1419         34.1
+24.00    24.29     30.58         37.3    57.7      1703         49.1
+field per ampere, mean over the body, over the empty coil; voltage for a mean
+    of 12.07 and 15 uT
+  muscle       0.69   1233 V   1532 V   2451 V; finite coil, round body of the
+    same area: 0.69, 0.124 uT/rtW, 9.5 kW
+  0.5 S/m, 50  0.80   1067 V   1326 V   2121 V; finite coil, round body of the
+    same area: 0.78, 0.135 uT/rtW, 8.0 kW
+  0.3 S/m, 40  1.02    836 V   1039 V   1662 V; finite coil, round body of the
+    same area: 1.00, 0.157 uT/rtW, 5.9 kW
+  shell phantom 0.97
+mean power for B1rms 1.82 uT: 140 W at the coil, 176 W at the amplifier
+mean power for the 2 uT criterion: 169 W
+gap resistance per port, loaded 119 ohm, empty 297 ohm
+L match: shunt 101 ohm = 12.3 pF, series 59 ohm = 73 nH
+reflection when matched loaded and then empty: 0.43, power 0.18

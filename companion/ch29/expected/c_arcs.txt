@@ -1,0 +1,14 @@
+zeros of the third order: 0.3893 a and 2.5687 a, for a = 0.3875: 0.1509 and
+    0.9954 m, whole coil 1.991 m
+shape there: 1.2990 and -0.0289; cos part of the arcs 1.1027
+efficiency 6.1268 uT/m per A-turn; 7345 A-turns in each saddle for 45 mT/m;
+    share of the far arcs 2.2 %
+Biot-Savart: 6.1269 uT/m; field over G x - 1 in %: x=10 cm -0.29, x=20 cm
+    -5.32, x=2 z=20 cm -16.05, 45 degrees 20 cm 0.37
+return arcs moved to 0.70 m: 6.149 uT/m; x=20 cm -4.90 %, x=2 z=20 cm -18.32 %
+return arcs at 1.00 m: largest error on the whole 40 cm sphere 5.3 % of G R;
+    volt-amperes if each arc is a bundle of the width: 2 cm 2.74 MVA, 6 cm
+    2.19 MVA, 10 cm 1.90 MVA, 15 cm 1.66 MVA
+return arcs at 0.70 m: largest error on the whole 40 cm sphere 4.9 % of G R;
+    volt-amperes if each arc is a bundle of the width: 2 cm 2.08 MVA, 6 cm
+    1.63 MVA, 10 cm 1.39 MVA, 15 cm 1.20 MVA

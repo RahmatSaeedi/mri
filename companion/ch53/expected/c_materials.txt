@@ -1,0 +1,12 @@
+same shape, other skins; the head of a 75 kg person in the middle of the span
+glass      EI   27772 N m2  mass  11.8 kg  sag at 250 kg 7.61 mm  f 12.8 Hz
+carbon     EI  100934 N m2  mass  10.5 kg  sag at 250 kg 2.75 mm  f 21.2 Hz
+aluminium  EI  102875 N m2  mass  16.0 kg  sag at 250 kg 2.71 mm  f 20.5 Hz
+solid birch plywood 50 mm: EI 47109, mass 29.0 kg, f 15.7 Hz, stress at 250 kg
+    2.94 MPa of 40.2
+birch sag at 250 kg 4.00 mm
+glass, core 94 mm: f 24.0 Hz
+closed board, arc of radius 340 mm, 450 mm wide, wall 3 mm, 85 mm deep: I
+    3.19e+06 mm4, EI 59342, 5.2 kg/m, f 20.4 Hz (beam only, no local bending,
+    no shear)
+from 12.8 to 60 Hz: stiffness times 22

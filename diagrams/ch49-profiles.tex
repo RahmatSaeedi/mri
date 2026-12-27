@@ -1,0 +1,27 @@
+% Chapter 49: one stack and a trained network against five shifted stacks; pale: the true layers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, clip=true, scale only axis, width=50mm, height=20mm, xmin=-6, xmax=6, ymin=-0.15, ymax=1.3, ytick={0,.5,1}, at={(0mm,25mm)}, xticklabels={}, ylabel={سهم لایه}]
+    \fill[c4!30] (axis cs:-2,0) rectangle (axis cs:-1,1);
+    \fill[c4!30] (axis cs:1,0) rectangle (axis cs:2,1);
+    \addplot[s1, const plot mark mid] table[col sep=comma, x=z, y=jtwo] {data/ch49-layers.csv};
+  \end{axis}
+  \begin{axis}[bookplot, clip=true, scale only axis, width=50mm, height=20mm, xmin=-6, xmax=6, ymin=-0.15, ymax=1.3, ytick={0,.5,1}, at={(56mm,25mm)}, xticklabels={}, yticklabels={}]
+    \fill[c4!30] (axis cs:-2,0) rectangle (axis cs:-1,1);
+    \fill[c4!30] (axis cs:1,0) rectangle (axis cs:2,1);
+    \addplot[sInk, const plot mark mid] table[col sep=comma, x=z, y=learned] {data/ch49-layers.csv};
+  \end{axis}
+  \begin{axis}[bookplot, clip=true, scale only axis, width=50mm, height=20mm, xmin=-6, xmax=6, ymin=-0.15, ymax=1.3, ytick={0,.5,1}, at={(0mm,0mm)}, xlabel={جا در راستای برش (میلی‌متر)}, ylabel={سهم لایه}]
+    \fill[c4!30] (axis cs:-1,0) rectangle (axis cs:1,1);
+    \addplot[s1, const plot mark mid] table[col sep=comma, x=z, y=jone] {data/ch49-layers.csv};
+  \end{axis}
+  \begin{axis}[bookplot, clip=true, scale only axis, width=50mm, height=20mm, xmin=-6, xmax=6, ymin=-0.15, ymax=1.3, ytick={0,.5,1}, at={(56mm,0mm)}, xlabel={جا در راستای برش (میلی‌متر)}, yticklabels={}]
+    \fill[c4!30] (axis cs:-1,0) rectangle (axis cs:1,1);
+    \addplot[sInk, const plot mark mid] table[col sep=comma, x=z, y=learned] {data/ch49-layers.csv};
+  \end{axis}
+  \node at (25mm,49mm) {پنج دسته برش جابه‌جاشده};
+  \node at (81mm,49mm) {یک دسته برش، شبکه عصبی آموزش‌دیده};
+  \node[anchor=west] at (108mm,35mm) {جسم الف}; \node[anchor=west] at (108mm,10mm) {جسم ب};
+\end{tikzpicture}}
+\end{document}

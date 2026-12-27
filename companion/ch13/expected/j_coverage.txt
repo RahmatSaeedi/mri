@@ -1,0 +1,20 @@
+bench: 64 lines of 500 /m = 32000 /m; speed 425.8 /m per ms; shortest 75.2 ms
+    = 10.6 T2*
+  zigzag: line 1.174, turn 0.667, spacing 1.841 ms, all 117.2 ms
+  ramp-sampled zigzag: spacing 1.508 ms, all 96.5 ms
+  both gradients at full strength: 53.1 ms; without the corners (length 25133
+    /m) 41.7 ms; half of it 20.9 ms = 2.9 T2*
+  1 lines per excitation:  1.17 ms, 64 excitations, end/start 0.85
+  2 lines per excitation:  3.02 ms, 32 excitations, end/start 0.65
+  4 lines per excitation:  6.70 ms, 16 excitations, end/start 0.39
+  8 lines per excitation: 14.06 ms, 8 excitations, end/start 0.14
+head 224 mm: line width 285.7 /m, path 18286 /m, speed 1277 /m per ms,
+    shortest 14.3 ms
+  zigzag 30 mT/m: line 0.224, turn 0.300, spacing 0.524, all 33.2 ms,
+    end/start at T2* 46 ms 0.49
+  box of 128 mm, 2 mm: line 0.391, all 44.0 ms; head 224 mm, 2 mm: 112 lines,
+    77.1 ms
+  slow axis: 29.8 Hz per pixel; neighbours along kx 3.5 us; fat 14.6 pixels
+  45 mT/m: spacing 0.599 ms; best 25.9 mT/m: 0.518 ms
+  25 Hz offset along the slow axis: 0.84 pixels
+radial: spokes 101 for N = 64, 403 for 256; golden angle 111.246 deg

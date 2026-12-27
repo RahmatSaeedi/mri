@@ -1,0 +1,11 @@
+% Four pixels of two images: the shared part cancels in the difference.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\four}[7]{\begin{scope}[shift={(#1,0)}]\foreach \x/\y/\t in {0/0/#2,12/0/#3,0/-9/#4,12/-9/#5}{\draw[cInkB, fill=#7] (\x mm,\y mm) rectangle ++(12mm,-9mm); \node at (\x mm+6mm,\y mm-4.5mm) {$\t$};}\node[anchor=south] at (12mm,1mm) {#6};\end{scope}}
+  \four{76mm}{1010}{995}{1005}{990}{تصویر ۱}{c4!10}
+  \four{38mm}{1035}{1030}{1025}{1030}{تصویر ۲}{c4!10}
+  \four{0mm}{25}{35}{20}{40}{تصویر ۲ منهای ۱}{c1!12}
+  \node[anchor=north] at (88mm,-19mm) {میانگین $1000$}; \node[anchor=north] at (50mm,-19mm) {میانگین $1030$}; \node[anchor=north, align=center] at (12mm,-19mm) {میانگین $30$\\انحراف معیار $9.1$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+transmit coil of the bench: 4492 ohm, 336 uH, 16.6 pF
+one probe of 12 pF: 1.623 MHz; two: 1.362 MHz; without: 2.129 MHz
+rounded readings 1.62 and 1.36: 2.125 MHz
+0.01 MHz in each reading: parts 0.045 and 0.038, together 0.059 MHz
+straight line in f instead of 1/f^2: 1.883 MHz
+width f0/Q with Q 47: 45 kHz; 10 Mohm against 211 kohm
+probe 12 pF: 6.2 kohm at 2.129 MHz, 104 ohm at 127.7 MHz
+ground lead 200 nH with 9.5 pF: 115 MHz; 10 nH: 516 MHz

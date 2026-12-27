@@ -1,0 +1,29 @@
+x: loops [80, 56], eta 37.53 uT/m/A, I 1199 A, L 369 uH (Neumann 363), R 104
+    mohm, pitch 10.40 mm, copper 8.90 x 5 mm, length 268 m, mass 107 kg
+   sheet 2.356 MVA; V = 1965 + 124 = 2089 V; at 45 mT/m 149 kW; L/R 3.55 ms;
+    rise with 2250 V 0.202 ms; slew at full current 216 T/m/s; error on the
+    whole sphere 5.2 %, local gradient at the edge 0.73, stray/G 6.8 cm = 3.0
+    mT
+   energy at 45 mT/m 265 J; current density 27.0 A/mm2
+y: loops [80, 56], eta 37.48 uT/m/A, I 1201 A, L 382 uH (Neumann 378), R 113
+    mohm, pitch 9.89 mm, copper 8.39 x 5 mm, length 274 m, mass 103 kg
+   sheet 2.448 MVA; V = 2039 + 135 = 2174 V; at 45 mT/m 162 kW; L/R 3.39 ms;
+    rise with 2250 V 0.210 ms; slew at full current 207 T/m/s; error on the
+    whole sphere 6.0 %, local gradient at the edge 0.76, stray/G 7.1 cm = 3.2
+    mT
+   energy at 45 mT/m 275 J; current density 28.6 A/mm2
+z: loops [60, 50], eta 38.21 uT/m/A, I 1178 A, L 366 uH (Neumann 336), R 112
+    mohm, pitch 10.29 mm, copper 8.79 x 5 mm, length 286 m, mass 113 kg
+   sheet 2.258 MVA; V = 1917 + 132 = 2050 V; at 45 mT/m 156 kW; L/R 3.26 ms;
+    rise with 2250 V 0.198 ms; slew at full current 221 T/m/s; error on the
+    whole sphere 5.7 %, local gradient at the edge 0.77, stray/G 5.4 cm = 2.4
+    mT
+   energy at 45 mT/m 254 J; current density 27.3 A/mm2
+x: copper 60 K hotter 128 mohm, 2119 V; EPI of chapter 15 15.1 kW; with 1.3 %
+    pre-emphasis and 3 % for the leads (assumed) 1214 A, 2210 V
+y: copper 60 K hotter 139 mohm, 2206 V; EPI of chapter 15 16.4 kW; with 1.3 %
+    pre-emphasis and 3 % for the leads (assumed) 1216 A, 2301 V
+z: copper 60 K hotter 139 mohm, 2081 V; EPI of chapter 15 15.8 kW; with 1.3 %
+    pre-emphasis and 3 % for the leads (assumed) 1193 A, 2170 V
+EPI of chapter 15: rms 14.31 mT/m -> 15.1 kW in the x coil at 20 C; copper 60
+    C hotter: times 1.24

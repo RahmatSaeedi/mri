@@ -1,0 +1,4 @@
+- {id: A-060, chapter: 3, date: "2026-12-24", text: "Sensitivities of the coils in mV per ml: side by side 1 and 0.9, on the two outer sides 1 and 0.2, figure-of-eight 0.5 and -0.5; real numbers; each the mean of 100 readings. Chosen for teaching."}
+- {id: A-061, chapter: 3, date: "2026-12-24", text: "Reading error at most 0.1 mV, usual error 0.05 mV, the same for all coils; readings (9.6, 9.4), (9.5, 9.5), 0.6, (6.5, 5.5) mV; true volumes 5.6 and 4.4 ml. Chosen for teaching."}
+- {id: A-062, chapter: 3, date: "2026-12-24", text: "Simulated ring of 16 coils (pairs of long parallel wires) at 14 cm around a uniform disk of 9 cm, independent noise 0.4 percent. Chosen for teaching."}
+- {id: A-063, chapter: 3, date: "2026-12-24", text: "Four field readings 1.2, 3.1, 6.8, 9.1 uT at -2, -1, 1, 2 cm; T1 500 ms and T2 50 ms, 50 Hz in exercise 14. Chosen for teaching."}

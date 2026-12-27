@@ -1,0 +1,18 @@
+% Current that circles through arm, contact and trunk.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,-24mm) rectangle (18mm,24mm); \draw[cInkB] (0,-24mm) -- (0,24mm);
+  \node at (11.5mm,1mm) {تنه و ران};
+  \path[fill=cFill, draw=cInkB] (0,20mm) .. controls (-12mm,18mm) and (-24mm,9mm) .. (-24mm,0) .. controls (-24mm,-8mm) and (-16mm,-13mm) .. (-9mm,-17mm) -- (-5mm,-12mm) .. controls (-10mm,-8mm) and (-15mm,-5mm) .. (-15mm,0) .. controls (-15mm,6mm) and (-8mm,11mm) .. (0,12mm);
+  \path[fill=c5!35, draw=c5] (-7.6mm,-15.2mm) -- (0,-15.8mm) -- (0,-13mm) -- (-6mm,-12.8mm) -- cycle;
+  \node at (-27mm,-1mm) [anchor=east] {بازو: $40\ \mathrm{cm^2}$};
+  \draw[cInkB] (-4mm,-15.5mm) -- (-14mm,-24mm) node[anchor=east] {تماس: $4\ \mathrm{cm^2}$};
+  \draw[c2, line width=1.2pt, ->] (4mm,14mm) .. controls (-10mm,15mm) and (-19.5mm,8mm) .. (-19.5mm,0) .. controls (-19.5mm,-7mm) and (-12mm,-14mm) .. (3mm,-14.4mm);
+  \draw[c2, line width=1.2pt, ->] (3.5mm,-11mm) -- (3.5mm,11mm);
+  \foreach \x/\y in {-9/0,-4/4,-4/-5} {\draw[c1, line width=0.6pt] (\x mm,\y mm) circle (1.2mm); \fill[c1] (\x mm,\y mm) circle (0.35mm);}
+  \node[anchor=west] at (22mm,15mm) {میدان مغناطیسی متغیر از میان حلقه بدن می‌گذرد};
+  \node[anchor=west] at (22mm,1mm) {همان جریان $121\ \mathrm{mA}$ در همه حلقه:};
+  \node[anchor=west] at (22mm,-7mm) {در بازو $0.8\ \mathrm{W/kg}$}; \node[anchor=west] at (22mm,-15mm) {در تماس $83\ \mathrm{W/kg}$};
+\end{tikzpicture}}
+\end{document}

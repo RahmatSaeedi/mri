@@ -1,0 +1,49 @@
+40 simulated magnets in every row; peak to peak in the 20 cm sphere; beta = 30
+    unless named
+
+                                  before  after (ppm)               below
+case                              median    5 % median   95 %  worst  1600
+the group's plan, first round       3401    500    674    839    938  40/40
+the group's plan, second round      3401    488    657    898    934  40/40
+filled pockets 188 of 240, mass 0.60 kg
+
+no error in map and shims           3401    429    559    799    844  40/40
+  only the map without error        3401    452    626    872    920  40/40
+  only the shims without error      3401    458    587    839    927  40/40
+beta chosen by held-out points      3401    490    669   1218   1335  40/40
+50 points, held out                 3401    548    731   1034   1410  40/40
+noise 200 ppm, held out             3401    633    796   1223   1368  40/40
+noise 1000 ppm, beta 30             3401   1677   2320   3087   4013   1/40
+noise 1000 ppm, held out            3401   1285   1620   2216   2530  20/40
+noise 1000, 1000 points, held out   3401    909   1038   1627   1780  37/40
+reading step 1000 ppm, held out     3401    772   1088   1696   2116  35/40
+1 K drift, along the bore           3401   1383   1474   1585   1681  38/40
+1 K drift, random order             3401    844    986   1179   1344  40/40
+1 K drift, first point again        3401    468    626    848    933  40/40
+frame 2 mm                          3401    528    636    935   1050  40/40
+shims 5 % each                      3401    541    703    977   1230  40/40
+shims 5 deg                         3401    474    722   1003   1311  40/40
+shims 2 mm                          3401    540    677   1037   1144  40/40
+only 10 mm cubes, or none           3401    726    975   1313   1521  40/40
+no shim cube turned round           3401    707    935   1341   1458  40/40
+one main cube reversed              4557    536    798   4098   4886  35/40
+three main cubes reversed           8847    814   1165   4332   5113  24/40
+loose pockets of chapter 26        18516    744    999   1272   1342  40/40
+
+all building errors of the magnet multiplied:
+  times 1                           3401    488    657    898    934  40/40
+  times 1.5                         5061    618    830   1117   1361  40/40
+  times 2                           6727    689   1119   1448   1808  39/40
+  times 2.5                         8403    786   1162   1863   1951  31/40
+  times 3                          10081   1075   1489   2391   2545  24/40
+  times 4                          13438   1174   1899   3288   3538  11/40
+  times 6                          20146   1673   3259   5726   7414   2/40
+
+maps of chapter 26 themselves, 20 different sets of map and shim errors:
+  example                           3311    506    589    662    675  20/20
+  example_uncorrected               8897    481    571    723    844  20/20
+
+top 1 K warmer than the bottom: 571 ppm alone; after shimming, median 793, 95
+    % 1019 ppm
+linear terms of the shimmed magnets taken out by the gradient coils: median
+    614 ppm

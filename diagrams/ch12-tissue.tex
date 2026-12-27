@@ -1,0 +1,17 @@
+% T1 of four tissues against field; values of the table.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=122mm, height=56mm, xmin=0.04, xmax=9, ymin=100, ymax=6500, xtick={0.05,0.55,1.5,3,7}, xticklabels={0.05,0.55,1.5,3,7}, ytick={100,300,1000,3000}, yticklabels={100,300,1000,3000}, minor tick style={draw=none},
+      xlabel={میدان آهنربا ($\mathrm{T}$)}, ylabel={$T_1$ ($\mathrm{ms}$)}]
+    \addplot[s4, mark=triangle*, mark options={solid}] table[col sep=comma, x=b, y=t1] {data/ch12-tissue-csf.csv};
+    \addplot[s2, mark=square*, mark options={solid}] table[col sep=comma, x=b, y=t1] {data/ch12-tissue-gm.csv};
+    \addplot[s1, mark=*] table[col sep=comma, x=b, y=t1] {data/ch12-tissue-wm.csv};
+    \addplot[s3, mark=diamond*, mark options={solid}] table[col sep=comma, x=b, y=t1] {data/ch12-tissue-fat.csv};
+    \node[anchor=north, text=cInk] at (axis cs:0.25,3700) {مایع مغزی–نخاعی};
+    \node[anchor=south, text=cInk] at (axis cs:0.27,640) {ماده خاکستری};
+    \node[anchor=north, text=cInk] at (axis cs:0.27,375) {ماده سفید};
+    \node[anchor=north, text=cInk] at (axis cs:0.3,150) {چربی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

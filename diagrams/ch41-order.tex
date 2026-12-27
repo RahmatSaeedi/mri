@@ -1,0 +1,12 @@
+% Chapter 41: order
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=25mm, minimum height=13mm] (f) at (100mm,0) {بسامد}; \node[blkA, minimum width=25mm, minimum height=13mm] (s) at (66.5mm,0) {شیم};
+  \node[blkB, minimum width=28mm, minimum height=13mm] (t) at (33mm,0) {فرستنده\\{\footnotesize\color{cInkB}عدد کالیبراسیون}}; \node[blkD, minimum width=25mm, minimum height=13mm] (g) at (-0.5mm,0) {بهره گیرنده}; \node[blk, minimum width=25mm, minimum height=13mm] (n) at (-34mm,0) {ثبت نوفه};
+  \draw[flow] (f) -- (s); \draw[flow] (s) -- (t); \draw[flow] (t) -- (g); \draw[flow] (g) -- (n);
+  \draw[flowinfo] (s.north) -- ++(0,8mm) -| (f.north); \node[note, anchor=south] at (83mm,15mm) {شیم بسامد را عوض می‌کند: دوباره};
+  \draw[draw=c5, line width=.8pt] (112.5mm,-11mm) -- (-46.5mm,-11mm); \draw[draw=c5, line width=.8pt] (112.5mm,-11mm) -- (112.5mm,-8mm) (-46.5mm,-11mm) -- (-46.5mm,-8mm);
+  \node[note] at (33mm,-15.5mm) {جسم عوض شد: هر پنج نتیجه نامعتبر است};
+\end{tikzpicture}}
+\end{document}

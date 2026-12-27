@@ -1,0 +1,9 @@
+3.4 ppm at 3 T: 434.3 Hz; period 2.303 ms; first zero 1.151 ms
+at 50 mT: 7.24 Hz, period 138 ms
+lengths 0.8 and 0.2: between 0.60 and 1.00
+roots of unity, n = 8: +0.7071 -0.7071 i; sum 3.7e-16
+arrows spread over m turns: length of the mean
+    0.25  0.9003  sin(pi m)/(pi m) = 0.9003
+    0.50  0.6366  sin(pi m)/(pi m) = 0.6366
+    1.00  0.0000  sin(pi m)/(pi m) = 0.0000
+    1.50  0.2122  sin(pi m)/(pi m) = 0.2122

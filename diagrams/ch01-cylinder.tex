@@ -1,0 +1,23 @@
+% Flux through a closed cylinder on the axis of the coil.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \fill[c1!7] (-13mm,-15mm) rectangle (13mm,15mm);
+    \fill[c1!7] (-13mm,0) ellipse (4mm and 15mm);
+    \draw[cInk, line width=0.9pt] (-13mm,0) ellipse (4mm and 15mm);
+    \filldraw[fill=c1!12, draw=cInk, line width=0.9pt] (13mm,0) ellipse (4mm and 15mm);
+    \draw[cInk, line width=0.9pt] (-13mm,15mm) -- (13mm,15mm) (-13mm,-15mm) -- (13mm,-15mm);
+    \draw[cInkB, densely dashed, line width=0.5pt] (-44mm,0) -- (48mm,0) node[right, text=cInk] {$z$};
+    \foreach \y in {-10,-5,0,5,10} \draw[-{Stealth[length=2.4mm]}, c1, line width=1.3pt] (-34mm,\y mm) -- (-16mm,\y mm);
+    \foreach \y in {-8,0,8} \draw[-{Stealth[length=2.4mm]}, c1, line width=1.3pt] (17mm,\y mm) -- (35mm,\y mm);
+    \foreach \x in {-8,0,8} { \draw[-{Stealth[length=2.4mm]}, c2, line width=1.3pt] (\x mm,15mm) -- (\x mm,22mm);
+                              \draw[-{Stealth[length=2.4mm]}, c2, line width=1.3pt] (\x mm,-15mm) -- (\x mm,-22mm); }
+    \draw[dimline] (0,0) -- (0,15mm) node[midway, right, text=cInk] {$\rho$};
+    \draw[dimline] (-13mm,-26mm) -- (13mm,-26mm) node[midway, below, text=cInk] {$\Delta z$};
+    \node[anchor=east, align=right] at (-36mm,9mm) {شار ورودی\\از چپ};
+    \node[anchor=west, align=right] at (37mm,9mm) {شار خروجی\\از راست: کمتر};
+    \node[anchor=west] at (13mm,21mm) {بقیه شار از دیواره بیرون می‌رود};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

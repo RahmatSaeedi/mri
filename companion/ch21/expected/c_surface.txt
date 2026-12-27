@@ -1,0 +1,33 @@
+A_sc 0.5317 mm2, A_cu 4.253 mm2, wire J 104.5, Je at Ic 316 A/mm2
+Tc(5.12 T) 7.12 K
+Ic 1514 A, I/Ic 0.330, load line 0.6717 meets 744 A at 7.62 T, T_share 6.039
+    K, margin 1.84 K
+steps: t 0.4565, t^1.7 0.2637, Bc2 10.677, x 0.4795, x^.57 0.6577, (1-x)^.9
+    0.5557, last 0.4916, C0/B 5.2823
+Jc_ref 2500: Ic 1261, load line 0.708, margin 1.64 K
+Jc_ref 3000: Ic 1514, load line 0.672, margin 1.84 K
+load line by trial: 700 A, 7.17 T, Ic 866 A
+load line by trial: 750 A, 7.68 T, Ic 730 A
+largest field at 70 % of the load line, 4.2 K: 0.7 x 10.68 = 7.47 T
+largest field at 70 % of the load line, 1.9 K: 0.7 x 13.51 = 9.46 T
+T (K): Ic at 5.12 T, load line
+  4.2: 1514 A, 0.672
+  4.5: 1343 A, 0.706
+  5.0: 1060 A, 0.775
+  5.5: 784 A, 0.866
+  6.0: 520 A, 0.989
+  6.5: 276 A, 1.161
+Jc (A/mm2) rows T = 2, 4.2, 6, 8 K; columns B = 1, 3, 5, 7, 9, 11 T
+  2: 14384 7657 5074 3439 2206 1176
+  4.2: 9464 4791 2931 1716 760 0
+  6: 4886 2187 1032 206 0 0
+  8: 817 23 0 0 0 0
+magnet of the same shape at another centre field (same turns and wire): load
+    line, margin
+  1.5 T: peak 2.56 T, 0.336, 3.43 K
+  3.0 T: peak 5.12 T, 0.672, 1.84 K
+  4.0 T: peak 6.83 T, 0.896, 0.63 K
+  4.4 T: peak 7.51 T, 0.985, 0.09 K
+  4.5 T: peak 7.68 T, 1.007, none
+  5.0 T: peak 8.53 T, 1.119, none
+  7.0 T: peak 11.94 T, 1.567, none

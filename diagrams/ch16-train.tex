@@ -1,0 +1,12 @@
+% Echo amplitudes for trains of 180 and 120 degrees.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=60mm, xmin=0, xmax=165, ymin=0, ymax=1, xtick={0,40,80,120,160}, xlabel={زمان پس از برانگیزش ($\mathrm{ms}$)}, ylabel={اندازه اکو}]
+    \addplot[s1, mark=*, mark size=1.3pt, mark options={solid}] table[col sep=comma, x=t, y=p] {data/ch16-train.csv};
+    \addplot[s2, mark=*, mark size=1.3pt, mark options={solid}] table[col sep=comma, x=t, y=q] {data/ch16-train.csv};
+    \node[anchor=west, text=cInk] at (axis cs:23,0.86) {پالس‌های $180^\circ$};
+    \node[anchor=north west, text=cInk] at (axis cs:4,0.48) {پالس‌های $120^\circ$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

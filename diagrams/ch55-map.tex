@@ -1,0 +1,12 @@
+% Chapter 55: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {پیش از روشن کردن\\{\footnotesize\color{cInkB}عدد مورد انتظار،}\\{\footnotesize\color{cInkB}ترتیب، رابط‌ها}};
+  \node[blkB, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {وقتی چیزی دیده نشود\\{\footnotesize\color{cInkB}نوفه، منشأ قله،}\\{\footnotesize\color{cInkB}نصف کردن، جست‌وجو}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (c) at (0,0) {پس از یافتن آب\\{\footnotesize\color{cInkB}زاویه چرخش، اکو،}\\{\footnotesize\color{cInkB}نیم‌رخ، تصویر}};
+  \node[blk, minimum width=128mm] (d) at (44mm,-21mm) {قله شب اول از آب بود؟ سیگنال آب کجاست؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

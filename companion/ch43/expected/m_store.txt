@@ -1,0 +1,6 @@
+MPRAGE: raw 6.17 GB, images 12.0 MB, ratio 512
+exam MPRAGE + 3 x 20 slices: raw 9.25 GB, images 18.1 MB
+5000 exams a year: raw 46.2 TB, images 90 GB = 0.090 TB; one fifth of raw 9.2
+    TB
+46 TB through 1 Gbit/s (125 MB/s): 4.3 days
+two disks, 1 million hours each, 24 h to copy: 2.38e+06 years

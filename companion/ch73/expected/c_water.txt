@@ -1,0 +1,18 @@
+Water, compartments and exchange
+T1w (TR 500, TE 5): spleen 0.229, liver 0.303; liver/spleen 1.32, spleen/liver
+    0.76
+T2w (TR 5000, TE 60): spleen 0.290, liver 0.130; liver/spleen 0.45,
+    spleen/liver 2.22
+short echo (TR 5000, TE 5): spleen 0.714, liver 0.657; liver/spleen 0.92,
+    spleen/liver 1.09
+grey/white: water 1.17
+muscle, share 0.05 near large molecules: rates 11.6 and 680 1/s, ratio 59
+muscle, share 0.10 near large molecules: rates 5.9 and 340 1/s, ratio 58
+muscle, share 0.20 near large molecules: rates 3.1 and 170 1/s, ratio 56
+muscle, 10 % water added: rate 31.4 1/s, T2 31.9 ms; TE 60: 1.32, TE 5: 1.12
+muscle, 20 % water added: rate 28.8 1/s, T2 34.7 ms; TE 60: 1.69, TE 5: 1.23
+share 0.08: rate 27.7 1/s, T2 36 ms
+one motion for both times at 3 T: tau 11 ns, share 0.18; the same water gives
+    T1 0.41 s at 1.5 T, 2.96 s at 7 T
+free: rms path in 50 ms 17.3 um
+brain: rms path in 50 ms 8.4 um

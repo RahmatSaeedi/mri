@@ -1,0 +1,18 @@
+% The bare wire to scale: the same NbTi area as one core and as 188 filaments.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=20mm, y=20mm]
+  \foreach \s in {0,3.6} \draw[c2!70!black, fill=c2!22, line width=0.8pt] (\s-1.45,-0.825) rectangle (\s+1.45,0.825);
+  \fill[c1] (3.6,0) circle (0.4115);
+  \foreach \k in {1,...,188} {
+    \pgfmathsetmacro\rr{0.62*sqrt((\k-0.5)/188)}
+    \pgfmathsetmacro\aa{360*(\k*0.381966-floor(\k*0.381966))}
+    \fill[c1] ({\rr*cos(\aa)*1.55},{\rr*sin(\aa)*0.95}) circle (0.03);
+  }
+  \node[anchor=south] at (3.6,0.9) {ابررسانای یک‌تکه، ۸۲۰ میکرومتر};
+  \node[anchor=south] at (0,0.9) {۱۸۸ رشته ۶۰ میکرومتری};
+  \draw[dimline] (-1.45,-0.98) -- node[below] {۲٫۹ میلی‌متر} (1.45,-0.98);
+  \node[text=cInk] at (-1.2,-0.66) {مس};
+  \node[text=cInk] at (2.4,-0.66) {مس};
+\end{tikzpicture}}
+\end{document}

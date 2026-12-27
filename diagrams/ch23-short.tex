@@ -1,0 +1,13 @@
+% Inductance of the end coil with one shorted turn against frequency.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=60mm, xmode=log, xmin=1, xmax=100000, ymin=70, ymax=104, xtick={1,10,100,1000,10000,100000}, ytick={70,80,90,100},
+      xlabel={بسامد ($\mathrm{Hz}$)}, ylabel={القاوری نسبی (درصد)}]
+    \fill[c5!25] (axis cs:292,70) rectangle (axis cs:392,104);
+    \addplot[s1] table[col sep=comma, x=f, y=l] {data/ch23-short.csv};
+    \node[note, anchor=south west] at (axis cs:560,95) {نوسان خود سیم‌پیچ:\\۳۰۰ تا ۴۰۰ هرتز};
+    \node[note, anchor=north west] at (axis cs:1.3,98.5) {بسامد کم:\\اتصال کوتاه دیده نمی‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

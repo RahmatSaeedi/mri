@@ -1,0 +1,11 @@
+knee, 160 mm, 320 points, 3 T: Hz/px  BW kHz  G mT/m  Tread ms  fat px  fat mm
+    noise  slot ms
+  110 35.2 5.17 9.09 3.95 1.97 0.71 9.89
+  220 70.4 10.33 4.55 1.97 0.99 1.00 5.40
+  440 140.8 20.67 2.27 0.99 0.49 1.41 3.25
+fat 434.3 Hz; limit 1 mm = 2 px: at least 217.1 Hz/px
+bench: readout 1.60 ms = 0.22 T2*: SNR/best 0.699
+bench: readout 3.20 ms = 0.45 T2*: SNR/best 0.883
+bench: readout 6.40 ms = 0.90 T2*: SNR/best 0.997
+bench: readout 7.12 ms = 1.00 T2*: SNR/best 1.000
+bench: readout 12.80 ms = 1.80 T2*: SNR/best 0.900

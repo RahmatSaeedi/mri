@@ -1,0 +1,11 @@
+% The two receivers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{p/.style={blk, minimum width=23mm, minimum height=15mm, font=\footnotesize}}
+  \foreach \y/\t/\s/\g/\f/\a/\d in {0/{۳ تسلا، هر کانال}/{پیش‌تقویت‌کننده\\و کابل\\$+25\ \mathrm{dB}$}/{بهره متغیر\\$+2$ تا $+25\ \mathrm{dB}$}/{فیلتر\\$127.7\ \mathrm{MHz}$}/{۱۶ بیت\\$100\ \mathrm{MS/s}$}/{یکی از هر\\$50\times5$}, -24/{رومیزی، یک کانال}/{پیش‌تقویت‌کننده\\و کابل\\$+25\ \mathrm{dB}$}/{بهره ثابت\\$+35\ \mathrm{dB}$}/{فیلتر\\$2.1\ \mathrm{MHz}$}/{۱۴ بیت\\$125\ \mathrm{MS/s}$}/{یکی از هر\\$625\times5$}} {
+    \node[note] at (56mm,\y mm+11mm) {\t};
+    \node[p] (a) at (56mm,\y mm) {\s}; \node[p] (b) at (28mm,\y mm) {\g}; \node[p] (c) at (0,\y mm) {\f}; \node[p, draw=c4, fill=c4!8] (d) at (-28mm,\y mm) {\a}; \node[p, draw=c4, fill=c4!8] (e) at (-56mm,\y mm) {\d};
+    \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);}
+\end{tikzpicture}}
+\end{document}

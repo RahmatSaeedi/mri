@@ -1,0 +1,58 @@
+{
+  "enclosure_fault_current": {
+    "value": 342.7,
+    "unit": "A",
+    "note": "bench cabinet, line touches enclosure, protective conductor whole; resistances at 20 C",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "enclosure_touch_voltage": {
+    "value": 55.0,
+    "unit": "V",
+    "note": "same fault, enclosure to main earth terminal of the building, until disconnection",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "enclosure_voltage_open_conductor": {
+    "value": 230.0,
+    "unit": "V",
+    "note": "same fault, protective conductor broken; no current, no protection acts",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_leakage_current": {
+    "value": 0.339,
+    "unit": "mA",
+    "note": "through the filter, 4.7 nF per side, 230 V 50 Hz; no fault",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "bank_half_voltage_after_resistor_failure": {
+    "value": 1300.0,
+    "unit": "V",
+    "note": "one of the two 24 mF banks of one axis, each with its own supply, if its discharge resistor is open; self-discharge neglected",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "bank_half_voltage_one_supply_resistor_failure": {
+    "value": 2600.0,
+    "unit": "V",
+    "note": "other circuit, NOT the design: one supply across both; reached about 10 min after the resistor opened, machine on; stays after switching off",
+    "tag": "computed",
+    "source": "companion/ch64/fault_path.py",
+    "retrieved": "2026-12-24"
+  },
+  "body_example_resistance": {
+    "value": 1000.0,
+    "unit": "ohm",
+    "note": "round teaching value; 300 ohm and 100 kilohm are also met",
+    "tag": "assumed",
+    "source": "outline/plans/ch64-ledger.yml A-1402",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,20 @@
+% Closed rectangular path between the axis and the sample.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cInkB, densely dashed, line width=0.5pt] (-40mm,0) -- (46mm,0) node[right, text=cInk] {$z$};
+    \draw[c2, line width=1.8pt] (-18mm,0) rectangle (18mm,24mm);
+    \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (-4mm,0) -- (5mm,0);
+    \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (18mm,8mm) -- (18mm,15mm);
+    \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (4mm,24mm) -- (-5mm,24mm);
+    \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (-18mm,16mm) -- (-18mm,9mm);
+    \node[anchor=north] at (0,-1.5mm) {۱: روی محور، $B_z(0,z)\,\Delta z$};
+    \node[anchor=south] at (0,25.5mm) {۳: در فاصله $\rho$، $-B_z(\rho,z)\,\Delta z$};
+    \node[anchor=west, align=right] at (20mm,12mm) {۲: رو به بیرون،\\$B_\rho$ در $z+\Delta z$};
+    \node[anchor=east, align=right] at (-20mm,12mm) {۴: رو به محور،\\$B_\rho$ در $z$};
+    \draw[dimline] (-18mm,-10mm) -- (18mm,-10mm) node[midway, below, text=cInk] {$\Delta z$};
+    \draw[dimline] (-9mm,0) -- (-9mm,24mm) node[midway, right, text=cInk] {$\rho$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

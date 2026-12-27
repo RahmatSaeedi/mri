@@ -1,0 +1,17 @@
+% Chapter 38: iq
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(0,0)}]
+    \draw[->, cInkB] (-6mm,0) -- (38mm,0) node[below, font=\footnotesize] {$I$}; \draw[->, cInkB] (0,-6mm) -- (0,27mm) node[left, font=\footnotesize] {$Q$};
+    \draw[c2, line width=1.4pt, ->] (0,0) -- (26mm,15mm); \draw[cInkB, densely dashed] (26mm,15mm) -- (26mm,0); \draw[cInkB, densely dashed] (26mm,15mm) -- (0,15mm);
+    \draw[c2, line width=1.4pt, ->, densely dashed] (0,0) -- (30mm,-0.4mm); \draw[cInkB, ->] (30:20mm) arc (30:2:20mm);
+    \node[font=\footnotesize] at (26mm,-4mm) {$0.52$}; \node[font=\footnotesize, anchor=east] at (-1mm,15mm) {$0.30$}; \node[font=\footnotesize, rotate=30] at (11mm,9.5mm) {$0.6$}; \node[note, anchor=west] at (27mm,13mm) {اکنون}; \node[note, anchor=west] at (31.5mm,3.5mm) {۱۰ میکروثانیه بعد};
+  \end{scope}
+  \begin{scope}[shift={(78mm,10mm)}]
+    \node[blkB, minimum width=17mm, minimum height=10mm] (i) at (42mm,10mm) {عدد $I$}; \node[blkB, minimum width=17mm, minimum height=10mm] (q) at (42mm,-10mm) {عدد $Q$};
+    \node[blk, minimum width=20mm, minimum height=10mm] (c) at (18mm,10mm) {$\times\cos\omega_0t$}; \node[blk, minimum width=20mm, minimum height=10mm] (s) at (18mm,-10mm) {$\times\sin\omega_0t$};
+    \node[draw=cInk, circle, inner sep=2pt] (p) at (0,0) {$+$}; \draw[flow] (i) -- (c); \draw[flow] (q) -- (s); \draw[flow] (c.west) -| (p.north); \draw[flow] (s.west) -| (p.south); \draw[flow] (p.west) -- ++(-9mm,0) node[note, below, pos=0.9] {مبدل};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

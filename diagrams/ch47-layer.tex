@@ -1,0 +1,27 @@
+% Lesson d: two small layers by hand on one row of five pixels, right to left in reading order of the steps.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t/\a/\b/\c/\d/\e in {54/{ردیف ورودی}/1/1/0.6/1/1, 0/{ردیف پس از دو لایه}/1/1/0.3/1/1}{
+    \foreach \v [count=\i from 0] in {\a,\b,\c,\d,\e}{
+      \pgfmathsetmacro{\g}{100-90*\v}
+      \draw[draw=cInkB, fill=black!\g] (\i*16mm,\y mm) rectangle ++(16mm,10mm);
+      \node at (\i*16mm+8mm,\y mm+5mm) {\pgfmathparse{\g>50?1:0}\ifnum\pgfmathresult=1 \color{white}\fi $\v$};
+    }
+    \node[anchor=west] at (84mm,\y mm+5mm) {\t};
+  }
+  \foreach \y/\t/\b/\c/\d in {36/{جمع با وزن‌ها}/-0.6/0.6/-0.6, 18/{پس از صفر کردن}/0/0.6/0}{
+    \foreach \v [count=\i from 1] in {\b,\c,\d}{
+      \draw[draw=c4, fill=c4!7] (\i*16mm,\y mm) rectangle ++(16mm,10mm);
+      \node at (\i*16mm+8mm,\y mm+5mm) {$\v$};
+    }
+    \node[anchor=west] at (84mm,\y mm+5mm) {\t};
+  }
+  \draw[flow] (40mm,53.5mm) -- (40mm,46.5mm);
+  \draw[flow] (24mm,53.5mm) -- (36mm,46.5mm); \draw[flow] (56mm,53.5mm) -- (44mm,46.5mm);
+  \draw[flow] (40mm,35.5mm) -- (40mm,28.5mm);
+  \draw[flow] (40mm,17.5mm) -- (40mm,10.5mm);
+  \node[note, anchor=east] at (22mm,50mm) {$1$}; \node[note, anchor=west] at (58mm,50mm) {$1$}; \node[note, anchor=west] at (40.5mm,51.5mm) {$-2$};
+  \node[note, anchor=west] at (41mm,14mm) {$\times(-0.5)$};
+\end{tikzpicture}}
+\end{document}

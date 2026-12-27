@@ -1,0 +1,6 @@
+- {id: A-1600, chapter: 66, date: "2026-12-24", text: "Durations of all tasks of the drill sheet, the night shift and the examples are assumptions of the story."}
+- {id: A-1601, chapter: 66, date: "2026-12-24", text: "Random factors of the durations: triangular 0.7, 1, 1.8, independent; two other triangular ranges printed (0.7, 1, 1.3 and 0.8, 1, 2.5). The share up to 60 s goes from 3 to 99 per cent; no result for a real centre."}
+- {id: A-1602, chapter: 66, date: "2026-12-24", text: "Targets 60 s (out of the room) and 90 s (defibrillator, night) are the centre's own, no standard."}
+- {id: A-1603, chapter: 66, date: "2026-12-24", text: "Nuts of the bench magnet: pitch 1.25 mm, efficiency 0.2, all force on one nut; order of magnitude, no design. Forces from ch 26: 87 N attraction of one ring, 614 N repulsion of the finished magnet."}
+- {id: A-1604, chapter: 66, date: "2026-12-24", text: "Hidden failure rates 0.2, 0.3 and 0.4 per year for alarm, defibrillator and door alarm are assumptions."}
+- {id: A-1605, chapter: 66, date: "2026-12-24", text: "Night network: after the exit one person stays with the patient; the other locks (5 s), then fetches the defibrillator. A second defibrillator is 30 s away."}

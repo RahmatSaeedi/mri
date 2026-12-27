@@ -1,0 +1,14 @@
+% The two parts of the signal of the scene: opposite arrows, their difference, and what the plug leaves.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=30mm, y=1mm]
+  \tikzset{ar/.style={-{Stealth[length=2.4mm]}, line width=1.5pt}}
+  \node at (2.75,34) {لوله کامل}; \node at (0.45,34) {لوله توپی‌دار};
+  \draw[ar, c1] (1.85,24) -- (3.62,24) node[midway, above, text=cInk] {ناحیه میانی: $1.77$};
+  \draw[ar, c2] (3.62,14) -- (2.68,14) node[midway, below, text=cInk] {دو سوی آن: $0.94$};
+  \draw[ar, cInk] (1.85,14) -- (2.68,14) node[midway, below, text=cInk] {سیگنال: $0.83$};
+  \draw[cMuted, densely dashed] (3.62,24) -- (3.62,14) (1.85,24) -- (1.85,14);
+  \draw[ar, c2] (0.92,14) -- (-0.02,14) node[midway, below, text=cInk] {سیگنال: $0.94$};
+  \node[text=cInkB] at (0.45,24) {ناحیه میانی: صفر};
+\end{tikzpicture}}
+\end{document}

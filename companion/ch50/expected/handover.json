@@ -1,0 +1,74 @@
+{
+  "bench_steel_screws_ppm": {
+    "value": 863,
+    "unit": "ppm",
+    "note": "four M6x20 screws, head permeability 1.8, thread 1.2, peak to peak in the 20 cm sphere at 50 mT",
+    "tag": "computed",
+    "source": "companion/ch50",
+    "retrieved": "2026-12-24"
+  },
+  "bench_titanium_screws_ppm": {
+    "value": 0.43,
+    "unit": "ppm",
+    "note": "the same screws of titanium, susceptibility 182 ppm",
+    "tag": "computed",
+    "source": "companion/ch50",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screw_share": {
+    "value": 20,
+    "unit": "ppm",
+    "note": "share of the deviation given to the four screws",
+    "tag": "assumed",
+    "source": "choice of the group",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screw_susceptibility_limit": {
+    "value": 0.0085,
+    "unit": "",
+    "note": "largest uniform susceptibility for that share, screws in this place",
+    "tag": "computed",
+    "source": "companion/ch50",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screw_two_readings_limit": {
+    "value": 25,
+    "unit": "mg",
+    "note": "M6x20 screw, magnet cube 20 mm away: head down plus tip down; with the next limit four screws give at most 17 ppm",
+    "tag": "computed",
+    "source": "limits.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screw_lying_limit": {
+    "value": 15,
+    "unit": "mg",
+    "note": "the same screw lying, thread middle above the magnet, axis 25 mm from its centre",
+    "tag": "computed",
+    "source": "limits.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_nut_two_faces_limit": {
+    "value": 40,
+    "unit": "mg",
+    "note": "M6 brass nut, 20 mm away, sum of the readings of its two faces",
+    "tag": "computed",
+    "source": "limits.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screws_and_nuts_ppm_max": {
+    "value": 14,
+    "unit": "ppm",
+    "note": "upper bound for four titanium screws and four brass nuts that pass their limits",
+    "tag": "computed",
+    "source": "limits.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_screw_clamp_force": {
+    "value": 368,
+    "unit": "N",
+    "note": "per screw: 10 kg, factor 3, friction 0.2",
+    "tag": "computed",
+    "source": "assumed load, factor and friction",
+    "retrieved": "2026-12-24"
+  }
+}

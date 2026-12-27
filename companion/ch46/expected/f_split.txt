@@ -1,0 +1,20 @@
+ten steps of 0.1 or one step of 1: sizes 1.0 and 1.0; squares 0.10 and 1.00
+two pixels measured as 4 and 1, weight 1 on the size of their difference ->
+    (3, 2)
+round 1: difference 1.5000, copy 0.0000, memory 1.5000, pixels (3.250, 1.750)
+round 2: difference 0.7500, copy 0.2500, memory 2.0000, pixels (2.875, 2.125)
+round 3: difference 0.6250, copy 0.6250, memory 2.0000, pixels (2.812, 2.188)
+round 4: difference 0.8125, copy 0.8125, memory 2.0000, pixels (2.906, 2.094)
+round 5: difference 0.9062, copy 0.9062, memory 2.0000, pixels (2.953, 2.047)
+round 6: difference 0.9531, copy 0.9531, memory 2.0000, pixels (2.977, 2.023)
+round 7: difference 0.9766, copy 0.9766, memory 2.0000, pixels (2.988, 2.012)
+round 8: difference 0.9883, copy 0.9883, memory 2.0000, pixels (2.994, 2.006)
+round 9: difference 0.9941, copy 0.9941, memory 2.0000, pixels (2.997, 2.003)
+round 10: difference 0.9971, copy 0.9971, memory 2.0000, pixels (2.999, 2.001)
+round 11: difference 0.9985, copy 0.9985, memory 2.0000, pixels (2.999, 2.001)
+round 12: difference 0.9993, copy 0.9993, memory 2.0000, pixels (3.000, 2.000)
+spot of radius r pixels: loses 2 beta / r of its depth when all samples are
+    there; r = 1.25 and r = 5: ratio 4
+disc of radius 10, depth 1, weight 0.5, 48 x 48: inside loses 0.1013 (2 beta /
+    r = 0.1000), surroundings rise 0.0139 (2 pi r beta / their area = 0.0158);
+    depth loses 0.1152

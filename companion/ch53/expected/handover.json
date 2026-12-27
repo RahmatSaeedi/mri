@@ -1,0 +1,122 @@
+{
+  "clinical_table_design_load": {
+    "value": 250.0,
+    "unit": "kg",
+    "note": "chosen load for the board on paper",
+    "tag": "assumed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_board_sag": {
+    "value": 7.6,
+    "unit": "mm",
+    "note": "first board, two supports 1.8 m apart, 250 kg spread evenly",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_board_strength_ratio": {
+    "value": 26,
+    "unit": "",
+    "note": "lowest tensile strength of the sheet (241 MPa) over the computed skin stress, 250 kg spread evenly on two supports; no other load case",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_board_frequency_75kg": {
+    "value": 12.8,
+    "unit": "Hz",
+    "note": "first board, head in the middle, person as dead mass",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_strip_stiffness": {
+    "value": 35.0,
+    "unit": "MN/m^2",
+    "note": "vertical and sideways stiffness per metre of the two strips under the board; turning about the tunnel axis is softer",
+    "tag": "assumed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_strip_frequency_250kg": {
+    "value": 67,
+    "unit": "Hz",
+    "note": "board on strips, liner rigid",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_strip_frequency_15kg": {
+    "value": 197,
+    "unit": "Hz",
+    "note": "board on strips, liner rigid",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_shared_shift_limit": {
+    "value": 0.47,
+    "unit": "um",
+    "note": "0.1 rad between excitations, diffusion pair of ch 17",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wave_limit": {
+    "value": 36,
+    "unit": "um",
+    "note": "amplitude of the difference between the two pulses, one excitation, 3/4 k-space, 2 mm voxel, at 22 Hz only; falls as 1/f",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_strip_swing_250kg": {
+    "value": 49,
+    "unit": "Hz",
+    "note": "lowest sideways and rolling frequency, strips 50 x 25 mm, rigid liner; below the 50 Hz goal",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_support_motion_first": {
+    "value": 7.1,
+    "unit": "um",
+    "note": "allowed motion of the support, first board, one excitation, worst person, limit at its own frequency",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_support_motion_strip": {
+    "value": 18,
+    "unit": "um",
+    "note": "the same on strips, careful value (one oscillator above 45 Hz)",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_iron_weight_distance": {
+    "value": 1.75,
+    "unit": "m",
+    "note": "on the axis, from the centre: pull on an iron ball equals its weight",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stand_frequency": {
+    "value": 39,
+    "unit": "Hz",
+    "note": "75 kg on two aluminium box beams, rigid ends",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stand_deflection_20kg": {
+    "value": 56,
+    "unit": "um",
+    "note": "middle of the empty beams, 20 kg in the middle",
+    "tag": "computed",
+    "source": "companion/ch53/design.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,11 @@
+- {id: ch52-b1, kind: bullet, text: "Design low-noise PCBs in KiCad with proper shielding and grounding.", sections: [sec-ch52-a-trace, sec-ch52-b-return, sec-ch52-c-slot, sec-ch52-d-cap, sec-ch52-e-loops, sec-ch52-f-shield, sec-ch52-i-make, sec-ch52-j-answer]}
+- {id: ch52-b2, kind: bullet, text: "Assemble and inspect boards.", sections: [sec-ch52-i-make, sec-ch52-j-answer]}
+- {id: ch52-x1, kind: audit, text: "Old chapter: sheet resistance, trace current, stack-up", sections: [sec-ch52-a-trace, sec-ch52-i-make, sec-ch52-examples]}
+- {id: ch52-x2, kind: audit, text: "Old chapter: return current, image method, microstrip loop inductance", sections: [sec-ch52-b-return, sec-ch52-c-slot, sec-ch52-derivations]}
+- {id: ch52-x3, kind: audit, text: "Old chapter: single-point and multi-point ground, ground loop, analog and digital separation", sections: [sec-ch52-c-slot, sec-ch52-e-loops]}
+- {id: ch52-x4, kind: audit, text: "Old chapter: transmission lines, characteristic impedance, termination, crosstalk", sections: [sec-ch52-k-line, sec-ch52-c-slot]}
+- {id: ch52-x5, kind: audit, text: "Old chapter: power distribution, capacitors, resonance, via inductance", sections: [sec-ch52-d-cap, sec-ch52-examples]}
+- {id: ch52-x6, kind: audit, text: "Old chapter: non-magnetic parts, eddy currents, induced loops", sections: [sec-ch52-g-magnet, sec-ch52-e-loops]}
+- {id: ch52-x7, kind: audit, text: "Old chapter: Faraday cage, apertures, feed-through filters", sections: [sec-ch52-f-shield]}
+- {id: ch52-x8, kind: audit, text: "Old chapter: KiCad workflow, fabrication files", sections: [sec-ch52-i-make]}
+- {id: ch52-x9, kind: audit, text: "Old chapter: reflow, inspection, electrical test, noise budget", sections: [sec-ch52-i-make, sec-ch52-j-answer]}

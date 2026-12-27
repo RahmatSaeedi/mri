@@ -1,0 +1,8 @@
+loop of radius 25 mm, wire radius 1 mm: 1.04e-7 H; field at the centre at 500
+    A 12.6 mT
+R (Ohm)  time constant (h)  left after 1 h and 10 h
+1e-11  2.78  0.6977  0.0273
+1e-12  27.8  0.9646  0.6977
+1e-13  278  0.9964  0.9646
+readings 12.50 and 12.05 mT, 10 h apart: R = 1.02e-13 Ohm
+smallest R seen in 10 h with 0.1 %: 2.8e-15 Ohm; 1 nV at 500 A: 2e-12 Ohm

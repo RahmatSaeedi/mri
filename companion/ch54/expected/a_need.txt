@@ -1,0 +1,14 @@
+loop: area 78.5 cm2, R 13.23 ohm; wavelength 2.347 m; emf 21.0 mV per V/m
+noise -120.5 dBm in 200 kHz; one pixel (781 Hz) -144.6 dBm; line allowed
+    -154.6 dBm
+allowed: 3.48e-19 W, emf 4.29 nV, field 0.204 uV/m rms
+sender 10 W at 50 km: 0.35 mV/m, needs 64.6 dB
+sender 10 W at 5 km: 3.46 mV/m, needs 84.6 dB
+sender 55 W at 5 km: 8.12 mV/m, needs 92.0 dB
+sender 55 W at 1 km: 40.62 mV/m, needs 106.0 dB
+noise of a city (ITU, median) in 200 kHz: 8.0 uV/m; equal to coil noise at
+    10.3 uV/m
+city needs 7.8 dB for 5 % more noise; steady line 84.7 dB
+  matrix 512: allowed 0.144 uV/m, needs 87.7 dB
+  1 % instead of 5 %: allowed 0.091 uV/m, needs 91.7 dB
+  all rows in step: allowed 0.013 uV/m, needs 108.8 dB

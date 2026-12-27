@@ -1,0 +1,8 @@
+64 channels 205 MB/s = 1.64 Gbit/s; computer away for 44 ms: 9.0 MB; bench 14
+    kB
+read-out one third of the time: 68 MB/s on average, 1 Gbit/s carries 125 MB/s
+    before headers
+bench, whole scan unrolled: 64 rows x (1879 + 200) entries x 16 B = 2.1 MB;
+    one row and a loop 33 kB
+echo train at 3 T, 20 slices x 14 shots x 17 pulses of 1 us entries (2 + 16 x
+    4 ms): 296 MB unrolled for one transmit channel; stored once 96 kB

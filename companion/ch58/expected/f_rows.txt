@@ -1,0 +1,6 @@
+rows in one scan 7680; 3000 rows take 225 s; pulses in one repetition 18
+1 late row in 1000: 100 rows show none with probability 0.905; 1000: 0.368;
+    3000: 0.050
+one row 20 us late among 1000: mean 0.02 us; phase at the edge x = 80 mm 245
+    degrees
+limit 1.59 us: phase at 80 mm 19 degrees; at 100 mm 24

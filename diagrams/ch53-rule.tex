@@ -1,0 +1,15 @@
+% Natural frequency against sag under own weight.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=66mm, xmode=log, ymode=log, xmin=0.02, xmax=20, ymin=3, ymax=150, xtick={0.1,1,10}, xticklabels={$0.1$,$1$,$10$}, ytick={5,10,20,50,100}, yticklabels={$5$,$10$,$20$,$50$,$100$}, xlabel={خیز زیر وزن تخته و شخص ($\mathrm{mm}$)}, ylabel={بسامد طبیعی ($\mathrm{Hz}$)}]
+    \addplot[s1] table[col sep=comma, x=sag, y=f] {data/ch53-rule.csv};
+    \foreach \x/\y in {2.64/10.9,7.97/6.28,0.36/29.5} {\edef\q{\noexpand\fill[c5] (axis cs:\x,\y) circle (1.1mm);}\q}
+    \node[note, anchor=south west] at (axis cs:2.75,11.2) {تخته با ۷۵ کیلوگرم};
+    \node[note, anchor=south west] at (axis cs:5.2,7.4) {با ۲۵۰ کیلوگرم};
+    \node[note, anchor=south west] at (axis cs:0.38,30) {تخته خالی};
+    \draw[sLimit] (axis cs:0.02,50) -- (axis cs:0.0994,50) -- (axis cs:0.0994,3);
+    \node[note, anchor=west] at (axis cs:0.105,4.2) {برای $50\ \mathrm{Hz}$: خیز $0.1\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

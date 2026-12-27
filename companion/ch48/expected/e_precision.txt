@@ -1,0 +1,7 @@
+noise of one part of a pixel: 0.0602 of water
+single precision: 9.8e-08, 614493 times smaller than the noise
+16 bits: error 2.6e-05, share of the noise 0.0004, noise grows by 0.00 %
+12 bits: error 4.1e-04, share of the noise 0.0068, noise grows by 0.00 %
+10 bits: error 1.7e-03, share of the noise 0.0276, noise grows by 0.04 %
+ 8 bits: error 6.8e-03, share of the noise 0.1128, noise grows by 0.63 %
+ 6 bits: error 2.7e-02, share of the noise 0.4511, noise grows by 9.70 %

@@ -1,0 +1,19 @@
+bench, 90 deg every 0.1 s: Mz before each later pulse 0.0328
+white 3 T, TR 10 ms: E1 0.98817, Ernst 8.82 deg, small-angle 8.84, S 0.0772,
+    S(90) 0.0118
+grey 3 T, TR 10 ms: E1 0.99251, Ernst 7.02 deg, small-angle 7.03, S 0.0613,
+    S(90) 0.0075
+15 deg, white: Mz steady 0.2601 = 0.2601; a = 0.95449; 1/e after 21.5 pulses,
+    1 % after 99
+white 0.0772, grey 0.0597 at the Ernst angle of white
+equal M0: at the Ernst angle of white difference 0.226 of white, 0.850 of the
+    largest, which is at 13.7 deg; there white 0.0702 (0.910), grey 0.0497
+M0 as water content 0.70, 0.82: at the Ernst angle of white difference 0.093
+    of white, 0.576 of the largest, which is at 16.6 deg; there white 0.0637
+    (0.826), grey 0.0438
+TR (ms)   E1     Ernst    S      S/sqrt(TR) x sqrt(2 T1), T1 = 840 ms
+    5    0.9941     6.2   0.0546     1.000
+   10    0.9882     8.8   0.0772     1.000
+   50    0.9422    19.6   0.1725     1.000
+  200    0.7881    38.0   0.3442     0.998
+ 2000    0.0925    84.7   0.9114     0.835

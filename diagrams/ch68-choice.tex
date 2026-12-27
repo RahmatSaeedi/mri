@@ -1,0 +1,20 @@
+% Chapter 68: four questions for each part
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[blk, minimum width=72mm] (q0) at (88,0) {آیا خرابی آن به انسان آسیب می‌زند،\\یا قانون یا سازنده فاصله‌ای تعیین کرده است؟}; \node[blkWarn, minimum width=52mm] (a0) at (6,0) {همان فاصله؛ پرسش‌های بعد\\فقط برای زودتر اقدام کردن};
+  \draw[flow] (q0) -- node[above, font=\footnotesize] {بله} (a0);
+  \node[blk, minimum width=72mm] (q1) at (88,-18) {آیا خرابی آن نهفته می‌ماند؟}; \node[blkB, minimum width=52mm] (a1) at (6,-18) {آزمون در فاصله معین};
+  \draw[flow] (q1) -- node[above, font=\footnotesize] {بله} (a1);
+  \draw[flow] (q0) -- node[right, font=\footnotesize] {نه} (q1);
+  \node[blk, minimum width=72mm] (q2) at (88,-36) {آیا پیش از خرابی نشانه‌ای می‌دهد؟}; \node[blkC, minimum width=52mm] (a2) at (6,-36) {بازدید یا پایش، سپس تعویض};
+  \draw[flow] (q2) -- node[above, font=\footnotesize] {بله} (a2);
+  \draw[flow] (q1) -- node[right, font=\footnotesize] {نه} (q2);
+  \node[blk, minimum width=72mm] (q3) at (88,-54) {آیا نرخ خرابی آن با سن زیاد می‌شود،\\و تعویض پیش از خرابی ساعت کمتری می‌گیرد؟}; \node[blkA, minimum width=52mm] (a3) at (6,-54) {تعویض در سن معین};
+  \draw[flow] (q3) -- node[above, font=\footnotesize] {بله} (a3);
+  \draw[flow] (q2) -- node[right, font=\footnotesize] {نه} (q3);
+  \node[blk, minimum width=72mm] (q4) at (88,-72) {چهار بار «نه»}; \node[blkD, minimum width=52mm] (a4) at (6,-72) {تعویض پس از خرابی،\\با قطعه یدکی در مرکز};
+  \draw[flow] (q4) -- (a4);
+  \draw[flow] (q3) -- node[right, font=\footnotesize] {نه} (q4);
+\end{tikzpicture}}
+\end{document}

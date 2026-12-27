@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Build every edition of the book, in the right order, and check the results.
 
-    python tools/build_all.py                     # the whole pipeline (about 1-1.5 h)
+    python tools/build_all.py                     # the whole pipeline (minutes for a small book,
+                                                  # 1-1.5 h for a 2,900-page one)
     python tools/build_all.py --kindle-previewer  # + Amazon's own conversion check (+1 h)
     python tools/build_all.py --skip-render       # only the Kindle edition, cover and checks
 
 Steps (docs/BUILD.md explains each one):
   1. check the toolchain                     tools/check_env.py
+     and the sources, book-wide              tools/check_book.py
   2. figures whose .tex changed -> PDF + SVG tools/build_diagrams.py
+     (and the cover, if cover/cover.pdf|png is missing: tools/build_cover.py)
   3. HTML site + PDF + EPUB in ONE render    quarto render
      (the project post-render hook runs tools/fix_epub.py on the EPUB)
   4. Kindle edition                          tools/build_kindle_epub.py
@@ -24,6 +27,7 @@ from __future__ import annotations
 import argparse
 import glob
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -34,9 +38,11 @@ TOOLS = os.path.join(ROOT, "tools")
 BOOK = os.path.join(ROOT, "_book")
 sys.path.insert(0, TOOLS)
 import check_env  # noqa: E402
+import check_glyphs  # noqa: E402
 
 PY = sys.executable
 TIMES: list[tuple[str, float]] = []
+WARNINGS: list[str] = []
 
 
 def step(title: str) -> float:
@@ -56,9 +62,16 @@ def run(cmd: list[str], env: dict) -> None:
         sys.exit(f"build_all: `{' '.join(cmd)}` failed (exit {code}) -- see the output above")
 
 
+def figure_data(tex: str) -> list[str]:
+    """The data files (diagrams/data/*.csv, ...) that a figure source reads."""
+    with open(tex, encoding="utf-8") as fh:
+        names = re.findall(r"data/[\w./-]+\.(?:csv|dat|txt|tex)", fh.read())
+    return [p for p in (os.path.join(ROOT, "diagrams", n) for n in set(names)) if os.path.exists(p)]
+
+
 def stale_figures() -> list[str]:
-    """Figures whose PDF or SVG is missing or older than their .tex source, or
-    whose PDF was never cropped.
+    """Figures whose PDF or SVG is missing or older than their .tex source
+    or than a data file it reads, or whose PDF was never cropped.
 
     The last case is what an interrupted build_diagrams.py leaves behind: a
     fresh lualatex PDF (newer than the .tex, so dates look fine) that is still
@@ -71,7 +84,7 @@ def stale_figures() -> list[str]:
         base = os.path.splitext(os.path.basename(tex))[0]
         if base.startswith("_"):
             continue
-        src = os.path.getmtime(tex)
+        src = max(os.path.getmtime(f) for f in [tex] + figure_data(tex))
         for ext in (".pdf", ".svg"):
             built = os.path.join(ROOT, "diagrams", base + ext)
             if not os.path.exists(built) or os.path.getmtime(built) < src:
@@ -116,9 +129,11 @@ def main() -> int:
         except (AttributeError, OSError, ValueError):
             pass
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--force-diagrams", action="store_true", help="rebuild all 228 figures")
+    ap.add_argument("--force-diagrams", action="store_true", help="rebuild every figure")
     ap.add_argument("--skip-render", action="store_true",
                     help="reuse the HTML/PDF/EPUB already in _book/")
+    ap.add_argument("--no-checks", action="store_true",
+                    help="skip the book-wide source checks (tools/check_book.py)")
     ap.add_argument("--no-kindle", action="store_true", help="skip the Kindle edition and cover")
     ap.add_argument("--no-verify", action="store_true", help="skip epubcheck and the audits")
     ap.add_argument("--kindle-previewer", action="store_true",
@@ -138,6 +153,11 @@ def main() -> int:
                  "python tools/verify_epub.py --install-tools   (or pass --no-verify)")
     done("toolchain", t0)
 
+    if not args.no_checks:
+        t0 = step("1/7 sources (tools/check_book.py)")
+        run([PY, "tools/check_book.py"], env)
+        done("source checks", t0)
+
     if not args.skip_render:
         t0 = step("2/7 figures (diagrams/*.tex -> PDF + SVG)")
         if args.force_diagrams:
@@ -152,6 +172,9 @@ def main() -> int:
             else:
                 for base in todo:
                     run([PY, "tools/build_diagrams.py", base], env)
+        import build_cover
+        if build_cover.missing():
+            run([PY, "tools/build_cover.py"], env)
         done("figures", t0)
 
         t0 = step("3/7 quarto render (HTML + PDF + EPUB)")
@@ -159,10 +182,19 @@ def main() -> int:
             sys.exit("build_all: _book/ is in use by another program, so Quarto could not "
                      "replace it. Close Explorer windows, terminals that are cd'ed into "
                      "_book/ and PDF/EPUB viewers showing a file from it, then retry.")
-        run(["quarto", "render"], env)
+        from draft import acquire_lock, release_lock   # shared .render.lock
+        acquire_lock()
+        try:
+            run(["quarto", "render"], env)
+        finally:
+            release_lock()
         for pattern in ("index.html", "*.pdf", "*.epub"):
             if not glob.glob(os.path.join(BOOK, pattern)):
                 sys.exit(f"build_all: quarto render produced no _book/{pattern}")
+        lost = check_glyphs.collect(ROOT, os.path.join(ROOT, "_drafts", "book.log"))
+        if lost:
+            WARNINGS.append(f"{lost} character(s) are missing from the printed pages"
+                            if lost > 0 else "lost characters NOT CHECKED: LaTeX left no log")
         done("quarto render", t0)
 
     if not args.no_kindle:
@@ -179,10 +211,11 @@ def main() -> int:
         if not args.no_kindle:
             run([PY, "tools/kindle_audit.py", "-q"], env)
             if args.kindle_previewer:
-                # the Kindle edition only: Previewer chews on the main EPUB's
-                # ~40,000 MathML expressions for hours without finishing
-                run([PY, "tools/verify_epub.py", "--previewer-only",
-                     os.path.join("_book", "MRI-kindle.epub")], env)
+                # the Kindle edition only: on a math-heavy book Previewer chews
+                # on the main EPUB's MathML for hours without finishing
+                for kindle in sorted(glob.glob(os.path.join(BOOK, "*-kindle.epub"))):
+                    run([PY, "tools/verify_epub.py", "--previewer-only",
+                         os.path.relpath(kindle, ROOT)], env)
         done("validation", t0)
 
     step("7/7 git working tree")
@@ -204,6 +237,8 @@ def main() -> int:
                        glob.glob(os.path.join(BOOK, "kindle-preview", "*.kpf"))):
         if path.endswith((".pdf", ".epub", ".jpg", ".tif", ".kpf")) or path.endswith("index.html"):
             print(f"  {os.path.getsize(path) / 2**20:7.1f} MB  {os.path.relpath(path, ROOT)}")
+    for line in WARNINGS:
+        print(f"\nWARNING: {line}")
     print("\n=== time ===")
     for title, secs in TIMES:
         print(f"  {title:16s} {secs / 60:6.1f} min")

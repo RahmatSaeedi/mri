@@ -1,0 +1,56 @@
+8: 8 loops, SNR over the centre: 4 cm 1.13, 2 cm 1.27
+   LR2          mean 1.146 max 1.90 centre 1.10 4 cm 1.17 2 cm 1.17
+   AP2          mean 1.014 max 1.32 centre 1.00 4 cm 1.01 2 cm 1.02
+16: 16 loops, SNR over the centre: 4 cm 1.45, 2 cm 1.99
+   LR2          mean 1.035 max 1.50 centre 1.02 4 cm 1.03 2 cm 1.04
+   LR4          mean 2.672 max 6.68 centre 3.95 4 cm 3.56 2 cm 2.48
+32: 32 loops, SNR over the centre: 4 cm 1.69, 2 cm 2.91
+   LR2          mean 1.009 max 1.10 centre 1.01 4 cm 1.01 2 cm 1.01
+   LR3          mean 1.121 max 1.50 centre 1.25 4 cm 1.14 2 cm 1.12
+   LR4          mean 1.591 max 2.90 centre 2.08 4 cm 1.77 2 cm 1.55
+   AP2          mean 1.000 max 1.00 centre 1.00 4 cm 1.00 2 cm 1.00
+   AP3          mean 1.010 max 1.06 centre 1.03 4 cm 1.01 2 cm 1.01
+   AP4          mean 1.077 max 1.30 centre 1.15 4 cm 1.09 2 cm 1.06
+   2x2          mean 1.009 max 1.10 centre 1.01 4 cm 1.01 2 cm 1.01
+   2x2 shifted  mean 1.003 max 1.04 centre 1.00 4 cm 1.00 2 cm 1.00
+   2x2 other way mean 1.009 max 1.10 centre 1.01 4 cm 1.01 2 cm 1.01
+   3x3          mean 1.155 max 1.56 centre 1.37 4 cm 1.17 2 cm 1.15
+   3x3 shifted  mean 1.112 max 1.36 centre 1.28 4 cm 1.11 2 cm 1.10
+64: 64 loops, SNR over the centre: 4 cm 1.81, 2 cm 3.73
+   LR2          mean 1.003 max 1.01 centre 1.01 4 cm 1.00 2 cm 1.00
+   LR3          mean 1.059 max 1.24 centre 1.19 4 cm 1.08 2 cm 1.05
+   LR4          mean 1.287 max 2.00 centre 1.78 4 cm 1.40 2 cm 1.22
+   AP2          mean 1.000 max 1.00 centre 1.00 4 cm 1.00 2 cm 1.00
+   AP3          mean 1.004 max 1.02 centre 1.01 4 cm 1.00 2 cm 1.00
+   AP4          mean 1.035 max 1.17 centre 1.10 4 cm 1.04 2 cm 1.02
+   2x2          mean 1.003 max 1.01 centre 1.01 4 cm 1.00 2 cm 1.00
+   2x2 shifted  mean 1.000 max 1.00 centre 1.00 4 cm 1.00 2 cm 1.00
+   2x2 other way mean 1.003 max 1.01 centre 1.01 4 cm 1.00 2 cm 1.00
+   3x3          mean 1.070 max 1.32 centre 1.23 4 cm 1.09 2 cm 1.06
+   3x3 shifted  mean 1.047 max 1.24 centre 1.17 4 cm 1.06 2 cm 1.04
+64 open below: 53 loops, SNR over the centre: 4 cm 1.76, 2 cm 3.48
+   LR2          mean 1.003 max 1.02 centre 1.01 4 cm 1.00 2 cm 1.00
+   LR4          mean 1.362 max 2.27 centre 1.85 4 cm 1.50 2 cm 1.30
+64 over 32 loops at the centre, LR4: 1.17
+64 over 32 loops at the centre, AP4: 1.04 (measured in the brain of a
+    volunteer, front-back: 1.2)
+field of view 168 mm, head 150 mm wide, 32 loops, LR2: centre 1.002, max 1.05
+field of view 168 mm, head 150 mm wide, 64 loops, LR2: centre 1.001, max 1.00
+field of view 168 mm, head 168 mm wide, 32 loops, LR2: centre 1.005, max 1.07
+field of view 168 mm, head 168 mm wide, 64 loops, LR2: centre 1.002, max 1.01
+tissue 3 mm outside a field of view of 150 mm, R 2, 32 loops: 0.82 of its
+    signal 3 mm from the middle, 0.05 near the other edge
+tissue 5 mm outside a field of view of 150 mm, R 2, 32 loops: 0.90 of its
+    signal 5 mm from the middle, 0.05 near the other edge
+tissue 8 mm outside a field of view of 150 mm, R 2, 32 loops: 1.04 of its
+    signal 8 mm from the middle, 0.07 near the other edge
+tissue 3 mm outside a field of view of 150 mm, R 2, 64 loops: 0.78 of its
+    signal 3 mm from the middle, 0.02 near the other edge
+tissue 5 mm outside a field of view of 150 mm, R 2, 64 loops: 0.87 of its
+    signal 5 mm from the middle, 0.03 near the other edge
+tissue 8 mm outside a field of view of 150 mm, R 2, 64 loops: 1.02 of its
+    signal 8 mm from the middle, 0.03 near the other edge
+kappa: thermal limit at the centre of the ball, 32 loops without noise of
+    their own, 3 T, 310 K: 101
+kappa: 32 loops, 2 cm over centre 3.33 in the ball, 2.91 in the head: centre
+    68 to 78; used 65

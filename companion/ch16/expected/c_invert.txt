@@ -1,0 +1,11 @@
+CSF 3 T: null at TR infinite 2981, TR 9000 2481, with train 2462, inversion 95
+    % 2377 ms
+fat 3 T: 263, 1.5 T 201, 0.55 T 132, 50 mT 90 ms
+CSF at 50 mT: TR 9000 2253, TR 6000 1898 ms
+FLAIR (120 degree train, inversion 95 %): white 0.156  grey 0.183  CSF 0.001
+    fat 0.213  lesion 0.236
+same without preparation, TR 9000: white 0.176  grey 0.271  CSF 0.719  fat
+    0.214  lesion 0.343
+CSF left if the inversion is perfect but TI stays: 0.0178; if 90 %: 0.0190
+STIR 3 T TR 4000 TI 263 TE 50: white -0.155  grey -0.275  CSF -0.459  fat
+    0.000  lesion -0.314

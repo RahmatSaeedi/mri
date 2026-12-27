@@ -1,0 +1,10 @@
+force 9.274e-21 N, mass 1.791e-25 kg, acceleration 5.178e+04 m/s^2
+time in the magnet 53.0 us; splitting 2 * a t^2 / 2 = 0.146 mm
+angle   0 deg: P(+) = 1.0000
+angle  10 deg: P(+) = 0.9924
+angle  45 deg: P(+) = 0.8536
+angle  60 deg: P(+) = 0.7500
+angle  90 deg: P(+) = 0.5000
+angle 120 deg: P(+) = 0.2500
+angle 180 deg: P(+) = 0.0000
+proton moment gamma hbar/2 = 1.4106e-26 J/T

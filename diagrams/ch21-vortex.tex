@@ -1,0 +1,23 @@
+% Vortices seen along the field: force of the current and pinning at defects.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, fill=cFill] (0,0) rectangle (92mm,40mm);
+  \foreach \i/\j in {1/1,3/0,5/2,2/2} \fill[c5!30] ({12mm+\i*13mm-mod(\j,2)*6.5mm},{7mm+\j*11.3mm}) ellipse (5.2mm and 4.4mm);
+  \foreach \j in {0,1,2} \foreach \i in {0,1,...,5} {
+    \pgfmathsetmacro\xx{12+\i*13-mod(\j,2)*6.5}
+    \pgfmathsetmacro\yy{7+\j*11.3}
+    \draw[c1, line width=0.7pt, ->] (\xx mm+2.9mm,\yy mm) arc (0:330:2.9mm);
+    \fill[c1] (\xx mm,\yy mm) circle (0.9mm);
+  }
+  \draw[flow, c2, line width=1.4pt] (-26mm,20mm) -- (-4mm,20mm);
+  \node[anchor=south] at (-15mm,21mm) {جهت جریان};
+  \draw[flow, line width=1.4pt] (103mm,34mm) -- (103mm,8mm);
+  \node[anchor=west, align=center] at (105mm,21mm) {نیروی جریان\\بر گردابه‌ها};
+  \draw[flowinfo] (25mm,-6mm) -- (24.5mm,-1mm) -- (19.5mm,14.5mm);
+  \node[anchor=north] at (25mm,-6mm) {گردابه در محل نقص};
+  \draw[flowinfo] (75mm,-6mm) -- (74.8mm,5mm);
+  \node[anchor=north] at (75mm,-6mm) {هسته گردابه};
+  \node[anchor=south] at (46mm,41mm) {میدان عمود بر صفحه و به سوی خواننده};
+\end{tikzpicture}}
+\end{document}

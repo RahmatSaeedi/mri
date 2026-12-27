@@ -1,0 +1,12 @@
+% Likelihood of A for four magnitudes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=60mm, xmin=0, xmax=32, ymin=0, ymax=1.18, xtick={0,5,12.2,17,25,30}, xticklabels={$0$,$5$,$12.2$,$17$,$25$,$30$}, ytick={0,1}, xlabel={مقدار فرضی سیگنال $A$ (واحد گیرنده)}, ylabel={درست‌نمایی، نسبت به بیشینه}]
+    \addplot[s4, solid] table[col sep=comma, x=a, y=rice] {data/ch06-likelihood.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=gauss] {data/ch06-likelihood.csv};
+    \draw[c4, densely dotted, line width=0.9pt] (axis cs:12.22,0) -- (axis cs:12.22,1); \draw[c2, densely dotted, line width=0.9pt] (axis cs:17,0) -- (axis cs:17,1);
+    \node[anchor=south east] at (axis cs:12.2,1.02) {با توزیع رایس}; \node[anchor=south west] at (axis cs:16.6,1.02) {با فرض نادرست گاوسی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

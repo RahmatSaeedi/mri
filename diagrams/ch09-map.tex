@@ -1,0 +1,14 @@
+% Chapter 9 map: from one spin to many spins to a pair, and what each step answers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=33mm, minimum height=25mm] (a) at (57mm,0) {یک اسپین\\{\footnotesize\color{cInkB}نتیجه‌ها، حالت، جهت}};
+  \node[blkB, minimum width=33mm, minimum height=25mm] (b) at (19mm,0) {یک اسپین در میدان\\{\footnotesize\color{cInkB}حرکت تقدیمی، پالس}};
+  \node[blkD, minimum width=33mm, minimum height=25mm] (c) at (-19mm,0) {بسیاری از اسپین‌ها\\{\footnotesize\color{cInkB}ماتریس چگالی،}\\{\footnotesize\color{cInkB}بردار قطبش}};
+  \node[blkC, minimum width=33mm, minimum height=25mm] (d) at (-57mm,0) {دو اسپین با هم\\{\footnotesize\color{cInkB}حالت مشترک}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[blk, minimum width=33mm] (e) at (-19mm,-27mm) {نمونه ۱ و نمونه ۲};
+  \node[blk, minimum width=33mm] (f) at (-57mm,-27mm) {نمونه ۳};
+  \draw[flowinfo] (c) -- (e); \draw[flowinfo] (d) -- (f);
+\end{tikzpicture}}
+\end{document}

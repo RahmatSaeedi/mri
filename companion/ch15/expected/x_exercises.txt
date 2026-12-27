@@ -1,0 +1,26 @@
+1) T 0.7806 ms, peak 45.00 mT/m, ramp 0.2250, flat 0.3306 | bench T 2.8333 ms,
+    peak 10.00 mT/m, ramp 0.3333, flat 2.1667
+2) pixel 0.8 mm: kmax 625, area 14.68; T 0.5512 ms, peak 45.00 mT/m, ramp
+    0.2250, flat 0.1012
+3) 240 mm, 320, 300 Hz/px: dt 10.42 us, T 3.33 ms, G 9.39, kmax 667, fat 1.45
+    px, ramp 0.047 ms, prephase area 15.88
+4) 96 lines, 0.7 ms: 67.2 ms, 14.88 Hz/px, 217 Hz 14.6 px; two shots half
+5) swing 80 mT/m at 200 LR: ts .4, load 1.789; needed ts 1.00 ms, slew 80; r =
+    10 cm: 0.526
+6) slope 4 rad/m at 20 mT/m: delay 0.374 us; ghost at 8 cm 0.159
+7) spiral 200 mm, 2.5 mm: turns 40, length 25133, 1 arm 36.3 ms; formula one
+    arm 36.31
+     4 arms: 9.14 ms, end 21.7 mT/m; formula 9.08
+     5 arms: 7.34 ms, end 21.7 mT/m; formula 7.26
+     6 arms: 6.13 ms, end 21.7 mT/m; formula 6.05
+     7 arms: 5.27 ms, end 21.7 mT/m; formula 5.19
+     8 arms: 4.63 ms, end 21.7 mT/m; formula 4.54
+8) slab 160 mm, 1 mm, 192 lines, TR 8 ms: 246 s; SNR against one 1 mm slice
+    sqrt(160) 12.6
+9) volt: L 0.7 mH, 600 A, 45 mT/m at 200: rise 0.225 ms, 1867 V, plus 0.1 ohm
+    60 V
+10) 192 mm, 3 mm: area 7.829, T 0.5733 ms, peak 20.00 mT/m, ramp 0.1818, flat
+    0.2096, 64 lines 36.7 ms, 25 Hz 0.92 px, dt 6.12, nerve LR 0.940
+   self-test +-20 at 100 LR: 0.895
+   self-test +-20 at 100 AP: 1.118
+11) shift of the echo: 20 us late at 100 kHz: 2 samples

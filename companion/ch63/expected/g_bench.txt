@@ -1,0 +1,16 @@
+cube centres: largest distance to the x axis 0.222, half length 0.264; side
+    0.012
+ 0.5 cm from a cube face: 203.2 mT, 72.99 T/m; steel ball 459.90 weights, rod
+    N .02 1622.253, saturated 1622.3, titanium 0.04814
+ 1.0 cm from a cube face: 58.0 mT, 11.36 T/m; steel ball 20.44 weights, rod N
+    .02 252.443, saturated 252.4, titanium 0.00214
+ 2.0 cm from a cube face: 16.4 mT, 1.35 T/m; steel ball 0.69 weights, rod N
+    .02 11.492, saturated 30.1, titanium 0.00007
+ 5.0 cm from a cube face: 4.1 mT, 0.12 T/m; steel ball 0.01 weights, rod N .02
+    0.250, saturated 2.6, titanium 0.00000
+10.0 cm from a cube face: 1.6 mT, 0.02 T/m; steel ball 0.00 weights, rod N .02
+    0.018, saturated 0.5, titanium 0.00000
+20.0 cm from a cube face: 0.6 mT, 0.01 T/m; steel ball 0.00 weights, rod N .02
+    0.002, saturated 0.1, titanium 0.00000
+30.0 cm from a cube face: 0.3 mT, 0.00 T/m; steel ball 0.00 weights, rod N .02
+    0.000, saturated 0.0, titanium 0.00000

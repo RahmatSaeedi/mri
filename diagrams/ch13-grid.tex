@@ -1,0 +1,25 @@
+% Timing of one excitation and the line of k-space that it samples.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=9.5mm, y=1mm]
+    \foreach \y/\l in {34/{RF}, 16/{$G_y$}, -4/{$G_x$}, -22/{گیرنده}}{ \draw[cRule] (0,\y) -- (6.6,\y); \node[left] at (0,\y) {\l};}
+    \draw[c2, line width=2.4pt] (0.4,34) -- (0.4,43);
+    \foreach \a in {-7,-4.7,-2.3,2.3,7} \draw[cRule, line width=0.8pt] (1,16) -- (1.15,{16+\a}) -- (1.95,{16+\a}) -- (2.1,16);
+    \draw[c3, line width=1.6pt] (1,16) -- (1.15,20.7) -- (1.95,20.7) -- (2.1,16);
+    \draw[c3, line width=1.6pt, fill=c3!18] (1,-4) -- (1.15,-12.8) -- (1.95,-12.8) -- (2.1,-4);
+    \draw[c3, line width=1.6pt, fill=c3!18] (2.6,-4) -- (2.75,1) -- (5.95,1) -- (6.1,-4);
+    \draw[c4, line width=1.2pt, fill=c4!18] (2.75,-22) rectangle (5.95,-16);
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (0,-30) -- (6.8,-30) node[below, text=cInkB] {$t$};
+    \draw[densely dashed, cInkB] (4.35,-30) -- (4.35,40); \node[above] at (4.35,40) {اکو};
+  \end{scope}
+  \begin{scope}[xshift=101mm, yshift=6mm]
+    \foreach \j in {-4,...,3} \foreach \i in {-4,...,3} \fill[cMuted] (\i*6mm,\j*6mm) circle (0.55mm);
+    \draw[-{Stealth[length=2mm]}, cInkB] (-28mm,0) -- (29mm,0) node[right, text=cInk] {$k_x$};
+    \draw[-{Stealth[length=2mm]}, cInkB] (0,-29mm) -- (0,27mm) node[above, text=cInk] {$k_y$};
+    \draw[-{Stealth[length=2.4mm]}, c3, line width=1.4pt] (0,0) -- (-24mm,12mm);
+    \draw[-{Stealth[length=2.4mm]}, c4, line width=1.6pt] (-24mm,12mm) -- (22mm,12mm);
+    \foreach \i in {-4,...,3} \fill[c4] (\i*6mm,12mm) circle (1.1mm);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

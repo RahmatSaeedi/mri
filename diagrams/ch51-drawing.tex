@@ -1,0 +1,19 @@
+% Position zone and dimensions from one face.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(88mm,0)}]
+    \draw[c1, line width=1pt, fill=c1!12] (0,0) circle (14.14mm); \draw[c2, line width=1pt, dash pattern=on 5pt off 2pt] (-10mm,-10mm) rectangle (10mm,10mm);
+    \fill[cInk] (0,0) circle (0.7mm); \draw[->, cInkB, line width=0.6pt] (0,0) -- (9.8mm,9.8mm); \node[text=cInk, font=\footnotesize, anchor=north west] at (1mm,4mm) {$0.14$};
+    \draw[->, cInkB, line width=0.6pt] (0,0) -- (-10mm,0); \node[text=cInk, font=\footnotesize, anchor=south] at (-5mm,0) {$0.10$};
+    \node[text=cInk] at (0,-21mm) {محدوده محور سوراخ};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \foreach \x in {0,10,20,30} {\draw[cInkB, line width=0.6pt, fill=cFill] (\x mm,-5mm) rectangle ++(10mm,10mm);}
+    \draw[c5, line width=1.2pt] (0,-14mm) -- (0,17mm); \node[text=cInk, font=\footnotesize, anchor=south] at (0,17mm) {سطح مبنا};
+    \foreach \x in {0,10,20,30} {\draw[dimline] (\x mm,9mm) -- ++(10mm,0);} \node[text=cInk, font=\footnotesize, anchor=west] at (42mm,9mm) {زنجیره‌ای};
+    \foreach \x/\y in {10/-7.5,20/-9.5,30/-11.5,40/-13.5} {\draw[dimline] (0,\y mm) -- (\x mm,\y mm);} \node[text=cInk, font=\footnotesize, anchor=west] at (42mm,-11mm) {از مبنا};
+    \node[text=cInk] at (22mm,-21mm) {دو روش نوشتن اندازه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

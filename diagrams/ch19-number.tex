@@ -1,0 +1,13 @@
+% Signal of a voxel of 100 Hz: exact, 10 even, 100 random spins.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=60mm, xmin=0, xmax=160, ymin=0, ymax=1.03, xtick={0,40,80,120,160}, ytick={0,0.5,1}, xlabel={زمان ($\mathrm{ms}$)}, ylabel={سیگنال وکسل}]
+    \addplot[s4] table[col sep=comma, x=t, y=random] {data/ch19-number.csv};
+    \addplot[s2, solid] table[col sep=comma, x=t, y=ten] {data/ch19-number.csv};
+    \addplot[s1, solid, draw=cInk] table[col sep=comma, x=t, y=exact] {data/ch19-number.csv};
+    \node[anchor=west] at (axis cs:103,0.36) {۱۰ اسپین با فاصله یکسان}; \node[anchor=west] at (axis cs:17,0.72) {جواب درست (سیاه)}; \draw[cInkB] (axis cs:17,0.72) -- (axis cs:5,0.66);
+    \node[anchor=south] at (axis cs:58,0.19) {۱۰۰ اسپین با جای تصادفی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

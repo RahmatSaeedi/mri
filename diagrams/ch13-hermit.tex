@@ -1,0 +1,16 @@
+% Pairs of points mirrored about the centre of k-space.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c4!10] (-32mm,-33mm) rectangle (30mm,4mm);
+  \foreach \j in {-4,...,3} \foreach \i in {-4,...,3} \fill[cMuted] (\i*7.5mm,\j*7.5mm+0mm) circle (0.6mm);
+  \draw[-{Stealth[length=2mm]}, cInkB] (-34mm,0) -- (38mm,0) node[right, text=cInk] {$k_x$};
+  \draw[-{Stealth[length=2mm]}, cInkB] (0,-33mm) -- (0,34mm) node[above, text=cInk] {$k_y$};
+  \draw[densely dashed, cInkB] (15mm,15mm) -- (-15mm,-15mm);
+  \draw[-{Stealth[length=2.6mm]}, c4, line width=1.6pt] (15mm,15mm) -- ++(16.3:9mm); \fill[c4] (15mm,15mm) circle (1mm);
+  \draw[-{Stealth[length=2.6mm]}, c2, line width=1.6pt] (-15mm,-15mm) -- ++(-16.3:10mm); \fill[c2] (-15mm,-15mm) circle (1mm);
+  \node[anchor=west] at (25mm,18.3mm) {$s(\mathbf k)=\overline{s(-\mathbf k)}$};
+  \node[anchor=east] at (-32mm,-15mm) {$s(-\mathbf k)$};
+  \node[anchor=west] at (41mm,7mm) {محاسبه می‌شود}; \node[anchor=west] at (41mm,-15mm) {خوانده می‌شود};
+\end{tikzpicture}}
+\end{document}

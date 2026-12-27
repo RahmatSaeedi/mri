@@ -1,0 +1,16 @@
+% Chapter 43: grid
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i in {0,...,3} \foreach \j in {0,1,2} \draw[draw=cInkB] (\i*12mm-6mm,-\j*30mm-15mm) rectangle +(12mm,30mm);
+  \fill[c2!35, draw=c2, line width=1pt] (30mm,-75mm) rectangle +(12mm,30mm);
+  \foreach \i in {0,...,3} \foreach \j in {0,1,2} \fill[cInk] (\i*12mm,-\j*30mm) circle (.6mm);
+  \foreach \i in {0,...,3} \node[note] at (\i*12mm,19mm) {$\i$}; \foreach \j in {0,1,2} \node[note] at (-10mm,-\j*30mm) {$\j$};
+  \node[note] at (18mm,24.5mm) {شماره ستون $i$}; \node[note, rotate=90] at (-15.5mm,-30mm) {شماره سطر $j$};
+  \draw[flow, draw=c1, line width=1.2pt] (0,0) -- (36mm,0); \draw[flow, draw=c3, line width=1.2pt] (36mm,0) -- (36mm,-60mm);
+  \node[fill=white, inner sep=1pt, font=\footnotesize] at (18mm,-5mm) {سه گام $2\ \mathrm{mm}$}; \node[fill=white, inner sep=1pt, font=\footnotesize, anchor=west] at (43mm,-28mm) {دو گام $5\ \mathrm{mm}$};
+  \draw[flowinfo] (62mm,8mm) node[anchor=west, note, align=center] {مرکز نخستین پیکسل\\$(-3,\,-5,\,20)\ \mathrm{mm}$} -- (54mm,8mm) -- (.9mm,.9mm);
+  \node[anchor=west, note] at (43mm,-60mm) {$(3,\,5,\,20)\ \mathrm{mm}$};
+  \draw[flow] (66mm,-40mm) -- +(14mm,0) node[anchor=west] {$x$، چپ بیمار}; \draw[flow] (66mm,-40mm) -- +(0,-12mm) node[anchor=north] {$y$، پشت بیمار};
+\end{tikzpicture}}
+\end{document}

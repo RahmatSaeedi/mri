@@ -1,0 +1,16 @@
+% Numerical ankle, two positions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0, anchor=south west] at (60mm,0mm) {\includegraphics[width=56mm]{data/ch73-ankle-first.png}};
+  \node[align=center, anchor=north, text width=59mm] at (88mm,-1.5mm) {تصویر نخست، وضع نخست پا};
+  \draw[->, c2, line width=1pt] (71.27mm,17.46mm) -- (77.06mm,20.07mm);
+  \draw[->, c1, line width=1.2pt] (105mm,35mm) -- (105mm,48mm);
+  \node[text=white, anchor=west, inner sep=1.5pt] at (105mm,42mm) {$B_0$};
+  \node[inner sep=0, anchor=south west] at (0mm,0mm) {\includegraphics[width=56mm]{data/ch73-ankle-second.png}};
+  \node[align=center, anchor=north, text width=59mm] at (28mm,-1.5mm) {تصویر دوم، وضع دوم پا};
+  \draw[->, c2, line width=1pt] (14.77mm,19.04mm) -- (20.55mm,21.65mm);
+  \draw[->, c1, line width=1.2pt] (45mm,35mm) -- (45mm,48mm);
+  \node[text=white, anchor=west, inner sep=1.5pt] at (45mm,42mm) {$B_0$};
+\end{tikzpicture}}
+\end{document}

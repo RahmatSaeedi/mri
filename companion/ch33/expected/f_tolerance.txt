@@ -1,0 +1,13 @@
+one capacitor 5 % too large: split 157 kHz; all energy in the capacitors 200,
+    with their share 165 kHz
+split 600 kHz: one capacitor 15 % too small; bare ladder, small error 15 %
+tolerance 1 %: median 88 kHz, 95 % below 187 kHz
+tolerance 2 %: median 175 kHz, 95 % below 357 kHz
+tolerance 5 %: median 445 kHz, 95 % below 935 kHz
+half bandwidth: empty 440, loaded 1096 kHz
+empty, split 200 kHz: wrong sense 0.23 of the right one
+empty, split 600 kHz: wrong sense 0.68 of the right one
+loaded, split 200 kHz: wrong sense 0.09 of the right one
+loaded, split 600 kHz: wrong sense 0.27 of the right one
+one capacitor 25 % too small: split 1.11 MHz, only the pattern with current at
+    this place moves

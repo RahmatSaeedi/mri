@@ -1,0 +1,11 @@
+round 0: w 0.0000, mean square error 0.2267
+round 1: w 0.1440, mean square error 0.0746
+round 2: w 0.2112, mean square error 0.0415
+round 3: w 0.2426, mean square error 0.0343
+round 4: w 0.2572, mean square error 0.0327
+round 5: w 0.2640, mean square error 0.0324
+end 0.2700, closed form 0.2700, error 0.0323
+sum 1.5: picture (0.9525, 0.5475), sum of it 1.5000, true (0.95, 0.55), wrong
+    by +0.0025, -0.0025
+sum 1.5: picture (0.9525, 0.5475), sum of it 1.5000, true (0.75, 0.75), wrong
+    by +0.2025, -0.2025

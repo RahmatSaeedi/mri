@@ -1,0 +1,16 @@
+exact sag 7.60803 mm; exact f1 10.9004, f3 69.819 Hz
+  2 elements: sag 7.60803 mm, f1 11.0140 (1.0420 per cent), f3 106.355
+    (52.331), person 12.950 Hz
+  4 elements: sag 7.60803 mm, f1 10.9229 (0.2057 per cent), f3 73.552 (5.346),
+    person 12.874 Hz
+  8 elements: sag 7.60803 mm, f1 10.9056 (0.0477 per cent), f3 71.057 (1.773),
+    person 12.824 Hz
+ 16 elements: sag 7.60803 mm, f1 10.9017 (0.0117 per cent), f3 70.136 (0.454),
+    person 12.774 Hz
+ 32 elements: sag 7.60803 mm, f1 10.9008 (0.0029 per cent), f3 69.898 (0.114),
+    person 12.775 Hz
+ 64 elements: sag 7.60803 mm, f1 10.9005 (0.0007 per cent), f3 69.839 (0.028),
+    person 12.772 Hz
+person, elements 60: 12.772 Hz; sines: 12.772 Hz
+supports of 1 MN/m instead of rigid ones: 11.71 Hz
+supports of 0.2 MN/m: 8.93 Hz

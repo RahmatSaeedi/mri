@@ -1,0 +1,224 @@
+{
+  "calibration_series": {
+    "value": [
+      2000,
+      32000,
+      2000
+    ],
+    "unit": "",
+    "note": "numbers tried on the bench console: first, last, step; block pulse of 300 us, one each 1.5 s",
+    "tag": "assumed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "calibration_number_fit_error": {
+    "value": 0.008,
+    "unit": "",
+    "note": "usual error of the 90 degree number, sine through 16 signals with noise 0.02 of the largest",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "calibration_order": {
+    "value": [
+      "frequency",
+      "shim",
+      "frequency again",
+      "transmitter",
+      "receiver gain",
+      "noise scan"
+    ],
+    "unit": "",
+    "note": "what is found first; a change of one makes all later ones invalid",
+    "tag": "assumed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "control_states": {
+    "value": [
+      "idle",
+      "calibrating",
+      "ready",
+      "running",
+      "stopping",
+      "fault"
+    ],
+    "unit": "",
+    "note": "states of the control program",
+    "tag": "assumed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "answer_label": {
+    "value": [
+      "run number",
+      "row number"
+    ],
+    "unit": "",
+    "note": "stored with every message of the console (answer of a pulse, table ended, outputs off); a message of another run is not used; a new object starts a new run",
+    "tag": "assumed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "table_rows_per_image_row": {
+    "value": 2193,
+    "unit": "",
+    "note": "with the end row; bench gradient echo, one pulse number each us, gradient number each 10 us",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "dark_image_brightness": {
+    "value": 0.474,
+    "unit": "",
+    "note": "answer of the chapter: 24.5 instead of 90 degrees, gradient echo, TR 0.5 s, T1 0.25 s, centre of the slice",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "dark_image_brightness_slice": {
+    "value": 0.42,
+    "unit": "",
+    "note": "the same for the sum over the whole slice",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "control_state_table": {
+    "value": [
+      [
+        "idle",
+        "start",
+        "calibrating"
+      ],
+      [
+        "ready",
+        "start",
+        "running"
+      ],
+      [
+        "calibrating",
+        "series good",
+        "ready"
+      ],
+      [
+        "calibrating",
+        "series bad",
+        "fault"
+      ],
+      [
+        "running",
+        "table ended",
+        "ready"
+      ],
+      [
+        "ready",
+        "new object",
+        "idle"
+      ],
+      [
+        "calibrating",
+        "new object",
+        "stopping"
+      ],
+      [
+        "running",
+        "new object",
+        "stopping"
+      ],
+      [
+        "calibrating",
+        "stop",
+        "stopping"
+      ],
+      [
+        "running",
+        "stop",
+        "stopping"
+      ],
+      [
+        "calibrating",
+        "no message",
+        "fault"
+      ],
+      [
+        "running",
+        "no message",
+        "fault"
+      ],
+      [
+        "stopping",
+        "outputs off",
+        "idle"
+      ],
+      [
+        "stopping",
+        "no message",
+        "fault"
+      ],
+      [
+        "fault",
+        "cause removed",
+        "stopping"
+      ]
+    ],
+    "unit": "",
+    "note": "state, event, next state; an interlock leads to fault from every state; every other pair changes nothing and is written down",
+    "tag": "assumed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "control_orders_searched": {
+    "value": {
+      "old": [
+        14,
+        6317989031,
+        14059271
+      ],
+      "top": [
+        14,
+        6366887293,
+        5560115
+      ],
+      "first": [
+        14,
+        46318407565,
+        2124195657
+      ],
+      "complete": [
+        14,
+        67201784490,
+        0
+      ]
+    },
+    "unit": "",
+    "note": "greatest length, orders without and orders with a broken rule: program of the scene, only top checked, states with run number on answers only, complete repair; 4 pulses, all ten kinds of events, late, overtaking, lost and doubled messages",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "breathing_speed": {
+    "value": 0.0214,
+    "unit": "m/s",
+    "note": "largest speed of a sine of 27.3 mm end to end in 4 s",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "reaction_time_ordinary": {
+    "value": 0.111,
+    "unit": "s",
+    "note": "worst sum with an ordinary computer and a buffer of 50 ms, paper design",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  },
+  "reaction_time_tuned": {
+    "value": 0.01916,
+    "unit": "s",
+    "note": "worst sum with a real-time kernel and a buffer of 2 ms, paper design",
+    "tag": "computed",
+    "source": "companion/ch41/tasks.py",
+    "retrieved": "2026-12-24"
+  }
+}

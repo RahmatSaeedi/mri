@@ -1,0 +1,11 @@
+% Evenness of B1+ against the hottest ten grams, 492 drives of two ports, arms apart.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=96mm, height=52mm, xmin=0, xmax=0.6, ymin=0, ymax=34, xlabel={ضریب تغییرات $B_1^+$ در شکم}, ylabel style={align=center}, ylabel={بیشترین SAR ده‌گرمی\\(وات بر کیلوگرم)}, xtick={0,0.2,0.4,0.6}, xticklabels={$0$,$0.2$,$0.4$,$0.6$}]
+    \addplot[only marks, mark=*, mark size=0.8pt, color=c1!60] table[col sep=comma,x=cv,y=hot] {data/ch37-sweep.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c2] coordinates {(0.27,23.1)}; \addplot[only marks, mark=square*, mark size=2.4pt, color=c3] coordinates {(0.11,17.4)}; \addplot[only marks, mark=diamond*, mark size=3pt, color=c5] coordinates {(0.20,11.5)};
+    \node[anchor=north, inner sep=1pt] at (axis cs:0.27,21.6) {ربعی}; \node[anchor=north, inner sep=1pt] at (axis cs:0.068,15.4) {یکنواخت‌ترین}; \node[anchor=north] at (axis cs:0.17,10.3) {کمترین SAR موضعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

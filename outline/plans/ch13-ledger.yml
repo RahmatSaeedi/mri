@@ -1,0 +1,6 @@
+- {id: A-260, chapter: 13, date: "2026-12-24", text: "Bench gradients: 10 mT/m and 30 T/m/s on every axis. Chosen for teaching, close to a built 50 mT system (about 1 mT/m/A at 10 A, about 30 T/m/s)."}
+- {id: A-261, chapter: 13, date: "2026-12-24", text: "Closed box, 10 cm wide, with two equal water tubes of 8 mm inner diameter at (+-20, -+20) mm, parallel to B0. Chosen for teaching."}
+- {id: A-262, chapter: 13, date: "2026-12-24", text: "Water of the tubes: T1 = 200 ms, T2 = 150 ms (a little paramagnetic salt); half width of the offsets 10 ppm = 21.3 Hz, Lorentzian. Gives T2* = 7.12 ms. The same width is assumed inside every pixel, because without slice selection a pixel adds the whole tube. Chosen for teaching."}
+- {id: A-263, chapter: 13, date: "2026-12-24", text: "Bench image: FOV 128 mm, 64 x 64, 20 kHz, repetition 1 s. Design choice."}
+- {id: A-264, chapter: 13, date: "2026-12-24", text: "Numerical phantom: disc of 100 mm, density 1, five tubes of 4 to 24 mm with densities 0.4 to 1.8. Chosen for teaching."}
+- {id: A-265, chapter: 13, date: "2026-12-24", text: "Clinical single-excitation example: 224 mm, 64 lines (3.5 mm; with 2 mm 112 lines, 77 ms), 30 mT/m and 200 T/m/s, samples on the flat part only. Design choice; nerve stimulation is not checked here (chapter 15)."}

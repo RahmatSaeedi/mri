@@ -1,0 +1,14 @@
+% Cross-section of a wire with the current near the surface; ratio of resistances.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!55] (0,0) circle (17mm); \foreach \r/\p in {16/45,15/36,14/28,13/21,12/15,11/10,10/6,9/3}{ \fill[c2!\p] (0,0) circle (\r mm); } \fill[white] (0,0) circle (8mm);
+  \draw[cInkB,line width=1pt] (0,0) circle (17mm);
+  \draw[dimline] (0,0) -- (0,17mm) node[pos=0.35,right,text=cInk] {$a$}; \draw[dimline] (13.5mm,-23mm) -- (17mm,-23mm); \draw[cRule] (17mm,0) -- (17mm,-24mm) (13.5mm,-10.5mm) -- (13.5mm,-24mm); \node[anchor=north] at (15.2mm,-24mm) {$\delta$};
+  \begin{axis}[bookplot, at={(40mm,-22mm)}, width=84mm, height=46mm, xmin=0, xmax=8, ymin=0, ymax=4.6, xtick={0,2,4,6,8}, ytick={0,1,2,3,4}, xlabel={$a/\delta$}, ylabel={$R_{\mathrm{ac}}/R_{\mathrm{dc}}$}]
+    \addplot[s2,solid] table[col sep=comma,x=x,y=ratio] {data/ch08-wire.csv}; \addplot[sLimit,domain=0:8,samples=2] {x/2+0.25};
+    \node[anchor=west,text=cInk] at (axis cs:0.3,1.9) {حل دقیق}; \draw[cInkB,line width=0.4pt] (axis cs:0.9,1.65) -- (axis cs:1.2,1.02);
+    \node[anchor=west,text=cInk] at (axis cs:4.6,1.7) {$a/(2\delta)+1/4$}; \draw[cInkB,line width=0.4pt] (axis cs:4.6,1.8) -- (axis cs:3.7,2.08);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+pair on y, cold copper: need 2181 V of 2250 V
+first pulse: largest lag 4.0 A, missing area -9.707 mA s; second: 158 A,
+    -53.47 mA s = -85.4 cycles/m = -19.1 rows of 224 mm
+by hand, V after first ramp, flat top, down, pause, second ramp: 2213, 1753,
+    1795, 1826, 1781
+simulated at the same moments: 2214, 1757, 1799, 1830, 1784
+energy of the bank at these moments: 8859, 8572, 5375, 5638, 5838, 5550
+share of the bank voltage: first flat top at its start 0.065 and end 0.081;
+    largest in the second rise 1.000
+supply 20 kW: second pulse lag 157.7 A
+supply 50 kW: second pulse lag 81.6 A
+supply 100 kW: second pulse lag 9.5 A
+supply 115 kW: second pulse lag 8.0 A
+flat top 2 ms: second pulse lag 8.0 A
+flat top 5 ms: second pulse lag 10.4 A
+flat top 10 ms: second pulse lag 36.3 A
+flat top 20 ms: second pulse lag 157.7 A
+flat top 30 ms: second pulse lag 304.4 A
+99.5 % of the current after 240 us and 281 us
+gain 0.2: second pulse lag 158 A, area -55.11 mA s; first 4.0 A, -8.933 mA s
+gain 0.5: second pulse lag 158 A, area -53.40 mA s; first 4.0 A, -10.519 mA s
+gain 0.7: second pulse lag 158 A, area -53.39 mA s; first 4.0 A, -11.113 mA s
+fall of the first pulse: largest excess 98 A; largest error in the first flat
+    top after 1 ms 0.00 A
+heat of one pulse in the coil 3284 J; copper 103 kg warms by 0.08 K

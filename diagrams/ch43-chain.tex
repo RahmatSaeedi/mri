@@ -1,0 +1,12 @@
+% Chapter 43: chain
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=26mm] (h) at (96mm,17mm) {سامانه بیمارستان}; \node[blkD, minimum width=26mm] (m) at (96mm,-3mm) {رایانه دستگاه};
+  \node[blk, minimum width=26mm] (a) at (44mm,-3mm) {بایگانی تصویر}; \node[blk, minimum width=26mm] (v) at (-2mm,-3mm) {نمایشگر}; 
+  \draw[flow] (h.south) -- node[note, anchor=west] {فهرست کار} (m.north);
+  \draw[flow] ([yshift=2.5mm]m.west) -- node[note, above] {تصویرها} ([yshift=2.5mm]a.east); \draw[flow] ([yshift=-2.5mm]a.east) -- node[note, below] {پذیرش نگه‌داری} ([yshift=-2.5mm]m.west);
+  \draw[flow] (a.west) -- node[note, above] {جست‌وجو،} node[note, below] {دریافت} (v.east);
+  \node[blk, minimum width=26mm] (b) at (44mm,-24mm) {نسخه پشتیبان}; \draw[flow] (a.south) -- node[note, anchor=west] {هر شب} (b.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% The tuned loop with its two capacitors, and the impedance at the port as each is added.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw (0,0) to[L, l_={$L$}, color=cInk] (0,18mm) to[R, l_={$R$}, color=cInk] (0,34mm) -- (8mm,34mm) to[C, l={$C_t$}, color=cInk] (24mm,34mm) -- (30mm,34mm) to[C, l_={$C_m$}, color=cInk] (30mm,0) -- (0,0);
+    \draw (30mm,34mm) -- (40mm,34mm) (30mm,0) -- (40mm,0);
+    \draw[fill=white] (40mm,34mm) circle (0.9mm) (40mm,0) circle (0.9mm);
+    \node[anchor=west, align=center] at (39mm,17mm) {$50\ \Omega$};
+    \draw[c2, line width=0.8pt, densely dashed, rounded corners=3pt] (-9mm,-4mm) rectangle (6mm,39mm); \node[anchor=north] at (-1mm,-5mm) {حلقه};
+  \end{scope}
+  \begin{axis}[bookplot, at={(66mm,-3mm)}, width=68mm, height=56mm, xmin=-3, xmax=58, ymin=-32, ymax=34, xtick={0,13.2,50}, xticklabels={0,13.2,50}, ytick={-25,0,22}, xlabel={بخش حقیقی امپدانس ($\Omega$)}, ylabel={بخش موهومی ($\Omega$)}]
+    \addplot[s1] table[col sep=comma,x=re,y=im] {data/ch32-match.csv};
+    \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (axis cs:13.2,33) -- (axis cs:13.2,22.9);
+    \fill[cInk] (axis cs:13.2,22.05) circle (0.9mm) (axis cs:50,0) circle (0.9mm);
+    \node[anchor=east] at (axis cs:12.4,29) {$C_t$}; \node[anchor=south] at (axis cs:42,21.5) {$C_m$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

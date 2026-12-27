@@ -1,0 +1,16 @@
+% Good coils and coils with one shorted turn, for two quantities.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=74mm, height=56mm, xmin=-9, xmax=1, ymin=0, ymax=43, xtick={-8,-6,-4,-2,0}, ytick={0,20,40}, xlabel={مقاومت کمترین دسته نسبت به بقیه (درصد)}, ylabel={درصد سیم‌پیچ‌ها}]
+    \addplot[ybar interval, draw=c1, fill=c1!25] table[col sep=comma, x=x, y=good] {data/ch58-ohm.csv};
+    \addplot[ybar interval, draw=c5, fill=c5!35, fill opacity=0.6] table[col sep=comma, x=x, y=bad] {data/ch58-ohm.csv};
+    \draw[sLimit] (axis cs:-1,0) -- (axis cs:-1,40) node[above, text=cInk] {$-1$}; \node[anchor=east] at (axis cs:-1.4,33) {سالم}; \draw[cInkB] (axis cs:-1.5,33) -- (axis cs:-0.6,33); \node at (axis cs:-5,13) {معیوب};
+  \end{axis}
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(84mm,0)}, width=74mm, height=56mm, xmin=-4.5, xmax=2, ymin=0, ymax=26, xtick={-4,-2,0,2}, ytick={0,10,20}, xlabel={انحراف بازده گرادیان (درصد)}]
+    \addplot[ybar interval, draw=c1, fill=c1!25] table[col sep=comma, x=x, y=good] {data/ch58-eff.csv};
+    \addplot[ybar interval, draw=c5, fill=c5!35, fill opacity=0.6] table[col sep=comma, x=x, y=bad] {data/ch58-eff.csv};
+    \draw[sLimit] (axis cs:-0.75,0) -- (axis cs:-0.75,24) node[above, text=cInk] {$-0.75$}; \node[anchor=west] at (axis cs:0.75,18) {سالم}; \node at (axis cs:-2.8,9) {معیوب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

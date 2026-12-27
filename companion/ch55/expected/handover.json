@@ -1,0 +1,149 @@
+{
+  "bench_bottle_signal": {
+    "value": -73.4,
+    "unit": "dBm",
+    "note": "0.25 L of water, 90 degrees, at the preamplifier, uniform coil",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_bottle_snr": {
+    "value": 650,
+    "unit": "",
+    "note": "the same over the noise in 20 kHz, voltage",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_noise_ratios": {
+    "value": {
+      "open": 0.52,
+      "preamplifier off": 0.12,
+      "gain on": 1.7,
+      "city": 2.53
+    },
+    "unit": "",
+    "note": "noise at the converter over the healthy noise, ideal circuits",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_built_mean_field": {
+    "value": 0.0493,
+    "unit": "T",
+    "note": "story: mean field of the finished magnet at 20 C, inside the range of chapter 26",
+    "tag": "assumed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_search_half_span": {
+    "value": 51945,
+    "unit": "Hz",
+    "note": "batch of the magnet cubes and 2 K, around 2.1289 MHz",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_window_share": {
+    "value": 0.52,
+    "unit": "",
+    "note": "share of that batch range (without temperature) in which one record at 50 mT shows the bottle",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_second_flip_height": {
+    "value": 0.973,
+    "unit": "",
+    "note": "signal near 270 degrees over that near 90 degrees, bottle in the solenoid",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bringup_order": {
+    "value": [
+      "stop line",
+      "supplies and earth",
+      "console on the desk",
+      "transmitter on the test resistor",
+      "receiver noise with 50 ohm",
+      "accepted magnet with its mean field",
+      "coil: tuning, noise again, pickup loop",
+      "record without a pulse, everything in place",
+      "search",
+      "flip angle",
+      "echo",
+      "one gradient, one line",
+      "picture"
+    ],
+    "unit": "",
+    "note": "each step uses only what was proved before; phantom only",
+    "tag": "assumed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "signal_tests": {
+    "value": {
+      "turns with the pulse": [
+        "water",
+        "holder",
+        "ringing"
+      ],
+      "falls without the bottle, cable in place": [
+        "water"
+      ]
+    },
+    "unit": "",
+    "note": "both together leave only the water among the six sources of the model",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "sheet_fields_magnet": {
+    "value": [
+      "mean field",
+      "temperature of the magnet",
+      "deviation in ppm",
+      "sphere",
+      "direction of the field"
+    ],
+    "unit": "",
+    "note": "what the acceptance sheet of the magnet hands over; only the third stood on the sheet of the story",
+    "tag": "assumed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "steady_wave_share": {
+    "value": 0.09,
+    "unit": "",
+    "note": "share of steady waves that pass a test with pulse phases in steps of 90 degrees, 8 records, limit 0.8; irregular order: 0",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "pulse_phase_order": {
+    "value": [
+      0,
+      270,
+      0,
+      90,
+      270,
+      180,
+      90,
+      180
+    ],
+    "unit": "degree",
+    "note": "irregular order of the pulse phases",
+    "tag": "assumed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_first_evening_noise": {
+    "value": 1.3,
+    "unit": "step",
+    "note": "rms in 20 kHz with the thermometer cable in the bore; healthy 0.6",
+    "tag": "computed",
+    "source": "companion/ch55/first.py",
+    "retrieved": "2026-12-24"
+  }
+}

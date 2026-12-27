@@ -1,0 +1,16 @@
+% A wide and a narrow spot of the same depth before and after the edge penalty (all samples present, 2 beta / r).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(76mm,0mm)}, width=62mm, height=44mm, scale only axis, xmin=0, xmax=10, ymin=0.8, ymax=1.03, ytick={0.8,0.9,1}, xtick=\empty, title={شعاع ۵ پیکسل}, xlabel={جا}]
+    \addplot[sInk] coordinates {(0,1) (1.7999999999999998,1) (1.7999999999999998,0.87) (8.2,0.87) (8.2,1) (10,1)};
+    \addplot[s2] coordinates {(0,1) (1.7999999999999998,1) (1.7999999999999998,0.89) (8.2,0.89) (8.2,1) (10,1)};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,0mm)}, width=62mm, height=44mm, scale only axis, xmin=0, xmax=10, ymin=0.8, ymax=1.03, ytick={0.8,0.9,1}, xtick=\empty, title={شعاع ۱٫۲۵ پیکسل}, xlabel={جا}]
+    \addplot[sInk] coordinates {(0,1) (4.2,1) (4.2,0.87) (5.8,0.87) (5.8,1) (10,1)};
+    \addplot[s2] coordinates {(0,1) (4.2,1) (4.2,0.95) (5.8,0.95) (5.8,1) (10,1)};
+  \end{axis}
+  \draw[sInk] (92mm,-14mm) -- (102mm,-14mm); \node[anchor=west] at (103mm,-14mm) {جسم};
+  \draw[s2] (38mm,-14mm) -- (48mm,-14mm); \node[anchor=west] at (49mm,-14mm) {پس از جریمه لبه};
+\end{tikzpicture}}
+\end{document}

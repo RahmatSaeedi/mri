@@ -1,0 +1,6 @@
+coplanar, centres 10 cm: M -22.482 nH
+coplanar, centres 11 cm: M -10.015 nH
+coplanar, centres 12 cm: M -6.290 nH
+k 0.0551; empty: k Q 31.1, split 7.04 MHz (124.35 and 131.40); width empty 226
+    kHz; loaded k Q 0.61, width 11.6 MHz
+bench thick: k Q loaded 9.69, split 117.3 kHz, width 12.1 kHz

@@ -1,0 +1,9 @@
+% Chapter 63: four zones, seen as barriers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize]
+  \node[blk, minimum width=26mm, minimum height=16mm] (a) at (114mm,0) {ناحیه ۱\\ورود آزاد}; \node[blkA, minimum width=26mm, minimum height=16mm] (b) at (80mm,0) {ناحیه ۲\\پرسش، تعویض لباس}; \node[blkB, minimum width=26mm, minimum height=16mm] (c) at (40mm,0) {ناحیه ۳\\ورود کنترل‌شده}; \node[blkWarn, minimum width=26mm, minimum height=16mm] (d) at (2mm,0) {ناحیه ۴\\اتاق آهنربا};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow, draw=c5] (c) -- (d);
+  \node[note, text=cInk, font=\normalsize] (n1) at (60mm,-19mm) {قفل، پرسش‌نامه، آشکارساز}; \draw[flowinfo] (n1) -- (60mm,-1mm); \node[note, text=cInk, font=\normalsize] (n2) at (20mm,-19mm) {بررسی نهایی، در بسته}; \draw[flowinfo] (n2) -- (20.5mm,-1mm);
+\end{tikzpicture}}
+\end{document}

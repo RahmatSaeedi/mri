@@ -1,0 +1,9 @@
+- {id: ch49-b1, kind: bullet, text: "Apply AI to denoising, super-resolution, and segmentation.", sections: [sec-ch49-a-count, sec-ch49-d-noise, sec-ch49-e-pixels, sec-ch49-f-learn]}
+- {id: ch49-b2, kind: bullet, text: "Introduce foundation models in imaging.", sections: [sec-ch49-l-today]}
+- {id: ch49-x1, kind: audit, text: "Old chapter: noise models of the magnitude picture", sections: [sec-ch49-k-floor]}
+- {id: ch49-x2, kind: audit, text: "Old chapter: classical and trained noise reduction", sections: [sec-ch49-d-noise]}
+- {id: ch49-x3, kind: audit, text: "Old chapter: in-plane and through-plane super-resolution", sections: [sec-ch49-e-pixels]}
+- {id: ch49-x4, kind: audit, text: "Old chapter: segmentation, losses and metrics", sections: [sec-ch49-c-overlap, sec-ch49-f-learn, sec-ch49-derivations]}
+- {id: ch49-x5, kind: audit, text: "Old chapter: augmentation and other machines", sections: [sec-ch49-f-learn]}
+- {id: ch49-x6, kind: audit, text: "Old chapter: low field, general models, evidence", sections: [sec-ch49-l-today]}
+- {id: ch49-x7, kind: audit, text: "Design studio of volume 6", sections: [sec-ch49-studio]}

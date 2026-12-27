@@ -1,0 +1,31 @@
+% Twelve cubes: all along z, or turning twice.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=78mm]
+      \foreach \i in {0,...,11} {
+        \pgfmathsetmacro{\p}{30*\i}
+        \pgfmathsetmacro{\m}{0}
+        \begin{scope}[shift={({25*sin(\p)*1mm},{25*cos(\p)*1mm})}, rotate=-\m]
+          \draw[draw=cInkB, line width=0.5pt, fill=cFill] (-4mm,-4mm) rectangle (4mm,4mm);
+          \draw[->, line width=0.9pt, cInk] (0,-3mm) -- (0,3mm);
+        \end{scope}}
+    \draw[->, line width=1pt, c1] (0,-3mm) -- (0,3mm);
+    \node[anchor=north, align=center] at (0,-33mm) {همه رو به بالا};
+  \end{scope}
+  \begin{scope}
+      \foreach \i in {0,...,11} {
+        \pgfmathsetmacro{\p}{30*\i}
+        \pgfmathsetmacro{\m}{2*\p}
+        \begin{scope}[shift={({25*sin(\p)*1mm},{25*cos(\p)*1mm})}, rotate=-\m]
+          \draw[draw=cInkB, line width=0.5pt, fill=cFill] (-4mm,-4mm) rectangle (4mm,4mm);
+          \draw[->, line width=0.9pt, cInk] (0,-3mm) -- (0,3mm);
+        \end{scope}}
+    \foreach \q in {-10,-5,0,5,10} \draw[->, line width=1.2pt, c1] (\q mm,-9mm) -- ++(0,18mm);
+    \node[anchor=north, align=center] at (0,-33mm) {زاویه مغناطش دو برابر زاویه محل};
+    \draw[cInkB, densely dashed, line width=0.5pt] (0,0) -- (0,20mm);
+    \draw[cInkB, densely dashed, line width=0.5pt] (0,0) -- (10mm,17.3mm);
+    \node[text=cInkB, font=\footnotesize] at (4mm,16.5mm) {$\varphi$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

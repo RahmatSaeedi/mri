@@ -1,0 +1,14 @@
+% Chapter 69: answers to why, with branches
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=30mm, minimum height=12mm, font=\footnotesize}}
+  \node[st, draw=c5, fill=c5!7] (a) at (0,0) {ترانزیستور\\سوخت};
+  \node[st, draw=c1, fill=c1!9] (b) at (-37,0) {لایه تماس\\گرما را بد می‌برد};
+  \node[st, draw=c1, fill=c1!9] (c) at (-74,0) {دما در هر اسکن\\۲۰ کلوین نوسان دارد};
+  \node[st, draw=c1, fill=c1!9] (d) at (-74,-22) {نسخه تازه خروجی را\\میان دو اسکن قطع می‌کند};
+  \node[st, draw=c3, fill=c3!10] (e) at (-37,-22) {آزمون نسخه تازه\\فقط تصویر را می‌سنجید};
+  \node[st, draw=c3, fill=c3!10] (g) at (0,-22) {هیچ‌کس روند این\\کمیت را نمی‌دید};
+  \draw[flow] (b)--(a); \draw[flow] (c)--(b); \draw[flow] (d)--(c); \draw[flow, dashed] (e)--(d); \draw[flow, dashed] (g)--(a);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+one turn: 0.03 to 2.95 % of the gradient, mean 1.04; 0.8 to 7.5 % of the
+    resistance of its bunch
+efficiency, good: mean -0.01 scatter 0.47 %; shorted: mean -1.11 scatter 1.06
+    %
+straightness at 80 mm: scatter 0.12 %, 0.20 mm of the length, largest of 400:
+    0.59 mm
+limit %: efficiency refused good, accepted faulty | resistance refused good,
+    accepted faulty (percent)
+  0.25: 33 21 | 71.0 0.5
+  0.50: 14 34 | 32.8 1.5
+  0.75: 6 43 | 9.0 3.5
+  1.00: 1 53 | 2.0 3.8
+  1.50: 0 72 | 0.0 8.5
+  2.00: 0 80 | 0.0 12.2
+5 % faulty before; among the accepted: efficiency at 0.75 % 2.3 %, resistance
+    at 1 % 0.2 %, blind test 5.0 %

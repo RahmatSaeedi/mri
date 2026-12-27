@@ -1,0 +1,22 @@
+% Fat of the marrow moves onto the cartilage.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t in {66/100, 0/400} {
+    \fill[cFill] (\x mm,0) rectangle ++(50mm,36mm);
+    \fill[c2!22] (\x mm,0) rectangle ++(50mm,14mm);
+    \fill[cInk] (\x mm,14mm) rectangle ++(50mm,2mm);
+    \fill[c1!35] (\x mm,16mm) rectangle ++(50mm,14.5mm);
+  }
+  \node at (91mm,7mm) {مغز استخوان، پر از چربی};
+  \node at (25mm,7mm) {مغز استخوان، پر از چربی};
+  \fill[pattern=north east lines, pattern color=c2] (66mm,16mm) rectangle (116mm,28.8mm);
+  \fill[pattern=north east lines, pattern color=c2] (0mm,16mm) rectangle (50mm,17.7mm);
+  \node[fill=white, inner sep=1.5pt] at (91mm,22.5mm) {غضروف};
+  \node[fill=white, inner sep=1.5pt] at (25mm,23.5mm) {غضروف};
+  \draw[->, c2, line width=1.1pt] (112mm,14mm) -- (112mm,28.8mm);
+  \draw[->, c2, line width=1.1pt] (46mm,14mm) -- (46mm,17.7mm);
+  \node[note, anchor=north] at (91mm,-1mm) {۱۰۰ هرتز بر پیکسل:\\۱٫۷۴ میلی‌متر};
+  \node[note, anchor=north] at (25mm,-1mm) {۴۰۰ هرتز بر پیکسل:\\۰٫۴۳ میلی‌متر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+- {id: ch12-b1, kind: bullet, text: "Derive and solve the Bloch equations; explain T1/T2/T2* mechanisms", sections: [sec-ch12-c-bloch, sec-ch12-a-longitudinal, sec-ch12-b-transverse, sec-ch12-d-t2star, sec-ch12-i-motion]}
+- {id: ch12-b2, kind: bullet, text: "Extend to Bloch-Torrey for diffusion", sections: [sec-ch12-k-diffusion, sec-ch12-l-pair]}
+- {id: ch12-x1, kind: audit, text: "Old chapter: matrix form, exact rotation-relaxation step, eigenvalues", sections: [sec-ch12-derivations]}
+- {id: ch12-x2, kind: audit, text: "Old chapter: bound T2 <= 2 T1", sections: [sec-ch12-b-transverse, sec-ch12-derivations]}
+- {id: ch12-x3, kind: audit, text: "Old chapter: inversion recovery and its null", sections: [sec-ch12-g-inversion]}
+- {id: ch12-x4, kind: audit, text: "Old chapter: spoiled steady state, approach, Ernst angle, efficiency", sections: [sec-ch12-h-steady, sec-ch12-derivations, sec-ch12-exercises]}
+- {id: ch12-x5, kind: audit, text: "Old chapter: BPP theory, spectral density, minimum of T1", sections: [sec-ch12-i-motion, sec-ch12-derivations]}
+- {id: ch12-x6, kind: audit, text: "Old chapter: table of tissues, dependence on field", sections: [sec-ch12-j-tissue, sec-ch12-data]}
+- {id: ch12-x7, kind: audit, text: "Old chapter: two pools, Bloch-McConnell", sections: [sec-ch12-j-tissue, sec-ch12-derivations]}
+- {id: ch12-x8, kind: audit, text: "Old chapter: distribution of offsets, Lorentz against Gauss, line width", sections: [sec-ch12-d-t2star, sec-ch12-derivations]}
+- {id: ch12-x9, kind: audit, text: "Old chapter: spin echo, CP and CPMG", sections: [sec-ch12-e-echo, sec-ch12-f-train]}
+- {id: ch12-x10, kind: audit, text: "Old chapter: Stejskal-Tanner formula, Gaussian phase, limits of one ADC (tensor, restricted diffusion, q-space: chapter 17)", sections: [sec-ch12-l-pair, sec-ch12-k-diffusion, sec-ch12-derivations]}

@@ -1,0 +1,4 @@
+5 pF, 2 kV at 3 T: 8.03 A; 3.3 pF, 1.5 kV at 7 T: 9.27 A, reactive power 6.95
+    kvar
+plates 100 cm^2, 1 mm, 10 V at 2.129 MHz: 11.84 mA
+mu0 eps0 = 1.1127e-17 s^2/m^2

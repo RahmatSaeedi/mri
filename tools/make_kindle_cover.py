@@ -7,12 +7,13 @@ cover/cover.pdf, so it is sharp at any size -- never enlarge cover/cover.png
 (guidelines: "do not stretch the image"). The book's own 1:1.44 proportions
 are kept; KDP only reminds about covers *smaller* than 1600 x 2560.
 
-    python tools/make_kindle_cover.py              # -> _book/MRI-kindle-cover.jpg + .tif
+    python tools/make_kindle_cover.py              # -> _book/<book>-kindle-cover.jpg + .tif
     python tools/make_kindle_cover.py --out DIR
 """
 from __future__ import annotations
 
 import argparse
+import glob
 import io
 import os
 import sys
@@ -26,8 +27,17 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--src", default=os.path.join(ROOT, "cover", "cover.pdf"))
     ap.add_argument("--out", default=os.path.join(ROOT, "_book"))
-    ap.add_argument("--name", default="MRI-kindle-cover")
+    ap.add_argument("--name", help="output base name (default: <Kindle EPUB name>-cover)")
     args = ap.parse_args()
+    if not args.name:
+        # sit next to the Kindle edition it belongs to: book-kindle.epub -> book-kindle-cover.jpg
+        kindle = sorted(glob.glob(os.path.join(ROOT, "_book", "*-kindle.epub")))
+        stem = os.path.splitext(os.path.basename(kindle[0]))[0] if kindle else "MRI-companion-kindle"
+        args.name = stem + "-cover"
+    if not os.path.exists(args.src):
+        print(f"make_kindle_cover: no {os.path.relpath(args.src, ROOT)} -- skipped "
+              "(build it with: python tools/build_cover.py)")
+        return 0
 
     import pymupdf
     from PIL import Image, ImageCms

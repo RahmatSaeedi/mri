@@ -1,0 +1,7 @@
+iron mu_r = 1000, angle in iron 80 deg -> in air 0.325 deg
+bore field from the wall, z = 0: aluminium 5 mm -0.0412 ppm
+steel 3 mm, chi = 3520: centre -4.20 ppm, at 22.5 cm -4.51 ppm, difference
+    -0.31
+steel 3 mm, chi = 6700: centre -8.00 ppm, at 22.5 cm -8.58 ppm, difference
+    -0.58
+inside the metal: aluminium 62 uT, steel 10.6 to 20.1 mT

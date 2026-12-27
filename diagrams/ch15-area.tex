@@ -1,0 +1,24 @@
+% The limits as a roof over every waveform; shortest duration against area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=62mm, y=1mm]
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (0,0) -- (0.86,0) node[below, text=cInkB] {$t$};
+    \draw[cRule] (0,0) -- (0,52);
+    \draw[c5, densely dashed, line width=0.9pt] (0,0) -- (0.3,60) (0.6694,0) -- (0.3694,60); \draw[c5, densely dashed, line width=0.9pt] (0,45) -- (0.8,45);
+    \draw[c3, line width=1.5pt, fill=c3!18] (0,0) -- (0.225,45) -- (0.4444,45) -- (0.6694,0);
+    \draw[cInkB, line width=0.9pt] plot[smooth, tension=0.6] coordinates {(0,0) (0.13,18) (0.28,33) (0.42,30) (0.55,16) (0.6694,0)};
+    \node[anchor=south, text=cInk] at (0.75,45) {$G_{\max}$};
+    \node[anchor=east, text=cInk] at (0.09,25) {$St$}; \node[anchor=west, text=cInk] at (0.59,20) {$S(T-t)$};
+    \draw[cInkB] (0.6694,-1) -- (0.6694,1); \node[below] at (0.6694,-1) {$T$};
+  \end{scope}
+  \begin{scope}[xshift=78mm]
+  \begin{axis}[bookplot, width=74mm, height=62mm, xmin=0, xmax=20, ymin=0, ymax=2.6, xtick={0,5,10,15,20}, ytick={0,1,2}, xlabel={سطح ($\mathrm{mT\,ms/m}$)}, ylabel={کوتاه‌ترین مدت ($\mathrm{ms}$)}]
+    \addplot[s1] table[col sep=comma, x=a, y=clinic] {data/ch15-area.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=bench] {data/ch15-area.csv};
+    \fill[c1] (axis cs:10.125,0.45) circle (1.1mm); \fill[c2] (axis cs:3.333,0.667) circle (1.1mm);
+    \node[anchor=south east, text=cInk] at (axis cs:15,1.95) {رومیزی}; \node[anchor=north, text=cInk] at (axis cs:15,0.48) {بالینی};
+  \end{axis}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

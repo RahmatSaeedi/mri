@@ -1,0 +1,9 @@
+3.0 mT: axis 3.28 m, sideways 2.21 m
+0.9 mT: axis 4.16 m, sideways 2.56 m
+0.5 mT: axis 4.71 m, sideways 2.74 m
+0.3 mT: axis 5.28 m, sideways 2.91 m
+0.1 mT: axis 6.87 m, sideways 3.38 m
+3 T machine, lightest of the range, 5500 kg on 1.8 x 2.3 m: 13 kPa; on four
+    feet of 0.2 x 0.2 m 337 kPa
+3 T machine, heaviest of the range, 8000 kg on 1.8 x 2.3 m: 19 kPa; on four
+    feet of 0.2 x 0.2 m 490 kPa

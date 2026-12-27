@@ -1,0 +1,21 @@
+% Ball of water with one turn of wire, and the voltage in the turn.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[fill=c1!6, draw=cRule, line width=0.6pt] (0,0) circle (15mm);
+    \draw[-{Stealth[length=3mm]}, c1, line width=1.4pt] (-26mm,-13mm) -- (-26mm,15mm) node[above, text=cInk] {$B_0$};
+    \draw[cInkB, line width=0.5pt, densely dashed] (0,0) ellipse (13mm and 4.2mm);
+    \draw[-{Stealth[length=2.2mm]}, cInkB, line width=0.8pt] ({13*cos(-20)*1mm},{4.2*sin(-20)*1mm}) arc[start angle=-20, end angle=-75, x radius=13mm, y radius=4.2mm];
+    \draw[-{Stealth[length=3mm]}, c2, line width=1.8pt] (0,0) -- (13mm,0.6mm);
+    \node[anchor=west, text=cInk] at (15.5mm,1mm) {$M_{xy}$};
+    \draw[c4, line width=1.6pt] (0,0) ellipse (4.6mm and 15.4mm);
+    \draw[c4, line width=1.6pt] (-1mm,-15.2mm) -- (-1mm,-22mm) (1mm,-15.2mm) -- (1mm,-22mm);
+    \node[anchor=east] at (-2.5mm,-20mm) {حلقه سیم};
+  \end{scope}
+  \begin{axis}[bookplot, at={(42mm,-17mm)}, width=70mm, height=52mm, xmin=0, xmax=1.45, ymin=-0.75, ymax=0.75, xtick={0,0.47,0.94,1.41}, ytick={-0.58,0,0.58},
+      xlabel={زمان ($\mu\mathrm{s}$)}, ylabel={ولتاژ ($\mu\mathrm{V}$)}]
+    \addplot[s4, solid, domain=0:1.45, samples=160] {0.578*sin(deg(2*pi*2.1289*x))};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

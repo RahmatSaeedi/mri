@@ -1,0 +1,7 @@
+M [ 0.  1.  2.  4. 10.  6.  3.  2.  1.  1.]
+d1 [ 1.   2.5  5.  12.  11.   6.   3.5  2.   1.5]
+d2 [1.  1.5 3.  8.  1.  0.  0.5 0.  0.5]
+weights [ 0.25  0.25  1.   -1.  ], missing at k = 3: 3.500, true 3.5; noise of
+    the filled line 1.458 readings
+g of these two sensitivities at y = 0 [1.25 1.25], at a quarter [1.25 1.25]
+projection on (0.6, 0.8i): [[(0.36+0j), -0.48j], [0.48j, (0.64+0j)]]

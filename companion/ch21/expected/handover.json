@@ -1,0 +1,50 @@
+{
+  "wire_filament_diameter": {
+    "value": 6e-05,
+    "unit": "m",
+    "note": "NbTi filament of the wire of the 3 T magnet",
+    "tag": "assumed",
+    "source": "A-420",
+    "retrieved": "2026-12-24"
+  },
+  "wire_twist_pitch": {
+    "value": 0.05,
+    "unit": "m",
+    "note": "twist pitch of the wire of the 3 T magnet",
+    "tag": "assumed",
+    "source": "A-420",
+    "retrieved": "2026-12-24"
+  },
+  "wire_index": {
+    "value": 40,
+    "unit": "",
+    "note": "index n of the wire of the 3 T magnet",
+    "tag": "assumed",
+    "source": "A-420",
+    "retrieved": "2026-12-24"
+  },
+  "wire_heat_to_sharing": {
+    "value": 0.020491458262332774,
+    "unit": "J/m",
+    "note": "heat that takes one metre of bare wire from 4.2 K to the sharing temperature",
+    "tag": "computed",
+    "source": "companion/ch21/wire.py",
+    "retrieved": "2026-12-24"
+  },
+  "wire_smallest_zone_energy": {
+    "value": 0.000605110364251734,
+    "unit": "J",
+    "note": "estimate: energy of the smallest normal zone that grows, no cooling, end coils",
+    "tag": "computed",
+    "source": "companion/ch21/wire.py",
+    "retrieved": "2026-12-24"
+  },
+  "ramp_loss": {
+    "value": 21199.027883882507,
+    "unit": "J",
+    "note": "upper estimate of hysteresis and coupling heat in one ramp of 1 h, all wire at the peak field",
+    "tag": "computed",
+    "source": "companion/ch21/wire.py",
+    "retrieved": "2026-12-24"
+  }
+}

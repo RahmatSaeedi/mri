@@ -1,0 +1,6 @@
+alpha 0.05, tau 8 ms: overshoot 0.0526, time constant 7.60 ms
+plain: start 0.9500, 1 ms 0.9559; compensated: largest error 0.0033 %
+time constant 10 % too long: largest error 0.181 %
+exercise alpha 0.2, tau 5 ms: overshoot 0.250, 4.00 ms
+exercise alpha 0.04 and 0.015, tau 2 and 50 ms, step: 1 ms 0.9610, 5 ms
+    0.9831, 100 ms 0.9980

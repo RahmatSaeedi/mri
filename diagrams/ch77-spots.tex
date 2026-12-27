@@ -1,0 +1,21 @@
+% Chapter 77: one acquisition, three pictures; places separated by lines
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(94mm,0mm)}, width=42mm, height=42mm, scale only axis, xmin=-0.5, xmax=41.5, ymin=-41.5, ymax=0.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-3, point meta max=3.6]
+    \addplot[matrix plot*, mesh/cols=42, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch77-spot-plain.csv};
+    \draw[c2, line width=0.9pt] (axis cs:20.5,0.5) -- (axis cs:20.5,-41.5); \draw[c2, line width=0.9pt] (axis cs:-0.5,-20.5) -- (axis cs:41.5,-20.5);
+  \end{axis}
+  \node[align=center] at (115mm,-5mm) {بدون پردازش};
+  \begin{axis}[at={(47mm,0mm)}, width=42mm, height=42mm, scale only axis, xmin=-0.5, xmax=41.5, ymin=-41.5, ymax=0.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-0.6, point meta max=0.9]
+    \addplot[matrix plot*, mesh/cols=42, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch77-spot-smooth.csv};
+    \draw[c2, line width=0.9pt] (axis cs:20.5,0.5) -- (axis cs:20.5,-41.5); \draw[c2, line width=0.9pt] (axis cs:-0.5,-20.5) -- (axis cs:41.5,-20.5);
+  \end{axis}
+  \node[align=center] at (68mm,-5mm) {میانگین همسایه‌ها};
+  \begin{axis}[at={(0mm,0mm)}, width=42mm, height=42mm, scale only axis, xmin=-0.5, xmax=41.5, ymin=-41.5, ymax=0.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-0.6, point meta max=0.9]
+    \addplot[matrix plot*, mesh/cols=42, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch77-spot-drawn.csv};
+    \draw[c2, line width=0.9pt] (axis cs:20.5,0.5) -- (axis cs:20.5,-41.5); \draw[c2, line width=0.9pt] (axis cs:-0.5,-20.5) -- (axis cs:41.5,-20.5);
+  \end{axis}
+  \node[align=center] at (21mm,-5mm) {پاک کردن بخش‌های ضعیف};
+\end{tikzpicture}}
+\end{document}

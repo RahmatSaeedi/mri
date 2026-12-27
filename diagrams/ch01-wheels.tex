@@ -1,0 +1,24 @@
+% A small paddle wheel in two fields whose lines are circles.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=36mm]
+    \foreach \r/\l in {7/3.7,13/6.8,19/10} \foreach \a in {0,60,...,300} \draw[-{Stealth[length=1.8mm]}, c1, line width=0.8pt] ($(\a:\r mm)+(\a-90:\l*0.5 mm)$) -- ++(\a+90:\l mm);
+    \begin{scope}[shift={(150:15.5mm)}]
+      \filldraw[fill=white, draw=cInk, line width=1pt] (0,0) circle (3.6mm);
+      \draw[cInk, line width=1pt] (45:3.6mm) -- (225:3.6mm) (135:3.6mm) -- (315:3.6mm);
+      \draw[-{Stealth[length=2.2mm]}, c2, line width=1.4pt] (70:5.2mm) arc (70:220:5.2mm);
+    \end{scope}
+    \node[anchor=north, align=center] at (0,-24mm) {جریان آب با سرعت متناسب با $r$:\\کرل ناصفر، چرخ می‌چرخد};
+  \end{scope}
+  \begin{scope}[xshift=-36mm]
+    \foreach \r/\l in {7/8.5,13/4.6,19/3.1} \foreach \a in {0,60,...,300} \draw[-{Stealth[length=1.8mm]}, c1, line width=0.8pt] ($(\a:\r mm)+(\a-90:\l*0.5 mm)$) -- ++(\a+90:\l mm);
+    \begin{scope}[shift={(150:15.5mm)}]
+      \filldraw[fill=white, draw=cInk, line width=1pt] (0,0) circle (3.6mm);
+      \draw[cInk, line width=1pt] (45:3.6mm) -- (225:3.6mm) (135:3.6mm) -- (315:3.6mm);
+    \end{scope}
+    \fill[cInk] (0,0) circle (1mm);
+    \node[anchor=north, align=center] at (0,-24mm) {جریان آب با سرعت متناسب با $1/r$:\\کرل بیرون مرکز صفر، چرخ به دور خودش نمی‌چرخد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

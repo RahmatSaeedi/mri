@@ -1,0 +1,9 @@
+quarter wave in cable at 2.129 MHz: 23.2 m; lumped: 3.74 uH, 1.50 nF
+slice pulse 0.27 W: 5.2 V, 104 mA; 20 uT: 8.1 V
+clamped at 0.7 V the preamplifier gets at most 6.9 dBm (4.9 mW)
+side lobes of the pulse: 12.6% of the peak = 0.65 V
+drive for the right peak 6.09 V; share of the pulse time with no output 44%
+signal outside 4 mm over inside: wanted 0.017, through the diodes 0.095,
+    corrected with the knee 10 % wrong 0.022
+turn at the centre: wanted 88, Mxy 0.999, corrected 0.999
+width 5.15, 5.90, 5.20 mm

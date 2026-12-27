@@ -1,0 +1,11 @@
+% From the ideal cylinder to the real magnet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=62mm, ybar, bar width=11mm, xmin=0.4, xmax=5.6, ymin=0, ymax=285, x dir=reverse, xtick={1,2,3,4,5}, axis y line*=right, yticklabel pos=right,
+      xticklabels={دیواره یکپارچه\\و بی‌پایان, فاصله\\مکعب‌ها, طول\\محدود, شعاع\\حلقه‌ها, اثر مکعب‌ها\\بر یکدیگر}, xticklabel style={align=center, text=cInk}, ytick={0,50,100,150,200,250}, ylabel={میدان مرکز ($\mathrm{mT}$)},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=1}]
+    \addplot[fill=c1!55, draw=c1] table[col sep=comma, x=i, y=b] {data/ch26-ladder.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

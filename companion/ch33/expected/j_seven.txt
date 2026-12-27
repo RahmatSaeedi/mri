@@ -1,0 +1,13 @@
+7 T quadrature       0.28   0.40   1.74   1.00   1.00
+7 T 8 ch, any phase  0.15   0.06   1.21   0.83   0.93
+7 T 8 ch, no hole    0.17   0.34   1.45   1.08   1.82
+8 channels, 1 point(s): 0.15 0.06 1.21
+8 channels, 3 point(s): 0.01 0.97 1.03
+8 channels, 5 point(s): 0.01 0.98 1.02
+2 channels, 3 points: 0.21 0.54 1.54
+2 channels, 5 points: 0.13 0.07 1.27
+TEM rung 26 x 420 mm, 20 mm above the shield: 112 ohm, 157 nH, 4 x 36 pF: 134
+    MHz
+head birdcage 30 cm, 128 MHz: ring 36.6 pF
+head birdcage 30 cm, 298 MHz: ring 5.9 pF
+cut-off of an empty tube of radius 0.38 m: 231 MHz

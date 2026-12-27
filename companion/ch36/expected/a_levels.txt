@@ -1,0 +1,15 @@
+                                     3 T       50 mT
+largest signal, dBm                -17.4       -61.4
+noise in the band, dBm            -120.5      -129.7
+range, dB                          103.1        68.3
+voltage ratio                     142889        2595
+bench, 0.25 litre: -73.4 dBm, range 56.2 dB
+bench, 0.50 litre: -67.4 dBm, range 62.3 dB
+bench, 2.00 litre: -55.4 dBm, range 74.3 dB
+coil                 peak     42.66 mV   noise   0.211 uV
+after preamplifier   peak   1071.52 mV   noise   5.303 uV
+after cable          peak    758.58 mV   noise   3.754 uV
+step of 14 bits at 2 Vpp 122.1 uV: peak 6214 steps, noise in 200 kHz 0.0308
+    steps, in 50 MHz 0.486 steps
+voxels in the ball 4.56e+06 of 16777216; SNR of a voxel, noise per component:
+    182

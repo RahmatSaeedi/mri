@@ -1,0 +1,9 @@
+sweep 1000 Hz, mu 5, 15 uT: 16.9 ms, energy 716; threshold 11.7 uT
+SLR inversion of the same band at 1000 Hz: energy 201
+  6 uT: Mz -0.775, exact without the cut -0.780, rectangular pulse +0.309
+  8 uT: Mz -0.967, exact without the cut -0.970, rectangular pulse -0.105
+  10 uT: Mz -0.998, exact without the cut -0.999, rectangular pulse -0.500
+  12 uT: Mz -1.000, exact without the cut -1.000, rectangular pulse -0.809
+  15 uT: Mz -1.000, exact without the cut -1.000, rectangular pulse -1.000
+  20 uT: Mz -1.000, exact without the cut -1.000, rectangular pulse -0.500
+  25 uT: Mz -1.000, exact without the cut -1.000, rectangular pulse +0.500

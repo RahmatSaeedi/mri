@@ -1,0 +1,15 @@
+% The spectra of the two files: the second line moves with the rate of sampling.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\file/\lim/\pos/\ttl in {0/5/500/180/در هر ثانیه ۱۰۰۰ عدد, -48mm/4/625/-320/در هر ثانیه ۱۲۵۰ عدد} {
+    \begin{axis}[bookplot, at={(0,\y)}, width=128mm, height=48mm, xmin=-700, xmax=700, ymin=0, ymax=12, xtick={-600,-400,-200,0,200,400,600}, ytick={0,5,10}, ylabel={اندازه طیف ($\mathrm{ms}$)}]
+      \addplot[s4, solid] table[col sep=comma, x=f, y=s] {data/ch04-opening-\file.csv};
+      \addplot[sLimit] coordinates {(-\lim,0) (-\lim,9)}; \addplot[sLimit] coordinates {(\lim,0) (\lim,9)};
+      \node[anchor=south] at (axis cs:-110,8.4) {آب};
+      \node[anchor=south, text=cInk] at (axis cs:\pos,8.9) {خط دوم};
+      \node[anchor=north east] at (axis cs:700,12.6) {\ttl};
+    \end{axis}}
+  \node[text=cInkB] at (55mm,-61mm) {بسامد ($\mathrm{Hz}$)};
+\end{tikzpicture}}
+\end{document}

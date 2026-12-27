@@ -1,0 +1,5 @@
+- {id: A-560, chapter: 28, date: "2026-12-24", text: "End wall of the scanner room: 7.0 m wide, 2.9 m high, inner face 3.5 m from the centre of the magnet, floor 1.0 m below the axis; corridor from 0.10 m behind that face. Chosen for teaching, on paper only."}
+- {id: A-561, chapter: 28, date: "2026-12-24", text: "Steel plate 10 mm over the whole end wall, steel of TEAM problem 13; the unknown real steel is tried with twice the H for the same B."}
+- {id: A-562, chapter: 28, date: "2026-12-24", text: "Round stand-in for the wall in the axisymmetric model: disc of equal area, radius 2.54 m."}
+- {id: A-563, chapter: 28, date: "2026-12-24", text: "Heat of the bench magnet: 3.6 W without pause, all entering the upper 120 degrees of the bore; holder with cubes 0.5 W/(m K), 35 kJ/K, 12 W/K to the air. Assumed; other values printed."}
+- {id: A-564, chapter: 28, date: "2026-12-24", text: "Three rooms of the design studio, their distances, times and prices: invented for the exercise."}

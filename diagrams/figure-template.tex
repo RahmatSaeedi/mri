@@ -1,0 +1,33 @@
+% =====================================================================
+%  FIGURE TEMPLATE - tools/new_figure.py copies this to chNN-your-name.tex.
+%  Farsi (RTL) labels + LTR math/English; vector output (PDF + SVG).
+%
+%  Build (do NOT use bare `lualatex` / `standalone`):
+%     python tools/build_diagrams.py 'chNN-your-name'   # -> .pdf + .svg
+%     make -C diagrams                                   # builds everything
+%
+%  The preamble (engine, fonts, colours, styles) is shared: diagrams/_preamble.tex.
+%   * Entity colours c1..c5 (rename them for your book); text is cInk / cInkB.
+%   * Blocks: blk, blkA..blkD, blkWarn; arrows: flow, flowinfo.
+%   * Plots: \begin{axis}[bookplot, ...]; series: s1..s5, sInk, sLimit.
+%     Two or more series -> legend AND a direct label on each line; one y-axis only.
+%   * Persian node text "just works"; English and $math$ stay left-to-right.
+%     Inline math with a relation inside a Persian node: \mbox{$V=RI$}.
+%   * Keep the WHOLE tikzpicture inside \babelsublr{...}: an RTL page mirrors
+%     the figure GEOMETRY otherwise (a node at x=6 lands on the left).
+%   * Plot data comes from a CSV written by tested code (diagrams/data/), not
+%     from numbers typed into the figure.
+%   * Look at the result: python tools/pdf_to_png.py diagrams/chNN-your-name.pdf <out>
+%     and check RTL word order with python tools/fig_words.py chNN-your-name > out.txt
+% =====================================================================
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  % ----------------------------------------------------------------
+  %  YOUR DRAWING HERE.
+  % ----------------------------------------------------------------
+  \node[blk] {متنِ نمونه — replace me};
+
+\end{tikzpicture}}
+\end{document}

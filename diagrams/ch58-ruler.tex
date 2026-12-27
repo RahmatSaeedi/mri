@@ -1,0 +1,14 @@
+% Three errors and what they do to the place of the two tubes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\l/\r/\t/\s in {0/0/0/{بدون خطا}/{$160.0$}, -13/4/4/{میدان همه‌جا بیشتر}/{$160.0$}, -26/0/-4/{میدان در یک جا کمتر}/{$159.5$}, -39/6/-6/{گرادیان ضعیف‌تر}/{$158.4$}}{
+    \draw[cRule, line width=0.6pt] (0,\y mm) -- (100mm,\y mm);
+    \draw[cMuted, densely dashed] (18mm,\y mm) circle (3mm) (82mm,\y mm) circle (3mm);
+    \fill[c1!75] (18mm+\l mm,\y mm) circle (2.4mm) (82mm+\r mm,\y mm) circle (2.4mm);
+    \node[anchor=west] at (104mm,\y mm) {\t}; \node[anchor=east] at (-3mm,\y mm) {\s};
+  }
+  \node[anchor=east] at (-3mm,9mm) {فاصله ($\mathrm{mm}$)}; \node[anchor=west] at (104mm,9mm) {خطا};
+  \draw[flow, draw=cInkB] (40mm,9mm) -- (60mm,9mm) node[right] {$x$};
+\end{tikzpicture}}
+\end{document}

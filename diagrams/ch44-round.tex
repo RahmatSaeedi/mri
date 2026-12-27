@@ -1,0 +1,53 @@
+% Samples of three spokes moved to the nearest grid point, and the picture that results.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cGridline, line width=0.7pt] (0mm,-4mm) -- (0mm,37.4mm) (-4mm,0mm) -- (37.4mm,0mm);
+  \draw[cGridline, line width=0.7pt] (11mm,-4mm) -- (11mm,37.4mm) (-4mm,11mm) -- (37.4mm,11mm);
+  \draw[cGridline, line width=0.7pt] (22mm,-4mm) -- (22mm,37.4mm) (-4mm,22mm) -- (37.4mm,22mm);
+  \draw[cGridline, line width=0.7pt] (33mm,-4mm) -- (33mm,37.4mm) (-4mm,33mm) -- (37.4mm,33mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (0mm,0mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (0mm,11mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (0mm,22mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (0mm,33mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (11mm,0mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (11mm,11mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (11mm,22mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (11mm,33mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (22mm,0mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (22mm,11mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (22mm,22mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (22mm,33mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (33mm,0mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (33mm,11mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (33mm,22mm) circle (1.1mm);
+  \draw[cInkB, line width=0.7pt, fill=white] (33mm,33mm) circle (1.1mm);
+  \draw[c1!45, line width=0.7pt] (0,0) -- (38.50mm,0.00mm);
+  \fill[c1] (0.00mm,0.00mm) circle (1mm);
+  \fill[c1] (11.00mm,0.00mm) circle (1mm);
+  \fill[c1] (22.00mm,0.00mm) circle (1mm);
+  \fill[c1] (33.00mm,0.00mm) circle (1mm);
+  \draw[c1!45, line width=0.7pt] (0,0) -- (31.54mm,22.08mm);
+  \fill[c1] (0.00mm,0.00mm) circle (1mm);
+  \fill[c1] (9.01mm,6.31mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (9.01mm,6.31mm) -- (11mm,11mm);
+  \fill[c1] (18.02mm,12.62mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (18.02mm,12.62mm) -- (22mm,11mm);
+  \fill[c1] (27.03mm,18.93mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (27.03mm,18.93mm) -- (22mm,22mm);
+  \draw[c1!45, line width=0.7pt] (0,0) -- (13.17mm,36.18mm);
+  \fill[c1] (0.00mm,0.00mm) circle (1mm);
+  \fill[c1] (3.76mm,10.34mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (3.76mm,10.34mm) -- (0mm,11mm);
+  \fill[c1] (7.52mm,20.67mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (7.52mm,20.67mm) -- (11mm,22mm);
+  \fill[c1] (11.29mm,31.01mm) circle (1mm);
+  \draw[->, c5, line width=0.9pt] (11.29mm,31.01mm) -- (11mm,33mm);
+  \node[anchor=north] at (33mm,-5mm) {$k_x$}; \node[anchor=east] at (-5mm,33mm) {$k_y$}; \node[anchor=west, font=\footnotesize] at (14mm,4.5mm) {$35^\circ$};
+  \begin{axis}[at={(-58mm,-5mm)}, width=45mm, height=45mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.8]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-round-mean.csv};
+  \end{axis}
+  \node[align=center] at (-35.5mm,-10mm) {میانگین در هر نقطه شبکه};
+  \node[align=center] at (17mm,-13mm) {جابه‌جایی هر نمونه};
+\end{tikzpicture}}
+\end{document}

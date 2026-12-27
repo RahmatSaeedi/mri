@@ -1,0 +1,9 @@
+rod 10.00 mm, holes 10.20 to 10.40 mm; place across the bore from the play
+    alone, 2000 magnets
+ppm on the 20 cm sphere                            5 %  median    95 %
+any side                                          595    1021    1663
+any side, position 0.10                           617    1055    1701
+same side                                         280     287     301
+same side, position 0.10                          341     430     585
+equal holes                                       283     283     283
+same side, along the field                        341     446     623

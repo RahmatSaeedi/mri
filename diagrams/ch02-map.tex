@@ -1,0 +1,14 @@
+% Chapter 2 map: from two readings to a frequency, and what the same tool does later.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=112mm] (q) at (0,0) {بسامد لارمور آب چند هرتز بالاتر یا پایین‌تر از بسامد مرجع است؟};
+  \node[blkD, minimum width=35mm, minimum height=21mm] (a) at (39mm,-22mm) {میان دو خوانش،\\چند درجه چرخش؟\\{\footnotesize\color{cInkB}صفحه مختلط، ضرب}};
+  \node[blkD, minimum width=35mm, minimum height=21mm] (b) at (0,-22mm) {علامت زاویه\\چه می‌گوید؟\\{\footnotesize\color{cInkB}تابع نمایی، بسامد منفی}};
+  \node[blkD, minimum width=35mm, minimum height=21mm] (c) at (-39mm,-22mm) {از زاویه تا بسامد\\{\footnotesize\color{cInkB}چارچوب چرخان}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \draw[flow] (c.north) -- (c.north |- q.south);
+  \node[blk, minimum width=54mm] (d) at (29mm,-45mm) {\footnotesize کاربرد: زنش، تصویر فاز};
+  \node[blk, minimum width=54mm] (e) at (-29mm,-45mm) {\footnotesize تکمیلی: مدار، تابع تحلیلی، مانده};
+\end{tikzpicture}}
+\end{document}

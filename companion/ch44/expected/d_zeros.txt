@@ -1,0 +1,24 @@
+close pair, centres x = -1.25 and 1.25 mm: value at a centre, in the middle
+  file 1               3.25 3.60
+  128 lines            4.36 4.90
+  64 lines, kx to 500  4.88 1.66
+  both to 500          6.49 2.34
+zero filling 64 -> 256 against the sum at the same points: 1.7e-15
+every fourth pixel of the fine picture is the coarse picture: 8.9e-16
+window rectangular  width 1.21 pixel, overshoot  8.9 %, noise 1.00, two
+    directions 1.00
+window Hamming      width 1.82 pixel, overshoot  0.2 %, noise 0.63, two
+    directions 0.40
+window Hann         width 2.00 pixel, overshoot  0.6 %, noise 0.61, two
+    directions 0.38
+window Blackman     width 2.30 pixel, overshoot  0.0 %, noise 0.55, two
+    directions 0.30
+window Kaiser 4     width 1.66 pixel, overshoot  0.5 %, noise 0.67, two
+    directions 0.45
+noise 1 in every number, ifft: 0.01562 in every pixel
+noise 1 in every number, ortho: 0.99969 in every pixel
+zero filling to 128: noise times 4 0.01562; correlation of neighbours 0.636
+40 of 64 lines; difference of the magnitude from the picture of all lines (%):
+    zeros, homodyne, no phase step
+  phase rises to 90 deg at the rim: 7.2, 4.6, 46.9
+  phase +-90 deg, period 20 mm: 20.9, 30.0, 66.6

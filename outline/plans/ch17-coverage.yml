@@ -1,0 +1,15 @@
+- {id: ch17-b1, kind: bullet, text: "Cover diffusion/DTI, perfusion, fMRI/BOLD, spectroscopy, MR fingerprinting, flow.", sections: [sec-ch17-d-diffusion, sec-ch17-e-tensor, sec-ch17-f-motion, sec-ch17-g-perfusion, sec-ch17-h-bold, sec-ch17-i-spectrum, sec-ch17-k-print]}
+- {id: ch17-b2, kind: bullet, text: "Connect physics to quantitative biomarkers.", sections: [sec-ch17-a-ratio, sec-ch17-b-invert, sec-ch17-c-angles, sec-ch17-j-answer]}
+- {id: ch17-x1, kind: audit, text: "Old chapter: b value, apparent diffusion coefficient, best b", sections: [sec-ch17-d-diffusion, sec-ch17-derivations]}
+- {id: ch17-x2, kind: audit, text: "Old chapter: tensor, eigenvalues, MD, FA, number of directions", sections: [sec-ch17-e-tensor]}
+- {id: ch17-x3, kind: audit, text: "Old chapter: kurtosis, IVIM (oscillating gradients dropped)", sections: [sec-ch17-d-diffusion, sec-ch17-exercises]}
+- {id: ch17-x4, kind: audit, text: "Old chapter: tractography, crossing fibres, NODDI, HARDI", sections: [sec-ch17-e-tensor]}
+- {id: ch17-x5, kind: audit, text: "Old chapter: contrast passage, deconvolution, flow, volume, transit time", sections: [sec-ch17-g-perfusion]}
+- {id: ch17-x6, kind: audit, text: "Old chapter: arterial spin labeling and its formula", sections: [sec-ch17-g-perfusion]}
+- {id: ch17-x7, kind: audit, text: "Old chapter: BOLD, response function, general linear model, multiple tests", sections: [sec-ch17-h-bold]}
+- {id: ch17-x8, kind: audit, text: "Old chapter: spectroscopy, localisation, water suppression, quantification, lactate", sections: [sec-ch17-i-spectrum]}
+- {id: ch17-x9, kind: audit, text: "Old chapter: phase contrast flow, velocity encoding, aliasing", sections: [sec-ch17-f-motion]}
+- {id: ch17-x10, kind: audit, text: "Old chapter: fingerprinting, dictionary, singular vectors", sections: [sec-ch17-k-print]}
+- {id: ch17-x11, kind: audit, text: "Old chapter: susceptibility mapping, CEST", sections: [sec-ch17-l-dipole, sec-ch17-exercises]}
+- {id: ch17-x12, kind: audit, text: "From chapter 16: two-angle T1 mapping, error of the phase step (MP2RAGE left out by ruling)", sections: [sec-ch17-b-invert, sec-ch17-c-angles]}
+- {id: ch17-x13, kind: audit, text: "New: repeatability, reproducibility, phantoms, report, bench at 50 mT", sections: [sec-ch17-j-answer]}

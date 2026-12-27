@@ -1,0 +1,9 @@
+- {id: ch28-b1, kind: bullet, text: "Run magnetostatic and thermal simulations of your own magnet/shim designs.", sections: [sec-ch28-a-node, sec-ch28-b-many, sec-ch28-c-axis, sec-ch28-f-steel, sec-ch28-g-answer, sec-ch28-h-heat, sec-ch28-tools]}
+- {id: ch28-b2, kind: bullet, text: "Compare open-source (FEMM/Elmer/getDP) with commercial standards.", sections: [sec-ch28-j-software]}
+- {id: ch28-x1, kind: audit, text: "Old chapter: energy functional, linear triangle, element matrix, assembly, weak form", sections: [sec-ch28-a-node, sec-ch28-b-many, sec-ch28-derivations]}
+- {id: ch28-x2, kind: audit, text: "Old chapter: axisymmetric form, open boundary, mesh refinement, Richardson, grid convergence", sections: [sec-ch28-c-axis, sec-ch28-d-mesh, sec-ch28-e-far]}
+- {id: ch28-x3, kind: audit, text: "Old chapter: nonlinear B-H curve, iron shield, stray field, force", sections: [sec-ch28-f-steel, sec-ch28-g-answer]}
+- {id: ch28-x4, kind: audit, text: "Old chapter: heat P/(hA), Biot number, transient heat, coupling", sections: [sec-ch28-h-heat]}
+- {id: ch28-x5, kind: audit, text: "Old chapter: eddy currents, skin depth, H-formulation for superconductors", sections: [sec-ch28-i-tube, sec-ch28-j-software]}
+- {id: ch28-x6, kind: audit, text: "Old chapter: verification and validation, FEMM, Elmer, Gmsh, GetDP, commercial programs", sections: [sec-ch28-j-software]}
+- {id: ch28-studio, kind: audit, text: "Design studio of volume 3", sections: [sec-ch28-s-studio]}

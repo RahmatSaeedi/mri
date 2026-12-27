@@ -1,0 +1,17 @@
+% Quadrature detection: the receiver builds the rotating frame.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=26mm] (s) at (0,0) {سیگنال حلقه\\$\cos(\omega_0t+\varphi)$};
+  \node[blk, minimum width=30mm] (c) at (-42mm,10mm) {ضرب در\\$2\cos(\omega_{\mathrm{ref}}t)$};
+  \node[blk, minimum width=30mm] (d) at (-42mm,-10mm) {ضرب در\\$2\sin(\omega_{\mathrm{ref}}t)$};
+  \node[blk, minimum width=22mm] (e) at (-78mm,10mm) {میانگین‌گیری};
+  \node[blk, minimum width=22mm] (f) at (-78mm,-10mm) {میانگین‌گیری};
+  \node[blkD, minimum width=12mm] (i) at (-103mm,10mm) {$s_I$};
+  \node[blkD, minimum width=12mm] (q) at (-103mm,-10mm) {$s_Q$};
+  \coordinate (k) at (-20mm,0);
+  \draw[flow] (s.west) -- (k) |- (c.east);
+  \draw[flow] (k) |- (d.east);
+  \draw[flow] (c) -- (e); \draw[flow] (d) -- (f); \draw[flow] (e) -- (i); \draw[flow] (f) -- (q);
+\end{tikzpicture}}
+\end{document}

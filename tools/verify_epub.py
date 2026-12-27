@@ -42,7 +42,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 EPUBCHECK_LATEST = "https://github.com/w3c/epubcheck/releases/latest"
 # Some download servers (the Adoptium API) answer 403 to Python's default
 # "Python-urllib" user agent, so every request names this generic client.
-USER_AGENT = "mri-book-build/1.0"
+USER_AGENT = "farsi-book-build/1.0"
 
 
 def download(url: str, dest: str) -> None:

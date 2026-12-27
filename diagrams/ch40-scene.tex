@@ -1,0 +1,17 @@
+% Chapter 40: scene
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {0,64mm} { \begin{scope}[xshift=\x] \draw[draw=cInkB, fill=cFill, rounded corners=2pt] (0,-14mm) rectangle (52mm,16mm); \foreach \y in {-7mm,0,7mm} \draw[cGridline] (0,\y) -- (52mm,\y); \draw[cRule] (0,0) -- (52mm,0); \end{scope} }
+  \begin{scope}[xshift=64mm]
+    \draw[c2, line width=0.8pt, domain=12:40, samples=280] plot ({\x*1mm},{9*sin((\x-12)*180)*1mm});
+    \draw[c5, densely dashed, line width=0.9pt] (12mm,-9.6mm) rectangle (40mm,9.6mm);
+    \node at (26mm,-19mm) {خروجی در ورودی خودش}; \node[note, align=center] at (26mm,-25.5mm) {خواسته: ۱۱۵ میلی‌ولت\\خوانده: ۱۱۵ میلی‌ولت};
+    \node[note] at (26mm,12.6mm) {هم‌اندازه خواسته};
+  \end{scope}
+  \draw[c2, line width=0.8pt, domain=12:40, samples=280] plot ({\x*1mm},{4.5*sin((\x-12)*180)*1mm});
+  \draw[c5, densely dashed, line width=0.9pt] (12mm,-9.6mm) rectangle (40mm,9.6mm);
+  \node at (26mm,-19mm) {پس از تقویت‌کننده، روی مقاومت آزمون}; \node[note, align=center] at (26mm,-25.5mm) {انتظار: ۸٫۱ ولت\\خوانده: ۴٫۱ ولت};
+  \node[note] at (26mm,12.6mm) {نصف مقدار مورد انتظار};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,5 @@
+air +2 K, time constant 4470 s: fastest drift 1.14 Hz/s = 0.54 ppm/s
+one minute: 69 Hz; after 12 minutes 760 Hz
+phase error of 10 degrees at an echo time of 20 ms: 1.39 Hz
+renew the frequency every 1.2 s
+a probe that measures the frequency to 0.5 Hz leaves 3.6 degrees

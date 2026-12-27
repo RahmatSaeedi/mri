@@ -1,0 +1,22 @@
+% One pixel after two turns of the spoiler.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB] (6mm,-7mm) rectangle (70mm,7mm);
+  \draw[c3, line width=1pt] (6mm,-15mm) -- (70mm,-15mm);
+  \draw[flow, draw=c2, line width=1.3pt] (38.00mm,-5.50mm) -- (38.00mm,5.50mm); \fill[c2] (38.00mm,-15mm) circle (0.8mm);
+  \node[anchor=south] at (38mm,9mm) {یک اسپین در پیکسل};
+  \draw[cInkB] (-70mm,-7mm) rectangle (-6mm,7mm);
+  \draw[c3, line width=1pt] (-70mm,-15mm) -- (-6mm,-15mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-68.33mm,-2.33mm) -- (-63.67mm,2.33mm); \fill[c2] (-66.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-60.33mm,2.33mm) -- (-55.67mm,-2.33mm); \fill[c2] (-58.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-47.67mm,2.33mm) -- (-52.33mm,-2.33mm); \fill[c2] (-50.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-39.67mm,-2.33mm) -- (-44.33mm,2.33mm); \fill[c2] (-42.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-36.33mm,-2.33mm) -- (-31.67mm,2.33mm); \fill[c2] (-34.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-28.33mm,2.33mm) -- (-23.67mm,-2.33mm); \fill[c2] (-26.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-15.67mm,2.33mm) -- (-20.33mm,-2.33mm); \fill[c2] (-18.00mm,-15mm) circle (0.8mm);
+  \draw[flow, draw=c2, line width=1.3pt] (-7.67mm,-2.33mm) -- (-12.33mm,2.33mm); \fill[c2] (-10.00mm,-15mm) circle (0.8mm);
+  \node[anchor=south] at (-38mm,9mm) {هشت اسپین در پیکسل};
+  \node[text=cInkB, anchor=north] at (38mm,-17mm) {$2\ \mathrm{mm}$}; \node[text=cInkB, anchor=north] at (-38mm,-17mm) {$2\ \mathrm{mm}$};
+\end{tikzpicture}}
+\end{document}

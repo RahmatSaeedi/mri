@@ -1,0 +1,17 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t in {0/{لوله خالی}, -26/{لوله با یک سیم}} {
+    \fill[c2!35] (0mm,\y mm+7mm) rectangle (90mm,\y mm+9mm); \fill[c2!35] (0mm,\y mm-9mm) rectangle (90mm,\y mm-7mm);
+    \node[anchor=south] at (45mm,\y mm+9mm) {\t};
+  }
+  \foreach \x/\o in {87/100, 79/62, 71/36, 63/18, 55/9} \draw[c5!\o!white, line width=1.2pt, ->] (\x mm,-6mm) -- (\x mm,6mm);
+  \node[note, text=cInk] at (24mm,0) {هر $5$ سانتی‌متر: $32\ \mathrm{dB}$ کمتر};
+  \draw[cInk, line width=1.6pt] (-12mm,-26mm) -- (102mm,-26mm);
+  \foreach \x in {5,21,37,53,69,85} { \draw[c5, line width=1.2pt, ->] (\x mm,-25mm) -- (\x mm,-20mm); \draw[c5, line width=1.2pt, ->] (\x mm,-27mm) -- (\x mm,-32mm); }
+  \node[anchor=west] at (107mm,0) {بیرون}; \node[anchor=east] at (-14mm,0) {درون اتاق};
+  \node[anchor=north, note, text=cInk] at (45mm,-36mm) {میان سیم و لوله، بدون کاهش و در هر بسامد};
+  \draw[dimline] (94mm,-7mm) -- node[right] {$5\ \mathrm{cm}$} (94mm,7mm);
+  \draw[dimline] (0,-46mm) -- node[below] {$30\ \mathrm{cm}$} (90mm,-46mm);
+\end{tikzpicture}}
+\end{document}

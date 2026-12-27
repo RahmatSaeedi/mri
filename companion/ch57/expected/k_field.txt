@@ -1,0 +1,8 @@
+droplet radius 0.4 mm: pixel 2 mm: 0.961, pixel 1 mm: 0.851, pixel 0.5 mm:
+    0.495; first zero at pixel 0.28 mm
+droplet radius 0.5 mm: pixel 2 mm: 0.940, pixel 1 mm: 0.774, pixel 0.5 mm:
+    0.304; first zero at pixel 0.35 mm
+droplet radius 1.0 mm: pixel 2 mm: 0.774, pixel 1 mm: 0.304, pixel 0.5 mm:
+    -0.076; first zero at pixel 0.70 mm
+80 mT/m, radius 0.5 mm: signal zero after 0.42 ms
+3 T design, y: gradient missing 1 ms after the ramp 1.3 %

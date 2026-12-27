@@ -1,0 +1,16 @@
+% Return current of the supply trace (dashed); solid: input trace. Board A on the right.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(0mm,0)}, bookplot, scale only axis, width=60mm, height=40mm, xmin=0, xmax=60, ymin=0, ymax=40, xtick={0,30,60}, ytick={0,20,40}, ymajorgrids=false, xlabel={طول برد ($\mathrm{mm}$)}, ylabel={پهنای برد ($\mathrm{mm}$)}, colormap={r}{color(0cm)=(c4!6) color(1cm)=(c4!65) color(2cm)=(c5)}, point meta min=0, point meta max=1]
+    \addplot[scatter, only marks, mark=square*, mark size=1.5pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}] table[col sep=comma, x=x, y=y, meta=d] {data/ch52-slot-b.csv};
+  \end{axis}
+  \begin{axis}[at={(74mm,0)}, bookplot, scale only axis, width=60mm, height=40mm, xmin=0, xmax=60, ymin=0, ymax=40, xtick={0,30,60}, ytick={0,20,40}, ymajorgrids=false, xlabel={طول برد ($\mathrm{mm}$)}, colormap={r}{color(0cm)=(c4!6) color(1cm)=(c4!65) color(2cm)=(c5)}, point meta min=0, point meta max=1, colorbar, colorbar style={ytick={0,0.5,1}, width=2.5mm, axis line style={draw=none}, ymajorgrids=false, ylabel={چگالی جریان ($150\ \mathrm{A/m}$)}, ylabel style={font=\footnotesize}}]
+    \addplot[scatter, only marks, mark=square*, mark size=1.5pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}] table[col sep=comma, x=x, y=y, meta=d] {data/ch52-slot-a.csv};
+  \end{axis}
+  \foreach \q in {0,74} { \begin{scope}[shift={(\q mm,0)}, x=1mm, y=1mm]
+    \draw[draw=cInk, line width=0.9pt, densely dashed] (4.5,8.5) -- (54.5,8.5); \draw[draw=cInk, line width=1.1pt] (4.5,31.5) -- (50.5,31.5);
+  \end{scope}}
+  \node[anchor=south] at (104mm,42mm) {برد «الف»}; \node[anchor=south] at (30mm,42mm) {برد «ب»};
+\end{tikzpicture}}
+\end{document}

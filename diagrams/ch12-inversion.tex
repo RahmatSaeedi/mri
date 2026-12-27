@@ -1,0 +1,18 @@
+% Longitudinal magnetization after inversion: white matter and CSF at 3 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=54mm, xmin=0, xmax=6000, ymin=-1.05, ymax=1.1, xtick={0,1000,2000,3000,4000,5000,6000}, ytick={-1,0,1},
+      xlabel={زمان پس از پالس وارونگی ($\mathrm{ms}$)}, ylabel={$M_z/M_0$}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:6000,0);
+    \addplot[s1] table[col sep=comma, x=t, y=wm] {data/ch12-inversion.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=csf] {data/ch12-inversion.csv};
+    \draw[cMuted, line width=0.6pt] (axis cs:2981,-1.05) -- (axis cs:2981,0.942);
+    \fill[c1] (axis cs:582,0) circle [radius=0.8mm];
+    \fill[c2] (axis cs:2981,0) circle [radius=0.8mm];
+    \node[anchor=north west, text=cInk] at (axis cs:1300,0.55) {ماده سفید};
+    \node[anchor=north west, text=cInk] at (axis cs:3500,0.02) {مایع مغزی–نخاعی};
+    \node[anchor=west, text=cInk] at (axis cs:3050,-0.75) {سیگنال مایع صفر است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

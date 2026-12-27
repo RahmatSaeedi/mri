@@ -1,0 +1,135 @@
+{
+  "joint_failure_seen": {
+    "value": 0.008,
+    "unit": "per morning",
+    "note": "both channels of the bench stop chain found dead; log of the story",
+    "tag": "assumed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "joint_failure_product": {
+    "value": 0.00012,
+    "unit": "per morning",
+    "note": "what the product of two separate rates promised",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "joint_failure_goal": {
+    "value": 0.0001,
+    "unit": "per morning",
+    "note": "group's own criterion for the bench machine; no value of a standard, nothing about people",
+    "tag": "assumed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "common_share_screening": {
+    "value": [
+      0.1,
+      0.05
+    ],
+    "unit": "",
+    "note": "share of the failures of one channel that takes both, one of two; tested together, tested in turn; screening values of NUREG/CR-5485; do not combine 0.05 with the halved exposure of staggered tests",
+    "tag": "document",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_joint_after_change": {
+    "value": 3e-05,
+    "unit": "per morning",
+    "note": "two supplies, permission loops, short opening tests; common share 0.1 and 90 % of own and of common failures revealed at once, all assumed",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_joint_common_not_revealed": {
+    "value": 0.0003,
+    "unit": "per morning",
+    "note": "the same if no common failure reveals itself: goal missed three times",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "common_revealed_needed": {
+    "value": 0.667,
+    "unit": "",
+    "note": "share of the common failures that must reveal themselves before the goal is reached, in this model",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "hidden_time_rule": {
+    "value": [
+      "one: rate T / 2",
+      "both unrelated: rate_a rate_b T^2 / 3",
+      "common: rate_c T / 2"
+    ],
+    "unit": "",
+    "note": "small rates, perfect test every T, both tested together",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "safe_directions": {
+    "value": {
+      "rf": "gain off at once",
+      "gradient": "current down along a limited ramp",
+      "magnet": "no automatic quench; people out, button only for danger to life",
+      "ventilation": "stays on"
+    },
+    "unit": "",
+    "note": "table of the chapter; chapters 63 to 66 continue",
+    "tag": "assumed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "restart_rule": {
+    "value": "no restart by itself: cause found, then reset by the person in charge, then a test of both channels",
+    "unit": "",
+    "note": "chapters 64 to 66 continue",
+    "tag": "assumed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "stuck_pulse_body": {
+    "value": [
+      0.26,
+      0.53
+    ],
+    "unit": "s",
+    "note": "time to 40 J/kg, whole body mean, 3 T paper design; no permitted time, local heating may be faster",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "limited_supply_time": {
+    "value": 6.9,
+    "unit": "s",
+    "note": "the same with a supply of 1 kW and the stored energy of the modules, all of it turned into RF at 73 %",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_cut_sets": {
+    "value": [
+      [
+        "stuck pulse",
+        "stop line or gain switch"
+      ],
+      [
+        "stuck pulse",
+        "common supply"
+      ],
+      [
+        "stuck pulse",
+        "own failure power channel",
+        "own failure time channel"
+      ]
+    ],
+    "unit": "",
+    "note": "first design of the bench machine; the log gives no probability for the stop line",
+    "tag": "computed",
+    "source": "chapter 62, companion/ch62/safety.py",
+    "retrieved": "2026-12-24"
+  }
+}

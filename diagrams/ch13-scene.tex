@@ -1,0 +1,27 @@
+% Two readings of a closed box and the two arrangements that both agree with them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,22mm)}, width=66mm, height=31mm, xmin=-40, xmax=40, ymin=0, ymax=1.25, xtick={-20,0,20}, ytick=\empty, xlabel={$x$ ($\mathrm{mm}$)}, ylabel={سیگنال}]
+    \addplot[s1, samples=81, domain=-24:-16] {sqrt(max(0,16-(x+20)^2))/4};
+    \addplot[s1, samples=81, domain=16:24] {sqrt(max(0,16-(x-20)^2))/4};
+    \draw[s1] (axis cs:-40,0) -- (axis cs:-24,0) (axis cs:-16,0) -- (axis cs:16,0) (axis cs:24,0) -- (axis cs:40,0);
+    \node[anchor=south, text=cInk] at (axis cs:0,1.15) {خوانش نخست};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0,-11mm)}, width=66mm, height=31mm, xmin=-40, xmax=40, ymin=0, ymax=1.25, xtick={-20,0,20}, ytick=\empty, xlabel={$y$ ($\mathrm{mm}$)}, ylabel={سیگنال}]
+    \addplot[s1, samples=81, domain=-24:-16] {sqrt(max(0,16-(x+20)^2))/4};
+    \addplot[s1, samples=81, domain=16:24] {sqrt(max(0,16-(x-20)^2))/4};
+    \draw[s1] (axis cs:-40,0) -- (axis cs:-24,0) (axis cs:-16,0) -- (axis cs:16,0) (axis cs:24,0) -- (axis cs:40,0);
+    \node[anchor=south, text=cInk] at (axis cs:0,1.15) {خوانش دوم};
+  \end{axis}
+  \foreach \cx/\s/\nm in {78/1/چینش ۱, 112/-1/چینش ۲}{
+    \begin{scope}[xshift=\cx mm, yshift=20mm, x=0.27mm, y=0.27mm]
+      \draw[cInkB, line width=0.8pt] (-50,-50) rectangle (50,50);
+      \draw[-{Stealth[length=1.8mm]}, cMuted] (0,0) -- (42,0) node[below, text=cInkB] {$x$};
+      \draw[-{Stealth[length=1.8mm]}, cMuted] (0,0) -- (0,42) node[left, text=cInkB] {$y$};
+      \draw[fill=c1!35, draw=c1, line width=0.8pt] (20,{20*\s}) circle (4.5);
+      \draw[fill=c1!35, draw=c1, line width=0.8pt] (-20,{-20*\s}) circle (4.5);
+      \node at (0,-66) {\nm};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

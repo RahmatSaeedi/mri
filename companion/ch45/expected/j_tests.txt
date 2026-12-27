@@ -1,0 +1,32 @@
+5 causes, 10 pairs; pairs that one test tells apart
+  again: 0
+  swap: 9
+  band x4: 6
+  TR 150: 4
+  wide phase: 7
+  reverse: 6
+  fat pulse: 4
+best sets of 2: 10 ('swap', 'fat pulse'); 9 ('again', 'swap'); 9 ('swap',
+    'band x4'); 9 ('swap', 'TR 150'); 9 ('swap', 'wide phase'); 9 ('swap',
+    'reverse'); 9 ('band x4', 'wide phase')
+best sets of 3: 10 ('again', 'swap', 'fat pulse'); 10 ('swap', 'band x4', 'fat
+    pulse'); 10 ('swap', 'TR 150', 'fat pulse'); 10 ('swap', 'wide phase',
+    'fat pulse'); 10 ('swap', 'reverse', 'fat pulse'); 10 ('band x4', 'wide
+    phase', 'fat pulse'); 10 ('wide phase', 'reverse', 'fat pulse')
+the three of the scene: 9; not told apart: fat-field
+signatures (mm to the right, mm up, strength):
+  real: again (0.0, 0.0, 1.0); swap (0.0, 0.0, 1.0); band x4 (0.0, 0.0, 1.0);
+    TR 150 (0.0, 0.0, 1.0); wide phase (0.0, 0.0, 1.0); reverse (0.0, 0.0,
+    1.0); fat pulse (0.0, 0.0, 1.0)
+  ghost: again (0.0, 0.0, 1.0); swap (42.2, -30.7, 1.0); band x4 (0.0, 0.0,
+    1.0); TR 150 (0.0, 7.7, 1.0); wide phase (0.0, 15.4, 1.0); reverse (0.0,
+    0.0, 1.0); fat pulse (0.0, 0.0, 1.0)
+  fat: again (0.0, 0.0, 1.0); swap (8.7, -8.7, 1.0); band x4 (6.5, 0.0, 1.0);
+    TR 150 (0.0, 0.0, 1.0); wide phase (0.0, 0.0, 1.0); reverse (17.4, 0.0,
+    1.0); fat pulse (0.0, 0.0, 0.1)
+  field: again (0.0, 0.0, 1.0); swap (8.7, -8.7, 1.0); band x4 (6.5, 0.0,
+    1.0); TR 150 (0.0, 0.0, 1.0); wide phase (0.0, 0.0, 1.0); reverse (17.4,
+    0.0, 1.0); fat pulse (0.0, 0.0, 1.0)
+  fold: again (0.0, 0.0, 1.0); swap (0.0, 256.0, 0.0); band x4 (0.0, 0.0,
+    1.0); TR 150 (0.0, 0.0, 1.0); wide phase (0.0, 256.0, 1.0); reverse (0.0,
+    0.0, 1.0); fat pulse (0.0, 0.0, 1.0)

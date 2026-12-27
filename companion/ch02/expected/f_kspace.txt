@@ -1,0 +1,4 @@
+uniform sample 10 cm, k = 5 1/m: 0.50 turns, |sum| / |sum at k = 0| = 0.637
+uniform sample 10 cm, k = 10 1/m: 1.00 turns, |sum| / |sum at k = 0| = 0.000
+uniform sample 5 cm, k = 10 1/m: 0.50 turns, |sum| / |sum at k = 0| = 0.637
+nine drawn arrows, k = 5 1/m, 10 cm: 0.640

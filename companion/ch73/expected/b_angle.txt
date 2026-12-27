@@ -1,0 +1,11 @@
+Angle rule: two ends fitted, three angles predicted (T1rho, five tendons)
+  0 deg: measured 13.6 ms, rule 13.6 ms
+ 30 deg: measured 22.7 ms, rule 24.2 ms
+ 55 deg: measured 48.4 ms, rule 48.4 ms
+ 70 deg: measured 37.5 ms, rule 38.1 ms
+ 90 deg: measured 29.3 ms, rule 29.5 ms
+T2* by the rule (Du): 0: 1.9, 15: 2.3, 30: 4.1, 40: 7.7, 55: 15.2, 70: 8.9,
+    90: 5.6
+signal at 10 ms above 0.25 between 40 and 75 deg
+older measurement, ends 0.25 and 22 ms: rule at 40 and 70 deg 1.6 and 2.2 ms,
+    measured 4 and 4

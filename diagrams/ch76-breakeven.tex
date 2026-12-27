@@ -1,0 +1,18 @@
+% Chapter 76: money in and money out against machines sold
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=0, xmax=10, ymin=0, ymax=620, xtick={0,...,10}, xlabel={تعداد دستگاه فروخته‌شده}, ylabel={هزار یورو}]
+    \addplot[sInk, domain=0:10, samples=2] {120+36*x};
+    \addplot[s1, domain=0:10, samples=2] {60*x};
+    \addplot[s5, domain=0:10, samples=2] {24*x};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(5,300)};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:4.8,310) {نقطه سربه‌سر};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:8.9,540) {دریافت، قیمت ۶۰ هزار};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:7.4,375) {کل هزینه};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:6.4,145) {دریافت، قیمت ۲۴ هزار};
+    \node[anchor=west, font=\footnotesize] at (axis cs:0.15,235) {هزینه ثابت پروژه: ۱۲۰};
+    \draw[cInkB] (axis cs:0.6,212) -- (axis cs:0.04,122);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

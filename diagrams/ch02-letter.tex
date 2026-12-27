@@ -1,0 +1,20 @@
+% A small letter under z squared and under the conjugate; ONE scale (42 mm per unit) for all three panels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{one/.style={bookplot, hide axis, scale only axis, x=42mm, y=42mm, anchor=center}}
+  \begin{axis}[one, at={(56mm,0)}, xmin=0.8, xmax=1.42, ymin=0.25, ymax=0.87]
+    \addplot[cRule, unbounded coords=jump] table[col sep=comma, x=x, y=y] {data/ch02-grid-start.csv};
+    \addplot[draw=cInk, fill=c4!35] table[col sep=comma, x=x, y=y] {data/ch02-letter-start.csv};
+  \end{axis}
+  \begin{axis}[one, at={(0,0)}, xmin=0.0, xmax=1.75, ymin=0.45, ymax=2.2]
+    \addplot[cRule, unbounded coords=jump] table[col sep=comma, x=x, y=y] {data/ch02-grid-square.csv};
+    \addplot[draw=cInk, fill=c4!35] table[col sep=comma, x=x, y=y] {data/ch02-letter-square.csv};
+  \end{axis}
+  \begin{axis}[one, at={(-56mm,0)}, xmin=0.8, xmax=1.42, ymin=-0.87, ymax=-0.25]
+    \addplot[cRule, unbounded coords=jump] table[col sep=comma, x=x, y=y] {data/ch02-grid-conj.csv};
+    \addplot[draw=cInk, fill=c5!30] table[col sep=comma, x=x, y=y] {data/ch02-letter-conj.csv};
+  \end{axis}
+  \node at (56mm,-41mm) {$z$}; \node at (0,-41mm) {$z^2$}; \node at (-56mm,-41mm) {$\bar z$};
+\end{tikzpicture}}
+\end{document}

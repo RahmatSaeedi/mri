@@ -1,0 +1,17 @@
+% Where the noise is measured.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t in {92/تصویر اول, 46/تصویر دوم} {
+    \draw[cInkB, fill=white, line width=0.8pt] (\x mm,0) rectangle +(36mm,36mm);
+    \draw[cInkB, fill=c1!18] (\x mm+18mm,18mm) circle (11mm);
+    \draw[c4, line width=1.2pt] (\x mm+13mm,13mm) rectangle +(10mm,10mm);
+    \node at (\x mm+18mm,41mm) {\t};}
+  \draw[c5, line width=1.2pt, densely dashed] (94mm,2mm) rectangle +(8mm,5mm);
+  \draw[flowinfo] (108mm,-7mm) -- (100mm,1.5mm); \node[anchor=north] at (108mm,-7mm) {ناحیه خالی};
+  \node at (87mm,18mm) {$-$}; \node at (41mm,18mm) {$=$};
+  \draw[cInkB, fill=cFill, line width=0.8pt] (0,0) rectangle +(36mm,36mm);
+  \draw[c4, line width=1.2pt] (13mm,13mm) rectangle +(10mm,10mm); \node at (18mm,41mm) {تفاضل: فقط نوفه};
+  \draw[flowinfo] (60mm,-7mm) -- (63mm,12.5mm); \node[anchor=north] at (60mm,-7mm) {ناحیه سیگنال};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,41 @@
+ring at   radii of the cube centres   cubes     largest turning back
+ x (mm)     inner     outer (mm)      in  out    inner  outer (degree)
+     0     202.4     220.9          66  72     0.50   0.44
++-  22     187.9     206.5          60  66     0.33   0.50
++-  44     188.4     217.9          64  74     0.49   0.61
++-  66     201.9     220.5          60  70     0.37   0.47
++-  88     181.4     206.1          60  70     0.37   0.61
++- 110     182.5     212.0          62  72     0.46   0.63
++- 132     192.2     212.0          64  72     0.39   0.54
++- 154     203.0     221.5          56  64     0.26   0.28
++- 176     165.8     184.3          54  62     0.27   0.43
++- 198     163.0     182.6          54  62     0.36   0.55
++- 220     163.0     182.5          54  62     0.39   0.55
++- 242     163.0     182.6          54  62     0.39   0.54
++- 264     163.1     182.5          54  62     0.33   0.45
+
+cubes 3126, magnet mass 40.5 kg, length 540 mm
+dipoles:                                  50.899 mT    321 ppm
+real cubes, no recoil:                    50.899 mT    318 ppm
+recoil 1.02 in every direction:           50.536 mT    296 ppm
+recoil 1.05 in every direction:           50.002 mT    269 ppm
+recoil 1.08 in every direction:           49.479 mT    288 ppm
+1.05 along, 1.12 across:                  49.967 mT   4402 ppm
+1.05 along, 1.15 across:                  49.954 mT   6136 ppm
+1.05 along, 1.17 across:                  49.944 mT   7324 ppm
+1.05 and 1.15, pockets turned back:       49.980 mT    287 ppm
+centre 49.980 mT, 2.1280 MHz; Br 1.32 to 1.38 T: 48.9 to 51.1 mT, 2.08 to 2.18
+    MHz
+
+tilt of one cube by hand (the cube with the largest tilt):
+  x = 110 mm, radius 212.0 mm; mu0 H across the magnetization 0.147 T
+  (0.15 - 0.05) x 0.147 / 1.35 = 0.0109 rad = 0.63 degree
+  median over all cubes 0.28 degree
+  sign of the tilt = sign of the torque = sign of sin 2 phi: 3126 of 3126
+    cubes
+
+sphere 10 cm:      6 ppm
+sphere 15 cm:     18 ppm
+sphere 20 cm:    282 ppm
+sphere 22 cm:   1067 ppm
+sphere 24 cm:   3836 ppm

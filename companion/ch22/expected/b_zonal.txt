@@ -1,0 +1,15 @@
+n      solenoid 1.6 m      design      (ppm at 0.225 m on the axis)
+2         -25859.4           0.28
+4          -1014.7           1.12
+6              3.4           0.58
+8              2.1           6.00
+10             0.1         -13.01
+12            -0.0          -0.65
+14             0.0           1.56
+16            -0.0          -0.52
+off the axis (40.1 degrees): elliptic integrals -3.7625 ppm, zonal sum -3.7625
+    ppm
+P2: from -0.5000 to 1.0000, range 1.5000
+P4: from -0.4286 to 1.0000, range 1.4286
+P6: from -0.4148 to 1.0000, range 1.4148
+1 ppm at 3 T = 127.7 Hz

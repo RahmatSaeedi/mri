@@ -1,0 +1,19 @@
+% Chapter 65: scene, room seen from above (same geometry as ch65-room)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{9}
+  \draw[cInkB, line width=1.2pt, fill=cFill] (0,1.4*\u mm) rectangle (7*\u mm,4.9*\u mm);
+  \draw[c1, line width=0.9pt, fill=c1!12, rounded corners=1mm] (2.97*\u mm,1.95*\u mm) rectangle (4.83*\u mm,3.65*\u mm);
+  \fill[c5, opacity=0.14] (0.62*\u mm,3.33*\u mm) -- (7*\u mm,4.0*\u mm) -- (7*\u mm,2.66*\u mm) -- cycle;
+  \node at (3.9*\u mm,2.3*\u mm) {آهنربا};
+  \draw[cInk, line width=3.4pt] (3.9*\u mm,2.8*\u mm) -- (0.5*\u mm,2.8*\u mm) -- (0.5*\u mm,5.7*\u mm) -- (5.2*\u mm,5.7*\u mm);
+  \draw[cFill!60!white, line width=2pt] (3.9*\u mm,2.8*\u mm) -- (0.5*\u mm,2.8*\u mm) -- (0.5*\u mm,5.7*\u mm) -- (5.2*\u mm,5.7*\u mm);
+  \foreach \a in {-7,0,7} \draw[c5, line width=0.9pt, ->, decorate, decoration={snake, amplitude=0.5mm, segment length=3mm, post length=1.5mm}] (0.68*\u mm,3.33*\u mm) -- ++(\a:19mm);
+  \draw[cInkB, fill=c3!45] (7*\u mm-3mm,3.33*\u mm-2.5mm) rectangle (7*\u mm,3.33*\u mm+2.5mm); \node[anchor=west] at (7*\u mm+2mm,3.33*\u mm) {اکسیژن‌سنج};
+  \node[text=c5, anchor=south] at (2.6*\u mm,4.05*\u mm) {مه سفید از روزنه};
+  \draw[flow] (5.3*\u mm,5.7*\u mm) -- (6.4*\u mm,5.7*\u mm); \node[anchor=west] at (6.5*\u mm,5.7*\u mm) {دهانه، بیرون ساختمان};
+  \node[anchor=east] at (0.2*\u mm,5.3*\u mm) {لوله تخلیه گاز، $20\ \mathrm m$};
+  \node[anchor=north] at (3.5*\u mm,1.4*\u mm-1mm) {اتاق آهنربا از بالا، $142\ \mathrm{m^3}$};
+\end{tikzpicture}}
+\end{document}

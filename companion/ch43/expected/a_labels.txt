@@ -1,0 +1,6 @@
+numbers counted from the other end: magnitude differs by 11 %; from the
+    mirrored image by 0.0 %
+every number one too large (last one becomes 0): magnitude differs by 0 %;
+    from the mirrored image by 11.1 %
+numbers lost, random order: magnitude differs by 68 %; from the mirrored image
+    by 67.6 %

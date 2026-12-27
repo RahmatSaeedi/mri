@@ -1,0 +1,16 @@
+% Permeability of a screw after each step of cold forming.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[font=\footnotesize, text=cInk, align=center] at (100mm,17mm) {میله بازپخت‌شده};
+  \fill[cFill, draw=cInkB, line width=0.6pt] (88mm,-3mm) rectangle (112mm,3mm);
+  \node[text=cInk] at (100mm,-14mm) {۱٫۰۰۲ تا ۱٫۰۰۵};
+  \node[font=\footnotesize, text=cInk, align=center] at (57mm,17mm) {کوبیدن سر در دمای اتاق};
+  \fill[cFill, draw=cInkB, line width=0.6pt] (47mm,-3mm) rectangle (66mm,3mm); \fill[c5!75, draw=cInkB, line width=0.6pt] (66mm,-6mm) rectangle (73mm,6mm);
+  \node[text=cInk] at (62mm,-14mm) {سر: تا ۱٫۸};
+  \node[font=\footnotesize, text=cInk, align=center] at (13mm,17mm) {نورد رزوه در دمای اتاق};
+  \fill[c5!28, draw=cInkB, line width=0.6pt] (3mm,-3mm) rectangle (22mm,3mm); \foreach \x in {5,7,...,21} {\draw[cInkB, line width=0.4pt] (\x mm,-3mm) -- ++(1mm,6mm);} \fill[c5!75, draw=cInkB, line width=0.6pt] (22mm,-6mm) rectangle (29mm,6mm);
+  \node[text=cInk] at (15mm,-14mm) {رزوه: حدود ۱٫۲};
+  \draw[flow] (84mm,0) -- (77mm,0); \draw[flow] (43mm,0) -- (33mm,0);
+\end{tikzpicture}}
+\end{document}

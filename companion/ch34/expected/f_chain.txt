@@ -1,0 +1,21 @@
+preamplifier, cable, receiver: F 1.1404, 0.57 dB, temperature 40.7 K, SNR
+    times 0.936
+0.5 dB in front: F 1.2795, 1.07 dB, temperature 81.1 K, SNR times 0.884
+cable, preamplifier, receiver: F 2.2555, 3.53 dB, temperature 364.1 K, SNR
+    times 0.666
+cable, receiver: F 12.5893, 11.00 dB, temperature 3360.9 K, SNR times 0.282
+terms: 1.1220 + 0.00158 + 0.01679
+  gain 10 dB: 3.58 dB
+  gain 15 dB: 1.73 dB
+  gain 20 dB: 0.93 dB
+  gain 28 dB: 0.57 dB
+  gain 40 dB: 0.50 dB
+kT0 -173.98 dBm/Hz; in 100 kHz -124.0 dBm; preamplifier temperature 35.4 K;
+    1.3 dB 101 K
+body 310 K: factor for SNR 0.9474; source 293 0.9446
+  source 13.3 ohm: noise figure 1.221 dB
+  source 25 ohm: noise figure 0.689 dB
+  source 50 ohm: noise figure 0.500 dB
+  source 75 ohm: noise figure 0.564 dB
+  source 100 ohm: noise figure 0.689 dB
+  source 200 ohm: noise figure 1.294 dB

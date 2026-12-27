@@ -1,0 +1,14 @@
+% Chapter 39: stop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\l in {0/پالس,-13mm/بهره,-26mm/گرادیان,-39mm/دیودها} { \draw[cRule] (0,\y) -- (100mm,\y); \node[note, anchor=west] at (102mm,\y+2mm) {\l}; }
+  \draw[s1] (0,7mm) -- (30mm,7mm) -- (30mm,0) -- (100mm,0);
+  \draw[s2, solid] (0,-6mm) -- (30mm,-6mm) -- (30mm,-13mm) -- (100mm,-13mm);
+  \draw[s3, solid] (0,-19mm) -- (30mm,-19mm) -- (80mm,-26mm) -- (100mm,-26mm);
+  \draw[s4, solid] (0,-32mm) -- (100mm,-32mm);
+  \draw[sLimit] (30mm,12mm) -- (30mm,-42mm); \node[note, anchor=south] at (30mm,12mm) {توقف};
+  \draw[dimline] (30mm,-28.5mm) -- (80mm,-28.5mm); \node[note, fill=white, inner sep=1pt] at (55mm,-28.5mm) {تا $333\ \mathrm{\mu s}$};
+  \node[note] at (66mm,-7mm) {در یک لبه ساعت}; \node[note] at (62mm,-35.5mm) {روشن می‌مانند};
+\end{tikzpicture}}
+\end{document}

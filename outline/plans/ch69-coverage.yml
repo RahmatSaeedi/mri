@@ -1,0 +1,8 @@
+- {id: ch69-b1, kind: bullet, text: "Use logging/telemetry, self-test, and alarms for predictive maintenance.", sections: [sec-ch69-a-early, sec-ch69-b-limit, sec-ch69-c-rare, sec-ch69-e-date]}
+- {id: ch69-b2, kind: bullet, text: "Apply root-cause analysis.", sections: [sec-ch69-f-rivals, sec-ch69-g-test, sec-ch69-h-why, sec-ch69-i-proof]}
+- {id: ch69-x1, kind: audit, text: "Old chapter: telemetry record, data rate, minimum and maximum", sections: [sec-ch69-a-early, sec-ch69-exercises]}
+- {id: ch69-x2, kind: audit, text: "Old chapter: trend line and remaining life", sections: [sec-ch69-d-line, sec-ch69-e-date, sec-ch69-derivations]}
+- {id: ch69-x3, kind: audit, text: "Old chapter: Bayes and false alarms", sections: [sec-ch69-c-rare, sec-ch69-derivations]}
+- {id: ch69-x4, kind: audit, text: "Old chapter: distance of two correlated readings", sections: [sec-ch69-examples]}
+- {id: ch69-x5, kind: audit, text: "Old chapter: learned anomaly detection and state of the field", sections: [sec-ch69-k-learned]}
+- {id: ch69-x6, kind: audit, text: "Old chapter: five whys and corrective action", sections: [sec-ch69-h-why, sec-ch69-i-proof]}

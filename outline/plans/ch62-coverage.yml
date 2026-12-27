@@ -1,0 +1,9 @@
+- {id: ch62-b1, kind: bullet, text: "Perform hazard analysis and ISO 14971 risk management.", sections: [sec-ch62-a-words, sec-ch62-b-parts, sec-ch62-c-tree, sec-ch62-h-judge, sec-ch62-i-order]}
+- {id: ch62-b2, kind: bullet, text: "Design interlocks, fail-safe states, watchdogs, and fault detection.", sections: [sec-ch62-d-common, sec-ch62-e-interval, sec-ch62-f-time, sec-ch62-g-loop, sec-ch62-j-answer]}
+- {id: ch62-x1, kind: audit, text: "Old chapter: ISO 14971 process, terms, risk management file", sections: [sec-ch62-a-words, sec-ch62-data]}
+- {id: ch62-x2, kind: audit, text: "Old chapter: P1, P2, scales, risk matrix, criteria", sections: [sec-ch62-a-words, sec-ch62-h-judge]}
+- {id: ch62-x3, kind: audit, text: "Old chapter: PHA, FMEA, RPN trap", sections: [sec-ch62-a-words, sec-ch62-b-parts]}
+- {id: ch62-x4, kind: audit, text: "Old chapter: fault tree, cut sets", sections: [sec-ch62-c-tree, sec-ch62-d-common, sec-ch62-tools]}
+- {id: ch62-x5, kind: audit, text: "Old chapter: safe state, interlock chain, windowed watchdog, single fault, beta", sections: [sec-ch62-d-common, sec-ch62-f-time, sec-ch62-g-loop]}
+- {id: ch62-x6, kind: audit, text: "Old chapter: voting, SIL", sections: [sec-ch62-k-votes]}
+- {id: ch62-x7, kind: audit, text: "Old chapter: failure rate, unavailability, MTTF", sections: [sec-ch62-e-interval, sec-ch62-derivations]}

@@ -1,0 +1,15 @@
+% Field on the axis of a cube: exact and dipole.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=64mm, ymode=log, xmin=0.5, xmax=4, ymin=2, ymax=3000, xtick={0.5,1,1.5,2,3,4}, ytick={10,100,1000}, yticklabels={10,100,1000},
+      xlabel={فاصله از مرکز مکعب تقسیم بر ضلع آن}, ylabel={میدان ($\mathrm{mT}$)}]
+    \addplot[s1] table[col sep=comma, x=d, y=exact] {data/ch26-cube.csv};
+    \addplot[s2] table[col sep=comma, x=d, y=dipole] {data/ch26-cube.csv};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:0.82,520) {دوقطبی};
+    \node[anchor=north east, text=cInk, font=\footnotesize] at (axis cs:0.86,150) {مکعب};
+    \draw[sLimit] (axis cs:2,2) -- (axis cs:2,600);
+    \node[anchor=south, text=cInkB, font=\footnotesize] at (axis cs:2.35,600) {از اینجا اختلاف کمتر از ۱٫۵ درصد است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

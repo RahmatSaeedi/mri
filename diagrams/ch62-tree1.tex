@@ -1,0 +1,12 @@
+% Chapter 62: tree1
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, minimum width=36mm, minimum height=9mm] (t114) at (114mm,0) {پالس گیرکرده قطع نمی‌شود};
+  \node[blk, circle, minimum width=9mm, minimum height=9mm, inner sep=0pt] (g114) at (114mm,-14mm) {و}; \draw (t114) -- (g114);
+  \node[blkA, minimum width=17mm] (f114) at (135mm,-31mm) {پالس گیر\\می‌کند}; \node[blkD, minimum width=17mm] (a114) at (114mm,-31mm) {کانال توان\\بی‌پاسخ}; \node[blkD, minimum width=17mm] (b114) at (93mm,-31mm) {کانال زمان\\بی‌پاسخ};
+  \draw (g114) -- (f114.north); \draw (g114) -- (a114); \draw (g114) -- (b114.north);
+  \node[note] at (135mm,-40mm) {$0.004$}; \node[note] at (114mm,-40mm) {$0.005$}; \node[note] at (93mm,-40mm) {$0.006$};
+  \node at (114mm,-49mm) {$1.2\times10^{-7}$ در روز};
+\end{tikzpicture}}
+\end{document}

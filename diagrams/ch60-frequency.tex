@@ -1,0 +1,17 @@
+% Separate data, 80 days: frequency raw (right), corrected with the known slope (middle), with a slope from all days (left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(132mm,0)}, width=62mm, height=62mm, xmin=0, xmax=81, ymin=-10.5, ymax=4, xtick={1,20,40,60,80}, ytick={-10,-5,0}, xlabel={شماره روز}, ylabel={تغییر بسامد (کیلوهرتز)}]
+    \addplot[c1, only marks, mark=*, mark size=1pt] table[col sep=comma, x=day, y=raw] {data/ch60-frequency.csv}; \node[anchor=south] at (axis cs:40,4) {خوانده‌شده};
+  \end{axis}
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(66mm,0)}, width=62mm, height=62mm, xmin=0, xmax=81, ymin=-1.2, ymax=1.2, xtick={1,20,40,60,80}, ytick={-1,-0.5,0,0.5,1}, xlabel={شماره روز}, ylabel={}]
+    \addplot[c3, only marks, mark=*, mark size=1pt] table[col sep=comma, x=day, y=left] {data/ch60-frequency.csv}; \node[anchor=south] at (axis cs:40,1.2) {شیب از پیش معلوم};
+    \draw[cInk, line width=1.2pt] (axis cs:1,-0.009) -- (axis cs:54,-0.009); \draw[cInk, line width=1.2pt] (axis cs:55,-0.588) -- (axis cs:80,-0.588);
+  \end{axis}
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(0mm,0)}, width=62mm, height=62mm, xmin=0, xmax=81, ymin=-1.2, ymax=1.2, xtick={1,20,40,60,80}, ytick={-1,-0.5,0,0.5,1}, xlabel={شماره روز}, ylabel={}]
+    \addplot[c2, only marks, mark=*, mark size=1pt] table[col sep=comma, x=day, y=whole] {data/ch60-frequency.csv}; \node[anchor=south] at (axis cs:40,1.2) {شیب از همه $80$ روز};
+    \draw[cInk, line width=1.2pt] (axis cs:1,0.073) -- (axis cs:54,0.073); \draw[cInk, line width=1.2pt] (axis cs:55,-0.151) -- (axis cs:80,-0.151);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

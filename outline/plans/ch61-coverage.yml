@@ -1,0 +1,10 @@
+- {id: ch61-b1, kind: bullet, text: "Trace tests to requirements; document V&V evidence.", sections: [sec-ch61-a-need, sec-ch61-b-demand, sec-ch61-c-table, sec-ch61-d-strength, sec-ch61-h-deviation, sec-ch61-e-change, sec-ch61-j-answer]}
+- {id: ch61-b2, kind: bullet, text: "Prepare records for regulatory submission.", sections: [sec-ch61-h-deviation, sec-ch61-i-calculation, sec-ch61-k-documents]}
+- {id: ch61-x1, kind: audit, text: "Old chapter: verification against validation", sections: [sec-ch61-a-need]}
+- {id: ch61-x2, kind: audit, text: "Old chapter: testable requirements", sections: [sec-ch61-b-demand]}
+- {id: ch61-x3, kind: audit, text: "Old chapter: traceability matrix in both directions, orphans, coverage", sections: [sec-ch61-c-table, sec-ch61-d-strength]}
+- {id: ch61-x4, kind: audit, text: "Old chapter: sample size, confidence and reliability", sections: [sec-ch61-f-count]}
+- {id: ch61-x5, kind: audit, text: "Old chapter: agreement of methods (Bland-Altman)", sections: [sec-ch61-g-agreement]}
+- {id: ch61-x6, kind: audit, text: "Old chapter: electronic records, hash chain, signatures", sections: [sec-ch61-h-deviation, sec-ch61-k-documents]}
+- {id: ch61-x7, kind: audit, text: "Old chapter: simulation as evidence", sections: [sec-ch61-i-calculation]}
+- {id: ch61-x8, kind: audit, text: "Old chapter: regression tests after a change", sections: [sec-ch61-e-change, sec-ch61-j-answer]}

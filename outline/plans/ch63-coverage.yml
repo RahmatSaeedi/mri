@@ -1,0 +1,11 @@
+- {id: ch63-b1, kind: bullet, text: "Apply IEC 60601-1/-2-33; analyze static/gradient/RF bioeffects, SAR/acoustic limits, PNS.", sections: [sec-ch63-d-motion, sec-ch63-e-limits, sec-ch63-f-nerve, sec-ch63-g-sound]}
+- {id: ch63-b2, kind: bullet, text: "Handle implants, MR-conditional labeling, pregnancy, contrast, projectile hazard, zones I–IV.", sections: [sec-ch63-a-pull, sec-ch63-b-shape, sec-ch63-c-metals, sec-ch63-h-implant, sec-ch63-i-barriers, sec-ch63-j-answer, sec-ch63-k-groups]}
+- {id: ch63-x1, kind: audit, text: "Old chapter: standards 60601-1 and -2-33, operating modes", sections: [sec-ch63-e-limits, sec-ch63-data]}
+- {id: ch63-x2, kind: audit, text: "Old chapter: static field effects and limits", sections: [sec-ch63-d-motion, sec-ch63-e-limits]}
+- {id: ch63-x3, kind: audit, text: "Old chapter: PNS formula, rheobase, chronaxie, worked slew rate", sections: [sec-ch63-f-nerve, sec-ch63-examples]}
+- {id: ch63-x4, kind: audit, text: "Old chapter: SAR, B1+rms, heating, RF burns", sections: [sec-ch63-e-limits, sec-ch63-h-implant]}
+- {id: ch63-x5, kind: audit, text: "Old chapter: acoustic noise and protection", sections: [sec-ch63-g-sound]}
+- {id: ch63-x6, kind: audit, text: "Old chapter: projectile force and torque", sections: [sec-ch63-a-pull, sec-ch63-b-shape, sec-ch63-derivations]}
+- {id: ch63-x7, kind: audit, text: "Old chapter: implants, ASTM F2503, ISO/TS 10974", sections: [sec-ch63-h-implant]}
+- {id: ch63-x8, kind: audit, text: "Old chapter: pregnancy and contrast agent", sections: [sec-ch63-k-groups]}
+- {id: ch63-x9, kind: audit, text: "Old chapter: zones and access", sections: [sec-ch63-i-barriers]}

@@ -1,0 +1,24 @@
+k (W/m/K)   steel  epoxy-glass  aluminium  copper RRR 50, 100, 300
+    4.2     0.291     0.076      5.64     334     670    1983
+   20.0     2.169     0.198     28.43    1368    2423    5052
+   50.0     5.730     0.306     62.05     864    1005    1130
+   77.4     7.944     0.387     83.77     513     545     569
+  293.0    15.123     0.851    154.35     393     397     399
+integral of k, steel: 4.2-40 K 87.7, 4.2-50 K 139.8, 50-293 K 2784.5, 4.2-293
+    K 2924.3 W/m
+integral of k, epoxy: 4.2-40 K 7.1, 4.2-50 K 10.0, 50-293 K 146.6, 4.2-293 K
+    156.6 W/m
+integral of k, aluminium: 4.2-40 K 1088.6, 4.2-50 K 1661.0, 50-293 K 29579.3,
+    4.2-293 K 31240.2 W/m
+copper RRR 100: 4.2-50 K 81155, 4.2-293 K 191423 W/m
+resistivity of copper (nano-ohm m): RRR 50: 4.2 K 0.311, 77.36 K 2.292, 273 K
+    15.801, 293 K 17.143; RRR 100: 4.2 K 0.155, 77.36 K 2.081, 273 K 15.577,
+    293 K 16.919; RRR 300: 4.2 K 0.052, 77.36 K 1.935, 273 K 15.428, 293 K
+    16.769
+Wiedemann-Franz at 4.2 K, RRR 100: L = 2.477e-08; theory 2.443e-08 W ohm/K2;
+    best lead 293 to 4.2 K 45.8 mW/A, 50 to 4.2 K 7.79 mW/A
+contraction 293 to 4.2 K (percent): copper 0.326, steel 0.300, aluminium
+    0.415, epoxy 0.246; winding 1.6 m: 5.21 mm, aluminium shield 1.72 m: 7.15
+    mm
+supports straight from 293 K: epoxy 1.10 W, steel same section 20.5 W
+section: 4714 kg x 9.81 x 3 / 100 MPa = 13.9 cm2

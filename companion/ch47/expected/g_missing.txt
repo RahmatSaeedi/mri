@@ -1,0 +1,43 @@
+missing part left at zero: 12.4 % of the orange
+ref: error 0.0 %, misfit 1.00; measured part wrong by 0.0 %, missing part by
+    0.0 %
+   depth in the segment 0.010 = measured -0.044 + missing 0.054; all segments
+    0.01 0.01 -0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01
+A: error 13.2 %, misfit 0.86; measured part wrong by 4.6 %, missing part by
+    12.4 %
+   depth in the segment -0.014 = measured -0.014 + missing 0.000; all segments
+    0.05 -0.05 0.01 0.02 -0.05 0.04 -0.04 -0.01 0.01 -0.01
+B: error 11.9 %, misfit 1.00; measured part wrong by 3.8 %, missing part by
+    11.2 %
+   depth in the segment -0.023 = measured -0.003 + missing -0.020; all
+    segments -0.01 -0.04 -0.00 -0.00 -0.03 -0.01 -0.02 -0.01 0.00 -0.02
+C: error 5.7 %, misfit 0.93; measured part wrong by 2.5 %, missing part by 5.1
+    %
+   depth in the segment 0.124 = measured 0.013 + missing 0.111; all segments
+    0.12 0.01 0.02 0.06 0.04 0.08 0.01 0.03 0.03 0.12
+D: error 5.5 %, misfit 0.91; measured part wrong by 2.3 %, missing part by 5.0
+    %
+   depth in the segment -0.016 = measured -0.014 + missing -0.002; all
+    segments -0.01 -0.01 -0.02 -0.01 -0.00 -0.02 -0.02 -0.02 -0.01 -0.02
+M: error 5.0 %, misfit 0.91; measured part wrong by 2.3 %, missing part by 4.4
+    %
+   depth in the segment 0.049 = measured -0.013 + missing 0.061; all segments
+    0.02 0.01 0.01 0.02 -0.01 0.00 0.02 0.02 0.01 0.05
+a pip alone at this place: depth 0.155 = measured 0.066 + missing 0.089
+ring at pixel 36.38, 28.30
+spot 5 mm, 0.13 (0.110 in the full picture): A without -0.032 +- 0.015, with
+    0.018 +- 0.015, share 0.45, beyond the limit -0.008: 194 of 200
+spot 5 mm, 0.13 (0.110 in the full picture): B without -0.032 +- 0.016, with
+    -0.002 +- 0.009, share 0.27, beyond the limit -0.013: 172 of 200
+spot 5 mm, 0.13 (0.110 in the full picture): C without 0.009 +- 0.018, with
+    0.062 +- 0.024, share 0.48, beyond the limit 0.035: 172 of 200
+spot 5 mm, 0.13 (0.110 in the full picture): D without 0.002 +- 0.011, with
+    0.031 +- 0.017, share 0.26, beyond the limit 0.020: 143 of 200
+spot 10 mm, 0.13 (0.113 in the full picture): A without -0.032 +- 0.015, with
+    0.053 +- 0.015, share 0.75, beyond the limit -0.008: 200 of 200
+spot 10 mm, 0.13 (0.113 in the full picture): B without -0.032 +- 0.016, with
+    0.029 +- 0.012, share 0.54, beyond the limit -0.013: 200 of 200
+spot 10 mm, 0.13 (0.113 in the full picture): C without 0.009 +- 0.018, with
+    0.086 +- 0.019, share 0.69, beyond the limit 0.035: 200 of 200
+spot 10 mm, 0.13 (0.113 in the full picture): D without 0.002 +- 0.011, with
+    0.066 +- 0.017, share 0.57, beyond the limit 0.020: 200 of 200

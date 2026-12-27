@@ -1,0 +1,19 @@
+pypulseq 1.5.0.post2
+limits inside the library: 425770 Hz/m, 1.277e+09 Hz/m/s
+bench_se: timing ok True, 560 blocks, 24.00 s, TE 10.000 ms, TR 300.000 ms
+  kx -246.09 to 246.09, ky -250.00 to 242.19 per m, step 7.8125
+  peak gradient x 9.17, y 2.21 mT/m; slew x 29.6, y 6.5 T/m/s
+  peak B1 833.3 Hz
+bench_se_phase: timing ok True, 560 blocks, 24.00 s, TE 10.000 ms, TR 300.000
+    ms
+  kx -246.09 to 246.09, ky -250.00 to 242.19 per m, step 7.8125
+  peak gradient x 9.17, y 2.21 mT/m; slew x 29.6, y 6.5 T/m/s
+  peak B1 833.3 Hz
+TE 10.005 ms without rounding: ok False, 480 errors, [('block', 'RASTER'),
+    ('gx', 'RASTER'), ('gy', 'RASTER')]
+wrong first gradient (prephasing part forgotten): timing ok True, kx 3.9 to
+    496.1
+TE 9 ms fits
+TE 8 ms fits
+TE 7 ms: ValueError: Requested area is too large for this gradient. Minimum
+    required duration is 3280 us

@@ -1,0 +1,13 @@
+% Chapter 72: chance that the last order is enough
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=104mm, height=40mm, scale only axis, xmin=0, xmax=12, ymin=0, ymax=100, xtick={0,2,4,6,8,10,12}, ytick={0,20,40,60,80,95},
+    xlabel={تعداد برد در سفارش آخر}, ylabel={احتمال کافی بودن، درصد}]
+    \addplot[s1, mark=*, mark size=1.6pt] table[col sep=comma, x=n, y=known] {data/ch72-last.csv};
+    \addplot[s2, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=n, y=unsure] {data/ch72-last.csv};
+    \draw[sLimit] (axis cs:0,95)--(axis cs:12,95);
+    \node[note, anchor=east] at (axis cs:3.0,72) {نرخ معلوم}; \node[note, anchor=west] at (axis cs:4.7,64) {نرخ از دو خرابی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

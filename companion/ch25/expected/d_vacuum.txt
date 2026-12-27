@@ -1,0 +1,5 @@
+vacuum space 1.43 m3; gas conduction 0.083 W at 1e-4 Pa, 0.83 W at 1e-3 Pa
+leak 1e-10 Pa m3/s: rises by 1e-4 Pa in 17 days (gas counted at 293 K), 40
+    days for the same gauge reading when the gas is at 50 K
+in ten years 0.0316 Pa m3 = 7.80e+18 atoms
+vacuum lost: 114 kW, 5.5 kg/s

@@ -1,0 +1,10 @@
+- {id: ch06-b1, kind: bullet, text: "Cover random variables, distributions, and noise models (thermal/Johnson).", sections: [sec-ch06-a-readings, sec-ch06-b-gauss, sec-ch06-c-average, sec-ch06-d-thermal, sec-ch06-e-magnitude]}
+- {id: ch06-b2, kind: bullet, text: "Introduce SNR, estimation, and statistics used throughout imaging.", sections: [sec-ch06-f-snr, sec-ch06-g-channels, sec-ch06-h-likelihood, sec-ch06-i-echo, sec-ch06-j-decision, sec-ch06-k-bound]}
+- {id: ch06-x1, kind: audit, text: "Old chapter: Rayleigh, Rice, bias and its correction in maps", sections: [sec-ch06-e-magnitude, sec-ch06-h-likelihood, sec-ch06-examples]}
+- {id: ch06-x2, kind: audit, text: "Old chapter: Nyquist derivation, noise figure (Friis moved to Ch 34)", sections: [sec-ch06-d-thermal, sec-ch06-derivations, sec-ch06-exercises]}
+- {id: ch06-x3, kind: audit, text: "Old chapter: measuring SNR, sum of squares of channels", sections: [sec-ch06-f-snr, sec-ch06-g-channels]}
+- {id: ch06-x4, kind: audit, text: "Old chapter: Cramer-Rao bound for T2 mapping", sections: [sec-ch06-k-bound, sec-ch06-derivations]}
+- {id: ch06-x5, kind: audit, text: "Old chapter: Bayes and MAP, regularization", sections: [sec-ch06-j-decision, sec-ch06-l-prior]}
+- {id: ch06-x6, kind: audit, text: "Added: noise covariance, Cholesky, whitening", sections: [sec-ch06-g-channels, sec-ch06-derivations]}
+- {id: ch06-x7, kind: audit, text: "Added: sensitivity, specificity, predictive value", sections: [sec-ch06-j-decision, sec-ch06-examples]}
+- {id: ch06-x8, kind: audit, text: "Carry list: variance after a window", sections: [sec-ch06-exercises]}

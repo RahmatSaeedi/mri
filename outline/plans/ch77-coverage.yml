@@ -1,0 +1,9 @@
+- {id: ch77-b1, kind: bullet, text: "Survey ultra-high-field (7T clinical, 9.4–11.7T research) and AI foundation models.", sections: [sec-ch77-b-field, sec-ch77-f-model]}
+- {id: ch77-b2, kind: bullet, text: "Lay out research roadmaps and next steps.", sections: [sec-ch77-g-stage, sec-ch77-h-answer, sec-ch77-i-next]}
+- {id: ch77-x1, kind: audit, text: "Old chapter: gain of signal with field, smaller voxel or shorter time", sections: [sec-ch77-b-field, sec-ch77-examples]}
+- {id: ch77-x2, kind: audit, text: "Old chapter: b value, echo time and strong gradients, nerve limit", sections: [sec-ch77-c-gradient, sec-ch77-derivations]}
+- {id: ch77-x3, kind: audit, text: "Old chapter: low field and its levers", sections: [sec-ch77-d-weak, sec-ch77-e-noise]}
+- {id: ch77-x4, kind: audit, text: "Old chapter: helium-free magnets and HTS", sections: [sec-ch77-a-sheet, sec-ch77-g-stage]}
+- {id: ch77-x5, kind: audit, text: "Old chapter: foundation models, generalisation, change after permission", sections: [sec-ch77-f-model]}
+- {id: ch77-x6, kind: audit, text: "Old chapter: method to follow the field, open projects", sections: [sec-ch77-a-sheet, sec-ch77-i-next]}
+- {id: ch77-x7, kind: audit, text: "Paper studio of volume 11 joining 73 to 77", sections: [sec-ch77-studio]}

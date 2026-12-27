@@ -1,0 +1,64 @@
+11.7 T against 3 T, T2* images, 4 min 17 s each (Boulant 2024)
+  voxel 0.5x0.5x1 against 0.2x0.2x1 mm: 6.25 times; exponent 1.35
+  3 T needs 39.1 times 257 s = 2.79 h; linear signal gain 15.2 times = 1.09 h;
+    exponent 1.94 of chapter 32: 14 h; 1.5 T, linear: 4.3 h
+  at 7 T, 0.325 mm: 2.64 times the volume, 30 min
+temporal ratio, fluctuations 1/50 of the signal
+  image ratio   20 ->  18.6
+  image ratio   40 ->  31.2
+  image ratio   80 ->  42.4
+  image ratio  160 ->  47.7
+strong gradient, trapezoids: echo time (ms) at 80, 300, 500 mT/m; gain 500
+    over 300, over 80
+  b   2500 s/mm2:  63.0  45.8  36.7   1.12  1.39
+  b   5000 s/mm2:  73.2  49.4  39.3   1.13  1.53
+  b  10000 s/mm2:  86.1  54.2  42.7   1.15  1.72
+  b  20000 s/mm2: 102.6  60.5  47.1   1.18  2.00
+  b  40000 s/mm2: 123.3  68.6  52.9   1.22  2.41
+  smallest diameter: 3 to 4 um becomes 2.3 to 3.1 um; for 1 um from 3 um: 2700
+    mT/m
+seven litres of helium take 17.9 kJ; the 3 T magnet stores 11.06 MJ, 616
+    times; hold 3.5 h against 10.2 days
+weak field
+  0.12 mL: 3.5 voxels at 64 mT, 62 at 1.5 T, sphere 6.1 mm
+  0.27 mL: 7.8 voxels at 64 mT, 141 at 1.5 T, sphere 8.0 mm
+  1.46 mL: 42.2 voxels at 64 mT, 760 at 1.5 T, sphere 14.1 mm
+  same class, patients: 115/125 = 92.0 %, 85.9 to 95.6
+  ill found, examinations: 23/31 = 74.2 %, 56.8 to 86.3
+  healthy right: 6/7 = 85.7 %, 48.7 to 97.4
+  lesions found: 36/79 = 45.6 %, 35.0 to 56.5
+  brainstem: 4/18 = 22.2 %, 9.0 to 45.2
+  2.55 lesions in one ill examination; one or more found if independent: 79 %
+hidden spots, ratio d' = 2.84: noise of a pixel, share right
+  plain: 1.000  30 %
+  smooth: 0.188  60 %
+  drawn: 0.002  29 %
+  best reader of the raw data: 95 % (integral 94 %); redrawn picture empty in
+    95 %
+  four times the scan time: plain 48 %, smooth 99 %, best 100 %
+nothing happened in N: upper limit 4: 52.7 %, 20: 13.9 %, 125: 2.4 %, 240: 1.2
+    %, 300: 1.0 %
+scans judged twice, better and worse in 100: number, hours of the machine
+  25 and 10: 120, 12 h
+  20 and 10: 234, 23 h
+  25 and 15: 312, 31 h
+  15 and 10: 783, 78 h
+  half-width with 240: 6.8 points; none in 60 blank scans: 4.9 %
+test: 240+60 scans = 30 h of the machine, 22000 EUR of 30000
+rule: 7 points and at most one false spot
+  20 and 10: first condition 82 %; with false spots at 1 % 72 %, at 2 % 54 %
+  15 and 15 (no gain): 2.6 %; 10 points as the limit: 52 %
+  four independent viewers, each 60 % right: majority 71 % right
+studio
+  ventricles: 0.933, 0.787 to 0.982
+  ventricles, healthy: 0.950, 0.863 to 0.983
+  small stroke: 0.742, 0.568 to 0.863
+  30 sick: at least 29 right, chance 0.40
+  45 sick: at least 42 right, chance 0.65
+  60 sick: at least 55 right, chance 0.79
+  75 sick: at least 67 right, chance 0.94
+  90 sick: at least 80 right, chance 0.96
+  750 people: 75 sick or more in 52 %, success in 91 %
+  800 people: 75 sick or more in 74 %, success in 93 %
+  sent on 13.83 %, one visit 191.5 EUR; equal to 300 at 348 visits; missed in
+    1000: 6.7; small stroke at 20 %: 52

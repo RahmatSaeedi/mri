@@ -1,0 +1,12 @@
+rows            64 starts: median    710.1 us, 95 %   16708.5, largest
+    38341.9, rms about mean   6810.8
+sleep         1500 starts: median    798.5 us, 95 %   22752.9, largest
+    43793.4, rms about mean   7485.2
+watch         1500 starts: median      0.1 us, 95 %     154.5, largest
+    32759.6, rms about mean   2053.9
+later than 1 us: rows 64/64, sleep 1.000, watch 0.103 (155 of 1500)
+later than 10 us: rows 64/64, sleep 1.000, watch 0.079 (119 of 1500)
+later than 1000 us: rows 27/64, sleep 0.469, watch 0.037 (56 of 1500)
+watch: later than 1.6 us 0.095; expected in 64 rows 6.1
+watch: late starts come in groups; the longest: 643 to 649, 288 to 297, 603 to
+    615

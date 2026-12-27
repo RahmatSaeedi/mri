@@ -1,0 +1,7 @@
+Cholesky factor [[10.0, 0.0], [6.0, 8.0]]
+inverse of it [[0.1, 0.0], [-0.075, 0.125]]
+weights [1.0, -0.6], noise 8.000; plain difference 8.94
+simulated noise of x1-0.6x2: 8.002 +- 0.009; covariance with x2 -0.25 +- 0.13
+signal in both: weights [0.5, 0.5], noise 8.944, SNR 2.236; independent 2.828
+covariance estimated from 200 readings: [[88.0, 62.0], [62.0, 106.0]]
+SNR of 20 units: 2.00 -> 2.50; time factor 1.562

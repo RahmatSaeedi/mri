@@ -1,0 +1,4 @@
+same coil of copper, RRR 100, 4 K: R 2.47 ohm, L/R 36 s, power at 500 A 617 kW
+limit of joints: 2.46 nohm, L/R 1141 years
+decay time over 100000 years: relative change per hour below 1.1e-09
+loss per year at 0.1 ppm/h: 877 ppm

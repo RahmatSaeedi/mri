@@ -1,0 +1,16 @@
+% Ring currents found without a penalty and with the chosen weight.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=u, bookplot, width=122mm, height=36mm, xmin=0, xmax=70, ymin=-14, ymax=24, xtick={0,10,...,70}, xticklabels={}, ytick={-10,0,10,20}, yticklabels={$-10$,$0$,$10$,$20$}, ylabel={جریان ($\mathrm{kA}$)}, ybar, bar width=5pt]
+    \addplot[fill=c5, draw=none] table[col sep=comma, x=h, y=free] {data/ch29-rings.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:70,0);
+    \node[anchor=west] at (axis cs:4,16) {بدون جریمه، $\beta=0$};
+  \end{axis}
+  \begin{axis}[at={(u.south west)}, anchor=north west, yshift=-6mm, bookplot, width=122mm, height=36mm, xmin=0, xmax=70, ymin=-14, ymax=24, xtick={0,10,...,70}, ytick={-10,0,10,20}, yticklabels={$-10$,$0$,$10$,$20$}, ylabel={جریان ($\mathrm{kA}$)}, xlabel={فاصله حلقه از صفحه میانی ($\mathrm{cm}$)}, ybar, bar width=5pt]
+    \addplot[fill=c3, draw=none] table[col sep=comma, x=h, y=chosen] {data/ch29-rings.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:70,0);
+    \node[anchor=west] at (axis cs:4,16) {با جریمه، $\beta=10^{-4}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

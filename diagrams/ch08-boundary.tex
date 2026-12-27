@@ -1,0 +1,25 @@
+% Pillbox for normal B, rectangle for tangential H, and a field line at iron.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (-24mm,-20mm) rectangle (24mm,0); \draw[cInkB,line width=1.1pt] (-24mm,0) -- (24mm,0);
+  \node[anchor=west] at (-24mm,17mm) {ماده ۱}; \node[anchor=west] at (-24mm,-17mm) {ماده ۲};
+  \draw[c4,line width=1.1pt] (0,2.6mm) ellipse (9mm and 2.2mm); \draw[c4,line width=1.1pt] (-9mm,-2.6mm) arc (180:360:9mm and 2.2mm); \draw[c4,densely dashed,line width=0.7pt] (9mm,-2.6mm) arc (0:180:9mm and 2.2mm);
+  \draw[c4,line width=1.1pt] (-9mm,-2.6mm) -- (-9mm,2.6mm) (9mm,-2.6mm) -- (9mm,2.6mm);
+  \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (0,2.6mm) -- (0,13mm); \node[anchor=west] at (1mm,11mm) {$B_{1n}$};
+  \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (0,-15mm) -- (0,-5mm); \node[anchor=west] at (1mm,-12mm) {$B_{2n}$};
+  \begin{scope}[xshift=56mm]
+    \fill[c1!10] (-22mm,-20mm) rectangle (22mm,0); \draw[cInkB,line width=1.1pt] (-22mm,0) -- (22mm,0);
+    \draw[c4,line width=1.1pt] (-13mm,-3mm) rectangle (13mm,3mm); \draw[-{Stealth[length=2.6mm]},c4,line width=1.1pt] (4mm,3mm) -- (6mm,3mm); \draw[-{Stealth[length=2.6mm]},c4,line width=1.1pt] (-4mm,-3mm) -- (-6mm,-3mm);
+    \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (-10mm,9mm) -- (10mm,9mm); \node[anchor=south] at (0,9.5mm) {$H_{1t}$};
+    \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (-10mm,-9mm) -- (10mm,-9mm); \node[anchor=north] at (0,-9.5mm) {$H_{2t}$};
+  \end{scope}
+  \begin{scope}[xshift=108mm]
+    \fill[cMuted!30] (-20mm,-20mm) rectangle (20mm,0); \draw[cInkB,line width=1.1pt] (-20mm,0) -- (20mm,0);
+    \draw[cInkB,densely dashed,line width=0.5pt] (0,-20mm) -- (0,20mm);
+    \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (-19mm,-3.4mm) -- (0,0); \draw[-{Stealth[length=2.8mm]},c1,line width=1.5pt] (0,0) -- (0.6mm,18mm);
+    \draw[cInkB,line width=0.5pt] (0,-7mm) arc (270:190:7mm); \node at (-9mm,-9mm) {$\theta_2$};
+    \node[anchor=west] at (3mm,16mm) {هوا}; \node[anchor=west] at (6mm,-16mm) {آهن}; \node[anchor=west] at (2.5mm,9mm) {$\theta_1\approx0$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

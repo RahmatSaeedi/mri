@@ -1,0 +1,18 @@
+% Chapter 56: sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \fill[white, draw=cInkB, line width=0.6pt] (0,0) rectangle (112,62);
+  \fill[c1!10] (0,52) rectangle (112,62); \node at (56,57) {برگه همراه حلقه ۱۶۶، آهنربای ۷، نقشه ساخت نسخه ۳};
+  \draw[cInkB] (0,52) -- (112,52);
+  \foreach \y in {42,32,22,12} \draw[cRule] (0,\y) -- (112,\y);
+  \foreach \x in {24,50,80} \draw[cRule] (\x,0) -- (\x,52);
+  \node[text=cInkB] at (96,47) {کار}; \node[text=cInkB] at (65,47) {چه باید نوشته شود}; \node[text=cInkB] at (37,47) {نوشته کارگاه}; \node[text=cInkB] at (12,47) {نام، روز};
+  \node at (96,37) {محموله مکعب}; \node at (65,37) {یک شماره}; \node at (37,37) {د}; \node at (12,37) {زهره، روز ۱۲۱};
+  \node at (96,27) {محموله چسب}; \node at (65,27) {یک شماره}; \node at (37,27) {دوم}; \node at (12,27) {زهره، روز ۱۲۱};
+  \node at (96,17) {ضخامت نگه‌دارنده}; \node at (65,17) {۲۱٫۷۵ تا ۲۲٫۲۵}; \node at (42,17) {۲۲٫۰۴}; \node (o) at (31,17) {۲۰٫۰۴}; \draw[cInk, line width=0.7pt] (o.west) -- (o.east); \node at (12,17) [align=center, font=\footnotesize] {هادی، روز ۱۲۲\\اشتباه در خواندن};
+  \fill[c5!15] (24.4,0.4) rectangle (49.6,11.6); \draw[c5, line width=1pt] (24.4,0.4) rectangle (49.6,11.6);
+  \node at (96,6) {نمونه شاهد}; \node at (65,6) {جعبه و شماره};
+  \draw[flowinfo] (37,-7) -- (37,-0.5); \node[note, anchor=north] at (56,-7) {خانه خالی: حلقه به مرحله بعد نمی‌رود};
+\end{tikzpicture}}
+\end{document}

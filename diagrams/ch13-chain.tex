@@ -1,0 +1,15 @@
+% From magnetization to the received signal, with what is neglected at each stage.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=30mm, minimum height=16mm] (m) at (57mm,0) {مغناطش عرضی\\$M_{xy}(\mathbf r,t)$};
+  \node[blkC, minimum width=30mm, minimum height=16mm] (f) at (19mm,0) {شار پیوندی\\$\Phi(t)$};
+  \node[blkA, minimum width=30mm, minimum height=16mm] (v) at (-19mm,0) {ولتاژ حلقه\\$\mathcal E(t)$};
+  \node[blkD, minimum width=30mm, minimum height=16mm] (s) at (-57mm,0) {سیگنال گیرنده\\$s(t)$};
+  \draw[flow] (m) -- (f); \draw[flow] (f) -- (v); \draw[flow] (v) -- (s);
+  \node[note, below=3mm of f, text width=34mm] {جمع روی جسم\\با وزن حساسیت};
+  \node[note, below=3mm of v, text width=34mm] {مشتق زمانی؛\\بخش آهسته\\نادیده گرفته می‌شود};
+  \node[note, below=3mm of s, text width=34mm] {ضرب در موج مرجع؛\\حذف جمله پربسامد};
+  \node[note, below=3mm of m, text width=34mm] {بسامد هر نقطه\\متفاوت است};
+\end{tikzpicture}}
+\end{document}

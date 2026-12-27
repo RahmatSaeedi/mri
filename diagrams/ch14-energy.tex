@@ -1,0 +1,13 @@
+% Energy against the flip angle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=0, xmax=197, ymin=0, ymax=22, xtick={0,30,60,90,120,150,180}, xlabel={زاویه چرخش (درجه)}, ylabel={انرژی نسبی}, clip=true]
+    \addplot[s2] table[col sep=comma, x=deg, y=square] {data/ch14-energy.csv};
+    \addplot[s5, restrict y to domain=0:22] table[col sep=comma, x=deg, y=ideal] {data/ch14-energy.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, c1] table[col sep=comma, x=deg, y=e] {data/ch14-energy-slr.csv};
+    \node[anchor=east, text=cInk] at (axis cs:166,19.5) {حد پایین برش کامل}; \node[anchor=north, text=cInk] at (axis cs:180,13.9) {پالس‌های SLR}; \node[anchor=north west, text=cInk] at (axis cs:130,4.2) {متناسب با $\alpha^2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

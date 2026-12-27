@@ -1,0 +1,7 @@
+M0 of the ball 1.6414e-04 A/m; field inside (2/3) mu0 M0 = 1.375e-10 T
+omega0 = 1.3376e+07 rad/s; area 3.1416e-04 m^2
+voltage in one turn after 90 deg: 0.578 uV
+with the frequency 0.1 % off: 0.348 uV
+with a steady field: at most 0.00046 uV
+same ball at 3 T, 310 K: 1.957 mV, 3386 times; (B ratio)^2 = 3600
+receiver 100 Hz below f0, 2.5 ms: phase -90.0 deg

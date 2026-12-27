@@ -1,0 +1,14 @@
+% Current density along the tube: chosen design and best pattern on paper.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=50mm, xmin=0, xmax=72, ymin=-620, ymax=620, restrict x to domain=0:70, xtick={0,20,40,60}, ytick={-500,-250,0,250,500}, yticklabels={$-500$,$-250$,$0$,$250$,$500$}, xlabel={فاصله از صفحه میانی ($\mathrm{cm}$)}, ylabel={چگالی جریان لایه اصلی ($\mathrm{kA/m}$)}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:72,0);
+    \draw[sLimit] (axis cs:0,150) -- (axis cs:72,150);
+    \draw[sLimit] (axis cs:0,-150) -- (axis cs:72,-150);
+    \addplot[s5] table[col sep=comma, x=z, y=paper] {data/ch29-density.csv};
+    \addplot[s3, solid] table[col sep=comma, x=z, y=design] {data/ch29-density.csv};
+    \node[note, anchor=north west] at (axis cs:1,-330) {خط‌چین سیاه: یک دور در هر ۸ میلی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

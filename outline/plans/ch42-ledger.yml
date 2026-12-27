@@ -1,0 +1,6 @@
+- {id: A-908, chapter: 42, date: "2026-12-24", text: "Test sequence: five slices of 5 mm one after the other, eight echoes at 10 ms, 64 lines in groups of eight, repetition 1 s; refocusing slice 7.5 mm; sinc pulses with Hann window, time-bandwidth product 4 (1.88 ms and 3 ms); crushers 600 1/m."}
+- {id: A-909, chapter: 42, date: "2026-12-24", text: "Simulation: uniform object, T1 0.25 s, T2 0.2 s, uniform field, full recovery between shots, one shot for each slice; the image is the k-space of a flat drawing times the size and phase of the echo of each line."}
+- {id: A-910, chapter: 42, date: "2026-12-24", text: "Interpreter: a pulse number each 5 us, gradient numbers each 10 us, 15 A at 32767, 0.71, 1.16, 1.22 mT/m per ampere, 1.00 nT per step (chapter 41), delays of chapter 38."}
+- {id: A-911, chapter: 42, date: "2026-12-24", text: "Gradient path for the pictures: pure delay 8 us and first-order lag 12 us, together the 20 us that chapter 38 assumes; noise of the current record 1 per cent."}
+- {id: A-912, chapter: 42, date: "2026-12-24", text: "Record against wish: largest differences 2 per cent, 1 us, 0.1 rad: own choice of the group (angle from chapter 38)."}
+- {id: A-913, chapter: 42, date: "2026-12-24", text: "Filters for a dwell of 20 us: 250 and 5 with the four stages and 61 taps of chapter 36; one number each 10 us."}

@@ -1,0 +1,10 @@
+- {id: A-120, chapter: 6, date: "2026-12-24", text: "Noise of one image 10 receiver units in each component; 5 units per microlitre of water in one pixel at the first echo; smallest important crack 4 microlitre = 20 units; dry plastic gives no signal; 2 minutes per image; 17 images: the first picture is never used again, the mean is over the 16 new ones. Chosen for teaching."}
+- {id: A-121, chapter: 6, date: "2026-12-24", text: "10 of 200 earlier blocks held water (prior 5 %). Chosen for teaching."}
+- {id: A-122, chapter: 6, date: "2026-12-24", text: "Two channels with variance 100 each and covariance 60 in each component; the second has no signal. Chosen for teaching."}
+- {id: A-123, chapter: 6, date: "2026-12-24", text: "Fixed error of variance 4 of 100, the same in all images, not changed by the sign of the excitation. Chosen for teaching."}
+- {id: A-124, chapter: 6, date: "2026-12-24", text: "Coil 1 ohm at 293 K, bandwidth 10 kHz, 17.4 nV with the coil and 13.5 nV with a shielded resistor, referred to the input. Chosen for teaching."}
+- {id: A-125, chapter: 6, date: "2026-12-24", text: "Echoes at 10 and 50 ms (spacing 40 ms, the best to separate the two liquids); T2 of water in the crack 100 ms, of liquid resin 20 ms. Chosen for teaching."}
+- {id: A-126, chapter: 6, date: "2026-12-24", text: "Four archived magnitudes 14, 24, 9, 21 with sigma 10. Chosen for teaching."}
+- {id: A-127, chapter: 6, date: "2026-12-24", text: "Prior odds of water to liquid resin 10 to 1, 3 to 1 and 1 to 1: assumed values, used only to show that the result hardly depends on them."}
+- {id: A-128, chapter: 6, date: "2026-12-24", text: "Prevalence 1 % in the screening example; not data of a population."}
+- {id: A-129, chapter: 6, date: "2026-12-24", text: "Random images of the block use seed 129, the first seed that meets all conditions: (first image) the brightest pixel rounds to 32 and is empty, all others are below 28, the water pixel is between 14 and 23 (0.9 % of random runs); (16 new images) both echoes of the water pixel lie within one sigma of the expected value (46 % of random runs). A chosen case; all conditions are told in the data section."}

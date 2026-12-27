@@ -1,0 +1,11 @@
+turns of the extreme offsets against each other: 6.4
+4 transforms: relative difference from the exact sum 8.7e-01
+6 transforms: relative difference from the exact sum 4.6e-01
+8 transforms: relative difference from the exact sum 5.3e-02
+10 transforms: relative difference from the exact sum 2.4e-03
+12 transforms: relative difference from the exact sum 1.9e-04
+image 128: exact 2.15e+09 operations, 10 transforms and factors 1.38e+07,
+    ratio 156
+image without the field in the model: difference 28 %; with it, 15 rounds: 1.0
+    %
+shift along the lines' direction at 100 Hz: 3.2 pixels

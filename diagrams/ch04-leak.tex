@@ -1,0 +1,12 @@
+% Sixteen samples: a line on a point of the grid and a line midway.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\col/\ttl in {0/on/{بسامد $3/T$}, 68mm/off/{بسامد $3.5/T$}} {
+    \begin{axis}[bookplot, at={(\x,0)}, width=70mm, height=56mm, xmin=0, xmax=8, ymin=0, ymax=1.15, xtick={0,1,...,8}, ytick={0,0.64,1}, yticklabels={$0$,$0.64$,$1$}, xlabel={بسامد (بر حسب $1/T$)}]
+      \addplot[cInkB, line width=0.8pt] table[col sep=comma, x=m, y=\col] {data/ch04-leak.csv};
+      \addplot[ycomb, c4, line width=1.6pt, mark=*, mark size=1.7pt] table[col sep=comma, x=m, y=\col] {data/ch04-leak-points.csv};
+      \node[anchor=south] at (axis cs:4,1.13) {\ttl};
+    \end{axis}}
+\end{tikzpicture}}
+\end{document}

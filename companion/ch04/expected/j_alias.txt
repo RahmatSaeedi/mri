@@ -1,0 +1,14 @@
+candidates at 1000/s: [-1820  -820   180  1180  2180]
+candidates at 1250/s: [-1570  -320   930  2180]
+common: [2180]
+without the limit up to 10 kHz: [-7820, -2820, 2180, 7180]
+mean of 5 values: factor at 2180 Hz 0.1094, at 120 0.9774
+81-value filter: 0 Hz 1.00000, 120 Hz 1.00006, 300 Hz 0.99859, 400 Hz 0.99820,
+    500 Hz 0.49992, 600 Hz 0.00164, 700 Hz 0.00123, 2180 Hz 0.00000
+largest factor above 600 Hz: 0.00635
+largest deviation from 1 below 400 Hz: 0.00620
+line left at 180 Hz after the filter: 1.09e-06 of 0.04
+largest factor between 2000 and 2400 Hz: 3.0e-06
+noise: one of five without filter 0.997, with filter 0.434; sqrt(sum h^2)
+    0.436; 1/sqrt 5 0.447
+mean of 5 against 2180 at 1/9.1; filter 1/1703701

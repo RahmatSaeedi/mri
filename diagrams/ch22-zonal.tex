@@ -1,0 +1,26 @@
+% Shapes of the zonal terms 2, 4, 6 on the surface of the sphere.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-52mm,27mm)}, scale=1]
+    \draw[cInkB, line width=0.6pt, fill=c1!7] (0,0) circle (17mm);
+    \draw[dimline, -{Stealth[length=1.8mm]}] (-24mm,0) -- (25mm,0) node[anchor=west, text=cInk] {$z$};
+    \draw[cInk, line width=0.9pt] (0,0) -- (50:17mm);
+    \fill[c1] (50:17mm) circle (1.2mm);
+    \draw[cInkB] (0:7mm) arc (0:50:7mm);
+    \node at (25:10.5mm) {$\theta$};
+    \node[text=cInk, anchor=east] at (62:9.5mm) {$R$};
+    \node[note] at (0,-22mm) {نقطه‌ای روی سطح کره};
+  \end{scope}
+  \begin{axis}[bookplot, at={(6mm,0mm)}, width=96mm, height=66mm, xmin=0, xmax=180, ymin=-0.65, ymax=1.12, xtick={0,45,90,135,180}, ytick={-0.5,0,0.5,1},
+      yticklabels={$-0.5$,$0$,$0.5$,$1$},
+      xlabel={زاویه از محور، $\theta$ (درجه)}, ylabel={شکل جمله، $P_n(\cos\theta)$}]
+    \addplot[s1] table[col sep=comma, x=theta, y=p2] {data/ch22-legendre.csv};
+    \addplot[s4, dash pattern=on 6pt off 2.5pt] table[col sep=comma, x=theta, y=p4] {data/ch22-legendre.csv};
+    \addplot[s3, dash pattern=on 1.4pt off 1.8pt] table[col sep=comma, x=theta, y=p6] {data/ch22-legendre.csv};
+    \node[anchor=north] at (axis cs:90,-0.5) {$n=2$};
+    \node[anchor=south] at (axis cs:90,0.38) {$n=4$};
+    \node[anchor=north] at (axis cs:26,-0.42) {$n=6$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+winding length (cm), ppm p-p, peak field (T), kA km, load line
+ 160.0     8.1   5.06   37.9  0.666
+ 155.0     8.1   5.46   38.7  0.704
+ 150.0     9.7   5.85   39.8  0.741
+ 145.0    15.6   6.11   40.7  0.765
+ 140.0    29.7   6.23   41.0  0.777
+load line 0.70 is reached at 5.42 T
+free cells, 140 cm: 8.5 ppm, 65 kA km, reversed cells next to the bore: 82

@@ -1,0 +1,6 @@
+on the axis dB/dt = speed x gradient, largest gradient 4.55: 1 m/s 4.5 T/s;
+    0.2 m/s 0.91; 0.1 m/s 0.45; 3 T/s at 0.66 m/s
+at radius 0.35, 8.83 T/m: 3 T/s at 0.34 m/s
+quench: 0.34 T/s, like 0.075 m/s on the axis
+head loop radius 7 cm at 0.9 T/s: E = r/2 dB/dt = 32 mV/m; at 4.5: 159 mV/m
+blood 0.6 m/s across 3 T, vessel 25 mm: 45 mV

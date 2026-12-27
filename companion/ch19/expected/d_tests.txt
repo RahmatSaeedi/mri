@@ -1,0 +1,15 @@
+relative error of six tests; over 0.01 = fault found
+none                   free turn 6.1e-17  length 2.7e-15  recovery 0  Ernst
+    0.001  echo 2e-05  place 0
+no 2 pi                free turn 1.2*  length 5.6e-15  recovery 0  Ernst 0.57*
+    echo 0.88*  place 0.8*
+T1 and T2 exchanged    free turn 0.0066  length 2.7e-15  recovery 0.75*  Ernst
+    0.76*  echo 0.31*  place 0
+no regrowth            free turn 6.1e-17  length 2.7e-15  recovery 1*  Ernst
+    1*  echo 2e-05  place 0
+turns the wrong way    free turn 2*  length 2.9e-15  recovery 0  Ernst 0.001
+    echo 2e-05  place 2*
+Euler step             free turn 0.012*  length 0.15*  recovery 1.2e-05  Ernst
+    0.071*  echo 0.99*  place 0.1*
+one spin in a voxel    free turn 6.1e-17  length 2.7e-15  recovery 0  Ernst
+    0.001  echo 2e-05  place 0

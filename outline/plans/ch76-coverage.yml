@@ -1,0 +1,10 @@
+- {id: ch76-b1, kind: bullet, text: "Model supply chain, cost, capital, team, and service network.", sections: [sec-ch76-a-parts, sec-ch76-b-once, sec-ch76-c-account, sec-ch76-e-supplier, sec-ch76-f-service]}
+- {id: ch76-b2, kind: bullet, text: "Assess the open-source opportunity honestly (e.g., why Hyperfine raised ~$90M).", sections: [sec-ch76-h-open, sec-ch76-i-company, sec-ch76-j-answer]}
+- {id: ch76-x1, kind: audit, text: "Old chapter: parts list, cost of goods, margin and markup", sections: [sec-ch76-a-parts, sec-ch76-examples]}
+- {id: ch76-x2, kind: audit, text: "Old chapter: one-time costs, break-even, sensitivity", sections: [sec-ch76-b-once, sec-ch76-j-answer]}
+- {id: ch76-x3, kind: audit, text: "Old chapter: cumulative cash flow, funding, runway, dilution", sections: [sec-ch76-c-account, sec-ch76-examples]}
+- {id: ch76-x4, kind: audit, text: "Old chapter: learning curve with a floor of material", sections: [sec-ch76-d-learning]}
+- {id: ch76-x5, kind: audit, text: "Old chapter: supply risk, second source, stock, price of helium and conductor", sections: [sec-ch76-e-supplier]}
+- {id: ch76-x6, kind: audit, text: "Old chapter: service contracts and engineers", sections: [sec-ch76-f-service]}
+- {id: ch76-x7, kind: audit, text: "Old chapter: total cost of ownership, present value", sections: [sec-ch76-g-hospital, sec-ch76-examples, sec-ch76-derivations]}
+- {id: ch76-x8, kind: audit, text: "Old chapter: licences, forks and evidence, business models of open hardware", sections: [sec-ch76-h-open, sec-ch76-examples]}

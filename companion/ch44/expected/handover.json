@@ -1,0 +1,290 @@
+{
+  "bench_spokes_object": {
+    "value": 79,
+    "unit": "",
+    "note": "full spokes for an object of 100 mm, pixel 2 mm: pi kmax D",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_lines": {
+    "value": 1.505,
+    "unit": "",
+    "note": "big tube over water without noise, 64 lines; true 1.5",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_spokes": {
+    "value": 1.504,
+    "unit": "",
+    "note": "the same from 101 spokes, density weights, gridding",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "gridding_difference_w4_a2": {
+    "value": 0.00024,
+    "unit": "",
+    "note": "gridding against the exact sum, Kaiser-Bessel, width 4, fine grid 2; relative root mean square, bench phantom, 101 spokes",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "radial_noise_factor": {
+    "value": 1.1547,
+    "unit": "",
+    "note": "noise of ONE PIXEL with density weights over evenly spread samples in the same circle; not for a mean over a region",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_lines_noisy": {
+    "value": 1.496,
+    "unit": "",
+    "note": "file 1 with noise, region of 8 mm in the big tube",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_spokes_noisy": {
+    "value": 1.509,
+    "unit": "",
+    "note": "file 2 with noise, same regions",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_lines_noise": {
+    "value": 0.0083,
+    "unit": "",
+    "note": "standard deviation of that ratio, noise only",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_spokes_noise": {
+    "value": 0.0034,
+    "unit": "",
+    "note": "standard deviation of that ratio, noise only; from the weight of every sample",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_ratio_region": {
+    "value": 0.01,
+    "unit": "",
+    "note": "change of the noise-free ratio with the radius of the region, 4 to 11 mm",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_noise_per_sample": {
+    "value": 1.448e-05,
+    "unit": "m^2",
+    "note": "noise of one part of one sample, both files (water 1)",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_noise_pixel_lines": {
+    "value": 0.04,
+    "unit": "",
+    "note": "one part of a pixel, file 1, water 1",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_noise_pixel_spokes": {
+    "value": 0.0289,
+    "unit": "",
+    "note": "one part of a pixel, file 2",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_lines_water": {
+    "value": 0.999,
+    "unit": "",
+    "note": "no artefact, no noise: water near the centre",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_lines_empty": {
+    "value": 0.061,
+    "unit": "",
+    "note": "no artefact, no noise: empty tube over water",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_lines_rim": {
+    "value": 0.999,
+    "unit": "",
+    "note": "no artefact, no noise: water near the rim over water near the centre",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_spokes_water": {
+    "value": 0.998,
+    "unit": "",
+    "note": "the same from 101 spokes",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_spokes_empty": {
+    "value": 0.069,
+    "unit": "",
+    "note": "the same from 101 spokes",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_spokes_rim": {
+    "value": 0.998,
+    "unit": "",
+    "note": "the same from 101 spokes",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_half_sample_rim": {
+    "value": 0.94,
+    "unit": "",
+    "note": "every spoke moved half a sample along itself, not corrected: rim over centre",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_half_sample_difference": {
+    "value": 0.115,
+    "unit": "",
+    "note": "the same: relative difference from the reference inside 55 mm",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_25_spokes_difference": {
+    "value": 0.106,
+    "unit": "",
+    "note": "25 spokes, weights, exact sum, against the grid without corners, inside 55 mm",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_25_spokes_data_mismatch": {
+    "value": 0.246,
+    "unit": "",
+    "note": "25 spokes: samples of the reconstructed picture against the data, weighted norm",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_25_spokes_round_trip": {
+    "value": 0.175,
+    "unit": "",
+    "note": "25 spokes: picture to samples to picture, whole frame",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "volume_raw_bytes": {
+    "value": 6165626880,
+    "unit": "byte",
+    "note": "MPRAGE of chapter 16, 64 channels, readout oversampled twice, 8 bytes per number",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "volume_cut_bytes": {
+    "value": 3082813440,
+    "unit": "byte",
+    "note": "after the transform along the readout and the cut",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "volume_channel_bytes": {
+    "value": 48168960,
+    "unit": "byte",
+    "note": "one channel after the cut",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "ball_grid_bytes": {
+    "value": 719323136,
+    "unit": "byte",
+    "note": "fine grid of one channel, ball of 224 voxels, alpha 2",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "ball_exact_operations": {
+    "value": 400000000000000.0,
+    "unit": "",
+    "note": "multiplications of the exact sum, one channel, 3D radial, 224 voxels",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "ball_gridding_operations": {
+    "value": 3400000000.0,
+    "unit": "",
+    "note": "the same with gridding, width 4, alpha 2",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "assumed_operations_per_second": {
+    "value": 10000000000.0,
+    "unit": "1/s",
+    "note": "assumption for the times of this chapter (ledger A-883)",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "gridding_width": {
+    "value": 4,
+    "unit": "",
+    "note": "kernel width in steps of the fine grid",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "gridding_alpha": {
+    "value": 2,
+    "unit": "",
+    "note": "grid oversampling factor",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "hann_noise_one_direction": {
+    "value": 0.61,
+    "unit": "",
+    "note": "noise after a Hann window over noise without, same data",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "hann_noise_two_directions": {
+    "value": 0.38,
+    "unit": "",
+    "note": "the same, window in both directions",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  },
+  "zero_filling_correlation": {
+    "value": 0.64,
+    "unit": "",
+    "note": "noise of neighbouring pixels after doubling the pixels by zero filling",
+    "tag": "computed",
+    "source": "companion/ch44/recon.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,32 @@
+% Three ways to connect the windings to the cooler.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\n in {-46/a,0/b,46/c} {
+    \draw[cInkB, line width=1.4pt] (\x mm-20mm,-20mm) rectangle (\x mm+20mm,20mm);
+    \draw[c3, line width=1pt] (\x mm-17.5mm,-17.5mm) rectangle (\x mm+17.5mm,17.5mm);
+    \draw[cInk, fill=c3!35] (\x mm-2.5mm,15mm) rectangle (\x mm+2.5mm,26mm); \draw[cInk, fill=c1!40] (\x mm-1.5mm,10mm) rectangle (\x mm+1.5mm,15mm);}
+  % bath
+  \begin{scope}[shift={(-46mm,0)}]
+    \fill[c1!22] (-14mm,-14mm) rectangle (14mm,5mm); \draw[c1, line width=1.1pt] (-14mm,-14mm) rectangle (14mm,13mm);
+    \fill[c1!80] (-11mm,-11mm) rectangle (-7mm,2mm) (7mm,-11mm) rectangle (11mm,2mm);
+    \draw[flow, draw=c1] (-4mm,5.5mm) -- (-1.7mm,11mm); \draw[flow, draw=c1] (1.7mm,11mm) -- (4mm,5.5mm);
+    \draw[cInkB, line width=1pt] (9mm,13mm) -- (9mm,26mm) (12mm,13mm) -- (12mm,26mm);
+  \end{scope}
+  % sealed
+  \begin{scope}[shift={(0,0)}]
+    \draw[c1, line width=1.1pt, fill=c1!22] (-5mm,5mm) rectangle (5mm,10mm);
+    \fill[c1!80] (-11mm,-11mm) rectangle (-7mm,2mm) (7mm,-11mm) rectangle (11mm,2mm);
+    \draw[c1, line width=1.3pt] (-5mm,6mm) -- (-12.6mm,6mm) -- (-12.6mm,-13mm) -- (12.6mm,-13mm) -- (12.6mm,6mm) -- (5mm,6mm);
+    \draw[flow, draw=c1] (-14.6mm,3mm) -- (-14.6mm,-8mm); \draw[flow, draw=c1] (14.6mm,-8mm) -- (14.6mm,3mm);
+  \end{scope}
+  % conduction
+  \begin{scope}[shift={(46mm,0)}]
+    \fill[c1!80] (-11mm,-11mm) rectangle (-7mm,2mm) (7mm,-11mm) rectangle (11mm,2mm);
+    \draw[c2, line width=3pt] (-9mm,2mm) -- (-9mm,8mm) -- (9mm,8mm) -- (9mm,2mm) (0,8mm) -- (0,10mm);
+  \end{scope}
+  \node[anchor=north, align=center] at (-46mm,-22mm) {حمام هلیوم\\{\footnotesize\color{cInkB}حدود ۱۵۰۰ لیتر، با لوله تخلیه گاز}};
+  \node[anchor=north, align=center] at (0,-22mm) {مهروموم\\{\footnotesize\color{cInkB}چند لیتر، مدار بسته}};
+  \node[anchor=north, align=center] at (46mm,-22mm) {رسانشی\\{\footnotesize\color{cInkB}پیوند مسی، بدون هلیوم مایع}};
+\end{tikzpicture}}
+\end{document}

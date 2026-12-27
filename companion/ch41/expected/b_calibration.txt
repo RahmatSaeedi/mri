@@ -1,0 +1,89 @@
+one simulated calibration of the afternoon object (number, signal without
+    noise, with noise):
+     2000    8.2 degree 0.142 0.119
+     4000   16.4 degree 0.282 0.288
+     6000   24.5 degree 0.415 0.415
+     8000   32.7 degree 0.541 0.551
+    10000   40.9 degree 0.655 0.628
+    12000   49.1 degree 0.756 0.778
+    14000   57.3 degree 0.841 0.843
+    16000   65.5 degree 0.910 0.886
+    18000   73.6 degree 0.959 0.932
+    20000   81.8 degree 0.990 0.964
+    22000   90.0 degree 1.000 0.986
+    24000   98.2 degree 0.990 1.014
+    26000  106.4 degree 0.959 0.978
+    28000  114.5 degree 0.910 0.899
+    30000  122.7 degree 0.841 0.830
+    32000  130.9 degree 0.756 0.794
+largest 1.014 at 24000, neighbours 0.986 and 0.978: parabola 23881; fit of a
+    sine through all 22275; true 22000
+two pulses without noise, 8000 and 16000: 0.541, 0.910, ratio 1.683, half
+    0.8413, angle 32.73, result 22000; from the rounded signals 21984
+5000 repetitions: largest point mean    21992, standard deviation   1605,
+    furthest    18000
+   parabola mean    21997, standard deviation   1349, furthest    25959,
+    without a top 0
+   sine through all mean    21994, standard deviation    176, furthest
+    22750
+   two pulses 1000 and 2000: median 2532, middle half 2007 to 3457, no result
+    0.476
+   two pulses 2000 and 4000: median 6837, middle half 5417 to 9757, no result
+    0.456
+   two pulses 4000 and 8000: median 16753, middle half 13338 to 23254, no
+    result 0.308
+   two pulses 8000 and 16000: median 22003, middle half 20429 to 23956, no
+    result 0.000
+   two pulses 12000 and 24000: median 21976, middle half 21527 to 22513, no
+    result 0.000
+started too far: object with 9000, pulses 15000 and 30000 = 150 and 300
+    degree: signals 0.500 and -0.866; magnitudes give 45000, with sign 9000
+numbers of the morning on the afternoon object: angle 80.18 degree, sine
+    0.9854, brightness 1.0086
+series ends after  2 pulses, last number taken: 4000 = 16.36 degree, sine
+    0.2817, brightness 0.3238
+series ends after  3 pulses, last number taken: 6000 = 24.55 degree, sine
+    0.4154, brightness 0.4737
+series ends after  4 pulses, last number taken: 8000 = 32.73 degree, sine
+    0.5406, brightness 0.6101
+series ends after  5 pulses, last number taken: 10000 = 40.91 degree, sine
+    0.6549, brightness 0.7295
+series ends after  8 pulses, last number taken: 16000 = 65.45 degree, sine
+    0.9096, brightness 0.9638
+series ends after 11 pulses, last number taken: 22000 = 90.00 degree, sine
+    1.0000, brightness 1.0000
+first three signals of the run above: 0.119 0.288 0.415; top() says None
+   wanted 90, got 30: sine 0.500, brightness 0.566; echo of a 90/180 pair
+    0.125
+   wanted 90, got 60: sine 0.866, brightness 0.929; echo of a 90/180 pair
+    0.650
+   wanted 90, got 70: sine 0.940, brightness 0.985; echo of a 90/180 pair
+    0.830
+   wanted 90, got 80: sine 0.985, brightness 1.009; echo of a 90/180 pair
+    0.955
+   wanted 90, got 90: sine 1.000, brightness 1.000; echo of a 90/180 pair
+    1.000
+   wanted 90, got 100: sine 0.985, brightness 0.962; echo of a 90/180 pair
+    0.955
+   wanted 90, got 110: sine 0.940, brightness 0.898; echo of a 90/180 pair
+    0.830
+whole slice, calibration number 6000: brightness 0.4201; at the centre of the
+    slice 0.4737
+whole slice, calibration number 10000: brightness 0.6576; at the centre of the
+    slice 0.7295
+whole slice, calibration number 19600: brightness 0.9806; at the centre of the
+    slice 1.0086
+series without noise, T1 0.25 s, a pulse each 1.5 s: sine gives 21975, -0.1
+    per cent
+series without noise, T1 0.5 s, a pulse each 1.5 s: sine gives 21450, -2.5 per
+    cent
+series without noise, T1 1.0 s, a pulse each 1.5 s: sine gives 19775, -10.1
+    per cent
+series without noise, T1 2.5 s, a pulse each 1.5 s: sine gives 17250, -21.6
+    per cent
+transmit field uneven by 10 per cent (standard deviation): 21825, -0.8 per
+    cent
+transmit field uneven by 20 per cent (standard deviation): 21300, -3.2 per
+    cent
+transmit field uneven by 30 per cent (standard deviation): 20525, -6.7 per
+    cent

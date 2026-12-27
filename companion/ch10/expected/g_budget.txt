@@ -1,0 +1,15 @@
+sigma 5.67037e-08; black surface at 293 K 417.9, 50 K 0.3544 W/m2; ratio 1179
+effective emissivity 0.10, 0.06: 0.0390; 293 K, bare polished: 20.2 W/m2, x 19
+    m2 = 384 W = 540 L/h
+bare shield, no blanket: 626 W; 30 floating shields, all emissivity 0.05:
+    0.345 W/m2
+  radiation  shield  21.000 W   cold mass  0.2623 W
+  supports   shield   1.026 W   cold mass  0.0700 W
+  neck       shield   1.458 W   cold mass  0.0732 W
+  gas        shield   0.000 W   cold mass  0.0834 W
+  sum        shield   23.48 W   cold mass  0.4889 W
+cooler off, shield still at 50 K: 0.69 L/h, 16.5 L/day, 1.10 percent/day, 1500
+    L last 91 days
+with 50 mW/m2 (LHC, measured) for radiation: 1.18 W
+3 percent a day of 1500 L: 1.34 W
+residual helium at 1e-3 Pa: 0.83 W; vacuum lost, 6 kW/m2: 114 kW = 44 L/s

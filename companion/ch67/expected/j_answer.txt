@@ -1,0 +1,36 @@
+all parts live twice as long        1113.2 h  50.0 %
+same stage, spare on the shelf       750.0 h  33.7 %
+stages live twice as long            452.5 h  20.3 %
+module named before the visit        404.0 h  18.1 %
+fans live twice as long              132.0 h   5.9 %
+free access                           67.0 h   3.0 %
+settings stay in the module           65.0 h   2.9 %
+exchange in half the time             15.2 h   0.7 %
+same + name: 1089.0 h (sum of the two alone 1154.0)
+same, name, reach, settings: left 1030.5 h; B 1145.5 h
+B recovers 1081.0 h = 48.6 %
+one stage failure: 181 h before, 31 h after
+wait for the stage  1.25 days: same    180 h, name    404 h, base 1656
+wait for the stage  3.00 days: same    390 h, name    404 h, base 1866
+wait for the stage  6.00 days: same    750 h, name    404 h, base 2226
+wait for the stage 14.00 days: same   1710 h, name    404 h, base 3186
+stage failures 1: same    150 h, name    338 h
+stage failures 2: same    300 h, name    354 h
+stage failures 3: same    450 h, name    371 h
+stage failures 5: same    750 h, name    404 h
+stage failures 8: same   1200 h, name    454 h
+no new drawing: one spare for one of three kinds 242 h; three spares 725 h;
+    factory part in 30 h 570 h; supply, RF and board on the shelf 589 h
+message right 100 %:   404 h; equal to one kind at 3.1 days
+message right  95 %:   333 h; equal to one kind at 2.7 days
+message right  90 %:   261 h; equal to one kind at 2.3 days
+message right  80 %:   119 h; equal to one kind at 1.6 days
+  right 90 %, factory wait  1.25 days:   318 h
+  right 90 %, factory wait  3.00 days:   297 h
+  right 90 %, factory wait  6.00 days:   261 h
+  right 90 %, factory wait 14.00 days:   165 h
+  right 90 %, 2 stage failures:   257 h
+  right 90 %, 3 stage failures:   258 h
+  right 90 %, 8 stage failures:   266 h
+every assumption between half and double, best single change: same 80 %, name
+    20 %

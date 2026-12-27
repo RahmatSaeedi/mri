@@ -1,0 +1,7 @@
+- {id: A-140, chapter: 7, date: "2026-12-24", text: "Test pair: two single loops of radius 10 cm, 10 cm apart, wire radius 0.5 mm, current amplitude 10 mA. Chosen for teaching."}
+- {id: A-141, chapter: 7, date: "2026-12-24", text: "Gradient conductor of 0.5 m with 300 A across 3 T. Chosen for teaching."}
+- {id: A-142, chapter: 7, date: "2026-12-24", text: "Example gradient coil: 0.6 mH, 0.2 ohm, 300 A in 0.4 ms. Chosen for teaching; not the coil of chapter 29."}
+- {id: A-143, chapter: 7, date: "2026-12-24", text: "ECG wires form a loop of 10 cm by 10 cm, 20 cm from the centre; ECG signal of the order of 1 mV. Chosen for teaching."}
+- {id: A-144, chapter: 7, date: "2026-12-24", text: "Tuning capacitor 5 pF with 2 kV at 3 T. Chosen for teaching."}
+- {id: A-145, chapter: 7, date: "2026-12-24", text: "Muscle cylinder of radius 10 cm in a uniform field that oscillates with amplitude 1 uT. Chosen for teaching."}
+- {id: A-146, chapter: 7, date: "2026-12-24", text: "Resistive 50 mT solenoid: 60 cm long, radius 15 cm, winding 3 cm thick, 60 % copper. Chosen for teaching."}

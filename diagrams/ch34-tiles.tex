@@ -1,0 +1,22 @@
+% Four small squares carry the same outer current as one large square; inner currents cancel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(48mm,0)}]
+    \draw[c2, line width=1.4pt] (0,0) rectangle (32mm,32mm);
+    \draw[c2, line width=1.4pt, -{Stealth[length=2.6mm]}] (12mm,0) -- (18mm,0); \draw[c2, line width=1.4pt, -{Stealth[length=2.6mm]}] (32mm,12mm) -- (32mm,18mm);
+    \draw[c2, line width=1.4pt, -{Stealth[length=2.6mm]}] (20mm,32mm) -- (14mm,32mm); \draw[c2, line width=1.4pt, -{Stealth[length=2.6mm]}] (0,20mm) -- (0,14mm);
+    \node at (16mm,-7mm) {یک حلقه بزرگ};
+  \end{scope}
+  \node at (40mm,16mm) {$=$};
+  \foreach \x/\y in {0/0,17/0,0/17,17/17} {
+    \begin{scope}[shift={(\x mm,\y mm)}]
+      \draw[c2, line width=1.1pt] (0,0) rectangle (15mm,15mm);
+      \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (5mm,0) -- (9mm,0); \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (15mm,5mm) -- (15mm,9mm);
+      \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (10mm,15mm) -- (6mm,15mm); \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (0,10mm) -- (0,6mm);
+    \end{scope}}
+  \draw[c5, densely dashed, line width=0.8pt] (13.6mm,-2mm) rectangle (18.4mm,34mm);
+  \node at (16mm,-7mm) {چهار حلقه کوچک با جریان یکسان};
+  \draw[cInkB, line width=0.5pt] (13.4mm,28mm) -- (-5mm,28mm); \node[anchor=east, align=center] at (-5mm,28mm) {دو جریان مخالف:\\جمع میدان آن‌ها\\تقریباً صفر است};
+\end{tikzpicture}}
+\end{document}

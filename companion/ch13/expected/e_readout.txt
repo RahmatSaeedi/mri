@@ -1,0 +1,6 @@
+dk 7.8125 /m, kmax 250 /m, pixel 2.0 mm
+BW 20000 Hz, G 3.670 mT/m, readout 3.20 ms, 312.5 Hz per pixel
+bench at 10 mT/m: dt 18.35 us, BW 54499 Hz, readout 1.174 ms
+head 256 mm, 256 points, BW 128 kHz: dt 7.8125 us, Tread 2.00 ms, G 11.74
+    mT/m, dk 3.9062, kmax 500
+decay during 3.2 ms: 0.638

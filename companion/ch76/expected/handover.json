@@ -1,0 +1,66 @@
+{
+  "bench_parts_cost": {
+    "value": 20000,
+    "unit": "EUR",
+    "note": "parts of one bench machine, assumption of the story",
+    "tag": "assumed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_unit_cost": {
+    "value": 36000.0,
+    "unit": "EUR",
+    "note": "cost of one bench machine with work, rejects, transport and guarantee; all assumed",
+    "tag": "computed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_once_cost": {
+    "value": 120000.0,
+    "unit": "EUR",
+    "note": "fixed cost of the project of ten machines, without delay and interest; all assumed",
+    "tag": "computed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_lowest_price_ten": {
+    "value": 48000.0,
+    "unit": "EUR",
+    "note": "lowest price if all ten are sold, no profit, no interest",
+    "tag": "computed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_price_offer": {
+    "value": 58000,
+    "unit": "EUR",
+    "note": "price offered in chapter 76, chosen above the lowest price of the cautious case",
+    "tag": "assumed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_orders_before_start": {
+    "value": 8,
+    "unit": "",
+    "note": "signed orders that the group wants before the preparation begins; three universities have asked",
+    "tag": "assumed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_fixed_cost_cautious": {
+    "value": 157584,
+    "unit": "EUR",
+    "note": "fixed cost with six months of delay and interest, eight sales, half in advance",
+    "tag": "computed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_deepest_balance_offer": {
+    "value": -125200,
+    "unit": "EUR",
+    "note": "deepest balance at the offered price: eight sales, half paid 2 months before delivery, six months of delay, without interest",
+    "tag": "computed",
+    "source": "companion/ch76/business.py",
+    "retrieved": "2026-12-24"
+  }
+}

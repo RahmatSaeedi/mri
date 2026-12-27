@@ -1,0 +1,5 @@
+3 T, 6 kW: coil below the limit after 0.80 us, below the noise after 3.12;
+    diodes 9.7; dead 10.5 to 34.7 us; first clean sample 26 to 51 us
+3 T, 12 kW: coil below the limit after 0.85 us, below the noise after 3.17;
+    diodes 9.7; dead 10.5 to 34.7 us; first clean sample 27 to 51 us
+bench: dead 127 us, first clean sample 287 us

@@ -1,0 +1,20 @@
+% Only the part of a column at right angles to the other column separates the points.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=1]
+  \begin{scope}[shift={(66mm,0)}]
+    \draw[->, cInkB, line width=1pt] (0,0) -- (15mm,30mm) node[above, text=cInk] {$\mathbf c_2$};
+    \draw[->, c4, line width=1.4pt] (0,0) -- (30mm,15mm) node[right, text=cInk] {$\mathbf c_1$};
+    \draw[->, c5, line width=1.4pt] (12mm,24mm) -- (30mm,15mm) node[midway, above right, text=cInk] {$\mathbf c_{1\perp}$};
+    \draw[cInkB] (4mm,2mm) arc[start angle=26.6,end angle=63.4,radius=4.5mm]; \node at (6.6mm,6.6mm) {$\theta$};
+    \node at (18mm,-6mm) {$(1,\,0.5)$ و $(0.5,\,1)$: $g=1.67$};
+  \end{scope}
+  \begin{scope}
+    \draw[->, cInkB, line width=1pt] (0,0) -- (22.5mm,25mm) node[above, text=cInk] {$\mathbf c_2$};
+    \draw[->, c4, line width=1.4pt] (0,0) -- (25mm,22.5mm) node[right, text=cInk] {$\mathbf c_1$};
+    \draw[->, c5, line width=1.4pt] (23.3mm,25.7mm) -- (25mm,22.5mm);
+    \node[anchor=west] at (26mm,27mm) {$\mathbf c_{1\perp}$};
+    \node at (16mm,-6mm) {$(1,\,0.9)$ و $(0.9,\,1)$: $g=9.5$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

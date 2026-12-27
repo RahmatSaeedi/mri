@@ -1,0 +1,11 @@
+- {id: ch47-b1, kind: bullet, text: "Cover unrolled/variational networks, diffusion models, and self-supervised (SSDU).", sections: [sec-ch47-c-round, sec-ch47-d-layers, sec-ch47-h-hidden, sec-ch47-i-several]}
+- {id: ch47-b2, kind: bullet, text: "Use the fastMRI dataset; discuss AIR Recon DL / Deep Resolve.", sections: [sec-ch47-l-market]}
+- {id: ch47-x1, kind: audit, text: "Old chapter: what is learned, null space, bias", sections: [sec-ch47-a-number, sec-ch47-b-parts, sec-ch47-g-missing]}
+- {id: ch47-x2, kind: audit, text: "Old chapter: MoDL, variational network, data step, sensitivity maps", sections: [sec-ch47-c-round, sec-ch47-derivations]}
+- {id: ch47-x3, kind: audit, text: "Old chapter: loss, training, fastMRI, metrics", sections: [sec-ch47-a-number, sec-ch47-d-layers, sec-ch47-e-test, sec-ch47-l-market]}
+- {id: ch47-x4, kind: audit, text: "Old chapter: SSDU split and loss, other methods without reference", sections: [sec-ch47-h-hidden, sec-ch47-derivations]}
+- {id: ch47-x5, kind: audit, text: "Old chapter: posterior, score, Tweedie, sampling", sections: [sec-ch47-i-several, sec-ch47-derivations]}
+- {id: ch47-x6, kind: audit, text: "Old chapter: hallucination, instability, domain shift", sections: [sec-ch47-f-change, sec-ch47-g-missing, sec-ch47-k-evidence, sec-ch47-derivations]}
+- {id: ch47-x7, kind: audit, text: "Old chapter: products and regulation", sections: [sec-ch47-l-market]}
+- {id: ch47-x8, kind: audit, text: "Old chapter: laboratory network", sections: [sec-ch47-d-layers, sec-ch47-tools]}
+- {id: ch47-x9, kind: audit, text: "Promise: test of chapter 46 applied to a network; reference value of the lost spot", sections: [sec-ch47-g-missing, sec-ch47-j-answer]}

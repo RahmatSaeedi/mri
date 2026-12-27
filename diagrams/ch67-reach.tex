@@ -1,0 +1,18 @@
+% Chapter 67: what stands in front of a part, drawings A and B
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{o/.style={blk, minimum width=21mm, minimum height=9mm, font=\footnotesize}, p/.style={blkA, minimum width=25mm, minimum height=9mm, font=\footnotesize}}
+  \node[font=\small\bfseries, anchor=east] at (124,58) {نقشه A};
+  \node[o] (d) at (112,45) {گشودن\\کابینت ۰٫۵}; \node[o] (t) at (82,51) {سینی کابل\\۱}; \node[o] (w) at (82,34) {لوله آب\\۲٫۵};
+  \node[blkWarn, minimum width=23mm, minimum height=9mm, font=\footnotesize] (r) at (51,34) {ماژول RF\\۲ (سالم)};
+  \node[o] (c) at (51,51) {حفاظ\\۰٫۵};
+  \node[p] (s) at (15,51) {منبع تغذیه: ۲}; \node[p] (g) at (15,34) {گرادیان: ۶};
+  \draw[flow] (d) -- (t); \draw[flow] (d) -- (w); \draw[flow] (t) -- (c); \draw[flow] (c) -- (s); \draw[flow] (w) -- (r); \draw[flow] (r) -- (g); \draw[flow] (t.south) -- ++(0,-3.8) -| (g.north);
+  \draw[cRule] (0,24) -- (124,24);
+  \node[font=\small\bfseries, anchor=east] at (124,19) {نقشه B};
+  \node[o] (d2) at (112,6) {گشودن\\کابینت ۰٫۲۵}; \node[o] (l) at (82,6) {ریل\\۰٫۲۵}; \node[o] (q) at (51,0) {لوله آب\\۱};
+  \node[p] (s2) at (15,13) {منبع تغذیه: ۰٫۵}; \node[p] (g2) at (15,0) {گرادیان: ۱٫۵};
+  \draw[flow] (d2) -- (l); \draw[flow] (l) -- (q); \draw[flow] (q) -- (g2); \draw[flow] (l.north) |- (s2.east);
+\end{tikzpicture}}
+\end{document}

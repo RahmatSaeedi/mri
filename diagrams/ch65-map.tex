@@ -1,0 +1,10 @@
+% Chapter 65: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=38mm, minimum height=26mm] (a) at (112mm,0) {\textbf{درون لوله}\\[1mm]چه چیزی سنجیده نشد؟\\افت فشار\\نشت به اتاق};
+  \node[blkC, minimum width=38mm, minimum height=26mm] (b) at (62mm,0) {\textbf{درون اتاق}\\[1mm]گاز سرد و هوا\\کجا و چه زمانی؟\\هشدار و سرما};
+  \node[blkD, minimum width=38mm, minimum height=26mm] (c) at (12mm,0) {\textbf{تصمیم}\\[1mm]دکمه و خرابی نهفته آن\\پاسخ پرسش};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+\end{tikzpicture}}
+\end{document}

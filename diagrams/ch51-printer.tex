@@ -1,0 +1,12 @@
+% Measured size minus drawing size against length.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=52mm, xmin=0, xmax=205, ymin=-1, ymax=0.3, xtick={0,50,100,150,200}, ytick={-0.8,-0.4,0}, yticklabels={$-0.8$,$-0.4$,$0$}, xlabel={اندازه در پرونده (میلی‌متر)}, ylabel={قطعه منهای پرونده (میلی‌متر)}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:205,0);
+    \addplot[s1] table[col sep=comma, x=l, y=out] {data/ch51-printer.csv}; \addplot[s2] table[col sep=comma, x=l, y=in] {data/ch51-printer.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c1] coordinates {(20,0.01) (200,-0.65)}; \addplot[only marks, mark=square*, mark size=1.8pt, color=c2] coordinates {(12.2,-0.14)};
+    \node[text=cInk, anchor=south west] at (axis cs:95,-0.26) {اندازه بیرونی}; \node[text=cInk, anchor=north east] at (axis cs:105,-0.5) {حفره};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

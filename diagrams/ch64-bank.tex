@@ -1,0 +1,15 @@
+% Chapter 64: bank
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=600, ymin=0.1, ymax=20000, width=112mm, height=66mm,
+    xlabel={زمان پس از قطع برق ($\mathrm s$)}, ylabel={جمع ولتاژ دو بانک ($\mathrm V$)}, ytick={0.1,1,10,100,1000}, yticklabels={$0.1$,$1$,$10$,$100$,$1000$}]
+    \addplot[s5] table[col sep=comma, x=t, y=bad] {data/ch64-bank.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=ok] {data/ch64-bank.csv};
+    \draw[s4] (axis cs:0,2600) -- (axis cs:600,2600); \node[font=\footnotesize, anchor=south] at (axis cs:330,2900) {مدار دیگر: یک منبع برای هر دو};
+    \draw[sLimit] (axis cs:0,50) -- (axis cs:600,50); \node[font=\footnotesize, anchor=south west] at (axis cs:420,50) {$50\ \mathrm V$};
+    \node[font=\footnotesize, anchor=north, fill=white, inner sep=1pt] at (axis cs:380,1000) {منبع‌های جدا، یک مقاومت قطع شده};
+    \node[font=\footnotesize, anchor=west, fill=white, inner sep=1pt] at (axis cs:335,12) {منبع‌های جدا، هر دو مقاومت سالم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

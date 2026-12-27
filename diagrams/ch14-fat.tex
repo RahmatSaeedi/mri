@@ -1,0 +1,17 @@
+% Two parallel frequency lines cut one band at two places.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=-6, xmax=6, ymin=-2.4, ymax=2.4, xlabel={$z$ ($\mathrm{mm}$)}, ylabel={بسامد ($\mathrm{kHz}$)}, clip=false]
+    \fill[c2!18] (axis cs:-6,-0.5) rectangle (axis cs:6,0.5);
+    \addplot[s1, domain=-6:6, samples=2] {0.2*x};
+    \addplot[s5, domain=-6:6, samples=2] {0.2*x-0.434};
+    \draw[c1, line width=2.4pt] (axis cs:-2.5,-1.9) -- (axis cs:2.5,-1.9);
+    \draw[c5, line width=2.4pt] (axis cs:-0.33,-2.2) -- (axis cs:4.67,-2.2);
+    \node[anchor=east, text=cInk] at (axis cs:-2.6,-1.9) {لایه آب}; \node[anchor=west, text=cInk] at (axis cs:4.7,-2.2) {لایه چربی};
+    \node[anchor=west, text=cInk] at (axis cs:6.05,1.2) {آب}; \node[anchor=west, text=cInk] at (axis cs:6.05,0.77) {چربی};
+    \node[anchor=south west, text=cInk] at (axis cs:-6,0.5) {باند پالس، $1\ \mathrm{kHz}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

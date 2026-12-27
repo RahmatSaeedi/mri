@@ -1,0 +1,19 @@
+% T1 and T2 of two protons against correlation time at two fields.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=124mm, height=62mm, xmin=1e-12, xmax=3e-6, ymin=1e-5, ymax=1e2, xtick={1e-12,1e-10,1e-8,1e-6}, ytick={1e-4,1e-2,1,1e2},
+      xlabel={زمان همبستگی $\tau_c$ ($\mathrm{s}$)}, ylabel={زمان واهلش ($\mathrm{s}$)}]
+    \addplot[s2, line width=1.6pt] table[col sep=comma, x=tau, y=t2h] {data/ch12-bpp.csv};
+    \addplot[s1] table[col sep=comma, x=tau, y=t1h] {data/ch12-bpp.csv};
+    \addplot[s4] table[col sep=comma, x=tau, y=t1l] {data/ch12-bpp.csv};
+    \fill[cInk] (axis cs:2.16e-12,7.26) circle [radius=0.9mm];
+    \node[anchor=west, text=cInk] at (axis cs:3.5e-12,14) {آب خالص};
+    \fill[c1] (axis cs:7.67e-10,0.0441) circle [radius=0.8mm];
+    \fill[c4] (axis cs:4.6e-8,7.4e-4) circle [radius=0.8mm];
+    \node[anchor=south, text=cInk] at (axis cs:1.2e-8,1.4) {$T_1$ در $3\ \mathrm{T}$};
+    \node[anchor=west, text=cInk] at (axis cs:1.3e-7,5e-2) {$T_1$ در $50\ \mathrm{mT}$};
+    \node[anchor=east, text=cInk] at (axis cs:4e-9,2.2e-3) {$T_2$ در $3\ \mathrm{T}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

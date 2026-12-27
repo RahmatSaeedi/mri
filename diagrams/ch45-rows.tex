@@ -1,0 +1,26 @@
+% The error of the rows (above) and the picture (below).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(111mm,39mm)}, width=30mm, height=20mm, scale only axis, xmin=-12.5, xmax=12.5, ymin=-190, ymax=190, xtick={-10,0,10}, ytick={-180,0,180}, tick label style={font=\footnotesize}, axis line style={draw=cInkB}, grid=major, grid style={cGridline}, xlabel={$n$}, xlabel style={yshift=1mm}, yticklabels={}, restrict x to domain=-12.5:12.5]
+    \addplot[c4, only marks, mark size=0.9pt] table[col sep=comma, x=n, y=v] {data/ch45-phase-constant.csv};
+  \end{axis}
+  \node[inner sep=0, anchor=south west] at (111mm,-1mm) {\includegraphics[width=30mm, height=30mm]{data/ch45-rows-constant.png}};
+  \node[align=center, anchor=north] at (126mm,-2.5mm) {ثابت};
+  \begin{axis}[at={(74mm,39mm)}, width=30mm, height=20mm, scale only axis, xmin=-12.5, xmax=12.5, ymin=-190, ymax=190, xtick={-10,0,10}, ytick={-180,0,180}, tick label style={font=\footnotesize}, axis line style={draw=cInkB}, grid=major, grid style={cGridline}, xlabel={$n$}, xlabel style={yshift=1mm}, yticklabels={}, restrict x to domain=-12.5:12.5]
+    \addplot[c4, only marks, mark size=0.9pt] table[col sep=comma, x=n, y=v] {data/ch45-phase-linear.csv};
+  \end{axis}
+  \node[inner sep=0, anchor=south west] at (74mm,-1mm) {\includegraphics[width=30mm, height=30mm]{data/ch45-rows-linear.png}};
+  \node[align=center, anchor=north] at (89mm,-2.5mm) {خطی};
+  \begin{axis}[at={(37mm,39mm)}, width=30mm, height=20mm, scale only axis, xmin=-12.5, xmax=12.5, ymin=-190, ymax=190, xtick={-10,0,10}, ytick={-180,0,180}, tick label style={font=\footnotesize}, axis line style={draw=cInkB}, grid=major, grid style={cGridline}, xlabel={$n$}, xlabel style={yshift=1mm}, yticklabels={}, restrict x to domain=-12.5:12.5]
+    \addplot[c4, only marks, mark size=0.9pt] table[col sep=comma, x=n, y=v] {data/ch45-phase-two.csv};
+  \end{axis}
+  \node[inner sep=0, anchor=south west] at (37mm,-1mm) {\includegraphics[width=30mm, height=30mm]{data/ch45-rows-two.png}};
+  \node[align=center, anchor=north] at (52mm,-2.5mm) {یک در میان};
+  \begin{axis}[at={(0mm,39mm)}, width=30mm, height=20mm, scale only axis, xmin=-12.5, xmax=12.5, ymin=-190, ymax=190, xtick={-10,0,10}, ytick={-180,0,180}, tick label style={font=\footnotesize}, axis line style={draw=cInkB}, grid=major, grid style={cGridline}, xlabel={$n$}, xlabel style={yshift=1mm}, ylabel={$\phi$ (deg)}, ylabel style={yshift=-1mm}, restrict x to domain=-12.5:12.5]
+    \addplot[c4, only marks, mark size=0.9pt] table[col sep=comma, x=n, y=v] {data/ch45-phase-random.csv};
+  \end{axis}
+  \node[inner sep=0, anchor=south west] at (0mm,-1mm) {\includegraphics[width=30mm, height=30mm]{data/ch45-rows-random.png}};
+  \node[align=center, anchor=north] at (15mm,-2.5mm) {نامنظم};
+\end{tikzpicture}}
+\end{document}

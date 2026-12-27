@@ -1,0 +1,20 @@
+% Cross-section of 16 rungs with a cosine of current, and the deviation of the field.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cRule] (0,0) circle (20mm);
+    \foreach \k in {0,...,15} {\pgfmathsetmacro{\p}{22.5*\k}\pgfmathsetmacro{\c}{cos(\p)}\pgfmathsetmacro{\r}{2.5*sqrt(abs(\c))+0.25}
+      \draw[c2, fill=white, line width=0.8pt] (\p:20mm) circle (\r mm);
+      \ifdim \c pt>0.05pt \fill[c2] (\p:20mm) circle (0.7mm); \fi
+      \ifdim \c pt<-0.05pt \pgfmathsetmacro{\q}{0.7*\r}\draw[c2, line width=0.7pt] ($(\p:20mm)+(-\q mm,-\q mm)$) -- ++(2*\q mm,2*\q mm) ($(\p:20mm)+(-\q mm,\q mm)$) -- ++(2*\q mm,-2*\q mm); \fi}
+    \foreach \x in {-10,-5,0,5,10} \draw[->, c2, line width=0.9pt] (\x mm,9mm) -- (\x mm,-9mm);
+    \draw[cInkB, line width=0.4pt] (0,0) -- (22.5:17mm); \draw[cInkB, line width=0.4pt] (0,0) -- (16mm,0); \draw[cInkB] (8mm,0) arc (0:22.5:8mm); \node at (12mm,-3mm) {$\varphi$};
+    \node at (0,-28mm) {جریان میله‌ها $I_0\cos\varphi$};
+  \end{scope}
+  \begin{axis}[bookplot, at={(42mm,-20mm)}, width=82mm, height=54mm, xmin=0, xmax=0.84, ymin=0, ymax=40, xtick={0,0.2,0.4,0.6,0.8}, ytick={0,10,20,30,40}, xlabel={فاصله از محور، $r/a$}, ylabel={بیشترین انحراف (درصد)}, clip=true, unbounded coords=jump, restrict y to domain=0:60]
+    \addplot[s4] table[col sep=comma,x=u,y=n4] {data/ch33-deviation.csv}; \addplot[s2] table[col sep=comma,x=u,y=n8] {data/ch33-deviation.csv}; \addplot[s1] table[col sep=comma,x=u,y=n16] {data/ch33-deviation.csv};
+    \node[anchor=east] at (axis cs:0.43,31) {۴ میله}; \node[anchor=east] at (axis cs:0.70,28) {۸ میله}; \node[anchor=north] at (axis cs:0.72,8) {۱۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

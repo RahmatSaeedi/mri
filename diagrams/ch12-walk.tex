@@ -1,0 +1,19 @@
+% Position and phase of three diffusing molecules and one at rest; gradient 10 mT/m.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,48mm)}, width=124mm, height=40mm, xmin=0, xmax=112, ymin=-10, ymax=75, xtick=\empty, ytick={0,30,60}, ylabel={مکان ($\mu\mathrm{m}$)}]
+    \draw[sLimit] (axis cs:0,30) -- (axis cs:100,30);
+    \addplot[s1] table[col sep=comma, x=t, y=x1] {data/ch12-walk.csv};
+    \addplot[s2, solid] table[col sep=comma, x=t, y=x2] {data/ch12-walk.csv};
+    \addplot[s3, solid] table[col sep=comma, x=t, y=x3] {data/ch12-walk.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=124mm, height=52mm, xmin=0, xmax=112, ymin=-200, ymax=290, clip=false, xtick={0,50,100}, ytick={-180,0,180}, ylabel={فاز (درجه)}, xlabel={زمان ($\mathrm{ms}$)}]
+    \draw[cMuted, line width=0.6pt] (axis cs:50,-200) -- (axis cs:50,270) node[above, text=cInk] {پالس $180^\circ$}; \node[anchor=west, text=cInk] at (axis cs:100.5,0) {زمان اکو}; \node[anchor=west, text=cInkB] at (axis cs:60,95) {ساکن};
+    \addplot[sLimit, line width=1.2pt] table[col sep=comma, x=t, y=still] {data/ch12-walk.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=p1] {data/ch12-walk.csv};
+    \addplot[s2, solid] table[col sep=comma, x=t, y=p2] {data/ch12-walk.csv};
+    \addplot[s3, solid] table[col sep=comma, x=t, y=p3] {data/ch12-walk.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

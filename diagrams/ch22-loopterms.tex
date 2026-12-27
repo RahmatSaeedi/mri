@@ -1,0 +1,22 @@
+% Contribution of one loop to the terms of order 2, 4, 6, against its place on the axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=68mm, xmin=0, xmax=1.6, ymin=-26, ymax=11, xtick={0,0.5,1,1.5}, ytick={-20,-10,0,10},
+      yticklabels={$-20$,$-10$,$0$,$10$},
+      xlabel={فاصله حلقه از صفحه میانی تقسیم بر شعاع آن، $h/a$}, ylabel={سهم حلقه در جمله ($\%$)}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:1.6,0);
+    \addplot[s1] table[col sep=comma, x=z, y=n2] {data/ch22-loopterms.csv};
+    \addplot[s4, dash pattern=on 6pt off 2.5pt] table[col sep=comma, x=z, y=n4] {data/ch22-loopterms.csv};
+    \addplot[s3, dash pattern=on 1.4pt off 1.8pt] table[col sep=comma, x=z, y=n6] {data/ch22-loopterms.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c1] coordinates {(0.5,0)};
+    \node[anchor=west] at (axis cs:0.17,-21) {جمله مرتبه ۲};
+    \node[anchor=south] at (axis cs:0.2,4.3) {مرتبه ۴};
+    \node[anchor=north] at (axis cs:0.62,-3.2) {مرتبه ۴};
+    \node[anchor=south west] at (axis cs:0.95,6.3) {جمله مرتبه ۲};
+    \node[anchor=south] at (axis cs:0.42,0.9) {مرتبه ۶};
+    \node[note, anchor=west] at (axis cs:0.42,-13) {فاصله هلمهولتس: $h=a/2$};
+    \draw[flowinfo] (axis cs:0.55,-11.3) -- (axis cs:0.505,-1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,38 @@
+% Chapter 49: five outlines of one object (shapes are drawn, not to scale)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=104mm]
+  \fill[c1!22] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[c2, line width=1.1pt, dash pattern=on 3pt off 1.5pt] (0,0) ellipse[x radius=8.4mm, y radius=6.3mm];
+  \draw[cInk, line width=.6pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \node[align=center, font=\footnotesize, anchor=north] at (0,-12mm) {کوچک‌تر\\$-13$ درصد};
+  \end{scope}
+  \begin{scope}[xshift=78mm]
+  \fill[c1!22] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[c2, line width=1.1pt, dash pattern=on 3pt off 1.5pt] (0,0) ellipse[x radius=10.8mm, y radius=8.1mm];
+  \draw[cInk, line width=.6pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \node[align=center, font=\footnotesize, anchor=north] at (0,-12mm) {بزرگ‌تر\\$+15$ درصد};
+  \end{scope}
+  \begin{scope}[xshift=52mm]
+  \fill[c1!22] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[c2, line width=1.1pt, dash pattern=on 3pt off 1.5pt] (1.2mm,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[cInk, line width=.6pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \node[align=center, font=\footnotesize, anchor=north] at (0,-12mm) {جابه‌جا\\$0$ درصد};
+  \end{scope}
+  \begin{scope}[xshift=26mm]
+  \fill[c1!22] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[c2, line width=1.1pt, dash pattern=on 3pt off 1.5pt] plot[smooth cycle] coordinates {(9.0mm,0) (8.2mm,4.8mm) (3.5mm,6.2mm) (-3mm,7.5mm) (-7.6mm,3.6mm) (-10.4mm,0) (-7.4mm,-4.2mm) (-2.5mm,-7.8mm) (4mm,-5.9mm) (8.8mm,-4mm)};
+  \draw[cInk, line width=.6pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \node[align=center, font=\footnotesize, anchor=north] at (0,-12mm) {دستی\\$-6$ درصد};
+  \end{scope}
+  \begin{scope}[xshift=0mm]
+  \fill[c1!22] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \draw[c2, line width=1.1pt, dash pattern=on 3pt off 1.5pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \filldraw[draw=c2, fill=c2!35, line width=1.1pt] (-9.5mm,10.5mm) circle[radius=2.2mm];
+  \draw[cInk, line width=.6pt] (0,0) ellipse[x radius=9.6mm, y radius=7.2mm];
+  \node[align=center, font=\footnotesize, anchor=north] at (0,-12mm) {با لکه جدا\\$+8$ درصد};
+  \end{scope}
+
+\end{tikzpicture}}
+\end{document}

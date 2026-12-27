@@ -1,0 +1,17 @@
+magnet of the bench: 2555 Hz per degree Celsius; 90 degree pulse of 300 us:
+    833 Hz
+frequency wrong by     0 Hz: largest signal 1.000 at 22000, +0.0 per cent; at
+    22000 1.000
+frequency wrong by   200 Hz: largest signal 1.000 at 22180, +0.8 per cent; at
+    22000 1.000
+frequency wrong by   500 Hz: largest signal 1.000 at 23140, +5.2 per cent; at
+    22000 0.997
+frequency wrong by  1000 Hz: largest signal 1.000 at 27600, +25.5 per cent; at
+    22000 0.962
+frequency wrong by  2555 Hz: largest signal 0.386 at 30580, +39.0 per cent; at
+    22000 0.349
+sine through the 16 signals with 1000 Hz: 26675, +21.2 per cent
+receiver full at 0.7 of the largest signal: numbers 12000 to 32000 give the
+    same value; first of them = 49 degree; true range 10860 to 33140
+receiver set with 24.5 degree instead of 90, same sequence: the right echo is
+    2.11 times larger = 6.5 dB

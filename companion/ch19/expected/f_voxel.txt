@@ -1,0 +1,13 @@
+4 spins after 0 spoilers: phases [0. 0. 0. 0.], sum 4.000
+4 spins after 1 spoilers: phases [135.  45. 315. 225.], sum 0.000
+4 spins after 2 spoilers: phases [270.  90. 270.  90.], sum -0.000
+4 spins after 3 spoilers: phases [ 45. 135. 225. 315.], sum 0.000
+4 spins after 4 spoilers: phases [180. 180. 180. 180.], sum -4.000
+liquid: E1 0.9221, E2 0.8290, R 0.0754; R/(1-E1E2) 0.3201; R/(1+E1E2) 0.0427;
+    decay to the echo 0.9938
+white: E1 0.3554, E2 0.0498, E1E2 0.0177
+by phase: liquid at 0 0.3181, at 90 0.2046, at 180 0.0425, mean 0.1925
+closed mean / formula of chapter 16: W 0.4007 0.4004, G 0.4342 0.4339, C
+    0.1925 0.0749, F 0.7190 0.7189, L 0.3504 0.3483
+offset 1.72 Hz (0.81 ppm): one spin 0.0425, 7 spins 0.1925; without: 0.3181,
+    0.1925

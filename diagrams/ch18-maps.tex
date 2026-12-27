@@ -1,0 +1,14 @@
+% Maps of the geometry factor for four patterns, 64 loops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (96mm,0) {\includegraphics[width=28mm]{data/ch18-g-r2.png}}; \node[anchor=north, align=center] at (110.0mm,-1mm) {$R=2$، چپ به راست};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (64mm,0) {\includegraphics[width=28mm]{data/ch18-g-r22.png}}; \node[anchor=north, align=center] at (78.0mm,-1mm) {$2\times2$};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (32mm,0) {\includegraphics[width=28mm]{data/ch18-g-ap4.png}}; \node[anchor=north, align=center] at (46.0mm,-1mm) {$R=4$، جلو به عقب};
+  \node[inner sep=0, anchor=south west, draw=cInkB] at (0mm,0) {\includegraphics[width=28mm]{data/ch18-g-r4.png}}; \node[anchor=north, align=center] at (14.0mm,-1mm) {$R=4$، چپ به راست};
+  \shade[left color={rgb,255:red,247;green,247;blue,247}, right color={rgb,255:red,240;green,160;blue,90}] (32mm,-13mm) rectangle (62mm,-10mm);
+  \shade[left color={rgb,255:red,240;green,160;blue,90}, right color={rgb,255:red,130;green,20;blue,30}] (62mm,-13mm) rectangle (92mm,-10mm);
+  \draw[cInkB] (32mm,-13mm) rectangle (92mm,-10mm);
+  \node[anchor=north] at (32mm,-13.5mm) {$1.0$}; \node[anchor=north] at (62mm,-13.5mm) {$1.5$}; \node[anchor=north] at (92mm,-13.5mm) {$\ge 2.0$}; \node[anchor=west] at (94mm,-11.5mm) {ضریب هندسه $g$};
+\end{tikzpicture}}
+\end{document}

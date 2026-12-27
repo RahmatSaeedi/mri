@@ -1,0 +1,13 @@
+% Two pairs of loops with opposite current and the parabola they make.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow, draw=c1] (-30mm,0) -- (32mm,0) node[right] {$z$};
+  \foreach \x/\c in {-24/c1,24/c1,-5.4/c2,5.4/c2} { \draw[\c, line width=1.4pt] (\x mm,0) ellipse (3mm and 19mm); }
+  \node[note] at (0,24.5mm) {دو حلقه میانی، هر کدام ۲۰ دور}; \node[note] at (0,-25mm) {دو حلقه بیرونی، هر کدام ۷۱ دور،\\جریان وارونه};
+  \begin{axis}[bookplot, at={(52mm,-29mm)}, width=88mm, height=66mm, xmin=-31, xmax=31, ymin=-90, ymax=60, xtick={-30,-15,0,15,30}, xticklabels={$-30$,$-15$,$0$,$15$,$30$}, ytick={-60,-30,0,30}, yticklabels={$-60$,$-30$,$0$,$30$}, xlabel={جای روی محور، $z$ ($\mathrm{cm}$)}, ylabel={میدان ($\mathrm{\mu T}$)}]
+    \addplot[s2] table[col sep=comma, x=z, y=inner] {data/ch27-coil.csv}; \addplot[s1] table[col sep=comma, x=z, y=outer] {data/ch27-coil.csv}; \addplot[sInk] table[col sep=comma, x=z, y=sum] {data/ch27-coil.csv};
+    \node[font=\footnotesize, anchor=south] at (axis cs:0,36) {حلقه‌های میانی}; \node[font=\footnotesize, anchor=north] at (axis cs:0,-48) {حلقه‌های بیرونی}; \node[font=\footnotesize, anchor=south] at (axis cs:0,2) {جمع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

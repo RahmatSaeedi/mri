@@ -1,0 +1,12 @@
+% Chapter 72: one board in each hospital against one shared
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{hos/.style={blk, minimum width=15mm, minimum height=9mm, font=\footnotesize}, p/.style={draw=c1, fill=c1!30, minimum size=4.5mm}}
+  \foreach \x/\n in {0/۱,-18/۲,-36/۳,-54/۴} {\node[hos] at (\x,14) {مرکز \n}; \node[p] at (\x,0) {}; \draw[flow] (\x,3)--(\x,9);}
+  \node[note] at (-27,-9) {چهار برد، ۳۲ واحد پول\\انتظار باقی‌مانده: ۱٫۶ ساعت در سال};
+  \draw[cInkB, dash pattern=on 4pt off 3pt] (-66,-14)--(-66,20);
+  \foreach \x/\n in {-78/۱,-96/۲,-114/۳,-132/۴} {\node[hos] at (\x,14) {مرکز \n}; \draw[flow] (-105,3)--(\x,9);}
+  \node[p] at (-105,0) {}; \node[note] at (-105,-9) {یک برد، ۸ واحد پول\\انتظار باقی‌مانده و راه: ۸٫۴ ساعت در سال};
+\end{tikzpicture}}
+\end{document}

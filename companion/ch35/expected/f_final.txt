@@ -1,0 +1,39 @@
+19 dBm from a 50 ohm source drive 107 mA through 2.7 ohm
+5970 W: 773 V, 15.5 A; needed isolation 48.8 dB, with total reflection 54.8
+    dB; half period 39 nC, ratio 26; total reflection 1545 V, 31 A
+  1 stage: node 13.16 V, 50 ohm load 1.73e+03 mW, isolation 35.4 dB;
+    preamplifier directly at the node 4237 mA, behind one more quarter wave
+    263.1 mA; first diode 15.4 A, 35 W
+  2 stage: node 0.23 V, 50 ohm load 0.508 mW, isolation 70.7 dB; preamplifier
+    directly at the node 73 mA, behind one more quarter wave 4.5 mA; first
+    diode 15.5 A, 36 W
+  total reflection, first diode 143 W
+  fault none: 50 ohm load 0.000505 W, node 0.22 V, diodes 15.4 and 0.3 A, sent
+    back 0%
+  fault last diode dead: 50 ohm load 1.72 W, node 13.12 V, diodes 15.3 and 0.0
+    A, sent back 0%
+  fault first diode dead: 50 ohm load 6.75 W, node 25.98 V, diodes 0.0 and
+    30.3 A, sent back 97%
+  fault both dead: 50 ohm load 2.65e+03 W, node 515.11 V, diodes 0.0 and 0.0
+    A, sent back 11%
+  39 dB leaves 0.75 W; 60 dB 6.0 mW
+11976 W: 1094 V, 21.9 A; needed isolation 51.8 dB, with total reflection 57.8
+    dB; half period 55 nC, ratio 18; total reflection 2189 V, 44 A
+  1 stage: node 18.63 V, 50 ohm load 3.47e+03 mW, isolation 35.4 dB;
+    preamplifier directly at the node 6001 mA, behind one more quarter wave
+    372.7 mA; first diode 21.8 A, 71 W
+  2 stage: node 0.32 V, 50 ohm load 1.02 mW, isolation 70.7 dB; preamplifier
+    directly at the node 103 mA, behind one more quarter wave 6.4 mA; first
+    diode 21.9 A, 72 W
+  total reflection, first diode 287 W
+  fault none: 50 ohm load 0.00101 W, node 0.32 V, diodes 21.8 and 0.4 A, sent
+    back 0%
+  fault last diode dead: 50 ohm load 3.45 W, node 18.58 V, diodes 21.7 and 0.0
+    A, sent back 0%
+  fault first diode dead: 50 ohm load 13.5 W, node 36.79 V, diodes 0.0 and
+    43.0 A, sent back 97%
+  fault both dead: 50 ohm load 5.32e+03 W, node 729.57 V, diodes 0.0 and 0.0
+    A, sent back 11%
+  39 dB leaves 1.51 W; 60 dB 12.0 mW
+limiter at the input itself: 0.7 V over 2.7 ohm = 259 mA; one quarter wave
+    before it: 14 mA

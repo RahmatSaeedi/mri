@@ -1,0 +1,18 @@
+% Three differences and the test that explains each.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=33mm, minimum height=12mm] (q0) at (47mm,29mm) {$T_1$\\{\footnotesize $840$ و $709$}};
+  \node[blkB, minimum width=56mm, minimum height=12mm] (t0) at (-6mm,29mm) {ب: نقشه $B_1$، سپس وارونگی\\{\footnotesize هر دو نزدیک $840$}};
+  \node[blkB, minimum width=26mm, minimum height=12mm] (r0) at (-55mm,29mm) {دستگاه};
+  \draw[flow] (q0) -- (t0); \draw[flow] (t0) -- (r0);
+  \node[blk, minimum width=33mm, minimum height=12mm] (q1) at (47mm,14.5mm) {ضریب دیفیوژن\\{\footnotesize $0.70$ و $0.59$}};
+  \node[blkD, minimum width=56mm, minimum height=12mm] (t1) at (-6mm,14.5mm) {هر دو $b$ در هر دو بیمارستان\\{\footnotesize یک بافت با $D=0.81$ و $K=1.0$}};
+  \node[blkD, minimum width=26mm, minimum height=12mm] (r1) at (-55mm,14.5mm) {تعریف عدد};
+  \draw[flow] (q1) -- (t1); \draw[flow] (t1) -- (r1);
+  \node[blk, minimum width=33mm, minimum height=12mm] (q2) at (47mm,0mm) {جریان خون\\{\footnotesize $60$ و $48$}};
+  \node[blkC, minimum width=56mm, minimum height=12mm] (t2) at (-6mm,0mm) {الف: یک روز با قهوه، یک روز بدون آن\\{\footnotesize با قهوه $60$ و $48$؛ بدون آن $60$ و $60$}};
+  \node[blkC, minimum width=26mm, minimum height=12mm] (r2) at (-55mm,0mm) {بدن};
+  \draw[flow] (q2) -- (t2); \draw[flow] (t2) -- (r2);
+\end{tikzpicture}}
+\end{document}

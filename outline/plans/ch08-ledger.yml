@@ -1,0 +1,9 @@
+- {id: A-160, chapter: 8, date: "2026-12-24", text: "First proposal for the bore wall of the clinical magnet: aluminium 6061, 5 mm. Chosen for teaching."}
+- {id: A-161, chapter: 8, date: "2026-12-24", text: "Second proposal for the bore wall: type 304 steel, 3 mm. Chosen for teaching; strength under vacuum load not computed."}
+- {id: A-162, chapter: 8, date: "2026-12-24", text: "Gradient coil for the opening question: unshielded pair of opposed loops, radius 0.38 m, distance 0.658 m. Not the coil of chapter 29."}
+- {id: A-163, chapter: 8, date: "2026-12-24", text: "Conductivity of 6061-T6 taken as 25 MS/m, 43 % of annealed copper (range in the source 40 to 48 %)."}
+- {id: A-164, chapter: 8, date: "2026-12-24", text: "Active shielding reduces the flux at the wall to 1/20, everywhere alike. Chosen for teaching."}
+- {id: A-165, chapter: 8, date: "2026-12-24", text: "Pre-emphasis example: one exponential, 5 % and 8 ms. Chosen for teaching."}
+- {id: A-166, chapter: 8, date: "2026-12-24", text: "Receive loop of radius 5 cm, copper wire of 1 mm diameter. Chosen for teaching."}
+- {id: A-167, chapter: 8, date: "2026-12-24", text: "Air cavity in the head as a ball of radius 1 cm; layer of muscle 30 cm thick. Chosen for teaching."}
+- {id: A-168, chapter: 8, date: "2026-12-24", text: "Cold thermal shield behind the bore wall: aluminium tube, radius 0.48 m, 3 mm, 250 MS/m, length 1.7 m. Teaching assumption (exercise on the thermal shield), not a design value."}

@@ -1,0 +1,12 @@
+centre: 256 of 4096 points = 6.25 %, energy 97.41 %
+largest imaginary part of the full image 0.000
+mean of the image 0.4930, s(0)/FOV^2 0.4930
+mean of the outer image 4.1e-19
+tube r=12 mm, density 1.6: all 1.56, centre 1.69, outer -0.13
+tube r=8 mm, density 0.4: all 0.45, centre 0.23, outer +0.22
+tube r=4 mm, density 1.8: all 1.62, centre 1.53, outer +0.09
+tube r=3 mm, density 1.8: all 1.86, centre 1.37, outer +0.50
+tube r=2 mm, density 1.8: all 2.09, centre 1.19, outer +0.90
+echo at 2.6 ms: T2* 7.1 ms -> 0.694, T2* 50 ms -> 0.949, ratio 0.73
+echo at 10.0 ms: T2* 7.1 ms -> 0.246, T2* 50 ms -> 0.819, ratio 0.30
+point (4, 3) steps: period 25.6 mm, amplitude with its mirror 0.0370

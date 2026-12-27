@@ -1,0 +1,22 @@
+% Density matrices of samples 1 (before and after the pulse) and 2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[draw=cInkB, fill=c1!30, minimum width=19mm, minimum height=13mm] at (40.5mm,6.5mm) {$\tfrac12+\tfrac P2$};
+  \node[draw=cInkB, fill=white, minimum width=19mm, minimum height=13mm] at (59.5mm,6.5mm) {$0$};
+  \node[draw=cInkB, fill=white, minimum width=19mm, minimum height=13mm] at (40.5mm,-6.5mm) {$0$};
+  \node[draw=cInkB, fill=c1!8, minimum width=19mm, minimum height=13mm] at (59.5mm,-6.5mm) {$\tfrac12-\tfrac P2$};
+  \node at (50mm,-19mm) {نمونه ۱، پیش از پالس};
+  \node[draw=cInkB, fill=c1!16, minimum width=19mm, minimum height=13mm] at (-9.5mm,6.5mm) {$\tfrac12$};
+  \node[draw=cInkB, fill=c2!30, minimum width=19mm, minimum height=13mm] at (9.5mm,6.5mm) {$-i\,\tfrac P2$};
+  \node[draw=cInkB, fill=c2!30, minimum width=19mm, minimum height=13mm] at (-9.5mm,-6.5mm) {$+i\,\tfrac P2$};
+  \node[draw=cInkB, fill=c1!16, minimum width=19mm, minimum height=13mm] at (9.5mm,-6.5mm) {$\tfrac12$};
+  \node at (0mm,-19mm) {نمونه ۱، پس از پالس};
+  \node[draw=cInkB, fill=c1!16, minimum width=19mm, minimum height=13mm] at (-59.5mm,6.5mm) {$\tfrac12$};
+  \node[draw=cInkB, fill=white, minimum width=19mm, minimum height=13mm] at (-40.5mm,6.5mm) {$0$};
+  \node[draw=cInkB, fill=white, minimum width=19mm, minimum height=13mm] at (-59.5mm,-6.5mm) {$0$};
+  \node[draw=cInkB, fill=c1!16, minimum width=19mm, minimum height=13mm] at (-40.5mm,-6.5mm) {$\tfrac12$};
+  \node at (-50mm,-19mm) {نمونه ۲};
+  \draw[flow] (30mm,15mm) .. controls (27mm,20mm) and (23mm,20mm) .. (20mm,15mm) node[midway, above] {پالس};
+\end{tikzpicture}}
+\end{document}

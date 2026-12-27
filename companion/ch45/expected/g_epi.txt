@@ -1,0 +1,26 @@
+echo-planar head: line 0.52 ms, 64 lines, 30.05 Hz per pixel in the phase
+    direction
+field of the air sphere in the head: -3 to 159 Hz
+largest shift 5.3 pixels = 18.5 mm; fat -14.4 pixels
+difference of the magnitude in the front of the head (%):
+  up: 40
+  down: 40
+  R = 3: 10
+  up, field map: 15
+  down, field map: 16
+  up and down, weight 1 + du/dy: 9
+  R = 3, field map: 1
+  conjugate phase, front: none 40, simple sum 76, times 1 + du/dy 15
+  conjugate phase, within 30 mm of the sinus: none 58, simple sum 110, times 1
+    + du/dy 22
+  up: 1 + du/dy from -0.00 to 2.02, folded pixels 1
+  down: 1 + du/dy from -0.02 to 2.00, folded pixels 1
+  slice 5 mm above the sinus: field changes by 103 Hz; gradient echo 30 ms:
+    3.09 turns, signal 0.03
+  slice 5 mm above the sinus: field changes by 103 Hz; gradient echo 15 ms:
+    1.55 turns, signal 0.20
+  slice 2 mm above the sinus: field changes by 40 Hz; gradient echo 30 ms:
+    1.20 turns, signal 0.16
+  slice 2 mm above the sinus: field changes by 40 Hz; gradient echo 15 ms:
+    0.60 turns, signal 0.50
+  even field of 0.5 uT: 21.3 Hz, 0.71 pixels

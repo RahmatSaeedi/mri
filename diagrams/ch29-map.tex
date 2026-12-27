@@ -1,0 +1,13 @@
+% Chapter 29 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=33mm, minimum height=26mm] (a) at (108mm,0) {میدان با سیم اندک\\{\footnotesize\color{cInkB}جفت حلقه، کمان‌ها}\\{\footnotesize\color{cInkB}میدان‌های ممکن}\\{\footnotesize\color{cInkB}ولت و آمپر}};
+  \node[blkA, minimum width=33mm, minimum height=26mm] (b) at (67mm,0) {روش عمومی\\{\footnotesize\color{cInkB}تابع جریان}\\{\footnotesize\color{cInkB}کمترین مربعات و جریمه}};
+  \node[blkD, minimum width=33mm, minimum height=26mm] (c) at (26mm,0) {سیم‌پیچ واقعی\\{\footnotesize\color{cInkB}پوشش فعال}\\{\footnotesize\color{cInkB}سیم‌هایی که جا شوند}};
+  \node[blkWarn, minimum width=33mm, minimum height=26mm] (d) at (-15mm,0) {حدها\\{\footnotesize\color{cInkB}نیرو و لرزش}\\{\footnotesize\color{cInkB}تحریک عصب}};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

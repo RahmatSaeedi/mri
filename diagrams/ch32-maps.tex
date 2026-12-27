@@ -1,0 +1,34 @@
+% Lines of equal rotating field (4, 2, 1, 0.5 uT/A) in the tank for transmission and reception.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0mm,0mm)}, width=62mm, height=48mm, xmin=0, xmax=10, ymin=-8, ymax=8, xtick={0,5,10}, ytick={-5,0,5}, title={$50\ \mathrm{mT}$، فرستادن}, ymajorgrids=false, xlabel={}, ylabel={$y$ ($\mathrm{cm}$)}, clip=true]
+    \addplot[c2, line width=1.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-plus-4.csv};
+    \addplot[c2, line width=1.2pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-plus-2.csv};
+    \addplot[c2, line width=0.9pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-plus-1.csv};
+    \addplot[c2, line width=0.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-plus-05.csv};
+    \draw[cRule, densely dashed] (axis cs:0,0) -- (axis cs:10,0); \fill[cInk] (axis cs:4,3) circle (0.8mm);
+  \end{axis}
+  \begin{axis}[bookplot, at={(64mm,0mm)}, width=62mm, height=48mm, xmin=0, xmax=10, ymin=-8, ymax=8, xtick={0,5,10}, ytick={-5,0,5}, title={$50\ \mathrm{mT}$، دریافت}, ymajorgrids=false, xlabel={}, ylabel={}, clip=true]
+    \addplot[c2, line width=1.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-minus-4.csv};
+    \addplot[c2, line width=1.2pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-minus-2.csv};
+    \addplot[c2, line width=0.9pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-minus-1.csv};
+    \addplot[c2, line width=0.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-bench-minus-05.csv};
+    \draw[cRule, densely dashed] (axis cs:0,0) -- (axis cs:10,0); \fill[cInk] (axis cs:4,3) circle (0.8mm);
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,-50mm)}, width=62mm, height=48mm, xmin=0, xmax=10, ymin=-8, ymax=8, xtick={0,5,10}, ytick={-5,0,5}, title={$3\ \mathrm T$، فرستادن}, ymajorgrids=false, xlabel={عمق ($\mathrm{cm}$)}, ylabel={$y$ ($\mathrm{cm}$)}, clip=true]
+    \addplot[c2, line width=1.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-plus-4.csv};
+    \addplot[c2, line width=1.2pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-plus-2.csv};
+    \addplot[c2, line width=0.9pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-plus-1.csv};
+    \addplot[c2, line width=0.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-plus-05.csv};
+    \draw[cRule, densely dashed] (axis cs:0,0) -- (axis cs:10,0); \fill[cInk] (axis cs:4,3) circle (0.8mm);
+  \end{axis}
+  \begin{axis}[bookplot, at={(64mm,-50mm)}, width=62mm, height=48mm, xmin=0, xmax=10, ymin=-8, ymax=8, xtick={0,5,10}, ytick={-5,0,5}, title={$3\ \mathrm T$، دریافت}, ymajorgrids=false, xlabel={عمق ($\mathrm{cm}$)}, ylabel={}, clip=true]
+    \addplot[c2, line width=1.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-minus-4.csv};
+    \addplot[c2, line width=1.2pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-minus-2.csv};
+    \addplot[c2, line width=0.9pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-minus-1.csv};
+    \addplot[c2, line width=0.6pt, unbounded coords=jump] table[col sep=comma,x=d,y=y] {data/ch32-map-clinical-minus-05.csv};
+    \draw[cRule, densely dashed] (axis cs:0,0) -- (axis cs:10,0); \fill[cInk] (axis cs:4,3) circle (0.8mm);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

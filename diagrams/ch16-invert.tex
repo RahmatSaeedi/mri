@@ -1,0 +1,20 @@
+% Longitudinal magnetization after inversion, four tissues.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=66mm, xmin=0, xmax=3000, ymin=-1, ymax=1.05, xtick={0,1000,2000,3000}, xlabel={زمان پس از وارونگی ($\mathrm{ms}$)}, ylabel={$M_z/M_0$}]
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:3000,0);
+    \addplot[restrict x to domain=0:3000, s4] table[col sep=comma, x=t, y=F] {data/ch16-invert.csv};
+    \addplot[restrict x to domain=0:3000, s1] table[col sep=comma, x=t, y=W] {data/ch16-invert.csv};
+    \addplot[restrict x to domain=0:3000, s2] table[col sep=comma, x=t, y=G] {data/ch16-invert.csv};
+    \addplot[restrict x to domain=0:3000, s3] table[col sep=comma, x=t, y=C] {data/ch16-invert.csv};
+    \draw[cInkB, densely dotted, line width=0.8pt] (axis cs:263,-1) -- (axis cs:263,0) (axis cs:2461,-1) -- (axis cs:2461,0);
+    \node[anchor=west, text=cInk] at (axis cs:290,-0.9) {$263$};
+    \node[anchor=west, text=cInk] at (axis cs:2490,-0.9) {$2462$};
+    \node[anchor=east, text=cInk] at (axis cs:480,0.62) {چربی};
+    \node[anchor=west, text=cInk] at (axis cs:3010,0.95) {ماده سفید};
+    \node[anchor=west, text=cInk] at (axis cs:3010,0.77) {ماده خاکستری};
+    \node[anchor=west, text=cInk] at (axis cs:1500,-0.62) {مایع مغزی-نخاعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

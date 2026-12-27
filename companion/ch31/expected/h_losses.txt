@@ -1,0 +1,24 @@
+full current 1201 A, SiC: conduction 8.97 kW (7.5 V), switching at 31.25 kHz
+    9.1 kW, per turn on and off of one half-bridge 73 mJ
+full current 1201 A, IGBT: conduction 12.59 kW (10.5 V), switching at 31.25
+    kHz 190.7 kW, per turn on and off of one half-bridge 1525 mJ
+current equal to the rms of the head EPI 382 A, SiC: conduction 0.91 kW (2.4
+    V), switching at 31.25 kHz 5.0 kW, per turn on and off of one half-bridge
+    40 mJ
+current equal to the rms of the head EPI 382 A, IGBT: conduction 2.35 kW (6.2
+    V), switching at 31.25 kHz 62.2 kW, per turn on and off of one half-bridge
+    498 mJ
+sic: switching equals conduction at 30.8 kHz
+igbt: switching equals conduction at 2.1 kHz
+linear stage at 2600 V and flat top: 2.96 MW lost, 163 kW in the coil
+SiC total at full current 18.1 kW; efficiency at the flat top 0.900; at the
+    end of the ramp 0.9931
+heat of one switch position of one module at full current without end 753 W,
+    59 K above the case
+per position if the current stays in one direction (all switching loss in one
+    half): conduction 374 W, switching up to 759 W, 89 K
+SiC with 2 ohm outside the gate: energy x 2.03, switching 18.5 kW, silicon /
+    SiC 10 instead of 21
+hottest position then 1912 W, 151 K above the case
+sic at 382 A: switching equals conduction at 5.6 kHz
+igbt at 382 A: switching equals conduction at 1.2 kHz

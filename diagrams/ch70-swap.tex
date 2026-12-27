@@ -1,0 +1,15 @@
+% Chapter 70: old part, new part, old part again
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=31mm, minimum height=15mm, font=\footnotesize}}
+  \node[st, draw=c5, fill=c5!7] (a) at (0,0) {ماژول پیشین:\\خرابی هست};
+  \node[st, draw=c3, fill=c3!10] (b) at (-44,0) {ماژول تازه:\\خرابی نیست};
+  \node[st] (c) at (-88,0) {ماژول پیشین\\دوباره وصل شد};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c);
+  \node[st, draw=c5, fill=c5!7] (d) at (-132,12) {خرابی برگشت:\\شک به خود ماژول};
+  \node[st, draw=c3, fill=c3!10] (e) at (-132,-12) {خرابی برنگشت:\\شک به اتصال};
+  \draw[flow] (c.west) -- (-110,0) |- (d.east); \draw[flow] (c.west) -- (-110,0) |- (e.east);
+  \node[note] at (-22,-15) {پنج چیز عوض شد:\\ماژول، اتصال، برق، تنظیم، زمان}; \draw[cRule, line width=.6pt] (-22,-9)--(-22,-1.5);
+\end{tikzpicture}}
+\end{document}

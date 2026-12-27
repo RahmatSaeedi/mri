@@ -1,0 +1,7 @@
+two angles 60/120: ratio 1.000 gives 60 degrees
+AFI n = 5, 24 degrees: ratio 0.942, with T1 = 800 ms, 20/100 ms 0.942 read as
+    24.0
+AFI n = 5, 40 degrees: ratio 0.838, with T1 = 800 ms, 20/100 ms 0.838 read as
+    39.9
+AFI n = 5, 60 degrees: ratio 0.636, with T1 = 800 ms, 20/100 ms 0.639 read as
+    59.8

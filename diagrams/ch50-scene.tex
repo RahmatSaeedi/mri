@@ -1,0 +1,31 @@
+% The four screws in the bore: view from the end and along the bore (1 mm = 0.25 mm).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % view from the end, scale 0.22
+  \begin{scope}[scale=0.22]
+    \draw[cInkB, line width=0.8pt, fill=cFill] (0,0) circle [radius=150mm]; \draw[c3, line width=2pt, fill=white] (0,0) circle [radius=138mm];
+    \draw[c1, densely dashed, line width=0.9pt] (0,0) circle [radius=100mm];
+    \foreach \a in {225,315} {\fill[c5] (\a:122mm) circle [radius=5mm];}
+    \draw[c2, line width=1.2pt] (0,0) circle [radius=113mm];
+    \draw[cInkB, line width=1.6pt] (232:122mm) arc [start angle=232, end angle=308, radius=122mm];
+  \end{scope}
+  \draw[->, c1, line width=1.2pt] (-9mm,0) -- (9mm,0) node[midway, above] {$\mathbf B_0$};
+  \node[note] at (6mm,-39mm) {نگاه از دهانه};
+  \draw[cInkB, line width=0.4pt] (-21.4mm,21.4mm) -- (-27mm,40mm) node[above, text=cInk, font=\footnotesize] {سیم‌پیچ گرادیان};
+  \draw[cInkB, line width=0.4pt] (-12mm,-24mm) -- (-24mm,-42mm) node[below, text=cInk, font=\footnotesize] {تکیه‌گاه قاب};
+  % side view
+  \begin{scope}[xshift=88mm, scale=0.22]
+    \draw[cInkB, line width=0.8pt, fill=cFill] (-160mm,138mm) rectangle (160mm,150mm); \draw[cInkB, line width=0.8pt, fill=cFill] (-160mm,-150mm) rectangle (160mm,-138mm);
+    \draw[c3, line width=2pt] (-160mm,138mm) -- (160mm,138mm) (-160mm,-138mm) -- (160mm,-138mm);
+    \draw[c1, densely dashed, line width=0.9pt] (0,0) circle [radius=100mm];
+    \draw[c2, line width=1.2pt] (-75mm,-113mm) rectangle (75mm,113mm);
+    \fill[c5] (60mm,-91mm) rectangle (66mm,-81mm) (40mm,-88.5mm) rectangle (60mm,-83.5mm);
+    \fill[c5] (-66mm,-91mm) rectangle (-60mm,-81mm) (-60mm,-88.5mm) rectangle (-40mm,-83.5mm);
+  \end{scope}
+  \node[note] at (88mm,-39mm) {نگاه از پهلو};
+  \draw[cInkB, line width=0.4pt] (104mm,-19mm) -- (112mm,-46mm) node[below, text=cInk, font=\footnotesize] {پیچ};
+  \draw[cInkB, line width=0.4pt] (104.5mm,24mm) -- (112mm,40mm) node[above, text=cInk, font=\footnotesize] {سیم‌پیچ $\mathrm{RF}$};
+  \draw[cInkB, line width=0.4pt] (77mm,18.5mm) -- (66mm,40mm) node[above, text=cInk, font=\footnotesize] {کره ۲۰ سانتی‌متری};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+dR2* 0.98 /s at 3 T: TE 30 -> 2.9 %, TE 47 -> 4.6 %; at 50 mT, linear: 0.0163
+    /s, TE 47 -> 0.077 %
+TE exp(-TE/47) at 30 over best: 0.916
+60 on, 60 off, effect 1 %, noise 1 %: error 0.183 %, t 5.48; correlated 0.4:
+    variance x 2.33, t 3.59
+20 s blocks, a volume every 2 s, 60 and 60 volumes: variance of the difference
+    x 1.91, t 3.97
+100000 voxels at p<0.001: 100 false; chance of none 3.5e-44; Bonferroni p
+    5.0e-07, z 4.89
+map 64 x 64: p<0.01 (z>2.33): 32 false, 36 of 36 true; corrected (z>4.22): 0
+    false, 35 of 36 true; expected false 41
+peak of the model response 5.0 s

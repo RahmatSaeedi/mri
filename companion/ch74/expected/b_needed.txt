@@ -1,0 +1,58 @@
+Margin of every pair, one series alone (1 is the limit)
+T2: HF 0.00, HW 3.65, HB 0.00, HP 2.12, FW 0.12, FB 0.00, FP 0.00, WB 0.00, WP
+    0.00, BP 0.00
+FLAIR: HF 0.00, HW 0.30, HB 0.00, HP 1.43, FW 0.00, FB 0.00, FP 0.29, WB 0.00,
+    WP 1.73, BP 0.00
+GRE: HF 0.00, HW 0.00, HB 5.23, HP 0.39, FW 0.00, FB 4.55, FP 0.00, WB 4.12,
+    WP 0.00, BP 3.96
+DWI: HF 1.24, HW 3.84, HB 0.11, HP 2.39, FW 3.79, FB 0.00, FP 3.40, WB 3.02,
+    WP 0.01, BP 2.40
+Margin of every pair, all four series and one missing
+without None: HF 1.24, HW 3.84, HB 5.23, HP 2.39, FW 3.79, FB 4.55, FP 3.40,
+    WB 4.12, WP 1.85, BP 5.02 | lost: none | time 372 s
+without T2: HF 1.24, HW 3.84, HB 5.23, HP 2.39, FW 3.79, FB 4.55, FP 3.40, WB
+    4.12, WP 1.85, BP 5.02 | lost: none | time 316 s
+without FLAIR: HF 1.24, HW 3.84, HB 5.23, HP 2.39, FW 3.79, FB 4.55, FP 3.40,
+    WB 4.12, WP 0.09, BP 4.98 | lost: WP | time 246 s
+without GRE: HF 1.24, HW 3.84, HB 0.01, HP 2.39, FW 3.79, FB 0.00, FP 3.40, WB
+    3.02, WP 1.84, BP 2.35 | lost: HB FB | time 238 s
+without DWI: HF 0.00, HW 3.65, HB 5.23, HP 2.12, FW 0.69, FB 4.55, FP 1.31, WB
+    4.12, WP 1.83, BP 5.02 | lost: HF FW | time 316 s
+unit 30: lost with three HF 0.83, WP 0.94; with four HF 0.83; smallest with
+    three 0.83
+unit 35: lost with three HF 0.96; with four HF 0.96; smallest with three 0.96
+unit 45: lost with three none; with four none; smallest with three 1.24
+unit 55: lost with three none; with four none; smallest with three 1.24
+unit 100: lost with three none; with four none; smallest with three 1.47
+D of F up to 0.62: lost with three HF 0.68; with four HF 0.68; smallest with
+    three 0.68
+healthy tissue with a scatter: lost with three HF 0.66; with four HF 0.66;
+    smallest with three 0.66
+fluid share 0.05-0.80: lost with three HP 0.84; with four HP 0.84; smallest
+    with three 0.84; without T2 and FLAIR HP 0.84, WP 0.02
+fluid share 0.30-0.95: lost with three none; with four none; smallest with
+    three 1.24; without T2 and FLAIR WP 0.02
+T2* of blood up to 25 ms: lost with three FB 0.72; with four FB 0.73; smallest
+    with three 0.72
+T2* of blood up to 35 ms: lost with three HB 0.06, FB 0.36; with four HB 0.18,
+    FB 0.36; smallest with three 0.06
+smallest margin: pair HF; healthy b=1000 0.0953, F with D 0.55, T1 1100, T2
+    70, water 0.70 0.1087, difference 12.4 %, 9.0 sd; sd of one pixel, b=1000
+    0.00150, map 0.0313
+D 0.62: map difference 11 %, 2.6 sd; picture 6 %
+all four series shortened to the limit: smallest 1.24
+order T2: 56 s, 2 of 10 pairs
+order T2 FLAIR: 182 s, 4 of 10 pairs
+order T2 FLAIR GRE: 316 s, 8 of 10 pairs
+order T2 FLAIR GRE DWI: 372 s, 10 of 10 pairs
+order DWI: 56 s, 7 of 10 pairs
+order DWI GRE: 190 s, 9 of 10 pairs
+order DWI GRE FLAIR: 316 s, 10 of 10 pairs
+order DWI GRE FLAIR T2: 372 s, 10 of 10 pairs
+total 372 s; all shortened to 330 s: factor 0.886, SNR 5.9 % lower
+spot of the scene against white, sd per pixel: T2 76, FLAIR 46, b0 57, b1000
+    34, GRE 15
+signal-to-noise ratio of white: T2 54, FLAIR 48, b0 37, b1000 63, GRE 115
+P with fluid 0.15: D 1.07, b=1000 0.90, T2 1.27, FLAIR 0.85 of white
+P with fluid 0.32: D 1.45, b=1000 0.78, T2 1.57, FLAIR 0.68 of white
+P with fluid 0.76: D 2.38, b=1000 0.47, T2 2.36, FLAIR 0.24 of white

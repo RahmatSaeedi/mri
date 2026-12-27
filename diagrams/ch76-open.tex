@@ -1,0 +1,13 @@
+% Chapter 76: what is shared and what every maker does again
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, text width=33mm, minimum height=24mm}}
+  \node[blkD, text width=112mm, minimum height=13mm] (r) at (48,0) {\textbf{مخزن مشترک:} نقشه، فهرست قطعه، نرم‌افزار، راهنمای ساخت، نمونه سند};
+  \foreach \x/\n in {96/اول,48/دوم,0/سوم} {
+    \node[st] (m\x) at (\x,-29) {\textbf{سازنده \n}\\ قطعه، کار، آزمون\\ مدرک دستگاه خودش\\ ضمانت و سرویس};
+    \draw[flow] (\x,-6.5) -- (\x,-17); }
+  \draw[flowinfo] (m0.west) -- ++(-7,0) |- (r.west); 
+  \node[anchor=north, font=\footnotesize] at (48,-42) {خط‌چین: بهبود نقشه، اگر سازنده آن را بازگرداند};
+\end{tikzpicture}}
+\end{document}

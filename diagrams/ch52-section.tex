@@ -1,0 +1,15 @@
+% Cross-section of the board, not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=cInkB, fill=cFill] (0,0) rectangle (110mm,16mm);
+  \fill[c3!70] (0,-2.4mm) rectangle (110mm,0); \fill[c3!70] (22mm,16mm) rectangle (62mm,18.4mm);
+  \fill[white] (52mm,-2.6mm) rectangle (58mm,18.6mm); \fill[c3!70] (51mm,-2.4mm) rectangle (53mm,18.4mm); \fill[c3!70] (57mm,-2.4mm) rectangle (59mm,18.4mm);
+  \draw[draw=cInkB] (53mm,-2.4mm) -- (53mm,18.4mm) (57mm,-2.4mm) -- (57mm,18.4mm);
+  \fill[c4!35] (62mm,16mm) rectangle (110mm,17.2mm); \fill[c4!35] (0,16mm) rectangle (22mm,17.2mm);
+  \draw[cInkB] (36mm,18.4mm) -- (36mm,24mm) node[above] {مسیر، ۳۵ میکرومتر};
+  \draw[cInkB] (58mm,12mm) -- (74mm,24mm) node[above] {سوراخ رابط};
+  \draw[cInkB] (95mm,17.2mm) -- (100mm,24mm) node[above] {لاک محافظ};
+  \node at (26mm,8mm) {عایق، ۱٫۵ میلی‌متر}; \node[anchor=north] at (55mm,-3mm) {صفحه زمین، ۳۵ میکرومتر};
+\end{tikzpicture}}
+\end{document}

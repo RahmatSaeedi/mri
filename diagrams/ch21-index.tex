@@ -1,0 +1,19 @@
+% Electric field against current for two values of n; the field allowed in a closed magnet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=0.3, xmax=1.12, ymode=log, ymin=1e-15, ymax=1e-3, xtick={0.4,0.6,0.8,1.0}, ytick={1e-15,1e-12,1e-9,1e-6,1e-3},
+      xlabel={نسبت جریان به جریان بحرانی، $I/I_c$}, ylabel={میدان الکتریکی ($\mathrm{V/m}$)}, log basis y=10]
+    \addplot[s1, restrict y to domain=-15:0] table[col sep=comma, x=x, y=n40] {data/ch21-index.csv};
+    \addplot[s2, restrict y to domain=-15:0] table[col sep=comma, x=x, y=n15] {data/ch21-index.csv};
+    \draw[sLimit] (axis cs:0.3,1.6e-11) -- (axis cs:1.1,1.6e-11);
+    \node[anchor=south east] at (axis cs:1.12,1.9e-11) {حد حالت پایدار بسته};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(0.412,1.64e-11) (0.717,1.64e-11)};
+    \addplot[only marks, mark=square*, mark size=2pt, cInk] coordinates {(1,1e-5)};
+    \node[anchor=north west] at (axis cs:0.80,1.2e-12) {$n=40$};
+    \draw[flowinfo] (axis cs:0.80,4e-13) -- (axis cs:0.665,4e-13);
+    \node[anchor=south east] at (axis cs:0.60,3e-9) {$n=15$};
+    \node[anchor=south east] at (axis cs:0.985,1.3e-5) {معیار قراردادی $I_c$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

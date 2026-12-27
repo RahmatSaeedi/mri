@@ -1,0 +1,5 @@
+A^T A = [[2.06, 1.55], [1.55, 2.06]], A^T b = (18.36, 17.74), det 1.8411
+x = (5.608, 4.392); A x = (9.561, 9.439, 0.608); residual (0.039, -0.039,
+    -0.008)
+length of the residual 0.0560; with (9.5, 9.5, 0.6): (5.588, 4.412)
+exact answer of the first two readings: third row 1.00

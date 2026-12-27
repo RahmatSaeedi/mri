@@ -1,0 +1,10 @@
+- {id: ch05-b1, kind: bullet, text: "Solve ODEs/PDEs relevant to fields and dynamics; introduce numerical integration.", sections: [sec-ch05-a-statement, sec-ch05-b-first-order, sec-ch05-c-damping, sec-ch05-d-resonance, sec-ch05-e-steps, sec-ch05-h-diffusion, sec-ch05-i-grid]}
+- {id: ch05-b2, kind: bullet, text: "Prepare for the Bloch equations and field solvers.", sections: [sec-ch05-f-stability, sec-ch05-g-stiff, sec-ch05-k-laplace, sec-ch05-derivations]}
+- {id: ch05-x1, kind: audit, text: "Old chapter: first-order linear equation, integrating factor, separation of variables", sections: [sec-ch05-b-first-order, sec-ch05-derivations]}
+- {id: ch05-x2, kind: audit, text: "Old chapter: second-order equation, damping ratio, overshoot, resonance, Q and bandwidth", sections: [sec-ch05-c-damping, sec-ch05-d-resonance, sec-ch05-derivations]}
+- {id: ch05-x3, kind: audit, text: "Old chapter: state form, matrix exponential, eigenvalues, constant input", sections: [sec-ch05-g-stiff, sec-ch05-derivations]}
+- {id: ch05-x4, kind: audit, text: "Old chapter: Euler, midpoint, RK4, order, halving, adaptive steps", sections: [sec-ch05-e-steps, sec-ch05-derivations]}
+- {id: ch05-x5, kind: audit, text: "Old chapter: absolute stability, precession, implicit methods, stiffness", sections: [sec-ch05-f-stability, sec-ch05-g-stiff]}
+- {id: ch05-x6, kind: audit, text: "Old chapter: diffusion equation, separation of variables, explicit grid, stability limit", sections: [sec-ch05-h-diffusion, sec-ch05-i-grid, sec-ch05-derivations]}
+- {id: ch05-x7, kind: audit, text: "Old chapter: von Neumann analysis, Crank-Nicolson, false oscillation", sections: [sec-ch05-j-implicit]}
+- {id: ch05-x8, kind: audit, text: "Old chapter: Laplace and Poisson, three types, CFL, finite elements", sections: [sec-ch05-k-laplace, sec-ch05-derivations]}

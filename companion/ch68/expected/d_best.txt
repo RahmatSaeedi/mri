@@ -1,0 +1,20 @@
+pump: only after failure 28.1 h a year
+       6: fails before 0.003, stays  6.00 months,  16.6 h a year
+       9: fails before 0.013, stays  8.98 months,  11.8 h a year
+      12: fails before 0.041, stays 11.90 months,  10.2 h a year
+      15: fails before 0.098, stays 14.70 months,  10.5 h a year
+      18: fails before 0.192, stays 17.27 months,  12.1 h a year
+    19.2: fails before 0.242, stays 18.21 months,  13.0 h a year
+      24: fails before 0.491, stays 21.28 months,  17.9 h a year
+      36: fails before 0.967, stays 23.93 months,  27.4 h a year
+board: only after failure 28.1 h a year
+       6: fails before 0.221, stays  5.31 months,  42.4 h a year
+       9: fails before 0.313, stays  7.51 months,  37.0 h a year
+      12: fails before 0.393, stays  9.44 months,  34.4 h a year
+      15: fails before 0.465, stays 11.15 months,  32.8 h a year
+      18: fails before 0.528, stays 12.66 months,  31.7 h a year
+    19.2: fails before 0.551, stays 13.22 months,  31.4 h a year
+      24: fails before 0.632, stays 15.17 months,  30.5 h a year
+      36: fails before 0.777, stays 18.64 months,  29.3 h a year
+best age of the pump 12.9 months, 10.15 h a year
+within 10 per cent of the best: 9.7 to 16.5 months

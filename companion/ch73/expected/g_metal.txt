@@ -1,0 +1,24 @@
+Metal ball, 28 mm diameter, shift on the axis of the field
+cobalt 0.55 T: 14.2 kHz at the surface; falls to 1 kHz at 34 mm, to 220 Hz at
+    56 mm from the centre
+cobalt 1.5 T: 38.7 kHz at the surface; falls to 1 kHz at 47 mm, to 220 Hz at
+    78 mm from the centre
+cobalt 3.0 T: 77.4 kHz at the surface; falls to 1 kHz at 60 mm, to 220 Hz at
+    99 mm from the centre
+titanium 0.55 T: 3.0 kHz at the surface; falls to 1 kHz at 20 mm, to 220 Hz at
+    33 mm from the centre
+titanium 1.5 T: 8.1 kHz at the surface; falls to 1 kHz at 28 mm, to 220 Hz at
+    47 mm from the centre
+titanium 3.0 T: 16.3 kHz at the surface; falls to 1 kHz at 35 mm, to 220 Hz at
+    59 mm from the centre
+cobalt, 1.5 T, 20 mm from the surface: 2702 Hz; read shift 2.7 mm, slice shift
+    5.4 mm
+cobalt: 35 % of the ring 16-40 mm is wrong by more than 0.3
+titanium: 11 % of the ring 16-40 mm is wrong by more than 0.3
+bins: 3 % of the ring 16-40 mm is wrong by more than 0.3
+25 frequency bands reach 12 kHz: up to 7 mm from the metal on the axis is
+    missing
+cobalt, spin echo, place of the ball: mean signal 0.20 of undisturbed tissue
+    (titanium 0.04, bands 0.00); this tissue lies on average 13 mm from the
+    plane of the slice
+susceptibility against tissue: titanium 191, cobalt 909 ppm

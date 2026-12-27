@@ -1,0 +1,17 @@
+carrier bench            one tick =    6.1312 degree
+carrier 3 T, 10 ns       one tick =  459.8368 degree
+slice 20 mm bench        one tick =    0.0245 degree
+readout edge bench       one tick =    0.0288 degree
+readout edge 3 T, 10 ns  one tick =    0.3600 degree
+bench      one common start                        : phases differ by 0
+    degree; rms 0.0 degree = 0.000 rad
+bench      two starts, noticed apart               : phases differ by 0, 6
+    degree; rms 3.1 degree = 0.053 rad
+bench      transmitter restarted, receiver runs on : all angles; rms 103.2
+    degree = 1.800 rad
+3 T, 10 ns one common start                        : phases differ by 0
+    degree; rms 0.0 degree = 0.000 rad
+3 T, 10 ns two starts, noticed apart               : phases differ by 0, 100
+    degree; rms 49.9 degree = 0.870 rad
+3 T, 10 ns transmitter restarted, receiver runs on : all angles; rms 103.1
+    degree = 1.800 rad

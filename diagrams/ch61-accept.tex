@@ -1,0 +1,13 @@
+% Chapter 61: accept
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=110mm, height=64mm, xmin=90, xmax=100.3, ymin=0, ymax=104, xtick={90,92,94,95,96,98,100}, ytick={0,5,50,100}, xlabel={سهم درست لکه‌هایی که پیدا می‌شوند (درصد)}, ylabel={احتمال پذیرش (درصد)}]
+    \draw[sLimit] (axis cs:95,0) -- (axis cs:95,100);
+    \addplot[s1] table[col sep=comma, x=share, y=none] {data/ch61-accept.csv};
+    \addplot[s2] table[col sep=comma, x=share, y=one] {data/ch61-accept.csv};
+    \addplot[s3] table[col sep=comma, x=share, y=four] {data/ch61-accept.csv};
+    \node[anchor=east] (f) at (axis cs:94.6,62) {$181$ آزمون، تا $4$ لکه پیدانشده}; \draw[cInkB] (f.east) -- (axis cs:97.75,62); \node[anchor=west, align=right] (o) at (axis cs:100.5,72) {$93$ آزمون، تا $1$\\لکه پیدانشده}; \draw[cInkB] (o.west) -- (axis cs:98.95,75); \node[anchor=west, align=right] (z) at (axis cs:100.5,32) {$59$ آزمون،\\همه پیداشده}; \draw[cInkB] (z.west) -- (axis cs:98.1,32);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

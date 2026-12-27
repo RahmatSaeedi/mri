@@ -1,0 +1,10 @@
+% Chapter 34 map: from many loops to the number of channels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=56mm, minimum height=20mm] (a) at (32mm,0) {چرا چند حلقه کوچک\\{\footnotesize\color{cInkB}ترکیب بهینه، نوفه مشترک بدن،}\\{\footnotesize\color{cInkB}ریشه جمع مجذورها}};
+  \node[blkA, minimum width=56mm, minimum height=20mm] (b) at (-32mm,0) {کم کردن کوپلاژ حلقه‌ها\\{\footnotesize\color{cInkB}هم‌پوشانی، ورودی کم‌امپدانس،}\\{\footnotesize\color{cInkB}عدد نوفه، کاهش خطر سوختگی}};
+  \node[blk, minimum width=120mm] (c) at (0,-22mm) {چند کانال؟ ۳ تسلا: نوفه بدن غالب است\quad ۵۰ میلی‌تسلا: نوفه سیم‌پیچ غالب است};
+  \draw[flow] (a.south) -- (32mm,-16.2mm); \draw[flow] (b.south) -- (-32mm,-16.2mm); \draw[flow] (a.west) -- (b.east);
+\end{tikzpicture}}
+\end{document}

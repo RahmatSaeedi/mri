@@ -1,0 +1,20 @@
+reflection 0.05: 0.25% = 15 W of 5970, voltage up to 811 V, VSWR 1.11; coupler
+    20 dB 0.000 to 0.151, 30 dB 0.018 to 0.082
+reflection 0.10: 1.00% = 60 W of 5970, voltage up to 850 V, VSWR 1.22; coupler
+    20 dB 0.000 to 0.202, 30 dB 0.068 to 0.132
+reflection 0.43: 18.49% = 1104 W of 5970, voltage up to 1105 V, VSWR 2.51;
+    coupler 20 dB 0.316 to 0.554, 30 dB 0.393 to 0.468
+reflection 1.00: 100.00% = 5970 W of 5970, voltage up to 1545 V, VSWR inf;
+    coupler 20 dB 0.818 to 1.222, 30 dB 0.939 to 1.065
+coupler -60 dB: 5.97 mW forward
+module 2000 W: heat 743 W matched, 2743 W if nothing leaves, 3.7 times
+to 225 C from 60 C: 0.0602 K/W, reached after 14 ms; matched for ever 117 C
+if it is 40 K warmer at the start: 5 ms
+at the amplifier, 1 dB cable, empty coil: 0.34 = 12% = 696 W; a 20 dB coupler
+    shows 0.23 to 0.46, 30 dB 0.31 to 0.38
+at the amplifier, 1 dB cable, broken at the coil: 0.79 = 63% = 3767 W; a 20 dB
+    coupler shows 0.64 to 0.97, 30 dB 0.74 to 0.85
+at the amplifier, 2 dB cable, empty coil: 0.27 = 7% = 439 W; a 20 dB coupler
+    shows 0.17 to 0.38, 30 dB 0.24 to 0.31
+at the amplifier, 2 dB cable, broken at the coil: 0.63 = 40% = 2377 W; a 20 dB
+    coupler shows 0.50 to 0.78, 30 dB 0.59 to 0.68

@@ -1,0 +1,682 @@
+{
+  "clinic_mprage_tr": {
+    "value": 2.3,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_te": {
+    "value": 0.003,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_ti_to_centre": {
+    "value": 0.9,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_angle": {
+    "value": 8,
+    "unit": "degree",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_echo_spacing": {
+    "value": 0.007,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_lines_per_inversion": {
+    "value": 224,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_partitions": {
+    "value": 120,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_first_pulse": {
+    "value": 0.116,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_readout": {
+    "value": 0.004,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_voxel": {
+    "value": 1.25,
+    "unit": "mm^3",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_field_of_view": {
+    "value": 0.224,
+    "unit": "m",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_scan_time": {
+    "value": 276.0,
+    "unit": "s",
+    "note": "measurement only, without setup",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_signal_white": {
+    "value": 0.03091,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_signal_grey": {
+    "value": 0.02237,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_signal_csf": {
+    "value": 0.00697,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_signal_fat": {
+    "value": 0.07111,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_mprage_signal_lesion": {
+    "value": 0.02335,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_tr": {
+    "value": 9,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_te": {
+    "value": 0.1,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_ti": {
+    "value": 2.38,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_echo_spacing": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_echoes": {
+    "value": 16,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_angle": {
+    "value": 120,
+    "unit": "degree",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_slices": {
+    "value": 20,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_shots": {
+    "value": 14,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_train_time": {
+    "value": 0.17,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_readout": {
+    "value": 0.004,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_voxel": {
+    "value": 5.0,
+    "unit": "mm^3",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_lines": {
+    "value": 224,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_scan_time": {
+    "value": 126.0,
+    "unit": "s",
+    "note": "measurement only, without setup",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_signal_white": {
+    "value": 0.15598,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_signal_grey": {
+    "value": 0.1832,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_signal_csf": {
+    "value": 0.00061,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_signal_fat": {
+    "value": 0.0183,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_flair_signal_lesion": {
+    "value": 0.23611,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_tr": {
+    "value": 4,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_te": {
+    "value": 0.1,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_echo_spacing": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_echoes": {
+    "value": 16,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_angle": {
+    "value": 120,
+    "unit": "degree",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_slices": {
+    "value": 20,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_shots": {
+    "value": 14,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_train_time": {
+    "value": 0.17,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_readout": {
+    "value": 0.004,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_voxel": {
+    "value": 5.0,
+    "unit": "mm^3",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_lines": {
+    "value": 224,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_scan_time": {
+    "value": 56.0,
+    "unit": "s",
+    "note": "measurement only, without setup",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_signal_white": {
+    "value": 0.17433,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_signal_grey": {
+    "value": 0.25598,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_signal_csf": {
+    "value": 0.48628,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_signal_fat": {
+    "value": 0.21357,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_t2_signal_lesion": {
+    "value": 0.32491,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_tr": {
+    "value": 0.6,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_te": {
+    "value": 0.02,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_angle": {
+    "value": 60,
+    "unit": "degree",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_slices": {
+    "value": 20,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_readout": {
+    "value": 0.008,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_voxel": {
+    "value": 5.0,
+    "unit": "mm^3",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_lines": {
+    "value": 224,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_scan_time": {
+    "value": 134.4,
+    "unit": "s",
+    "note": "measurement only, without setup",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_signal_white": {
+    "value": 0.26527,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_signal_grey": {
+    "value": 0.24721,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_signal_csf": {
+    "value": 0.19563,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_signal_fat": {
+    "value": 0.4184,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_gre_signal_lesion": {
+    "value": 0.28046,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_tr": {
+    "value": 1.2,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_te": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_ti": {
+    "value": 0.09,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_echo_spacing": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_echoes": {
+    "value": 16,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_averages": {
+    "value": 6,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_readout": {
+    "value": 0.0009394743640932898,
+    "unit": "s",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_gradient": {
+    "value": 0.01,
+    "unit": "T/m",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_voxel": {
+    "value": 46.875,
+    "unit": "mm^3",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_lines": {
+    "value": 1280,
+    "unit": "",
+    "note": "protocol of chapter 16",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_scan_time": {
+    "value": 576.0,
+    "unit": "s",
+    "note": "measurement only, without setup",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_signal_white": {
+    "value": 0.27755,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_signal_grey": {
+    "value": 0.35552,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_signal_csf": {
+    "value": 0.19473,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_signal_fat": {
+    "value": 0.0004,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_stir_signal_lesion": {
+    "value": 0.4308,
+    "unit": "",
+    "note": "share of pure water after 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_snr_unit": {
+    "value": 65.0,
+    "unit": "",
+    "note": "signal over noise of pure water, 1 mm3, 1 s of reading, 3 T, 12 channels, cortex (A-323)",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_snr_unit": {
+    "value": 0.58,
+    "unit": "",
+    "note": "the same, 50 mT, 15 cm solenoid, thermal limit (A-324)",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_inversion_quality": {
+    "value": 0.95,
+    "unit": "",
+    "note": "size of Mz after the pulse over its size before (A-326)",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  },
+  "rf_spoil_increment": {
+    "value": 117,
+    "unit": "degree",
+    "note": "phase of pulse n is increment n(n+1)/2",
+    "tag": "computed",
+    "source": "companion/ch16/contrast.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "bench_readout_gradient": {
+    "value": 0.0036698,
+    "unit": "T/m",
+    "note": "FOV 128 mm, 64 points, 20 kHz",
+    "tag": "computed",
+    "source": "companion/ch13/kspace.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_k_step": {
+    "value": 7.8125,
+    "unit": "1/m",
+    "note": "FOV 128 mm",
+    "tag": "computed",
+    "source": "companion/ch13/kspace.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_k_max": {
+    "value": 250.0,
+    "unit": "1/m",
+    "note": "pixel 2 mm",
+    "tag": "computed",
+    "source": "companion/ch13/kspace.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_path_time": {
+    "value": 0.07516,
+    "unit": "s",
+    "note": "64 lines at 10 mT/m, no turning time",
+    "tag": "computed",
+    "source": "companion/ch13/kspace.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_spacing": {
+    "value": 0.0005237,
+    "unit": "s",
+    "note": "224 mm, 64 lines, 30 mT/m, 200 T/m/s, flat-top sampling",
+    "tag": "computed",
+    "source": "companion/ch13/kspace.py",
+    "retrieved": "2026-12-24"
+  }
+}

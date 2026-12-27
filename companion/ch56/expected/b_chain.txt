@@ -1,0 +1,9 @@
+cubes A, glue G1: rings per machine {1: 25, 2: 25, 3: 24, 4: 5}, sum 79
+cubes B, glue G1: rings per machine {4: 20, 5: 25, 6: 15}, sum 60
+cubes B, glue G2: rings per machine {6: 10, 7: 10}, sum 20
+cubes C, glue G2: rings per machine {3: 1, 7: 15, 8: 25, 9: 25, 10: 25}, sum
+    91
+all with G2: {3: 1, 6: 10, 7: 25, 8: 25, 9: 25, 10: 25}, sum 111
+all with C: {3: 1, 7: 15, 8: 25, 9: 25, 10: 25}, sum 91 of 250
+with C, without the repair book: {7: 15, 8: 25, 9: 25, 10: 25}, sum 90
+first ring with C in the plan: 161

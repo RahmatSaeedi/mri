@@ -1,0 +1,14 @@
+- {id: ch29-b1, kind: bullet, text: "Design linear, self-shielded gradient coils via the stream-function/target-field method.", sections: [sec-ch29-e-stream, sec-ch29-f-target, sec-ch29-g-shield, sec-ch29-h-wires]}
+- {id: ch29-b2, kind: bullet, text: "Cover eddy-current compensation and head-only high-slew inserts (Connectome 2.0, MAGNUS).", sections: [sec-ch29-g-shield, sec-ch29-k-head]}
+- {id: ch29-x1, kind: audit, text: "Old chapter: only Bz counts, concomitant field from Maxwell's equations", sections: [sec-ch29-b-fields]}
+- {id: ch29-x2, kind: audit, text: "Old chapter: efficiency, linearity, inductance, resistance, figure of merit, fifth power of the radius", sections: [sec-ch29-a-pair, sec-ch29-d-volts]}
+- {id: ch29-x3, kind: audit, text: "Old chapter: Maxwell pair and Golay saddle", sections: [sec-ch29-a-pair, sec-ch29-c-arcs, sec-ch29-derivations]}
+- {id: ch29-x4, kind: audit, text: "Old chapter: stream function, contours are wires, discretization", sections: [sec-ch29-e-stream]}
+- {id: ch29-x5, kind: audit, text: "Old chapter: Fourier-Bessel field of a current shell", sections: [sec-ch29-derivations]}
+- {id: ch29-x6, kind: audit, text: "Old chapter: target field, ill-conditioning, regularization, multi-objective design", sections: [sec-ch29-f-target, sec-ch29-h-wires]}
+- {id: ch29-x7, kind: audit, text: "Old chapter: active shield, its condition and its price", sections: [sec-ch29-g-shield, sec-ch29-derivations]}
+- {id: ch29-x8, kind: audit, text: "Old chapter: multi-exponential eddy model, pre-emphasis", sections: [sec-ch29-g-shield]}
+- {id: ch29-x9, kind: audit, text: "Old chapter: worked design of a shielded transverse coil, energy, power, heat", sections: [sec-ch29-h-wires]}
+- {id: ch29-x10, kind: audit, text: "Old chapter: PNS and Lorentz force as outputs of the pattern", sections: [sec-ch29-i-forces, sec-ch29-j-nerve]}
+- {id: ch29-x11, kind: audit, text: "Old chapter: Python laboratory with Biot-Savart check", sections: [sec-ch29-tools]}
+- {id: ch29-x12, kind: audit, text: "Old chapter: low field and high field gradient systems", sections: [sec-ch29-k-head, sec-ch29-l-bench]}

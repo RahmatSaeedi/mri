@@ -1,0 +1,50 @@
+seed 372589: the first that meets all conditions, series number 372590 (rate:
+    sure.py)
+baseline mean 100.05, s 2.00; loss of SNR per kelvin 0.71 %
+parts of the scatter: pixels 1.77 %, place 0.8 %, 0.4 K 0.28 %, together 1.96
+    %
+smallest 93.9 on day 26, largest 104.2; below 94: day 26 (93.9)
+alarm of the running sum on day 42 (11.5), last zero before it: change from
+    day 37; true day 36
+mean of days 27 to 31: 99.6 +- 0.9
+mean of days 21 to 35: 99.55; of days 36 to 60: 96.99, smallest 94.2; s after
+    1.59
+mean of days 37 to 60: 96.91 +- 0.41; of the 18 days after the alarm 96.85,
+    difference from the baseline +- 0.65
+rest after cable and temperature +- 0.82
+readings below 100 from day 37 on: 24 of 24
+temperature, mean of days 1 to 20 20.05, days 37 to 60 20.47; this explains
+    0.30 %; needed for 3.1 %: 4.4 K
+new colleague from day 44: mean of days 37 to 43 96.86, of days 44 to 60 96.93
+4000 series with this change: alarm before the change in 1.1 %; days until the
+    alarm, 10, 50, 90 %: 3 6 11
+first day by the last zero minus true day, 5, 50, 95 %: -7 0 3; within 3 days
+    81 %, within 5 days 90 %
+cables, 20 each: old 97.83, new 100.12, difference 2.29 +- 0.56
+power that the contact absorbs for a loss of 2.5 %: 4.9 %
+one repeat inside 3 s after a change of 1.25 s: 96 %, of 3 s: 50 %, of 5 s: 2
+    %
+
+frequency: slope -2555 Hz/K; readings -9181 to 3115 Hz; s of the first 20: raw
+    1152, corrected 126
+corrected, mean of days 1 to 54 -9, of days 55 to 80 -588
+slope from days 1 to 20: -2451, corrected with it: -31 and -805
+slope from all 80 days: -2735, corrected with it: 73 and -151, s 231
+room 2 K warmer for 30 min: magnet 0.66 K, true change -1694 Hz, by the room
+    thermometer -5110, error 3416 Hz
+
+length of the phantom, reading scatter 0.5 mm: true error of the machine and
+    scatter of the readings (rms of 60 days, mm)
+walk mm/day   never          outside 1.5 mm   always   half of the difference
+  0.0       0.00 0.50    0.16 0.53    0.50 0.70    0.29 0.58
+  0.1       0.56 0.75    0.50 0.71    0.51 0.71    0.31 0.59
+  0.3       1.67 1.74    0.71 0.86    0.58 0.76    0.45 0.67
+  1.0       5.56 5.58    1.26 1.35    1.12 1.22    1.18 1.28
+
+chance that 40 healthy readings hold at least one outside 3 s: 10 %
+ten numbers by hand: 0 1 0 0 2 5 5 8 10 14
+all readings: 99.1 101.1 102.4 98.2 98.9 100.5 99.2 98.1 101.7 104.2 101.7
+    98.0 98.8 98.6 98.7 100.2 102.7 101.3 101.5 96.1 101.8 99.2 99.5 101.4
+    97.7 93.9 101.5 99.5 101.4 98.3 97.4 97.2 102.0 101.2 101.2 99.0 97.5 99.0
+    97.9 94.2 97.6 96.3 95.5 95.4 97.5 94.7 94.2 97.7 97.7 98.6 96.2 94.4 96.3
+    98.4 96.1 99.8 98.3 98.0 97.0 97.5

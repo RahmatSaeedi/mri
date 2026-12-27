@@ -1,0 +1,20 @@
+% Section through half of the room: field lines with the steel plate (finite elements, 4 cm cells).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=84mm, xmin=0, xmax=4.6, ymin=0, ymax=2.9, clip=true, ymajorgrids=false, xlabel={فاصله از مرکز آهنربا روی محور ($\mathrm m$)}, ylabel={فاصله از محور ($\mathrm m$)}, unbounded coords=jump]
+    \fill[c4!12] (axis cs:3.6,0) rectangle (axis cs:4.6,2.9);
+    \addplot[color=c1!75, line width=0.6pt] table[col sep=comma, x=z, y=r] {data/ch28-lines-plate.csv};
+    \fill[c2!70] (axis cs:0.017,0.50) rectangle (axis cs:0.149,0.543);
+    \fill[c2!70] (axis cs:0.203,0.50) rectangle (axis cs:0.362,0.553);
+    \fill[c2!70] (axis cs:0.509,0.50) rectangle (axis cs:0.794,0.584);
+    \fill[c4!80] (axis cs:0.41,0.9185) rectangle (axis cs:0.8,0.95);
+    \fill[cInk] (axis cs:3.485,0) rectangle (axis cs:3.525,2.54);
+    \draw[cInk, line width=0.9pt] (axis cs:0,0.225) arc[start angle=90, end angle=0, x radius={transformdirectionx(0.225)}, y radius={transformdirectiony(0.225)}];
+    \node[font=\footnotesize, fill=white, inner sep=1.5pt, anchor=west] at (axis cs:0.27,0.24) {کره یکنواختی};
+    \node[font=\footnotesize, fill=white, inner sep=1.5pt, anchor=west] at (axis cs:0.86,0.72) {سیم‌پیچ‌های آهنربا};
+    \node[font=\footnotesize, fill=white, inner sep=1.5pt, anchor=east] at (axis cs:3.42,2.35) {ورق فولادی};
+    \node[font=\footnotesize, fill=white, inner sep=1.5pt] at (axis cs:4.1,2.35) {راهرو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

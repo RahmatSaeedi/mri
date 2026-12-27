@@ -1,0 +1,40 @@
+CALENDAR (invented complaint)
+EU 15 days, counted from the call, 1 June                     2026-06-16
+US 30 calendar days, counted from the call, 1 June            2026-07-01
+EU 15 days, wrongly from the quality desk, 9 June             2026-06-24
+US 30 calendar days, wrongly from the quality desk, 9 June    2026-07-09
+EU 2 days from 1 June (serious public health threat)          2026-06-03
+US 5 work days from 1 June                                    2026-06-08
+US 10 work days after the correction began, 10 June           2026-06-25
+the same without the holiday of 19 June                       2026-06-24
+
+COUNTS (200 machines, 0.5 events in 100 machine-years, invented)
+expected in one year                                          1.00
+chance of a year without an event                             0.368
+limit 3: false alarm, finds a doubled rate                    0.0803  0.3233
+limit 4: false alarm, finds a doubled rate                    0.0190  0.1429
+limit 3, at least one false alarm in ten years                0.567
+limit 3, at least one alarm in ten years, rate doubled        0.980
+four years, limit 3 in each: false alarm, finds doubled       0.285  0.790
+four years together, limit 9: false alarm, finds doubled      0.021  0.407
+no event in 200 machine-years: upper 95 % limit per 100       1.50
+3 events: exact 95 % interval of the mean                     0.62 to 8.77
+
+MACHINE-YEARS TO FIND A CHANGE (one look, false alarm 5 %, found in 80 %)
+doubled, 0.5 per 100                                          1813 machine-
+    years, 9.06 years, limit 15, old mean 9.06
+doubled, 5 per 100                                            181 machine-
+    years, 0.91 years, limit 15, old mean 9.06
+doubled, 0.5 per 100, only half of the events reported        3625 machine-
+    years, 18.1 years
+tripled, 0.5 per 100                                          605 machine-
+    years, limit 7
+
+PAIRS OF IMAGES
+30 of 30 read correctly: misses up to                         0.095
+pairs without a miss needed for less than 1 %                 299
+
+CHAIN OF COMPARISONS
+K170978 to K192002: field and weight divided by               15.6  8.7
+K192002 to K260616: field and weight divided by               1.3  2.4
+first to last                                                 20.8  21.3

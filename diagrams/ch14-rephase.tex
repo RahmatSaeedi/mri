@@ -1,0 +1,21 @@
+% Pulse, gradient with rephasing lobe, and the signal against the rephasing area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{scope}[x=17mm, y=1mm]
+    \draw[cRule] (0,40) -- (3.9,40); \draw[cRule] (0,12) -- (3.9,12);
+    \begin{scope}[shift={(0.35,40)}]
+      \draw[c2, line width=1.1pt] plot[domain=0:1.88, samples=90] (\x, {15*(0.5+0.5*cos(360*(\x-0.94)/1.88))*(abs(\x-0.94)<0.004 ? 1 : sin(180*4*(\x-0.94)/1.88)/(3.14159*4*(\x-0.94)/1.88))});
+    \end{scope}
+    \draw[c3, line width=1.1pt, fill=c3!15] (0.017,12) -- (0.35,24) -- (2.23,24) -- (2.563,12) -- (2.896,0) -- (3.67,0) -- (4.0,12) -- cycle;
+    \draw[cInkB, densely dashed] (1.29,58) -- (1.29,8);
+    \node[anchor=east] at (-0.05,42) {$B_1$}; \node[anchor=east] at (-0.05,15) {$G_z$};
+    \node[font=\footnotesize] at (1.76,18) {$+9.39$}; \node[font=\footnotesize, anchor=west] at (2.42,20) {$+1.67$}; \node[font=\footnotesize] at (3.28,6) {$-11.06$};
+    \node at (1.29,62) {مرکز پالس}; \node[font=\footnotesize] at (2,-6) {سطح‌ها بر حسب $\mathrm{mT\,ms/m}$};
+  \end{scope}
+  \begin{axis}[bookplot, at={(88mm,-2mm)}, width=66mm, height=62mm, xmin=0, xmax=2.2, ymin=0, ymax=1.1, xtick={0,0.5,1,1.5,2}, xlabel={سطح بازفازساز / نصف سطح}, ylabel={سیگنال نسبی}]
+    \addplot[s1] table[col sep=comma, x=factor, y=signal, restrict expr to domain={\thisrow{factor}}{0:2.2}] {data/ch14-rephase.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

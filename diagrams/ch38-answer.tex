@@ -1,0 +1,11 @@
+% Chapter 38: answer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \cx/\f/\t in {92/computer/{شروع با رایانه}, 46/counter/{فقط شمارنده}, 0/repaired/{شمارنده و فاز از مرکز پالس}} {\node[inner sep=0, anchor=south west, draw=cInkB] at (\cx mm,0) {\includegraphics[width=36mm]{data/ch38-im-\f.png}}; \node[font=\footnotesize] at ({\cx*1mm+18mm},-4mm) {\t};}
+  \begin{scope}[shift={(92mm,-37mm)}]\begin{axis}[bookplot, width=50mm, height=38mm, xmin=0, xmax=32, ymin=-190, ymax=190, xtick={0,16,32}, ytick={-180,0,180}, xlabel={شماره سطر}]\addplot[only marks, mark=*, mark size=1pt, c5, restrict x to domain=0:32] table[col sep=comma, x=n, y=a] {data/ch38-phase-computer.csv};\end{axis}\end{scope}
+  \begin{scope}[shift={(46mm,-37mm)}]\begin{axis}[bookplot, width=50mm, height=38mm, xmin=0, xmax=32, ymin=-190, ymax=190, xtick={0,16,32}, ytick=\empty, xlabel={شماره سطر}]\addplot[only marks, mark=*, mark size=1pt, c2, restrict x to domain=0:32] table[col sep=comma, x=n, y=a] {data/ch38-phase-counter.csv};\end{axis}\end{scope}
+  \begin{scope}[shift={(0,-37mm)}]\begin{axis}[bookplot, width=50mm, height=38mm, xmin=0, xmax=32, ymin=-190, ymax=190, xtick={0,16,32}, ytick=\empty, xlabel={شماره سطر}]\addplot[only marks, mark=*, mark size=1pt, c1, domain=0:32, samples=33] {0};\end{axis}\end{scope}
+  \node[note] at (143mm,-25mm) {فاز پالس\\(درجه)};
+\end{tikzpicture}}
+\end{document}

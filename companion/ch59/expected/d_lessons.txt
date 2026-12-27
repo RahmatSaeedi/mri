@@ -1,0 +1,45 @@
+lesson a: ratio 40 with 20 mm3 in 4 min; ratio 66 with 45 mm3 in 5 min
+  second machine at 20 mm3, 4 min: 26.2
+lesson b: noise of one pixel and of means over 3x3, 5x5, 7x7 pixels
+  P: ratio 25.1  0.0402  0.0133  0.0080  0.0056  found 99 %
+  Q: ratio 24.9  0.0398  0.0265  0.0179  0.0132  found 13 %
+  depth ratio: spreading 0.75, coil at the place 0.91, product 0.69
+lesson c: edge 10 to 90 %: 1.74 mm; after a Hann window 4.17 mm; pixel 2 mm
+  lines of 2 mm: contrast 0.12 (shift 0 mm), 0.60 (shift 0.5 mm), 0.68 (shift
+    1 mm), 0.62 (shift 1.5 mm)
+  lines of 3 mm: contrast 1.14 (shift 0 mm), 0.97 (shift 0.5 mm), 1.14 (shift
+    1 mm), 1.02 (shift 1.5 mm)
+  lines of 4 mm: contrast 1.27 (shift 0 mm), 1.18 (shift 0.5 mm), 0.91 (shift
+    1 mm), 1.17 (shift 1.5 mm)
+lesson d: field error for 2.5 mm: 9.17 uT = 183 ppm of 50 mT
+   -50  forward  -48.50  reversed  -53.50  mean  -51.00  half difference  2.50
+   -25  forward  -24.88  reversed  -26.12  mean  -25.50  half difference  0.62
+     0  forward    0.00  reversed    0.00  mean    0.00  half difference  0.00
+    25  forward   26.12  reversed   24.88  mean   25.50  half difference  0.62
+    50  forward   53.50  reversed   48.50  mean   51.00  half difference  2.50
+lesson e: mean magnitude beside the phantom, noise 0.04
+  ghost  0.0 %: mean 0.05013, minus floor 0.00 %; from mean squares 0.0 %
+  ghost  1.0 %: mean 0.05091, minus floor 0.08 %; from mean squares 1.0 %
+  ghost  1.5 %: mean 0.05188, minus floor 0.17 %; from mean squares 1.5 %
+  ghost  3.0 %: mean 0.05695, minus floor 0.68 %; from mean squares 3.0 %
+  ghost 10.0 %: mean 0.10845, minus floor 5.83 %; from mean squares 10.0 %
+  noise 0.01, ghost 3 %: difference of means 1.9 %
+lesson f: evenness read from a perfectly even picture (single pixels; 5 x 5
+    pixels)
+  ratio  25: 86.4   97.5
+  ratio  50: 93.2   98.8
+  ratio 100: 96.6   99.4
+lesson g: guessing among four places, 20 pictures
+  5 or more right by chance: 0.5852
+  8 or more right by chance: 0.1018
+  9 or more right by chance: 0.0409
+  10 or more right by chance: 0.0139
+  15 or more right by chance: 0.0000
+  95 or more found of 100, true share 0.8: 0.000, 0.9: 0.058, 0.97: 0.919,
+    0.98: 0.985
+lesson h: at least one false rejection
+    1 tests, 5 % each: 5.0 %;  0.5 % each: 0.5 %
+    5 tests, 5 % each: 22.6 %;  0.5 % each: 2.5 %
+   10 tests, 5 % each: 40.1 %;  0.5 % each: 4.9 %
+   20 tests, 5 % each: 64.2 %;  0.5 % each: 9.5 %
+  bad part, 20 % chance to pass, tried 1, 3, 5 times: 20 %, 49 %, 67 %

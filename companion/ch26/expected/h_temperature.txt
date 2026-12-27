@@ -1,0 +1,8 @@
+one degree warmer: -1200 ppm, -2554 Hz
+0.3 degree: -360 ppm, -766 Hz
+heat capacity of the magnets 18.6 kJ/K
+with 35 kJ/K of frame and 12 W/K to the air: time constant 74 min
+air 2 K warmer: 0.3 K after 12 min
+10 W from the gradient coil: 0.83 K, -1000 ppm at the end
+top 1 K warmer than the bottom: extra 571 ppm peak to peak, total 596 ppm
+one end 1 K warmer than the other: extra 399 ppm peak to peak, total 619 ppm

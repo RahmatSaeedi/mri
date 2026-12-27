@@ -1,0 +1,17 @@
+% Solenoid seen along its axis: B inside only, A round it outside, and a loop around it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10,draw=c1,line width=1.4pt] (0,0) circle (7mm); \fill[c1] (-4mm,-4mm) circle (0.6mm); \fill[c1] (-4mm,0mm) circle (0.6mm); \fill[c1] (-4mm,4mm) circle (0.6mm); \fill[c1] (0mm,-4mm) circle (0.6mm); \fill[c1] (0mm,0mm) circle (0.6mm); \fill[c1] (0mm,4mm) circle (0.6mm); \fill[c1] (4mm,-4mm) circle (0.6mm); \fill[c1] (4mm,0mm) circle (0.6mm); \fill[c1] (4mm,4mm) circle (0.6mm);
+  \draw[c3,line width=1.8pt] (0,0) circle (12mm); \draw[-{Stealth[length=2.6mm]},c3,line width=1.8pt] (40:12mm) -- (48:12mm); \draw[-{Stealth[length=2.6mm]},c3,line width=1.8pt] (220:12mm) -- (228:12mm);
+\draw[c3,line width=1.2pt] (0,0) circle (17mm); \draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (60:17mm) -- (68:17mm); \draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (240:17mm) -- (248:17mm);
+\draw[c3,line width=0.8pt] (0,0) circle (23mm); \draw[-{Stealth[length=2.6mm]},c3,line width=0.8pt] (75:23mm) -- (83:23mm); \draw[-{Stealth[length=2.6mm]},c3,line width=0.8pt] (255:23mm) -- (263:23mm);
+
+  \draw[c4,line width=1.8pt] (-4:28.5mm) arc[start angle=-4,end angle=-356,radius=28.5mm]; \draw[c4,line width=1.4pt] (-4:28.5mm) -- (36mm,-2mm) (4:28.5mm) -- (36mm,2mm);
+  \node[anchor=west] at (37mm,0) {$V$};
+
+  \node[anchor=west,align=right] at (44mm,20mm) {میدان مغناطیسی\\فقط درون سیملوله}; \draw[cInkB,line width=0.4pt] (43mm,20mm) -- (5mm,4.8mm);
+  \node[anchor=west,align=right] at (44mm,-10mm) {پتانسیل برداری $\mathbf A$}; \draw[cInkB,line width=0.4pt] (43mm,-10mm) -- (-32:17.3mm);
+  \node[anchor=west,align=right] at (44mm,-22mm) {حلقه}; \draw[cInkB,line width=0.4pt] (43mm,-22mm) -- (-42:28.8mm);
+\end{tikzpicture}}
+\end{document}

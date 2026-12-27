@@ -1,0 +1,9 @@
+level distance at 50 mT 1.4106e-27 J, hbar w0/2 = 7.053e-28 J, kT(293 K) =
+    4.045e-21 J
+at 1.5 T 4.232e-26 J, at 3 T 8.464e-26 J
+period 469.7 ns
+spontaneous emission of one proton: 4.47e-29 per s, mean time 2.2e+28 s =
+    7.1e+20 years
+thermal photons per mode at 293 K: 2.87e+06; time then 2.5e+14 years
+wavelength 140.8 m
+water ball radius 1 cm: 2.796e+23 protons, 1.25e-05 photons per s, one in 22 h

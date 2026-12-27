@@ -1,0 +1,60 @@
+% Full bridge in its output states and with all switches off.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{scope}[xshift=117mm]
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(9mm,13mm) (-9mm,-13mm)--(9mm,-13mm);
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(-9mm,-13mm) (9mm,13mm)--(9mm,-13mm);
+\draw[c3, line width=1.2pt] (-9mm,0)--(9mm,0);
+\node[draw=c3, fill=c3!12, minimum width=8mm, minimum height=4mm, inner sep=0] at (0,0) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,-7mm) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,-7mm) {};
+\draw[cInk, line width=.6pt, -{Stealth[length=1.8mm]}] (-3mm,4mm)--(3mm,4mm);
+\node[note] at (0,16.5mm) {سر مثبت خازن};\node[note] at (0,-16.5mm) {سر منفی خازن};
+\node[align=center] at (0,-26mm) {ولتاژ مثبت\\{\footnotesize\color{cInkB}جریان زیاد می‌شود}};
+\end{scope}
+\begin{scope}[xshift=78mm]
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(9mm,13mm) (-9mm,-13mm)--(9mm,-13mm);
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(-9mm,-13mm) (9mm,13mm)--(9mm,-13mm);
+\draw[c3, line width=1.2pt] (-9mm,0)--(9mm,0);
+\node[draw=c3, fill=c3!12, minimum width=8mm, minimum height=4mm, inner sep=0] at (0,0) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,7mm) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,-7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,-7mm) {};
+\draw[cInk, line width=.6pt, -{Stealth[length=1.8mm]}] (-3mm,4mm)--(3mm,4mm);
+\node[note] at (0,16.5mm) {سر مثبت خازن};\node[note] at (0,-16.5mm) {سر منفی خازن};
+\node[align=center] at (0,-26mm) {ولتاژ صفر\\{\footnotesize\color{cInkB}جریان تقریباً می‌ماند}};
+\end{scope}
+\begin{scope}[xshift=39mm]
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(9mm,13mm) (-9mm,-13mm)--(9mm,-13mm);
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(-9mm,-13mm) (9mm,13mm)--(9mm,-13mm);
+\draw[c3, line width=1.2pt] (-9mm,0)--(9mm,0);
+\node[draw=c3, fill=c3!12, minimum width=8mm, minimum height=4mm, inner sep=0] at (0,0) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,7mm) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,7mm) {};
+\node[draw=c1, fill=c1!45, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,-7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,-7mm) {};
+\draw[cInk, line width=.6pt, -{Stealth[length=1.8mm]}] (-3mm,4mm)--(3mm,4mm);
+\node[note] at (0,16.5mm) {سر مثبت خازن};\node[note] at (0,-16.5mm) {سر منفی خازن};
+\node[align=center] at (0,-26mm) {ولتاژ منفی\\{\footnotesize\color{cInkB}جریان کم می‌شود}};
+\end{scope}
+\begin{scope}[xshift=0mm]
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(9mm,13mm) (-9mm,-13mm)--(9mm,-13mm);
+\draw[cInkB, line width=.5pt] (-9mm,13mm)--(-9mm,-13mm) (9mm,13mm)--(9mm,-13mm);
+\draw[c3, line width=1.2pt] (-9mm,0)--(9mm,0);
+\node[draw=c3, fill=c3!12, minimum width=8mm, minimum height=4mm, inner sep=0] at (0,0) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (-9mm,-7mm) {};
+\node[draw=cRule, fill=white, minimum width=5mm, minimum height=6mm, inner sep=0] at (9mm,-7mm) {};
+\draw[cInk, line width=.6pt, -{Stealth[length=1.8mm]}] (-3mm,4mm)--(3mm,4mm);
+\fill[white] (-11.6mm,-10mm) rectangle (-6.4mm,-4mm);\draw[c5, fill=c5!35] (-11mm,-8.6mm)--(-7mm,-8.6mm)--(-9mm,-5.4mm)--cycle;\draw[c5, line width=1pt] (-11mm,-5.4mm)--(-7mm,-5.4mm);\draw[c5] (-9mm,-10mm)--(-9mm,-8.6mm) (-9mm,-5.4mm)--(-9mm,-4mm);
+\fill[white] (6.4mm,4mm) rectangle (11.6mm,10mm);\draw[c5, fill=c5!35] (7mm,5.4mm)--(11mm,5.4mm)--(9mm,8.6mm)--cycle;\draw[c5, line width=1pt] (7mm,8.6mm)--(11mm,8.6mm);\draw[c5] (9mm,4mm)--(9mm,5.4mm) (9mm,8.6mm)--(9mm,10mm);
+\node[note] at (0,16.5mm) {سر مثبت خازن};\node[note] at (0,-16.5mm) {سر منفی خازن};
+\node[align=center] at (0,-26mm) {همه خاموش\\{\footnotesize\color{cInkB}جریان از دو دیود می‌گذرد}};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

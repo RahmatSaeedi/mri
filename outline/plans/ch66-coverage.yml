@@ -1,0 +1,11 @@
+- {id: ch66-b1, kind: bullet, text: "Define emergency stop, magnet rundown, and fault-response procedures.", sections: [sec-ch66-a-stops, sec-ch66-b-first, sec-ch66-f-clocks, sec-ch66-i-answer]}
+- {id: ch66-b2, kind: bullet, text: "Plan training, signage, and a functional-safety mindset for firmware.", sections: [sec-ch66-a-stops, sec-ch66-e-people, sec-ch66-g-drill, sec-ch66-s-studio]}
+- {id: ch66-x1, kind: audit, text: "Old chapter: three stop devices, table of buttons, residual energy", sections: [sec-ch66-a-stops]}
+- {id: ch66-x2, kind: audit, text: "Old chapter: decision when to quench, cost of quench", sections: [sec-ch66-b-first]}
+- {id: ch66-x3, kind: audit, text: "Old chapter: response to projectile, pinned person", sections: [sec-ch66-b-first, sec-ch66-f-clocks]}
+- {id: ch66-x4, kind: audit, text: "Old chapter: cardiac arrest, evacuation time", sections: [sec-ch66-c-network, sec-ch66-i-answer]}
+- {id: ch66-x5, kind: audit, text: "Old chapter: fire and oxygen response, fire service", sections: [sec-ch66-b-first, sec-ch66-h-outside, sec-ch66-examples]}
+- {id: ch66-x6, kind: audit, text: "Old chapter: training intervals, forgetting, drills, roles", sections: [sec-ch66-e-people, sec-ch66-g-drill]}
+- {id: ch66-x7, kind: audit, text: "Old chapter: signs, zones, labels", sections: [sec-ch66-e-people, sec-ch66-h-outside]}
+- {id: ch66-x8, kind: audit, text: "Old chapter: firmware states, watchdog, no automatic restart", sections: [sec-ch66-a-stops]}
+- {id: ch66-x9, kind: audit, text: "Old chapter: incident report, logs, near misses", sections: [sec-ch66-h-outside]}

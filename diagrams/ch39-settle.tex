@@ -1,0 +1,16 @@
+% Chapter 39: settle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=62mm, ymode=log, xmin=0, xmax=1.6, ymin=1e2, ymax=1e16, ytick={3600,86400,3.156e7,3.156e9,3.156e12,3.156e15}, yticklabels={یک ساعت,یک روز,یک سال,$10^{2}$ سال,$10^{5}$ سال,$10^{8}$ سال}, xlabel={فرصت نشست (نانوثانیه)}, ylabel={فاصله میانگین دو خطا}, clip=true]
+    \addplot[s3] table[col sep=comma, x=t, y=a] {data/ch39-settle.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=b] {data/ch39-settle.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=c] {data/ch39-settle.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(0.1,33600)};
+    \node[anchor=west, font=\footnotesize] at (axis cs:0.14,9e2) {مدار هادی: $9$ ساعت};
+    \node[anchor=east, font=\footnotesize] at (axis cs:0.6,1e14) {$\tau=30\ \mathrm{ps}$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:0.98,3e11) {$\tau=47\ \mathrm{ps}$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.1,3e7) {$\tau=90\ \mathrm{ps}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

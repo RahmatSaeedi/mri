@@ -1,0 +1,13 @@
+operating 38.0 kA km; at 70 % of Ic: 54.3 kA km
+  NbTi: 0.092 M$ (70 % at 6 T)
+  Nb3Sn: 0.434 M$ (70 % at 6 T)
+  REBCO: 4.343 M$ (70 % at 6 T)
+  NbTi, our wire: Ic(6 T) 1210 A, 0.156 M$
+  REBCO at the 10 and 30 $/(kA m) targets: 0.54, 1.63 M$
+  NbTi by the 2017 figure, 1 $/(kA m) at 4 T: 0.151 M$ for our wire
+NbTi: largest field for J_sc = 940 A/mm2 at 70 % of Ic, and Bc2
+  4.2 K: 7.74 T; with 300 A/mm2 9.75 T; Bc2 10.68 T
+  1.9 K: 10.75 T; with 300 A/mm2 12.67 T; Bc2 13.51 T
+copper in the tape: 3125 A/mm2, 531 W/m; our wire 20 W/m; ratio 27
+Nb3Sn wire, copper 1:1, critical at 5 T: 1089 A/mm2; NbTi 8:1 326, tape of the
+    sheet 3400

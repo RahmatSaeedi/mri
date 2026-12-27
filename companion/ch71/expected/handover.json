@@ -1,0 +1,104 @@
+{
+  "first_fault_only_hidden": {
+    "value": 0.26,
+    "unit": "",
+    "note": "share of exchanges that look good and leave a bad contact; 7 modules to 3 contacts, reseating heals 0.8 (assumed)",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "old_line_worse_below": {
+    "value": {
+      "0 h": 0.18,
+      "12 h": 0.72,
+      "30 h": 0.86,
+      "144 h": 0.97
+    },
+    "unit": "",
+    "note": "story: by waiting time, chance that the named part really is bad below which the line is worse than an empty log",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "retest_minutes": {
+    "value": {
+      "cable, steady fault": 49,
+      "cable, intermittent fault": 153,
+      "full list": 348
+    },
+    "unit": "min",
+    "note": "story, two bench machines; minutes assumed: shortest set that sees everything the exchange of the receive cable touched",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "hidden_after_good_tests": {
+    "value": {
+      "one picture": 0.0177,
+      "short set": 0.006,
+      "matched set": 0.0021
+    },
+    "unit": "",
+    "note": "NEW faults only, brought by the exchange, all touched parts listed: chance although all tests done were good; 0.04 from chapter 68, shares seen assumed; the first fault, only hidden, is not in it",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "log_hours_second_machine": {
+    "value": {
+      "old line": 153.2,
+      "old line, fourteen images": 154.9,
+      "no line": 8.1,
+      "old line, cause: assumed": 8.1,
+      "cause with its evidence": 3.1,
+      "link to the later row": 3.1
+    },
+    "unit": "h",
+    "note": "story, two bench machines; minutes assumed: hours out of work of the second machine, by what the log offers; waiting by the calendar plus working hours; a sound cable is in stock",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "entry_worth_from": {
+    "value": 0.167,
+    "unit": "",
+    "note": "chance that the entry fits, from which following it first saves time; no wait for a part",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "entry_fields": {
+    "value": [
+      "symptom in words and counts",
+      "machine, part, serial numbers, versions",
+      "touched parts; what was switched off first, and who was allowed to work",
+      "cause as a failure mode (assumed, confirmed, unknown) and its evidence; suspects excluded, by which test",
+      "tests with numbers, before and after",
+      "new baseline, from when and why",
+      "state (open, closed, temporary, withdrawn) and links",
+      "name, date, release by whom; hours of waiting, searching, working; what happened later"
+    ],
+    "unit": "",
+    "note": "eight items of an entry; base of a blank form in appendix F",
+    "tag": "assumed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  },
+  "log_counts_biased": {
+    "value": {
+      "true": [
+        7,
+        3
+      ],
+      "written": [
+        9.4,
+        0.6
+      ]
+    },
+    "unit": "",
+    "note": "module against contact, if the log writes the exchanged part as the cause; healing by the exchange 0.8 assumed",
+    "tag": "computed",
+    "source": "companion/ch71/retest.py",
+    "retrieved": "2026-12-24"
+  }
+}

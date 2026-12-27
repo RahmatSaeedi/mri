@@ -1,0 +1,20 @@
+% Microscopic loops cancel inside a rod and leave a surface current; the rod acts like a solenoid.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB,line width=1pt,fill=c1!7] (0,0) circle (21mm);
+  \foreach \x/\y in {0/0,10/0,-10/0,5/8.7,-5/8.7,5/-8.7,-5/-8.7,14.6/8.5,-14.6/8.5,14.6/-8.5,-14.6/-8.5,0/16.6,0/-16.6}{
+    \draw[c2,line width=0.9pt] (\x mm,\y mm) circle (4.1mm); \draw[-{Stealth[length=1.7mm]},c2,line width=0.9pt] (\x mm+4.1mm,\y mm-0.4mm) -- (\x mm+4.1mm,\y mm+1mm); \draw[-{Stealth[length=1.7mm]},c2,line width=0.9pt] (\x mm-4.1mm,\y mm+0.4mm) -- (\x mm-4.1mm,\y mm-1mm);}
+  \foreach \a in {0,60,...,300}{ \draw[-{Stealth[length=2.6mm]},c4,line width=1.8pt] (\a:24.5mm) arc (\a:\a+42:24.5mm); }
+  \node at (0,-32mm) {$\mathbf M$ رو به بیرون صفحه};
+  \begin{scope}[xshift=68mm]
+    \fill[c1!7] (-9mm,-20mm) rectangle (9mm,20mm); \draw[cInkB,line width=1pt] (-9mm,-20mm) -- (-9mm,20mm) (9mm,-20mm) -- (9mm,20mm);
+    \draw[cInkB,line width=1pt,fill=c1!7] (0,20mm) ellipse (9mm and 2.6mm); \draw[cInkB,line width=1pt] (-9mm,-20mm) arc (180:360:9mm and 2.6mm);
+    \foreach \y in {-15,-8,-1,6,13}{ \draw[c4,line width=1.6pt] (-9mm,\y mm) arc (180:360:9mm and 2.6mm); \draw[-{Stealth[length=2.4mm]},c4,line width=1.6pt] (-1mm,\y mm-2.6mm) -- (2.2mm,\y mm-2.5mm); }
+    \draw[-{Stealth[length=3mm]},c1,line width=1.8pt] (0,25mm) -- (0,33mm); \node[anchor=west] at (1.5mm,30mm) {$\mathbf M$};
+    \foreach \x in {-20,20}{ \draw[-{Stealth[length=3mm]},c1,line width=1.1pt] (\x mm,-22mm) -- (\x mm,24mm); }
+    \node[anchor=west] at (21mm,18mm) {$\mathbf B_0$};
+    \draw[cInkB,line width=0.4pt] (9mm,-3mm) -- (25mm,-9mm); \node[anchor=west,align=right] at (24mm,-11mm) {جریان سطحی\\مقید};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

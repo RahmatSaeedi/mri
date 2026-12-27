@@ -1,0 +1,14 @@
+% Two receive coils beside each other above two tubes: both see almost the same mixture.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\n in {-16/۱, 16/۲} { \draw[cInkB, line width=0.9pt, fill=c1!12] (\x mm,0) circle (7mm); \node at (\x mm,0) {لوله \n}; }
+  \draw[c2, line width=2pt] (-15mm,27mm) -- (1mm,27mm); \fill[c2] (-15mm,27mm) circle (1.1mm) (1mm,27mm) circle (1.1mm);
+  \draw[c2, line width=2pt] (-1mm,31mm) -- (15mm,31mm); \fill[c2] (-1mm,31mm) circle (1.1mm) (15mm,31mm) circle (1.1mm);
+  \node[anchor=east] at (-18mm,28mm) {سیم‌پیچ ۱}; \node[anchor=west] at (18mm,31mm) {سیم‌پیچ ۲};
+  \draw[flow] (-16mm,8mm) -- (-10mm,25mm) node[pos=0.4, left] {$1$};
+  \draw[flowinfo] (-13mm,7.5mm) -- (8mm,29mm) node[pos=0.2, right=1mm] {$0.9$};
+  \draw[flowinfo] (13mm,7.5mm) -- (-5mm,25.5mm) node[pos=0.2, left=1mm] {$0.9$};
+  \draw[flow] (16mm,8mm) -- (11mm,29mm) node[pos=0.4, right] {$1$};
+\end{tikzpicture}}
+\end{document}

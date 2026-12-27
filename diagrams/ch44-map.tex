@@ -1,0 +1,12 @@
+% Chapter 44 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=46mm, minimum height=19mm] (a) at (52mm,0mm) {یک عدد و یک موج\\{\footnotesize\color{cInkB}تصویر، جمع موج‌هاست}};
+  \node[blkC, minimum width=46mm, minimum height=19mm] (b) at (0mm,0mm) {داده روی شبکه منظم\\{\footnotesize\color{cInkB}ترتیب، ابعاد و جهت، افزودن صفر}};
+  \node[blkD, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0mm) {داده خارج از نقطه‌های شبکه\\{\footnotesize\color{cInkB}جمع مستقیم، وزن، نگاشت به شبکه}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (d) at (-52mm,-28mm) {مرزهای روش\\{\footnotesize\color{cInkB}تعداد خط، نوفه، وارون}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (e) at (0mm,-28mm) {پاسخ\\{\footnotesize\color{cInkB}دو پرونده، یک نسبت}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

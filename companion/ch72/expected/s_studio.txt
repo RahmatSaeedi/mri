@@ -1,0 +1,47 @@
+nothing: 616.0 h
+fan: 90.0 + 6.0 + 9.0 = 105.0
+cable: 48.0 + 48.0 + 4.0 = 100.0
+supply: 144.0 + 8.0 + 4.0 = 156.0
+RF module: 72.0 + 7.0 + 3.0 = 82.0
+board: 168.0 + 4.0 + 1.0 = 173.0
+shelf fan: price 1, saves 90.0, per unit 90.0
+shelf cable: price 2, saves 48.0, per unit 24.0
+shelf supply: price 4, saves 144.0, per unit 36.0
+shelf RF module: price 25, saves 72.0, per unit 2.9
+planned fans: price 3, saves 84.0, per unit 28.0
+alarm supply: price 5, saves 100.8, per unit 20.2
+log: price 2, saves 30.0, per unit 15.0
+test order: price 3, saves 36.5, per unit 12.2
+quick RF change: price 6, saves 2.0, per unit 0.3
+budget 6: 382.0 h left, price 5: shelf fan, shelf supply
+budget 6: 424.0 h left, price 6: shelf cable, shelf supply
+budget 6: 425.2 h left, price 6: shelf fan, alarm supply
+budget 6: 441.5 h left, price 6: shelf fan, shelf cable, test order
+budget 8: 334.0 h left, price 7: shelf fan, shelf cable, shelf supply
+budget 8: 345.5 h left, price 8: shelf fan, shelf supply, test order
+budget 8: 352.0 h left, price 7: shelf fan, shelf supply, log
+budget 8: 370.0 h left, price 8: shelf fan, shelf supply, planned fans
+budget 10: 297.5 h left, price 10: shelf fan, shelf cable, shelf supply, test
+    order
+budget 10: 304.0 h left, price 9: shelf fan, shelf cable, shelf supply, log
+budget 10: 322.0 h left, price 10: shelf fan, shelf cable, shelf supply,
+    planned fans
+budget 10: 333.5 h left, price 10: shelf fan, shelf supply, log, test order
+budget 12: 285.5 h left, price 12: shelf fan, shelf cable, shelf supply, log,
+    test order
+budget 12: 292.0 h left, price 12: shelf fan, shelf cable, shelf supply,
+    planned fans, log
+budget 12: 297.5 h left, price 10: shelf fan, shelf cable, shelf supply, test
+    order
+budget 12: 304.0 h left, price 9: shelf fan, shelf cable, shelf supply, log
+budget 15: 275.9 h left, price 15: shelf fan, shelf cable, shelf supply,
+    planned fans, log, test order
+budget 15: 285.5 h left, price 12: shelf fan, shelf cable, shelf supply, log,
+    test order
+budget 15: 287.9 h left, price 13: shelf fan, shelf cable, shelf supply,
+    planned fans, test order
+budget 15: 292.0 h left, price 12: shelf fan, shelf cable, shelf supply,
+    planned fans, log
+shelf fan + planned fans: together 102.0, sum of both 174.0
+shelf supply + alarm supply: together 144.0, sum of both 244.8
+log + test order: together 48.5, sum of both 66.5

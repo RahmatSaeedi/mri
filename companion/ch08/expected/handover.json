@@ -1,0 +1,66 @@
+{
+  "gradient_fraction_steel_and_cold_shield": {
+    "value": 0.5853,
+    "unit": "",
+    "note": "1 ms after the ramp, steel wall 3 mm and a cold aluminium shield (0.48 m, 3 mm, 250 MS/m, 1.7 m) behind it",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "copper_skin_depth_bench": {
+    "value": 4.5293e-05,
+    "unit": "m",
+    "note": "annealed copper, 58 MS/m, 2.129 MHz",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "copper_skin_depth_clinical": {
+    "value": 5.847e-06,
+    "unit": "m",
+    "note": "annealed copper, 58 MS/m, 127.7 MHz",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "tube_time_aluminium": {
+    "value": 0.035539,
+    "unit": "s",
+    "note": "long tube, radius 0.45 m, wall 5 mm, 25 MS/m, uniform axial field",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "tube_time_steel": {
+    "value": 0.001187,
+    "unit": "s",
+    "note": "long tube, radius 0.45 m, wall 3 mm, type 304, uniform axial field",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "gradient_fraction_after_ramp_aluminium": {
+    "value": 0.4997,
+    "unit": "",
+    "note": "1 ms after the ramp, unshielded z coil of radius 0.38 m, aluminium wall 5 mm",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "gradient_fraction_after_ramp_steel": {
+    "value": 0.9148,
+    "unit": "",
+    "note": "1 ms after the ramp, unshielded z coil of radius 0.38 m, steel wall 3 mm",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  },
+  "air_ball_shift_pole_clinical": {
+    "value": 801.3,
+    "unit": "Hz",
+    "note": "air ball in tissue, on its surface along B0, 3 T",
+    "tag": "computed",
+    "source": "companion/ch08/matter.py",
+    "retrieved": "2026-12-24"
+  }
+}

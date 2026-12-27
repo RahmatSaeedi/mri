@@ -1,0 +1,17 @@
+% Row through the close pair of tubes: file 1 (pixels and zero-filled curve) and a readout of twice the area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[width=105mm, height=58mm, scale only axis, xmin=-8, xmax=8, ymin=-0.6, ymax=6.2, xlabel={$x$ ($\mathrm{mm}$)}, ylabel={مقدار تصویر}, axis lines=left, tick label style={font=\footnotesize}, clip=false]
+    \fill[cFill] (axis cs:-2.25,0) rectangle (axis cs:-0.25,5); \fill[cFill] (axis cs:0.25,0) rectangle (axis cs:2.25,5);
+    \draw[cMuted, line width=0.6pt] (axis cs:-2.25,1) -- (axis cs:-2.25,5) -- (axis cs:-0.25,5) -- (axis cs:-0.25,1) (axis cs:0.25,1) -- (axis cs:0.25,5) -- (axis cs:2.25,5) -- (axis cs:2.25,1);
+    \addplot[c1, line width=1.2pt] table[col sep=comma, x=x, y=a] {data/ch44-pair.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c1] table[col sep=comma, x=x, y=a] {data/ch44-pair-dots.csv};
+    \addplot[c2, line width=1.2pt, dashed] table[col sep=comma, x=x, y=b] {data/ch44-pair.csv};
+    \node[anchor=west] at (axis cs:2.7,3) {پرونده نخست با افزودن صفر}; \draw[cInkB, line width=0.4pt] (axis cs:2.65,3) -- (axis cs:1.55,3.0);
+    \node[anchor=west] at (axis cs:2.7,4.6) {$k_x$ تا $500$ دور بر متر}; \draw[cInkB, line width=0.4pt] (axis cs:2.65,4.6) -- (axis cs:1.62,4.35);
+    \node[anchor=east] at (axis cs:-3.2,3) {پیکسل‌های $2$ میلی‌متری}; \draw[cInkB, line width=0.4pt] (axis cs:-3.15,3) -- (axis cs:-2.12,2.68);
+    \node[anchor=east] at (axis cs:-3.2,4.6) {دو لوله واقعی}; \draw[cInkB, line width=0.4pt] (axis cs:-3.15,4.6) -- (axis cs:-2.27,4.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

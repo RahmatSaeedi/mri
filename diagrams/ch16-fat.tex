@@ -1,0 +1,15 @@
+% Water and fat lines at 3 T, and the shift at 50 mT on the same axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=58mm, xmin=-700, xmax=300, ymin=0, ymax=1.25, x dir=reverse, xtick={-600,-434,-200,0,200}, ytick=\empty, xlabel={بسامد نسبت به آب ($\mathrm{Hz}$)}, ylabel={سیگنال}]
+    \addplot[s1] table[col sep=comma, x=f, y=w] {data/ch16-fat.csv};
+    \addplot[s2] table[col sep=comma, x=f, y=l] {data/ch16-fat.csv};
+    \node[anchor=south, text=cInk] at (axis cs:0,1.02) {آب};
+    \node[anchor=south, text=cInk] at (axis cs:-434,0.77) {قله اصلی چربی};
+    \node[anchor=south west, text=cInk] at (axis cs:292,0.14) {بخش کوچک چربی};
+    \draw[c5, line width=1.4pt] (axis cs:-218,.16) -- (axis cs:-225.2,.16);
+    \node[anchor=south, text=cInk] at (axis cs:-222,0.20) {\shortstack{جابه‌جایی در\\$50\ \mathrm{mT}$\\$7\ \mathrm{Hz}$}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

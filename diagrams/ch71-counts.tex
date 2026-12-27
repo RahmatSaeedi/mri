@@ -1,0 +1,13 @@
+% Chapter 71: share of the more frequent cause and its interval
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=96mm, height=50mm, scale only axis, xmin=.4, xmax=4.6, ymin=0, ymax=100, xtick={1,2,3,4}, xticklabels={۵,۱۰,۳۰,۱۰۰}, ytick={0,25,50,75,100},
+    xlabel={تعداد مدخل‌های با علت تأییدشده}, ylabel={سهم علت الف، درصد}]
+    \draw[sLimit] (axis cs:.4,50)--(axis cs:4.6,50);
+    \foreach \x/\l/\h in {1/14.7/94.7,2/26.2/87.8,3/40.6/77.3,4/49.7/69.7} {\edef\z{\noexpand\draw[c1, line width=1.4pt, |-|] (axis cs:\x,\l)--(axis cs:\x,\h);}\z}
+    \addplot[only marks, mark=*, mark size=2.2pt, c1] coordinates {(1,60) (2,60) (3,60) (4,60)};
+    \node[note, anchor=west] at (axis cs:4.65,50) {۵۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

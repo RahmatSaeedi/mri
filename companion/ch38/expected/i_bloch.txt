@@ -1,0 +1,9 @@
+z   0 mm, start   0 us late: |M| 1.000, phase     0.0 degree; rule    -0.0
+z   0 mm, start  10 us late: |M| 1.000, phase     0.0 degree; rule    -0.0
+z   0 mm, start  30 us late: |M| 1.000, phase     0.0 degree; rule    -0.0
+z  20 mm, start   0 us late: |M| 1.000, phase     0.0 degree; rule    -0.0
+z  20 mm, start  10 us late: |M| 1.000, phase   -30.7 degree; rule   -30.7
+z  20 mm, start  30 us late: |M| 1.000, phase   -92.0 degree; rule   -92.0
+slice gradient 1 % too large, selection lobe: phase -29.2 degree, signal 0.986
+slice gradient 1 % too large, rephasing lobe: phase 28.8 degree, signal 1.006
+slice gradient 1 % too large, both: phase -0.5 degree, signal 0.992

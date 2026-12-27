@@ -1,0 +1,21 @@
+% Data of the phantom, the stripe pattern of one pair of points, and the image that all of them add up to.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(112mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-4, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-data.csv};
+    \draw[c2, line width=1.2pt] (axis cs:8,6) circle (1.6mm) (axis cs:-8,-6) circle (1.6mm);
+  \end{axis}
+  \node at (134.5mm,-5mm) {داده‌ها، $\lvert s(k_x,k_y)\rvert$};
+  \begin{axis}[at={(56mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-1, point meta max=1]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-one.csv};
+  \end{axis}
+  \node at (78.5mm,-5mm) {سهم یک نقطه و قرینه‌اش};
+  \begin{axis}[at={(0mm,0)}, width=45mm, height=45mm, scale only axis, xmin=-65, xmax=63, ymin=-65, ymax=63, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=2]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch13-reg-all.csv};
+  \end{axis}
+  \node at (22.5mm,-5mm) {تصویر، $\rho(x,y)$};
+  \draw[flow] (110.5mm,22.5mm) -- (102.5mm,22.5mm); \draw[flow] (54.5mm,22.5mm) -- (46.5mm,22.5mm);
+  \node[note] at (106.5mm,49mm) {یک جمله از جمع}; \node[note] at (50.5mm,49mm) {جمع همه جمله‌ها};
+\end{tikzpicture}}
+\end{document}

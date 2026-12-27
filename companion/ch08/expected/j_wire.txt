@@ -1,0 +1,9 @@
+loop 5 cm, wire 1 mm: L = 0.294 uH, R_dc = 6.90 mohm
+   0.001 MHz: delta  2089.81 um, a/2delta   0.120, +1/4   0.370, exact
+    1.000, R = 6.90 mohm, wL = 0.002 ohm, Q = 0, Rs = 0.008 mohm
+   2.129 MHz: delta    45.29 um, a/2delta   5.520, +1/4   5.770, exact
+    5.778, R = 39.85 mohm, wL = 3.937 ohm, Q = 99, Rs = 0.381 mohm
+ 127.732 MHz: delta     5.85 um, a/2delta  42.755, +1/4  43.005, exact
+    43.006, R = 296.59 mohm, wL = 236.230 ohm, Q = 796, Rs = 2.949 mohm
+radiation at 127.7 MHz: 63 mohm, Q with it 656
+silver 6.3e7 at 127.7 MHz: 5.61 um, Rs ratio 0.959

@@ -1,0 +1,9 @@
+- {id: ch43-b1, kind: bullet, text: "Handle data buffering, transfer, and the DICOM format/PACS basics.", sections: [sec-ch43-b-buffer, sec-ch43-c-lost, sec-ch43-e-file, sec-ch43-f-value, sec-ch43-g-pixel, sec-ch43-h-direction, sec-ch43-i-side, sec-ch43-k-archive]}
+- {id: ch43-b2, kind: bullet, text: "Define storage and metadata for reconstruction.", sections: [sec-ch43-a-label, sec-ch43-d-raw, sec-ch43-m-storage]}
+- {id: ch43-x1, kind: audit, text: "Old chapter: producer and consumer, average against worst case, ring buffer, flow control", sections: [sec-ch43-b-buffer, sec-ch43-c-lost, sec-ch43-derivations]}
+- {id: ch43-x2, kind: audit, text: "Old chapter: ISMRMRD/MRD header, flags, noise scan, lab program", sections: [sec-ch43-d-raw, sec-ch43-tools]}
+- {id: ch43-x3, kind: audit, text: "Old chapter: DICOM hierarchy, UID, data elements, private elements, enhanced objects", sections: [sec-ch43-e-file]}
+- {id: ch43-x4, kind: audit, text: "Old chapter: image geometry and lab program with pydicom", sections: [sec-ch43-g-pixel, sec-ch43-h-direction, sec-ch43-tools]}
+- {id: ch43-x5, kind: audit, text: "Old chapter: association, C-STORE, C-FIND, C-MOVE, C-ECHO, worklist, DICOMweb, PACS", sections: [sec-ch43-k-archive]}
+- {id: ch43-x6, kind: audit, text: "Old chapter: capacity budget, redundancy, back-up, de-identification", sections: [sec-ch43-m-storage, sec-ch43-l-privacy]}
+- {id: ch43-x7, kind: audit, text: "Design studio of volume 5", sections: [sec-ch43-studio]}

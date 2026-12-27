@@ -1,0 +1,6 @@
+solenoid 15 x 15 cm, 57 turns, Q 47: 169 uT/A, 332 uH, 94 ohm, 24.6 uT/rtW
+saddle of one turn, same size and Q: 4.90 uT/A, 1.30 uH, 11.4 uT/rtW
+12.8 uT: 0.27 W, 76 mA, 338 V over the coil, 84 per section
+20.0 uT: 0.66 W, 118 mA, 526 V over the coil, 131 per section
+saddle for 20 uT: 3.09 W
+phantom of radius 6 cm at the bench: J0 at the edge 0.9986

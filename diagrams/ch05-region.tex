@@ -1,0 +1,16 @@
+% Stability regions of two methods.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, axis equal image, width=80mm, xmin=-3.4, xmax=1.2, ymin=-3.3, ymax=3.3, xtick={-3,-2,-1,0,1}, ytick={-2,0,2}, xlabel={بخش حقیقی $h\lambda$}, ylabel={بخش موهومی $h\lambda$}, ymajorgrids=false]
+    \addplot[draw=c1, fill=c1!8, line width=1pt] table[col sep=comma, x=x, y=y] {data/ch05-region-rk4.csv};
+    \addplot[draw=c5, fill=c5!18, line width=1pt, densely dashed] table[col sep=comma, x=x, y=y] {data/ch05-region-euler.csv};
+    \draw[cInkB, line width=0.6pt] (axis cs:0,-3.3) -- (axis cs:0,3.3); \draw[cInkB, line width=0.6pt] (axis cs:-3.4,0) -- (axis cs:1.2,0);
+    \node[font=\footnotesize] at (axis cs:-1,0.45) {اویلر};
+    \node[font=\footnotesize] at (axis cs:-0.95,1.55) {رونگه–کوتا};
+    \fill[cInk] (axis cs:0,-0.524) circle [radius=0.8mm];
+    \draw[cInkB, line width=0.5pt] (axis cs:0.06,-0.56) -- (axis cs:0.32,-1.0);
+    \node[font=\footnotesize, anchor=west] at (axis cs:0.25,-1.2) {بردار چرخان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

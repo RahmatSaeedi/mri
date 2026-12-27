@@ -1,0 +1,21 @@
+beta from the noise rule: 0.0019
+weight x0.125: misfit 0.67, error 10.8 %, depth in the file 0.085; 40 files:
+    with spot 0.131 +- 0.023, without 0.003, deepest anywhere without (95 %)
+    0.075, spot over it in 40
+weight x0.250: misfit 0.72, error 10.1 %, depth in the file 0.072; 40 files:
+    with spot 0.119 +- 0.022, without 0.000, deepest anywhere without (95 %)
+    0.073, spot over it in 39
+weight x0.500: misfit 0.83, error 9.7 %, depth in the file 0.046; 40 files:
+    with spot 0.094 +- 0.019, without -0.004, deepest anywhere without (95 %)
+    0.064, spot over it in 37
+weight x1.000: misfit 1.00, error 10.1 %, depth in the file 0.026; 40 files:
+    with spot 0.052 +- 0.012, without -0.006, deepest anywhere without (95 %)
+    0.045, spot over it in 28
+weight x2.000: misfit 1.28, error 11.3 %, depth in the file 0.021; 40 files:
+    with spot 0.030 +- 0.006, without -0.007, deepest anywhere without (95 %)
+    0.041, spot over it in 0
+weight x4.000: misfit 1.63, error 12.6 %, depth in the file -0.002; 40 files:
+    with spot 0.006 +- 0.003, without -0.004, deepest anywhere without (95 %)
+    0.022, spot over it in 0
+samples left out (4 of 24 spokes at a time), misfit per sample over the noise:
+  x0.125: 1.999, x0.25: 1.864, x0.5: 1.784, x1: 1.810, x2: 1.952, x4: 2.112

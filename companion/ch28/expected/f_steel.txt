@@ -1,0 +1,23 @@
+mu_r at 0.0025, 0.05, 0.1, 1.0, 1.5, 1.8 T: 124 278 417 2327 1279 152
+full model: steel     plate ppm   corridor mT  largest B in the steel T
+    passes
+curve            2.67    0.705    0.103 mu    334   15
+   pass  1: largest change   88.182 %
+   pass  2: largest change   57.274 %
+   pass  3: largest change   28.903 %
+   pass  4: largest change   13.377 %
+   pass  5: largest change    6.321 %
+   pass  6: largest change    2.958 %
+   pass  7: largest change    1.420 %
+   pass  8: largest change    0.747 %
+   pass  9: largest change    0.392 %
+   pass 10: largest change    0.205 %
+   pass 11: largest change    0.107 %
+   pass 12: largest change    0.056 %
+   pass 13: largest change    0.029 %
+   pass 14: largest change    0.016 %
+   pass 15: largest change    0.009 %
+mu_r 1000        3.28    0.782    0.123 mu    376    1
+mu_r 100         1.54    1.164    0.059 mu    256    1
+twice the H      1.90    1.049    0.075 mu    281   17
+half the H       3.18    0.751    0.121 mu    370   12

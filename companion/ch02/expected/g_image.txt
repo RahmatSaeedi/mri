@@ -1,0 +1,5 @@
+field error at the ends: -450 and 950 Hz
+turn at TE = 2 ms at the ends: +0.90, -1.90 turns
+largest offset without a jump for 1 ms: 500 Hz
+2.3 ms and -1 rad: 69.2 Hz = 1.63 uT = 1.08 ppm at 1.5 T; limit 217 Hz
+50 Hz in 40 ms: 2.0 turns

@@ -1,0 +1,15 @@
+% Chapter 77: shortest echo time against diffusion weighting for three gradient systems
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=0, xmax=40, ymin=0, ymax=130, xlabel={ضریب $b$ (هزار $\mathrm{s/mm^2}$)}, ylabel={کوتاه‌ترین زمان اکو ($\mathrm{ms}$)}]
+    \addplot[s2] table[col sep=comma, x=b, y=g80] {data/ch77-echo.csv};
+    \addplot[s1] table[col sep=comma, x=b, y=g300] {data/ch77-echo.csv};
+    \addplot[s3] table[col sep=comma, x=b, y=g500] {data/ch77-echo.csv};
+    \addplot[only marks, mark=*, mark size=1.7pt, color=cInk] coordinates {(10,54.2) (10,42.7)};
+    \node[anchor=south, font=\footnotesize] at (axis cs:26,117) {$80\ \mathrm{mT/m}$};
+    \node[anchor=south, font=\footnotesize] at (axis cs:28,66) {$300\ \mathrm{mT/m}$};
+    \node[anchor=north, font=\footnotesize] at (axis cs:28,47) {$500\ \mathrm{mT/m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

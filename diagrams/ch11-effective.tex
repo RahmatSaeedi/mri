@@ -1,0 +1,32 @@
+% Path of M about the tilted effective field for two offsets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+    \begin{axis}[hide axis, xshift=0mm, width=66mm, height=62mm, xmin=-1.3, xmax=1.3, ymin=-0.75, ymax=1.45, clip=false]
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:-0.54,-0.42) node[below, text=cInkB] {$x'$};
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:1.2,0) node[right, text=cInkB] {$y'$};
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:0,1.35) node[above, text=cInkB] {$z'$};
+      \addplot[cInkB, line width=0.9pt, densely dashed] table[col sep=comma, x=x, y=y] {data/ch11-cone-half.csv};
+      \draw[-{Stealth[length=2.6mm]}, cInkB, line width=0.9pt] (axis cs:0.5797,0.7247) -- (axis cs:0.6209,0.6642);
+      \draw[cMuted, line width=0.7pt, dotted] (axis cs:0,0) -- (axis cs:-0.3600,-0.8800);
+      \draw[c1, line width=0.8pt] (axis cs:-0.0000,0.4500) -- (axis cs:-0.0093,0.4423) -- (axis cs:-0.0187,0.4336) -- (axis cs:-0.0279,0.4240) -- (axis cs:-0.0372,0.4135) -- (axis cs:-0.0463,0.4021) -- (axis cs:-0.0553,0.3898) -- (axis cs:-0.0643,0.3768) -- (axis cs:-0.0730,0.3629) -- (axis cs:-0.0817,0.3482) -- (axis cs:-0.0901,0.3329) -- (axis cs:-0.0984,0.3168) -- (axis cs:-0.1065,0.3000) -- (axis cs:-0.1143,0.2826) -- (axis cs:-0.1219,0.2646) -- (axis cs:-0.1292,0.2460) -- (axis cs:-0.1363,0.2269) -- (axis cs:-0.1430,0.2073) -- (axis cs:-0.1495,0.1873) -- (axis cs:-0.1556,0.1669) -- (axis cs:-0.1614,0.1461) -- (axis cs:-0.1669,0.1250) -- (axis cs:-0.1720,0.1037) -- (axis cs:-0.1768,0.0821) -- (axis cs:-0.1811,0.0604); \node[inner sep=0pt, text=cInk, font=\footnotesize] at (axis cs:-0.1135,0.4781) {$\theta$};
+      \draw[c4, line width=0.8pt] (axis cs:-0.0000,0.8000) -- (axis cs:-0.0332,0.7708) -- (axis cs:-0.0661,0.7350) -- (axis cs:-0.0984,0.6930) -- (axis cs:-0.1299,0.6451) -- (axis cs:-0.1602,0.5917) -- (axis cs:-0.1893,0.5333) -- (axis cs:-0.2167,0.4704) -- (axis cs:-0.2422,0.4034) -- (axis cs:-0.2657,0.3330) -- (axis cs:-0.2870,0.2598) -- (axis cs:-0.3058,0.1843) -- (axis cs:-0.3220,0.1073) -- (axis cs:-0.3355,0.0294) -- (axis cs:-0.3461,-0.0488) -- (axis cs:-0.3537,-0.1265) -- (axis cs:-0.3584,-0.2032) -- (axis cs:-0.3600,-0.2781) -- (axis cs:-0.3585,-0.3507) -- (axis cs:-0.3540,-0.4203) -- (axis cs:-0.3465,-0.4863) -- (axis cs:-0.3361,-0.5482) -- (axis cs:-0.3227,-0.6054) -- (axis cs:-0.3067,-0.6575) -- (axis cs:-0.2880,-0.7040); \node[inner sep=0pt, text=cInk, font=\footnotesize] at (axis cs:-0.3113,0.5731) {$2\theta$};
+      \draw[-{Stealth[length=2.6mm]}, cInk, line width=1.5pt] (axis cs:0,0) -- (axis cs:0,1) node[pos=0.28, right=0.4mm, text=cInk] {$M_0$};
+      \draw[-{Stealth[length=3mm]}, c2, line width=1.8pt] (axis cs:0,0) -- (axis cs:-0.4025,0.1342) node[left=0.6mm, text=cInk] {$B_{\mathrm{eff}}$};
+      \node[align=center] at (axis cs:0,-1.08) {$\Delta\omega=0.5\,\omega_1$};
+    \end{axis}
+    \begin{axis}[hide axis, xshift=68mm, width=66mm, height=62mm, xmin=-1.3, xmax=1.3, ymin=-0.75, ymax=1.45, clip=false]
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:-0.54,-0.42) node[below, text=cInkB] {$x'$};
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:1.2,0) node[right, text=cInkB] {$y'$};
+      \draw[-{Stealth[length=2mm]}, cRule] (axis cs:0,0) -- (axis cs:0,1.35) node[above, text=cInkB] {$z'$};
+      \addplot[cInkB, line width=0.9pt, densely dashed] table[col sep=comma, x=x, y=y] {data/ch11-cone-far.csv};
+      \draw[-{Stealth[length=2.6mm]}, cInkB, line width=0.9pt] (axis cs:0.2172,0.9243) -- (axis cs:0.2291,0.9076);
+      \draw[cMuted, line width=0.7pt, dotted] (axis cs:0,0) -- (axis cs:-0.3103,0.4828); \draw[cMuted, line width=0.5pt] (axis cs:-0.1471,0.7027) -- (axis cs:-0.1939,0.9262); \draw[cMuted, line width=0.5pt] (axis cs:-0.3103,0.4828) -- (axis cs:-0.4221,0.6566);
+      \draw[c1, line width=0.8pt] (axis cs:-0.0000,1.0800) -- (axis cs:-0.0077,1.0739) -- (axis cs:-0.0154,1.0675) -- (axis cs:-0.0231,1.0608) -- (axis cs:-0.0308,1.0539) -- (axis cs:-0.0385,1.0467) -- (axis cs:-0.0462,1.0392) -- (axis cs:-0.0538,1.0315) -- (axis cs:-0.0615,1.0235) -- (axis cs:-0.0691,1.0153) -- (axis cs:-0.0767,1.0068) -- (axis cs:-0.0843,0.9980) -- (axis cs:-0.0919,0.9890) -- (axis cs:-0.0995,0.9798) -- (axis cs:-0.1070,0.9703) -- (axis cs:-0.1145,0.9606) -- (axis cs:-0.1220,0.9506) -- (axis cs:-0.1294,0.9404) -- (axis cs:-0.1368,0.9299) -- (axis cs:-0.1442,0.9192) -- (axis cs:-0.1515,0.9083) -- (axis cs:-0.1588,0.8972) -- (axis cs:-0.1661,0.8858) -- (axis cs:-0.1733,0.8742) -- (axis cs:-0.1805,0.8624); \node[inner sep=0pt, text=cInk, font=\footnotesize] at (axis cs:-0.0938,1.1088) {$\theta$};
+      \draw[c4, line width=0.8pt] (axis cs:-0.0000,1.3200) -- (axis cs:-0.0188,1.3047) -- (axis cs:-0.0376,1.2881) -- (axis cs:-0.0564,1.2701) -- (axis cs:-0.0751,1.2510) -- (axis cs:-0.0938,1.2305) -- (axis cs:-0.1123,1.2088) -- (axis cs:-0.1308,1.1859) -- (axis cs:-0.1491,1.1618) -- (axis cs:-0.1672,1.1365) -- (axis cs:-0.1852,1.1101) -- (axis cs:-0.2030,1.0826) -- (axis cs:-0.2206,1.0540) -- (axis cs:-0.2380,1.0243) -- (axis cs:-0.2551,0.9936) -- (axis cs:-0.2720,0.9619) -- (axis cs:-0.2886,0.9293) -- (axis cs:-0.3049,0.8957) -- (axis cs:-0.3209,0.8612) -- (axis cs:-0.3366,0.8258) -- (axis cs:-0.3520,0.7896) -- (axis cs:-0.3669,0.7526) -- (axis cs:-0.3816,0.7149) -- (axis cs:-0.3958,0.6764) -- (axis cs:-0.4097,0.6372); \node[inner sep=0pt, text=cInk, font=\footnotesize] at (axis cs:-0.3236,1.1105) {$2\theta$};
+      \draw[-{Stealth[length=2.6mm]}, cInk, line width=1.5pt] (axis cs:0,0) -- (axis cs:0,1) node[pos=0.28, right=0.4mm, text=cInk] {$M_0$};
+      \draw[-{Stealth[length=3mm]}, c2, line width=1.8pt] (axis cs:0,0) -- (axis cs:-0.1671,0.7985) ; \draw[cMuted, line width=0.4pt] (axis cs:-0.09,0.43) -- (axis cs:-0.52,0.3) node[left, inner sep=0.5mm, text=cInk] {$B_{\mathrm{eff}}$};
+      \node[align=center] at (axis cs:0,-1.08) {$\Delta\omega=2.5\,\omega_1$};
+    \end{axis}
+\end{tikzpicture}}
+\end{document}

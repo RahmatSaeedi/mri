@@ -1,0 +1,9 @@
+  after 1 T2: Mxy left 0.3679
+  after 2 T2: Mxy left 0.1353
+  after 3 T2: Mxy left 0.0498
+  after 5 T2: Mxy left 0.0067
+water, 0.1 s: 0.9672
+white matter 3 T (T2 70 ms): 50 ms 0.490; 100 ms 0.240; Mz after 100 ms 0.112,
+    after 350 ms 0.341
+white matter: 1/T2 = 14.29, 1/(2 T1) = 0.595 1/s, share 0.042
+local field of a neighbour proton: 0.385 mT

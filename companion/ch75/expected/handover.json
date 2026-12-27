@@ -1,0 +1,42 @@
+{
+  "watch_example_mean": {
+    "value": 1.0,
+    "unit": "1",
+    "note": "expected events a year, 200 invented machines, 0.5 in 100 machine-years",
+    "tag": "computed",
+    "source": "companion/ch75/watch.py",
+    "retrieved": "2026-12-24"
+  },
+  "watch_example_false_alarm": {
+    "value": 0.0803,
+    "unit": "1",
+    "note": "chance of 3 or more events in an unchanged year",
+    "tag": "computed",
+    "source": "companion/ch75/watch.py",
+    "retrieved": "2026-12-24"
+  },
+  "watch_example_found": {
+    "value": 0.3233,
+    "unit": "1",
+    "note": "chance of 3 or more events after the rate has doubled",
+    "tag": "computed",
+    "source": "companion/ch75/watch.py",
+    "retrieved": "2026-12-24"
+  },
+  "watch_doubling_machine_years": {
+    "value": 1813,
+    "unit": "machine-year",
+    "note": "one look, false alarm 5 %, found in 80 %, base 0.5 in 100 machine-years",
+    "tag": "computed",
+    "source": "companion/ch75/watch.py",
+    "retrieved": "2026-12-24"
+  },
+  "watch_zero_upper": {
+    "value": 1.5,
+    "unit": "events in 100 machine-years",
+    "note": "95 % limit after 200 machine-years without an event",
+    "tag": "computed",
+    "source": "companion/ch75/watch.py",
+    "retrieved": "2026-12-24"
+  }
+}

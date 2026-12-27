@@ -1,0 +1,7 @@
+100 pF at 293 K: 6.36 uV
+50 ohm, 293 K, 250 kHz: 450 nV; density 0.899 nV/sqrt(Hz); at 4 K same R:
+    factor 8.56
+noise factor 0.5 dB: 35.4 K
+hf/kT at 127.7 MHz, 293 K: 2.09e-05; at 4 K 1.53e-03
+coil 0.5 ohm 293 K + body 5 ohm 310 K: 146, 1550 ; cold 0.2 ohm 77 K: noise
+    ratio 0.961

@@ -1,0 +1,10 @@
+% Normal component of E at the skin, air above and muscle below.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!10] (-24mm,-16mm) rectangle (24mm,0); \draw[cInkB,line width=1.1pt] (-24mm,0) -- (24mm,0);
+  \foreach \x in {-14,0,14}{ \draw[-{Stealth[length=2.8mm]},c5,line width=1.5pt] (\x mm,18mm) -- (\x mm,1mm); \draw[-{Stealth[length=1.6mm]},c5,line width=1.1pt] (\x mm,-3mm) -- (\x mm,-6mm); }
+  \node[anchor=west] at (15mm,14mm) {$E_{1n}$}; \node[anchor=west] at (15mm,-5mm) {$E_{2n}$};
+  \node at (-7mm,9mm) {هوا}; \node at (0,-12mm) {ماهیچه};
+\end{tikzpicture}}
+\end{document}

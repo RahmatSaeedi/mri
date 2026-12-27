@@ -1,0 +1,26 @@
+{
+  "spot_test_scans": {
+    "value": 240,
+    "unit": "1",
+    "note": "phantom scans with a hidden spot, several pictures from each",
+    "tag": "assumed",
+    "source": "companion/ch77/claims.py",
+    "retrieved": "2026-12-24"
+  },
+  "spot_test_cost": {
+    "value": 22000,
+    "unit": "EUR",
+    "note": "cost of the spot test; hours and prices assumed",
+    "tag": "assumed",
+    "source": "companion/ch77/claims.py",
+    "retrieved": "2026-12-24"
+  },
+  "hours_at_3T": {
+    "value": 2.79,
+    "unit": "h",
+    "note": "3 T time for the voxel shown at 11.7 T in 257 s, same field and contrast",
+    "tag": "computed",
+    "source": "companion/ch77/claims.py",
+    "retrieved": "2026-12-24"
+  }
+}

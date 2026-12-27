@@ -1,0 +1,14 @@
+% Chapter 61: length
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=112mm, height=56mm, xmin=-100, xmax=100, ymin=0, ymax=1.28, xtick={-80,-40,0,40,80}, ytick={0,0.5,1}, xlabel={جای خوانده‌شده در تصویر (میلی‌متر)}, ylabel={سیگنال (نسبی)}]
+    \addplot[s1, restrict x to domain=-100:100] table[col sep=comma, x=old, y=y] {data/ch61-length.csv};
+    \addplot[s2, restrict x to domain=-100:100] table[col sep=comma, x=new, y=y] {data/ch61-length.csv};
+    \draw[sLimit] (axis cs:-80,0) -- (axis cs:-80,1.22); \draw[sLimit] (axis cs:80,0) -- (axis cs:80,1.22);
+    \node[anchor=south] at (axis cs:0,1.08) {خط‌چین عمودی: جای درست لوله‌ها}; 
+    \draw[s1] (axis cs:-42,0.72) -- (axis cs:-30,0.72); \node[anchor=west] at (axis cs:-29,0.72) {نسخه $3$: طول $159.1$ میلی‌متر};
+    \draw[s2] (axis cs:-42,0.5) -- (axis cs:-30,0.5); \node[anchor=west] at (axis cs:-29,0.5) {نسخه $4$: طول $155.1$ میلی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

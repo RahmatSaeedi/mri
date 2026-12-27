@@ -1,0 +1,14 @@
+% Regions for the ghost test: beside the phantom along the phase direction and along the read direction.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=cInkB, fill=cInk] (0,0) rectangle (64mm,64mm);
+  \begin{scope} \clip (0,0) rectangle (64mm,64mm); \fill[cInk!72] (32mm,64mm) circle [radius=25mm]; \fill[cInk!72] (32mm,0) circle [radius=25mm]; \end{scope}
+  \fill[white!88!black] (32mm,32mm) circle [radius=25mm];
+  \draw[c2, line width=1.2pt] (22mm,0.6mm) rectangle (42mm,4.4mm); \draw[c2, line width=1.2pt] (22mm,59.6mm) rectangle (42mm,63.4mm);
+  \draw[c1, line width=1.2pt] (0.6mm,22mm) rectangle (4.4mm,42mm); \draw[c1, line width=1.2pt] (59.6mm,22mm) rectangle (63.4mm,42mm);
+  \draw[flow] (-6mm,16mm) -- (-6mm,48mm); \node[rotate=90] at (-10.5mm,32mm) {راستای کدگذاری فازی}; \draw[flow] (16mm,-6mm) -- (48mm,-6mm); \node at (32mm,-10.5mm) {راستای خوانش};
+  \node[anchor=west] (p) at (72mm,56mm) {شبح و نوفه}; \draw[c2, line width=0.8pt] (p.west) -- (42mm,61.5mm);
+  \node[anchor=west] (r) at (72mm,32mm) {فقط نوفه}; \draw[c1, line width=0.8pt] (r.west) -- (63.4mm,32mm);
+\end{tikzpicture}}
+\end{document}

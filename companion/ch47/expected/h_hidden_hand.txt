@@ -1,0 +1,4 @@
+w 0.4935 (true 0.5), mean square miss of the hidden readings 0.00662, of the
+    true pixels 0.000043
+sum of products 0.60 + 0.60 + 0.32 = 1.52, sum of squares 1.00 + 1.44 + 0.64 =
+    3.08

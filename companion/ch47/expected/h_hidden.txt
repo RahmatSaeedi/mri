@@ -1,0 +1,15 @@
+missing part left at zero: 12.7 %
+A: error 13.4 %, of this measured part 4.3, missing part 12.7, misfit 0.85
+B: error 12.2 %, of this measured part 3.8, missing part 11.6, misfit 1.00
+U: error 13.4 %, of this measured part 4.6, missing part 12.6, misfit 0.98
+S: error 15.1 %, of this measured part 7.7, missing part 13.0, misfit 1.52
+V: error 8.3 %, of this measured part 2.8, missing part 7.8, misfit 0.88
+H: error 7.6 %, of this measured part 2.7, missing part 7.1, misfit 0.89
+D: error 5.9 %, of this measured part 2.5, missing part 5.4, misfit 0.92
+8 of 12 spokes in, S: picture error 13.8 %, error of the 4 hidden spokes 8.4
+    %, of the 12 spokes half-way between the 12 14.3 %
+8 of 12 spokes in, V: picture error 9.3 %, error of the 4 hidden spokes 10.5
+    %, of the 12 spokes half-way between the 12 8.9 %
+8 of 12 spokes in, H: picture error 8.6 %, error of the 4 hidden spokes 9.7 %,
+    of the 12 spokes half-way between the 12 8.3 %
+directions recorded: one set 663, four sets together 1726 of 2304

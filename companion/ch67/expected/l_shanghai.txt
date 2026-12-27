@@ -1,0 +1,13 @@
+RF coils        29 failures, mean printed   50, from parameters    57, median
+    24.7 h, ratio 2.3
+RF module       10 failures, mean printed  137, from parameters   137, median
+    33.8 h, ratio 4.0
+communication   13 failures, mean printed   50, from parameters    49, median
+    10.5 h, ratio 4.7
+software        25 failures, mean printed   13, from parameters    13, median
+    6.3 h, ratio 2.1
+human factors    7 failures, mean printed   95, from parameters    95, median
+    24.7 h, ratio 3.9
+water cooling   15 failures, mean printed   21, from parameters    21, median
+    8.0 h, ratio 2.6
+99 failures in three years: one per 266 h

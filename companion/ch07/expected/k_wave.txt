@@ -1,0 +1,10 @@
+     3 kHz: lambda = 9.993e+04 m; lambda/20 = 5e+03 m; test pair: factor
+    1.000000
+ 2.129 MHz: lambda = 140.8 m; lambda/20 = 7.04 m; test pair: factor 1.000012
+ 127.7 MHz: lambda = 2.347 m; lambda/20 = 0.117 m; test pair: factor 1.043831
+   298 MHz: lambda = 1.006 m; lambda/20 = 0.0503 m; test pair: factor 1.219728
+delay over 11.2 cm: 0.373 ns = 0.286 deg at 2.129 MHz, 17.1 deg at 127.7
+E of a wave with B = 1 uT: 299.8 V/m; mu0 c = 376.730 ohm
+64 mT: f = 2.725 MHz, lambda = 110.0 m, 30 cm / lambda = 0.00273
+0.6 m at 3 T: 0.256 of lambda
+Weber 310740000 / c = 1.0365; Fizeau 1.0503; Foucault 0.9940

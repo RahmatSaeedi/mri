@@ -1,0 +1,18 @@
+400 magnets with all errors of chapter 26; ppm, 20 cm sphere
+what is made better                              median
+nothing                                            3391
+strength: half the error                           3337
+strength: no error at all                          3307
+angle: half the error                              3376
+angle: no error at all                             3329
+place: half the error                              3360
+place: no error at all                             3346
+along: half the error                              3069
+along: no error at all                             2918
+across: half the error                             3024
+across: no error at all                            2834
+turn: half the error                               2817
+turn: no error at all                              2632
+ring, all three directions: half                   2726
+ring and turn: half                                1956
+place of each cube: twice the error                3498

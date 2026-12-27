@@ -1,0 +1,30 @@
+phase 0.2140 rad/um = 12.3 degrees per um; half a turn 14.7 um
+0.1 rad: 0.47 um
+pi/2 between neighbours 2 mm apart: 7.34 um; full k-space 14.7 um
+shear wave 1.36 m/s, at 22 Hz wavelength 62 mm; amplitude of the difference 36
+    um; full 72 um
+turning of the head for the same ramp: 3.67 mrad
+  7.5 Hz: allowed difference 105.9 um; free vibration of 1 um gives 1.25 um;
+    allowed amplitude 85 um
+ 10.0 Hz: allowed difference  79.4 um; free vibration of 1 um gives 1.51 um;
+    allowed amplitude 52 um
+ 12.8 Hz: allowed difference  62.0 um; free vibration of 1 um gives 1.67 um;
+    allowed amplitude 37 um
+ 18.6 Hz: allowed difference  42.7 um; free vibration of 1 um gives 1.55 um;
+    allowed amplitude 28 um
+ 22.0 Hz: allowed difference  36.1 um; free vibration of 1 um gives 1.25 um;
+    allowed amplitude 29 um
+ 25.0 Hz: allowed difference  31.8 um; free vibration of 1 um gives 0.90 um;
+    allowed amplitude 35 um
+ 32.0 Hz: allowed difference  24.8 um; free vibration of 1 um gives 0.11 um;
+    allowed amplitude 220 um
+ 40.0 Hz: allowed difference  19.9 um; free vibration of 1 um gives 0.27 um;
+    allowed amplitude 72 um
+ 50.0 Hz: allowed difference  15.9 um; free vibration of 1 um gives 0.00 um;
+    allowed amplitude very large
+ 60.0 Hz: allowed difference  13.2 um; free vibration of 1 um gives 0.18 um;
+    allowed amplitude 72 um
+ 67.0 Hz: allowed difference  11.9 um; free vibration of 1 um gives 0.01 um;
+    allowed amplitude very large
+120.0 Hz: allowed difference   6.6 um; free vibration of 1 um gives 0.24 um;
+    allowed amplitude 28 um

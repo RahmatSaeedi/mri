@@ -1,0 +1,19 @@
+centre: main 3.937 T, shield -0.937 T; shield removes 23.8 % of the main field
+ampere-turns: main 7.206 MA, shield 2.340 MA
+dipole moment: main 6.512 MA m2, shield -6.417, sum 1.5 % of main
+with  |B| = 0.5 mT at 4.71 m on the axis
+with  |B| = 0.5 mT at 2.74 m on the radius
+with  |B| = 0.9 mT at 4.16 m on the axis
+with  |B| = 0.9 mT at 2.56 m on the radius
+alone |B| = 0.5 mT at 12.60 m on the axis
+alone |B| = 0.5 mT at 9.94 m on the radius
+alone |B| = 0.9 mT at 10.37 m on the axis
+alone |B| = 0.9 mT at 8.16 m on the radius
+main coils alone at 3 T: 4.962 MA m2, energy 7.68 MJ, 5.491 MA turns
+uniform magnet without shield (linear program): 8.4 ppm, energy 7.39 MJ, 0.5
+    mT at 12.4 m; main coils alone 7740 ppm
+on the axis at 0.9 m: 1.770 T
+on the axis at 1.5 m: 0.235 T
+on the axis at 3.0 m: 0.005 T
+on the axis from 6 m to 12 m |B| falls to 1/8.2 (main alone), 1/13.0 (with
+    shield)

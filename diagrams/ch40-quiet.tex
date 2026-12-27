@@ -1,0 +1,13 @@
+% Chapter 40: gradient output when nobody asks for anything
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule] (0,0) -- (118mm,0); \draw[flowinfo] (0,-22mm) -- (118mm,-22mm); \node[note] at (110mm,-19.5mm) {زمان};
+  \draw[s3, solid] (0,0) -- (14mm,0) -- (14mm,-14mm) -- (17mm,-14mm) -- (17mm,0) -- (38mm,0);
+  \foreach \x in {38,52,66} \draw[s3, solid] (\x mm,0) -- ++(2mm,8mm) -- ++(6mm,0) -- ++(2mm,-8mm) -- ++(4mm,0);
+  \foreach \x in {80,94} \draw[c5, line width=1.3pt] (\x mm,0) -- ++(2mm,8mm) -- ++(6mm,0) -- ++(2mm,-8mm) -- ++(4mm,0);
+  \draw[c5, line width=1.3pt] (108mm,0) -- (118mm,0);
+  \draw[sLimit] (79mm,-20mm) -- (79mm,14mm); \node[anchor=south] at (79mm,14mm) {برنامه رایانه قطع شد};
+  \node[anchor=west, align=right] at (19mm,-11mm) {آماده‌سازی: یک لحظه ولتاژ کامل منفی}; \node[note] at (53mm,11mm) {اجرای خواسته‌شده}; \node at (100mm,11mm) {ادامه از حافظه};
+\end{tikzpicture}}
+\end{document}

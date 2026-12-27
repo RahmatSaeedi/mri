@@ -1,0 +1,12 @@
+x: without pre-emphasis missing after the ramp 1.02 %, 1 ms later 1.26 %, 20
+    ms 1.36 %; left over 1 ms after the pulse -0.11 %; area missing in the
+    flat top 316 mA s; extra current 17 A, extra voltage at the worst moment
+    24 V (largest anywhere 26 V)
+y: without pre-emphasis missing after the ramp 1.01 %, 1 ms later 1.25 %, 20
+    ms 1.36 %; left over 1 ms after the pulse -0.11 %; area missing in the
+    flat top 316 mA s; extra current 15 A, extra voltage at the worst moment
+    24 V (largest anywhere 27 V)
+z: without pre-emphasis missing after the ramp 0.44 %, 1 ms later 1.07 %, 20
+    ms 1.49 %; left over 1 ms after the pulse -0.45 %; area missing in the
+    flat top 304 mA s; extra current 18 A, extra voltage at the worst moment
+    16 V (largest anywhere 25 V)

@@ -1,0 +1,11 @@
+% Response of the averaging stage and of the whole chain.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=54mm, xmin=0, xmax=500, ymin=-120, ymax=5, xtick={0,100,200,300,400,500}, ytick={0,-40,-80,-120}, xlabel={فاصله از بسامد مرجع ($\mathrm{kHz}$)}, ylabel={پاسخ ($\mathrm{dB}$)}]
+    \addplot[s4] table[col sep=comma, x expr=\thisrow{f}*200, y=cic] {data/ch36-filter.csv};
+    \addplot[s1] table[col sep=comma, x expr=\thisrow{f}*200, y=all] {data/ch36-filter.csv};
+    \node[anchor=west] at (axis cs:215,-14) {نقطه‌چین: فیلتر $\mathrm{CIC}$}; \node[anchor=west] at (axis cs:215,-28) {خط پر: همراه فیلتر $\mathrm{FIR}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

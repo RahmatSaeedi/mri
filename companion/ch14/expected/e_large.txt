@@ -1,0 +1,15 @@
+ 10 deg: centre Fourier 0.175, Bloch 0.174; largest difference 0.001; width
+    Fourier 4.96, Bloch 4.96, (1-Mz)/2 3.86 mm
+ 30 deg: centre Fourier 0.524, Bloch 0.500; largest difference 0.024; width
+    Fourier 4.96, Bloch 5.02, (1-Mz)/2 3.84 mm
+ 60 deg: centre Fourier 1.047, Bloch 0.866; largest difference 0.181; width
+    Fourier 4.96, Bloch 5.18, (1-Mz)/2 3.80 mm
+ 90 deg: centre Fourier 1.571, Bloch 1.000; largest difference 0.571; width
+    Fourier 4.96, Bloch 5.50, (1-Mz)/2 3.74 mm
+180 deg: centre Fourier 3.142, Bloch 0.000; largest difference 3.142; width
+    Fourier 4.96, Bloch 0.00, (1-Mz)/2 3.32 mm
+  z 0.00 mm: sum of angles 180, inverted if they added 1.00, Bloch 1.00
+  z 1.00 mm: sum of angles 169, inverted if they added 0.99, Bloch 0.81
+  z 1.66 mm: sum of angles 143, inverted if they added 0.90, Bloch 0.50
+  z 2.50 mm: sum of angles 89, inverted if they added 0.49, Bloch 0.13
+  width if the angles added 4.96 mm

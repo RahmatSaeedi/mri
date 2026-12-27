@@ -1,0 +1,22 @@
+% Lines of equal field around the magnet, plane of the bore axis and B0.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[width=96mm, height=96mm, axis lines=left, axis line style={draw=cRule, -}, tick label style={font=\footnotesize, text=cMuted}, label style={font=\small, text=cInkB}, clip=false,
+      xmin=-1.4, xmax=1.4, ymin=-1.4, ymax=1.4, xtick={-1,-0.5,0,0.5,1}, ytick={-1,-0.5,0,0.5,1}, xlabel={در امتداد تونل ($\mathrm{m}$)}, ylabel={در راستای $B_0$ ($\mathrm{m}$)}]
+    \pgfplotsinvokeforeach{1,-1}{
+      \addplot[s4] table[col sep=comma, x expr={#1*\thisrow{all}*cos(\thisrow{a})}, y expr={\thisrow{all}*sin(\thisrow{a})}] {data/ch26-stray.csv};
+      \addplot[s4] table[col sep=comma, x expr={#1*\thisrow{all}*cos(\thisrow{a})}, y expr={-\thisrow{all}*sin(\thisrow{a})}] {data/ch26-stray.csv};
+      \addplot[s1] table[col sep=comma, x expr={#1*\thisrow{xz5}*cos(\thisrow{a})}, y expr={\thisrow{xz5}*sin(\thisrow{a})}] {data/ch26-stray.csv};
+      \addplot[s1] table[col sep=comma, x expr={#1*\thisrow{xz5}*cos(\thisrow{a})}, y expr={-\thisrow{xz5}*sin(\thisrow{a})}] {data/ch26-stray.csv};
+      \addplot[s5] table[col sep=comma, x expr={#1*\thisrow{xz9}*cos(\thisrow{a})}, y expr={\thisrow{xz9}*sin(\thisrow{a})}] {data/ch26-stray.csv};
+      \addplot[s5] table[col sep=comma, x expr={#1*\thisrow{xz9}*cos(\thisrow{a})}, y expr={-\thisrow{xz9}*sin(\thisrow{a})}] {data/ch26-stray.csv};}
+    \draw[draw=cInkB, fill=cFill, line width=0.6pt] (axis cs:-0.27,-0.23) rectangle (axis cs:0.27,0.23);
+    \node[text=cInk, font=\footnotesize] at (axis cs:0,0) {آهنربا};
+    \node[text=cInk, font=\footnotesize, anchor=south] at (axis cs:0,1.33) {۰٫۵ میلی‌تسلا، اگر همه مکعب‌ها هم‌جهت بودند};
+    \node[text=cInk, font=\footnotesize, anchor=south] at (axis cs:0,0.51) {۰٫۵ میلی‌تسلا};
+    \draw[cInkB, line width=0.4pt] (axis cs:0.35,-0.4) -- (axis cs:0.55,-0.72);
+    \node[text=cInk, font=\footnotesize, anchor=north] at (axis cs:0.6,-0.72) {۰٫۹ میلی‌تسلا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

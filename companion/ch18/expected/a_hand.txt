@@ -1,0 +1,14 @@
+two pixels: readings [5. 4.], x [4. 2.], U [[1.3333, -0.6667], [-0.6667,
+    1.3333]], noise [1.491 1.491], g [1.667 1.667]
+alike: readings [5.8 5.6], noise [7.08 7.08], g [9.53 9.53]; reading 1 wrong
+    by 0.1: [4.526 1.526]; two: [4.133 1.933]
+three pixels: readings [5. 7. 7.], x [4. 2. 6.], U [[1.5, -1.0, 0.5], [-1.0,
+    2.0, -1.0], [0.5, -1.0, 1.5]], noise [1.871 2.449 1.871], column lengths
+    [1.118  1.2247 1.118 ], g [2.092 3.    2.092]
+two with noise correlation 0.28: g [1.347 1.347], noise of the pixels [1.313
+    1.313], without whitening [1.313 1.313]
+alike with noise correlation 0.28: g [7.16 7.16], noise of the pixels [6.015
+    6.015], without whitening [6.015 6.015]
+third loop (1, 1) with twice the noise: weighted [1.477 1.477], unweighted
+    [1.511 1.511]
+two crossed uniform coils: singular values [2. 0.]

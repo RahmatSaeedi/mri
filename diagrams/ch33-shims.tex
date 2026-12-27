@@ -1,0 +1,8 @@
+% Three maps with the same mean: quadrature, pads, two channels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\f/\n/\m in {104/cp/{ربعی}/{0.43}, 52/pads/{بالشتک، $20\ \mathrm{mm}$}/{0.64}, 0/two/{دو کانال}/{0.61}} {
+    \node[inner sep=0] at (\x mm,0) {\includegraphics[width=47mm]{data/ch33-map-\f.png}}; \node at (\x mm,-19mm) {\n}; \node[text=cInkB] at (\x mm,-25mm) {کمترین: $\m$};}
+\end{tikzpicture}}
+\end{document}

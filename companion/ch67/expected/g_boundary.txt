@@ -1,0 +1,10 @@
+best n = 6.84
+n  1: tuning  96.0, contacts   0.0, sum  96.0
+n  2: tuning  48.0, contacts   2.1, sum  50.0
+n  4: tuning  24.0, contacts   6.2, sum  30.2
+n  7: tuning  13.7, contacts  12.3, sum  26.0
+n 12: tuning   8.0, contacts  22.6, sum  30.6
+n 24: tuning   4.0, contacts  47.2, sum  51.2
+contact 0.02 a year: best 15, 12.1 h; seven modules 16.2 h
+contact 0.1 a year: best 7, 26.0 h; seven modules 26.0 h
+contact 0.3 a year: best 4, 42.5 h; seven modules 50.6 h

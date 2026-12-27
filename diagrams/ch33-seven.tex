@@ -1,0 +1,16 @@
+% Head at 7 T: quadrature, and the most even static setting with a hole; one TEM rung.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0] at (92mm,0) {\includegraphics[height=38mm]{data/ch33-map-seven.png}}; \node at (92mm,-24mm) {ربعی}; \node[text=cInkB] at (92mm,-30mm) {ضریب تغییرات $0.28$};
+  \node[inner sep=0] at (54mm,0) {\includegraphics[height=38mm]{data/ch33-map-hole.png}}; \node at (54mm,-24mm) {هشت کانال}; \node[text=cInkB] at (54mm,-30mm) {ضریب تغییرات $0.15$};
+  \draw[cInkB, line width=0.4pt] (51.5mm,-0.5mm) -- (54mm,24mm) node[above] {نزدیک صفر};
+  \begin{scope}[shift={(0,-2mm)}]
+    \fill[cInkB!35] (-26mm,14mm) rectangle (26mm,15.5mm); \node at (0,20mm) {پوشش RF};
+    \draw[c2, line width=2pt] (-20mm,14mm) -- (-20mm,2mm) -- (-16mm,2mm) (-14mm,2mm) -- (-6mm,2mm) (-4mm,2mm) -- (4mm,2mm) (6mm,2mm) -- (14mm,2mm) (16mm,2mm) -- (20mm,2mm) -- (20mm,14mm);
+    \foreach \x in {-16,-14,-6,-4,4,6,14,16} \draw[cInk, line width=0.9pt] (\x mm,-1mm) -- (\x mm,5mm);
+    \draw[->, c2, line width=0.9pt] (-9mm,-3mm) -- (9mm,-3mm); \draw[->, c2, line width=0.9pt] (9mm,11mm) -- (-9mm,11mm);
+    \node at (0,-8mm) {نوار: جریان رفت}; \node[text=cInkB] at (0,-14mm) {برگشت در پوشش}; \node at (0,-22mm) {یک نوار و پوشش آن};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

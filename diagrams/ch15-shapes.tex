@@ -1,0 +1,22 @@
+% Triangle and trapezoid with peak, ramp and flat part.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (-4mm,0) -- (40mm,0) node[below, text=cInkB] {$t$};
+    \draw[c3, line width=1.4pt, fill=c3!18] (0,0) -- (15mm,18mm) -- (30mm,0);
+    \draw[cRule, densely dashed] (15mm,0) -- (15mm,18mm); \draw[cRule, densely dashed] (-4mm,18mm) -- (15mm,18mm); \node[anchor=east] at (-4mm,18mm) {$G_p$};
+    \draw[dimline] (0,-4mm) -- (15mm,-4mm); \draw[dimline] (15mm,-4mm) -- (30mm,-4mm);
+    \node[below] at (7.5mm,-4.5mm) {$G_p/S$}; \node[below] at (22.5mm,-4.5mm) {$G_p/S$};
+    \node at (15mm,5mm) {$A=G_p^2/S$};
+  \end{scope}
+  \begin{scope}[xshift=66mm]
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (-4mm,0) -- (72mm,0) node[below, text=cInkB] {$t$};
+    \draw[c3, line width=1.4pt, fill=c3!18] (0,0) -- (18mm,21.6mm) -- (44mm,21.6mm) -- (62mm,0);
+    \draw[cRule, densely dashed] (18mm,0) -- (18mm,21.6mm) (44mm,0) -- (44mm,21.6mm) (-4mm,21.6mm) -- (18mm,21.6mm); \node[anchor=east] at (-4mm,21.6mm) {$G_{\max}$};
+    \draw[dimline] (0,-4mm) -- (18mm,-4mm); \draw[dimline] (18mm,-4mm) -- (44mm,-4mm); \draw[dimline] (44mm,-4mm) -- (62mm,-4mm);
+    \node[below, align=center] at (9mm,-4.5mm) {بالاروی\\$G_{\max}/S$}; \node[below] at (31mm,-4.5mm) {بخش ثابت}; \node[below, align=center] at (53mm,-4.5mm) {پایین‌روی\\$G_{\max}/S$};
+    \node at (31mm,10mm) {$A$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

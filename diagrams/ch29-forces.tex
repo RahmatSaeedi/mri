@@ -1,0 +1,18 @@
+% Forces on the two halves of the x coil in the main field.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, fill=cFill] (-52mm,-11mm) rectangle (52mm,11mm);
+  \draw[cRule, dashed] (0,-16mm) -- (0,16mm);
+  \draw[cRule, dash dot] (-58mm,0) -- (58mm,0) node[right, text=cInkB] {$z$};
+  \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (13mm,-9mm) -- (13mm,9mm);
+  \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (36mm,9mm) -- (36mm,-9mm);
+  \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (-13mm,-9mm) -- (-13mm,9mm);
+  \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (-36mm,9mm) -- (-36mm,-9mm);
+  \node[note, anchor=south] at (13mm,11.5mm) {$87\ \mathrm{kN}$};
+  \node[note, anchor=north] at (36mm,-11.5mm) {$87\ \mathrm{kN}$};
+  \node[note, anchor=south] at (-13mm,11.5mm) {$87\ \mathrm{kN}$};
+  \node[note, anchor=north] at (-36mm,-11.5mm) {$87\ \mathrm{kN}$};
+  \draw[c1, line width=2pt, ->] (-12mm,-24mm) -- (12mm,-24mm) node[right, text=cInk] {$B_0$};
+\end{tikzpicture}}
+\end{document}

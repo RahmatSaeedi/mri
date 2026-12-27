@@ -1,0 +1,7 @@
+shielding coils together 1 mm along the axis: force 13.2 kN in the same
+    direction; sideways -6.6 kN (back)
+end-coil force on a steel tube 20 mm thick: area 616 cm2, 63 MPa, strain
+    3.17e-04; gap 147 mm shortens 0.047 mm
+both end coils 0.1 mm inwards: 30 ppm, orders 0..4 128 0 22 -0 -4
+uniform contraction 0.30 %: field at the same current +0.30 %, current down by
+    1.5 A

@@ -1,0 +1,11 @@
+half width 21.29 Hz of 2128874 Hz; T2' = 7.476 ms; T2* = 7.457 ms
+line width 1/(pi T2*) = 42.68 Hz
+  t =  10 ms: factor 2.616e-01, 1.512e-01 uV
+  t =  20 ms: factor 6.843e-02, 3.954e-02 uV
+  t =  40 ms: factor 4.683e-03, 2.706e-03 uV
+  t = 100 ms: factor 1.501e-06, 8.673e-07 uV
+  one tenth after 17.2 ms; turns of a +-half-width isochromat in 20 ms: 0.43
+sum of 20001 isochromats, 20 ms: 0.0685; formula 0.0684
+white matter 3 T: T2 70, T2* 46: T2' = 134 ms, half width 1.19 Hz = 0.009 ppm
+0.1 ppm at 3 T, T2 70: half width 12.77 Hz, T2' 12.46 ms, T2* 10.58 ms
+Gauss with s.d. 21.29 Hz: 5 ms 0.800, 20 ms 0.0279; Lorentz: 0.512, 0.0689

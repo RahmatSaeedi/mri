@@ -1,0 +1,10 @@
+the four steel screws farther from the middle, all distances scaled
+seat  136 mm from the middle:   862.6 ppm
+seat  204 mm from the middle:    44.1 ppm
+seat  272 mm from the middle:    10.6 ppm
+seat  340 mm from the middle:     3.8 ppm
+seat  408 mm from the middle:     1.7 ppm
+seat  476 mm from the middle:     0.9 ppm
+head 1.4, thread 1.2: 586 ppm; head 1.4, thread 1.05: 403
+head 1.6, thread 1.2: 730 ppm; head 1.6, thread 1.05: 550
+head 1.8, thread 1.2: 863 ppm; head 1.8, thread 1.05: 684

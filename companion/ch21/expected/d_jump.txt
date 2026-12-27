@@ -1,0 +1,22 @@
+B (T), Jc (A/mm2), Tc-T (K), limit of filament (um), shielded field at the
+    limit (T)
+  0.5: 13342 4.81 35 0.30
+  1: 9464 4.62 49 0.29
+  2: 6368 4.23 70 0.28
+  3: 4791 3.83 88 0.26
+  4: 3734 3.41 106 0.25
+  5: 2931 2.97 127 0.23
+  6: 2276 2.52 150 0.21
+  7: 1716 2.04 179 0.19
+  8: 1217 1.54 219 0.17
+heat capacity of NbTi at 4.2 K 4.85 kJ/(m3 K) = mJ/(cm3 K)
+same area: one core 823 um, or 188 filaments of 60 um
+  1.0 T, core: field difference 4.89 T, not fully penetrated
+  1.0 T, filament: Jc 9464, Tc 8.82 K, field difference 0.36 T, warm by 0.1 K
+    releases 731 J/m3, ratio 1.51; full jump 16.9 mJ/cm3, ends at 6.1 K
+  3.0 T, core: Jc 4791, Tc 8.03 K, field difference 2.48 T, warm by 0.1 K
+    releases 42511 J/m3, ratio 87.63; full jump 813.5 mJ/cm3, ends at 15.0 K
+  3.0 T, filament: Jc 4791, Tc 8.03 K, field difference 0.18 T, warm by 0.1 K
+    releases 226 J/m3, ratio 0.47; full jump 4.3 mJ/cm3, ends at 4.9 K
+round filament across the field: limit 1.55 times that of the slab: 0.5 T 55
+    um, 1 T 76 um, 3 T 136 um

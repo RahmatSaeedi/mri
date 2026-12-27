@@ -1,0 +1,12 @@
+% One step: turn, then relax.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t in {48/آغاز گام, 0/پس از چرخش, -48/پس از واهلش} {
+    \draw[cRule] (\x mm,0) circle (14mm); \draw[cRule] (\x mm,-16mm) -- (\x mm,16mm); \draw[cRule] (\x mm-15mm,0) -- (\x mm+16mm,0);
+    \node[anchor=south] at (\x mm,20mm) {\t}; \node[anchor=west, text=cInkB] at (\x mm+14mm,3mm) {$M_x$}; \node[anchor=west, text=cInkB] at (\x mm+0.5mm,15.5mm) {$M_y$};}
+  \draw[flow, draw=c2, line width=1.6pt] (48mm,0) -- ++(14mm,0);
+  \draw[flow, draw=c2, line width=1.6pt] (0,0) -- ++(0,-14mm); \draw[flow, draw=cInkB] (9mm,0) arc (0:-80:9mm);
+  \draw[flow, draw=c2, line width=1.6pt] (-48mm,0) -- ++(0,-9.4mm); \draw[c2, dashed] (-48mm,-9.4mm) -- (-48mm,-14mm);
+\end{tikzpicture}}
+\end{document}

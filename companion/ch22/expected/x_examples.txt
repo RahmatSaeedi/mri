@@ -1,0 +1,19 @@
+ex 1: solenoid 1.2 m, a = 0.55: c2 = -0.3127; pair u = 0.9: 1.0256; ratio
+    0.3049; B main 2.299 T
+ex 2: shield radius 0.75: ampere-turn ratio 0.538, central loss 0.476, wire
+    ratio 0.733
+ex 2: shield radius 0.95: ampere-turn ratio 0.335, central loss 0.262, wire
+    ratio 0.579
+ex 3: same coils at 1.5 T: 250 A, 2.76 MJ, L 88.4 H, peak 2.56 T
+same field shape with 1000 A conductor (half the turns): L 22.1 H
+exercise: 5 ppm at 3 T 639 Hz
+exercise: 7 T scaled 60.2 MJ, pressure 195 bar
+exercise: end coil hoop with J 150 A/mm2, 5 T, 0.5 m 375 MPa
+60 cm class, windings from 0.45 m: 7.13 MJ, 27.7 kA km, peak 4.55 T, 8.1 ppm
+ex 1: pair field 0.701 T needs 0.747 MA turns in each loop
+Helmholtz pair: 10 ppm sphere has radius 0.0497 a
+5.85 T (150 cm): load line 0.741, T_share 5.69 K, Ic 1259 A
+shield 10 % weak: moment 0.737 MA m2, 0.5 mT at 6.66 m by the dipole formula,
+    6.88 m by the program
+torque in 50 uT: 4.8 N m, without shield 248 N m
+end coil 1 mm outwards: linear term -422.2 ppm at 0.225 m

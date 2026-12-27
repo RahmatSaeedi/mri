@@ -1,0 +1,8 @@
+sheet resistance 0.493 mohm per square; trace 46 x 1 mm 22.7 mohm
+rise of a 1 mm trace, 0.06 A: IPC-2152 fit 0.0 K, IPC-2221 0.0 K
+rise of a 1 mm trace, 1 A: IPC-2152 fit 2.3 K, IPC-2221 1.4 K
+rise of a 1 mm trace, 2 A: IPC-2152 fit 9.2 K, IPC-2221 6.7 K
+rise of a 1 mm trace, 3 A: IPC-2152 fit 20.6 K, IPC-2221 16.7 K
+20 mm x 1 mm in the resonant loop of chapter 32: 9.85 mohm, SNR x 0.69
+20 mm x 5 mm in the resonant loop of chapter 32: 1.97 mohm, SNR x 0.90
+after matching, 50 ohm: loss 1.97 mdB

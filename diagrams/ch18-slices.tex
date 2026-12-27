@@ -1,0 +1,19 @@
+% Three slices together, without and with shifts; the same pixel column.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \X/\S/\T in {68/0/{بدون جابه‌جایی}, 0/1/{جابه‌جایی یک‌سوم میدان دید}} { \begin{scope}[shift={(\X mm,0)}]
+    \foreach \k/\C/\d in {0/c4/0, 1/c3/12, 2/c1/24} {
+      \draw[\C, line width=1pt] (\d mm+\k*4mm,0) rectangle (\d mm+\k*4mm+12mm,30mm);
+      \begin{scope} \clip (\d mm+\k*4mm,0) rectangle (\d mm+\k*4mm+12mm,30mm);
+        \pgfmathsetmacro{\q}{15+\S*10*\k}
+        \fill[\C!22] (\d mm+\k*4mm+6mm,\q mm) ellipse (4mm and 9.5mm);
+        \fill[\C!22] (\d mm+\k*4mm+6mm,\q mm-30mm) ellipse (4mm and 9.5mm);
+        \fill[\C] (\d mm+\k*4mm+6mm,\q mm) circle (1mm); \fill[\C] (\d mm+\k*4mm+6mm,\q mm-30mm) circle (1mm);
+      \end{scope} }
+    \draw[c5, dashed] (-2mm,15mm) -- (46mm,15mm);
+    \node at (22mm,35mm) {برش ۱\quad\ \,برش ۲\quad\ \,برش ۳};
+    \node at (22mm,-6mm) {\T};
+  \end{scope} }
+\end{tikzpicture}}
+\end{document}

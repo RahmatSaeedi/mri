@@ -1,0 +1,4 @@
+(6, 4): sum axis 7.071, difference axis 1.414; squares 52 = 52
+Fourier N = 4, F x for (6, 4, 6, 4): [10.+0.j -0.-0.j  2.-0.j  0.-0.j]
+phase coils: sigma (1.345, 1.345), worst error (0.105, 0.105)
+phase 30 deg: sigma (1.835, 0.501)

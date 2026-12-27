@@ -1,0 +1,15 @@
+side lobes 12.6% of the peak in voltage, 1.6% in power
+wanted: angle at the centre by area 90.0, Mxy 0.999, width 5.15 mm, outside 4
+    mm over inside 0.017, largest beyond 4 mm 0.019
+module at 2090 W, tail 0: angle at the centre by area 96.2, Mxy 0.997, width
+    5.35 mm, outside 4 mm over inside 0.121, largest beyond 4 mm 0.098
+module at 2090 W, tail 1: angle at the centre by area 101.0, Mxy 0.988, width
+    5.55 mm, outside 4 mm over inside 0.130, largest beyond 4 mm 0.124
+module at 1045 W, tail 0: angle at the centre by area 84.1, Mxy 0.991, width
+    5.50 mm, outside 4 mm over inside 0.080, largest beyond 4 mm 0.117
+module at 1045 W, tail 1: angle at the centre by area 88.0, Mxy 0.998, width
+    5.85 mm, outside 4 mm over inside 0.070, largest beyond 4 mm 0.161
+corrected to 0.6 dB and 6 deg: angle at the centre by area 89.9, Mxy 0.999,
+    width 5.20 mm, outside 4 mm over inside 0.020, largest beyond 4 mm 0.022
+set right at 12.07 uT = 2090 W: pulse of 4.03 uT (233 W) comes out 0.845
+    times, 120 deg becomes 101

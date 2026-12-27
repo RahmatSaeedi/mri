@@ -1,0 +1,8 @@
+ampere-turns of the coils 4.866 MA
+simple coil: formula 4.1274 T, program 4.1236 T, straight-wire formula by
+    mistake 2.8951 T; ampere-turns 4.7619 of 4.7619 MA
+lines through the coil edges: ampere-turns 4.866 MA, centre 2.999 T
+even lines, 4 cm: ampere-turns 3.657 MA, centre 2.436 T
+even lines, current of each coil against the right one, %: +15 -23 -6 +30
+radius of the centroid in place of the middle: Bz in the cells next to the
+    axis, error %: 9.4 1.1 0.3 0.1

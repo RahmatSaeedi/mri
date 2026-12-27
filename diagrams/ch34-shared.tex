@@ -1,0 +1,13 @@
+% Two loops over a conducting body: the same tissue currents reach both.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (-45mm,-34mm) rectangle (45mm,-8mm); \draw[c1!60] (-45mm,-8mm) -- (45mm,-8mm);
+  \draw[c2, line width=1.3pt] (-13mm,0) ellipse (19mm and 4mm); \draw[c4, line width=1.3pt] (13mm,2mm) ellipse (19mm and 4mm);
+  \draw[c2, densely dashed, line width=0.8pt, fill=c2, fill opacity=0.14] (-32mm,-8mm) .. controls (-34mm,-30mm) and (8mm,-30mm) .. (6mm,-8mm) -- cycle;
+  \draw[c4, densely dashed, line width=0.8pt, fill=c4, fill opacity=0.14] (-6mm,-8mm) .. controls (-8mm,-30mm) and (34mm,-30mm) .. (32mm,-8mm) -- cycle;
+  \draw[c5, line width=1pt, ->] (3mm,-13mm) arc (0:320:3mm and 1.6mm); \draw[c5, line width=1pt, ->] (-19mm,-15mm) arc (0:320:3mm and 1.6mm); \draw[c5, line width=1pt, ->] (25mm,-15mm) arc (0:320:3mm and 1.6mm);
+  \node[anchor=south] at (-22mm,5mm) {حلقه ۲}; \node[anchor=south] at (22mm,7mm) {حلقه ۱};
+  \node[anchor=north, align=center] at (0,-25.5mm) {نوفه این ناحیه به هر دو حلقه می‌رسد}; \draw[cInkB, line width=0.5pt] (0,-26mm) -- (0,-15.5mm);
+\end{tikzpicture}}
+\end{document}

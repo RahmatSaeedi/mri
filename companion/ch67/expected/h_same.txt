@@ -1,0 +1,6 @@
+chance that a second stage fails while the shelf is empty: 0.0082
+gain 1 %: 200 mm shows 2.0 mm; 0.2 %: 0.4 mm; limit 1.0 mm, u 0.15 mm: accept
+    to 0.7 mm
+swapped  : symmetric disk shows it False; with one mark True
+reversed : symmetric disk shows it False; with one mark True
+gain     : symmetric disk shows it True; with one mark True

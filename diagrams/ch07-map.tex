@@ -1,0 +1,23 @@
+% The experiment of the opening (large loops in series, same direction) and the three steps to the voltage.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {-15,15}{ \draw[c2, line width=1.5pt] (\x mm,0) ellipse (6mm and 22mm); \draw[-{Stealth[length=3mm]},c2,line width=1.5pt] (\x mm-6mm,-2mm) -- (\x mm-6mm,2.5mm); }
+  \draw[c2, line width=1.2pt] (-14.2mm,-21.8mm) -- (-14.2mm,-26mm) -- (14.2mm,-26mm) -- (14.2mm,-21.8mm);
+  \draw[c2, line width=1.2pt] (-15.8mm,-21.8mm) -- (-15.8mm,-34mm) -- (-4mm,-34mm) (4mm,-34mm) -- (15.8mm,-34mm) -- (15.8mm,-21.8mm);
+  \draw[c2, line width=1.2pt, fill=white] (0,-34mm) circle (4mm); \node at (0,-34mm) {$\sim$};
+  \draw[c4, line width=1.6pt] (0,0) ellipse (1.3mm and 3.2mm); \draw[c4, line width=1.1pt] (-0.4mm,-3.1mm) -- (-0.4mm,-13mm) (0.4mm,-3.1mm) -- (0.4mm,-13mm); \node at (0,-16mm) {$V=\,?$};
+  \node[anchor=west] at (6mm,-38.5mm) {$10\,\mathrm{mA}$};
+  \draw[dimline] (-15mm,26mm) -- (15mm,26mm) node[midway, above, text=cInkB] {$10\,\mathrm{cm}$};
+  \draw[dimline] (26mm,0) -- (26mm,22mm) node[midway, right, text=cInkB] {$10\,\mathrm{cm}$};
+  \draw[cRule, line width=0.4pt] (15mm,0) -- (27mm,0) (15mm,22mm) -- (27mm,22mm);
+  \begin{scope}[xshift=68mm]
+  \node[blk, minimum width=30mm, minimum height=9mm] (i) at (0,21mm) {جریان، $I$};
+  \node[blkB, minimum width=30mm, minimum height=9mm] (b) at (0,3mm) {میدان مغناطیسی، $B$};
+  \node[blkB, minimum width=30mm, minimum height=9mm] (f) at (0,-15mm) {شار مغناطیسی، $\Phi$};
+  \node[blkD, minimum width=30mm, minimum height=9mm] (v) at (0,-33mm) {ولتاژ، $V$};
+  \draw[flow] (i) -- (b); \draw[flow] (b) -- (f); \draw[flow] (f) -- (v);
+  \node[note,anchor=west] at (2mm,12mm) {بیو–ساوار، آمپر}; \node[note,anchor=west] at (2mm,-6mm) {مساحت}; \node[note,anchor=west] at (2mm,-24mm) {فارادی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

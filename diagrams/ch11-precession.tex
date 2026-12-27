@@ -1,0 +1,26 @@
+% Why the moment goes round the field: compass needle and proton.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % left: compass needle
+  \begin{scope}[xshift=-34mm]
+    \draw[-{Stealth[length=3mm]}, c1, line width=1.4pt] (-15mm,-12mm) -- (-15mm,18mm) node[above, text=cInk] {$B_0$};
+    \draw[cInkB, line width=0.6pt] (0,0) circle (0.8mm);
+    \draw[-{Stealth[length=3mm]}, cInk, line width=1.6pt] (0,0) -- (35:16mm);
+    \draw[-{Stealth[length=3mm]}, cMuted, line width=1pt, densely dashed] (0,0) -- (90:16mm);
+    \draw[-{Stealth[length=2mm]}, c2, line width=1pt] (38:19mm) arc (38:84:19mm);
+    \node[align=center] at (0,-19mm) {عقربه قطب‌نما: به سوی\\میدان می‌چرخد};
+  \end{scope}
+  % right: proton, oblique view (screen x = y - 0.45 x, screen y = z - 0.35 x), unit 20 mm
+  \begin{scope}[xshift=30mm, yshift=-10mm, x=20mm, y=20mm]
+    \draw[-{Stealth[length=3mm]}, c1, line width=1.4pt] (0,-0.15) -- (0,1.5) node[above, text=cInk] {$B_0$};
+    \draw[cInkB, line width=0.6pt, densely dashed] plot[domain=0:360, samples=90, variable=\t] ({0.75*sin(\t)-0.45*0.75*cos(\t)},{0.95-0.35*0.75*cos(\t)});
+    \draw[-{Stealth[length=2.4mm]}, cInkB, line width=1pt] plot[domain=20:-75, samples=40, variable=\t] ({0.75*sin(\t)-0.45*0.75*cos(\t)},{0.95-0.35*0.75*cos(\t)});
+    \draw[cRule, line width=0.5pt] (0,0) -- (-0.75,0.95);
+    \draw[-{Stealth[length=3mm]}, cInk, line width=1.6pt] (0,0) -- (0.75,0.95) node[right, text=cInk] {$\boldsymbol\mu$};
+    \draw[-{Stealth[length=2.6mm]}, c2, line width=1.4pt] (0.75,0.95) -- ++(-0.29,-0.226);
+    \node[anchor=west, align=right] at (0.72,0.45) {گشتاور نیرو:\\مماس بر دایره};
+    \node[align=center] at (0,-0.45) {گشتاور پروتون: به دور راستای\\میدان می‌چرخد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

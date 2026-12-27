@@ -1,0 +1,377 @@
+{
+  "preamp_input_limit": {
+    "value": 0.079,
+    "unit": "W",
+    "note": "absolute maximum CW input of one 3 T preamplifier, 19 dBm",
+    "tag": "document",
+    "source": "macom_maal011228",
+    "retrieved": "2026-12-24"
+  },
+  "switch_isolation_one_stage": {
+    "value": 35.37677038807288,
+    "unit": "dB",
+    "note": "quarter-wave line and one PIN diode, 0.30 ohm and 1 nH, 127.7 MHz",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "switch_isolation_two_stages": {
+    "value": 70.69859061969235,
+    "unit": "dB",
+    "note": "two such stages in a row, ideal lines; built switches reach less",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "diode_bias_current": {
+    "value": 0.1,
+    "unit": "A",
+    "note": "at which the data sheet gives 0.30 ohm; chapter 34 assumed the same",
+    "tag": "document",
+    "source": "macom_ma4p7435nm",
+    "retrieved": "2026-12-24"
+  },
+  "diode_switch_off_time": {
+    "value": [
+      1.334342517260549e-06,
+      9.704060527839233e-06
+    ],
+    "unit": "s",
+    "note": "trap and T/R diode, reverse current 1 A and 0.1 A",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "diode_switch_on_time": {
+    "value": 3.2236191301916644e-05,
+    "unit": "s",
+    "note": "constant 100 mA, 90 % of the stored charge",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "ring_down_clinic": {
+    "value": 3.116860321993937e-06,
+    "unit": "s",
+    "note": "3 T body coil loaded, 15 uT to the noise in 200 kHz",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "ring_down_bench": {
+    "value": 0.00012724868971903636,
+    "unit": "s",
+    "note": "bench coil, 20 uT to the noise in 20 kHz, no damping",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "switch_isolation_required": {
+    "value": 60.0,
+    "unit": "dB",
+    "note": "aim, measured, while sending: 52 dB for 12 kW per port, 58 dB with total reflection",
+    "tag": "assumed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "switch_power_rating": {
+    "value": 11976.0,
+    "unit": "W",
+    "note": "peak, one port of the amplifier that is ordered",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "limiter_place": {
+    "value": 0.25,
+    "unit": "wavelength",
+    "note": "crossed diodes one quarter wave before the 2.7 ohm input; directly at the input they allow 2.4 times the limit current",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "diode_lead_time": {
+    "value": 3.2236191301916644e-05,
+    "unit": "s",
+    "note": "direct current on before the pulse, no boost",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "unblank_lead_time": {
+    "value": 2e-05,
+    "unit": "s",
+    "note": "bench machine of the source",
+    "tag": "document",
+    "source": "devos2021portable",
+    "retrieved": "2026-12-24"
+  },
+  "sequence_order": {
+    "value": [
+      "diodes on",
+      "diode current checked",
+      "gain on",
+      "pulse",
+      "gain off",
+      "diodes off",
+      "receive"
+    ],
+    "unit": "",
+    "note": "protection order of one pulse",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "safe_state": {
+    "value": "gain off",
+    "unit": "",
+    "note": "also when the command, the link or the supply of the diodes is absent; diodes stay on while their supply lives",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "dead_time_clinic": {
+    "value": [
+      1.0549719304127219e-05,
+      3.4704060527839236e-05
+    ],
+    "unit": "s",
+    "note": "analogue circuit, without filter and without recovery of the preamplifier: fast and slow gate",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "dead_time_bench": {
+    "value": 0.00012724868971903636,
+    "unit": "s",
+    "note": "analogue circuit, coil ringing, no damping, without filter",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "first_clean_sample_clinic": {
+    "value": [
+      2.6529719304127217e-05,
+      5.0684060527839235e-05
+    ],
+    "unit": "s",
+    "note": "after the end of the pulse, filters of chapter 36 full: middle of the filter",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "first_clean_sample_bench": {
+    "value": 0.00028723268971903634,
+    "unit": "s",
+    "note": "the same, bench",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_blanking_needed": {
+    "value": true,
+    "unit": "",
+    "note": "off diodes are a few pF: about 43 dB at 2.129 MHz with 5 pF (assumed)",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_preamp_leak": {
+    "value": 0.004899999999999999,
+    "unit": "W",
+    "note": "largest power at a 50 ohm input behind the crossed diodes, 0.7 V",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_noise_on_calculated": {
+    "value": -93.21688212665005,
+    "unit": "dBm/Hz",
+    "note": "one port of 12 kW, noise figure 10 dB assumed, drive 0 dBm",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "isolation_needed_on_patent": {
+    "value": 110.43447308449376,
+    "unit": "dB",
+    "note": "amplifier to preamplifier while receiving, with the patent's noise limit",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_noise_on": {
+    "value": -80.0,
+    "unit": "dBm/Hz",
+    "note": "requirement named in a 1995 patent for 5 to 25 MHz, transmit gate open; no measurement",
+    "tag": "document",
+    "source": "us5477188",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_noise_blanked": {
+    "value": -154.0,
+    "unit": "dBm/Hz",
+    "note": "the same patent, 5 to 25 MHz, requirement, gate closed",
+    "tag": "document",
+    "source": "us5477188",
+    "retrieved": "2026-12-24"
+  },
+  "isolation_needed_on": {
+    "value": 97.21759095784371,
+    "unit": "dB",
+    "note": "amplifier to preamplifier while receiving, 1 % of the SNR lost, gain left on, calculated noise of one 12 kW port",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "isolation_needed_blanked": {
+    "value": 36.43447308449376,
+    "unit": "dB",
+    "note": "the same with the gain off, noise limit of the patent",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_line_inductance": {
+    "value": 3.7380075826914917e-06,
+    "unit": "H",
+    "note": "lumped quarter-wave line, 50 ohm, 2.129 MHz",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_line_capacitance": {
+    "value": 1.4952030330765966e-09,
+    "unit": "F",
+    "note": "each of its two capacitors",
+    "tag": "computed",
+    "source": "companion/ch35/switch.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_diode_knee": {
+    "value": 0.7,
+    "unit": "V",
+    "note": "crossed diodes of the passive bench switch",
+    "tag": "assumed",
+    "source": "A-604",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_peak_power": {
+    "value": 23951.214057417616,
+    "unit": "W",
+    "note": "3 T design on paper, both ports: twelve modules at their 1 dB point behind 0.2 dB of combiner",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_peak_power_per_port": {
+    "value": 11975.607028708808,
+    "unit": "W",
+    "note": "one port",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_need_15uT_poor_coil": {
+    "value": 23409.770054023775,
+    "unit": "W",
+    "note": "15 uT with the smallest value of chapter 33, muscle cylinder of 17 cm radius, not the largest body; 0.110 uT per root watt, 1 dB of cable",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "module_power": {
+    "value": 2090.0,
+    "unit": "W",
+    "note": "1 dB compression of one push-pull LDMOS transistor, 108 MHz, 65 V",
+    "tag": "document",
+    "source": "ampleon2022art2k0fe",
+    "retrieved": "2026-12-24"
+  },
+  "module_supply_voltage": {
+    "value": 65.0,
+    "unit": "V",
+    "note": "its supply",
+    "tag": "document",
+    "source": "ampleon2022art2k0fe",
+    "retrieved": "2026-12-24"
+  },
+  "module_storage_capacitance": {
+    "value": 0.06678273465712381,
+    "unit": "F",
+    "note": "falls 2 % in 2 ms at full power without recharge",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "mismatch_trip_time": {
+    "value": 0.0001,
+    "unit": "s",
+    "note": "length of one test at 65:1, 108 MHz, 2000 W: an upper bound, no promise; built trips aim at a few us",
+    "tag": "document",
+    "source": "ampleon2022art2k0fe",
+    "retrieved": "2026-12-24"
+  },
+  "reflection_trip": {
+    "value": 0.6,
+    "unit": "1",
+    "note": "amplitude at the amplifier: above the empty coil and below a break at the coil, 20 dB coupler, 1 dB cable; protects the amplifier only, not the patient",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "reflected_power_trip": {
+    "value": 3000.0,
+    "unit": "W",
+    "note": "second limit, one port of 12 kW: above what the coupler can show for the empty coil; protects the amplifier only",
+    "tag": "assumed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_range_15uT": {
+    "value": [
+      16000.0,
+      30000.0
+    ],
+    "unit": "W",
+    "note": "defensible range of the peak power for 15 uT, both ports; 24 kW is a middle value, no worst case",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "amplifier_b1_at_full_power": {
+    "value": [
+      2.1241466010997324e-05,
+      1.5172475722140945e-05
+    ],
+    "unit": "T",
+    "note": "what a false command can send: efficiency 0.154 and 0.110 uT per root watt",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "coupler_directivity": {
+    "value": 20.0,
+    "unit": "dB",
+    "note": "of the example",
+    "tag": "assumed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "coupler_error": {
+    "value": 0.1,
+    "unit": "1",
+    "note": "leak in amplitude of a 20 dB coupler",
+    "tag": "computed",
+    "source": "companion/ch35/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "gate_time": {
+    "value": 2.5e-05,
+    "unit": "s",
+    "note": "rise or fall, 10 to 90 %, upper limit in a 1995 patent for 5 to 25 MHz; 0.8 us reported for one product",
+    "tag": "document",
+    "source": "us5477188",
+    "retrieved": "2026-12-24"
+  }
+}

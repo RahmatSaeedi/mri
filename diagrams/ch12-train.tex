@@ -1,0 +1,14 @@
+% Echo amplitudes of two trains of 171 degree pulses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=50mm, xmin=0, xmax=25, ymin=0, ymax=1.08, xtick={0,5,10,15,20}, ytick={0,0.5,1},
+      xlabel={شماره اکو (هر ۱۰ میلی‌ثانیه یک اکو)}, ylabel={دامنه اکو، نسبی}]
+    \addplot[sLimit] table[col sep=comma, x=n, y=t2] {data/ch12-train.csv};
+    \addplot[c3, only marks, mark=*, mark size=1.5pt] table[col sep=comma, x=n, y=mg] {data/ch12-train.csv};
+    \addplot[c5, only marks, mark=square*, mark size=1.5pt] table[col sep=comma, x=n, y=cp] {data/ch12-train.csv};
+    \node[anchor=north, text=cInk] at (axis cs:13,0.9) {CPMG و منحنی $e^{-t/T_2}$};
+    \node[anchor=west, text=cInk] at (axis cs:8.6,0.55) {CP};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

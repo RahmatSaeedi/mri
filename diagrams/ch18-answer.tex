@@ -1,0 +1,16 @@
+% Time line of the old and the new protocol.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=.2mm]
+  \def\bar#1#2#3#4#5{\draw[fill=#4!25, draw=#4] (#1,#3) rectangle (#2,#3+8mm); \node at ({(#1+#2)/2},#3+4mm) {#5};}
+  \bar{0}{276}{18mm}{c4}{MPRAGE} \bar{276}{402}{18mm}{c3}{FLAIR} \bar{402}{458}{18mm}{c1}{$T_2$} \bar{458}{592}{18mm}{c2}{اکوی گرادیانی}
+  \draw[fill=cInkB] (0,3mm) rectangle (4,11mm);
+  \bar{4}{101}{3mm}{c4}{MPRAGE} \bar{101}{146}{3mm}{c3}{\footnotesize FLAIR} \bar{146}{166}{3mm}{c1}{\footnotesize$T_2$} \bar{166}{211}{3mm}{c2}{}
+  \node[anchor=west] at (214,7mm) {اکوی گرادیانی};
+  \node[anchor=east] at (-6,22mm) {پیشین}; \node[anchor=east] at (-6,7mm) {تازه};
+  \draw[c5, dashed, line width=1pt] (180,-1mm) -- (180,31mm) node[above, text=cInk] {بیمار حرکت می‌کند};
+  \draw[->, cInkB] (0,0) -- (620,0) node[below left=1mm and 0mm, text=cInk] {};
+  \foreach \t in {0,100,...,600} \draw[cInkB] (\t,0) -- (\t,-1.2mm) node[below, text=cInk] {$\t$};
+  \node at (300,-9mm) {زمان ($\mathrm{s}$)};
+\end{tikzpicture}}
+\end{document}

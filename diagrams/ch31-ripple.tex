@@ -1,0 +1,27 @@
+% Voltage and ripple for three ways of switching.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(94mm,30mm)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-3, ymax=3, xtick={0,32,64}, xticklabels={},  clip=true]
+    \addplot[s5, solid, line width=.7pt] table[col sep=comma,x=t,y=v2] {data/ch31-ripple.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(94mm,0)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-60, ymax=60, xtick={0,32,64}, xlabel={زمان (میکروثانیه)},  clip=true]
+    \addplot[s5, solid] table[col sep=comma,x=t,y=i2] {data/ch31-ripple.csv};
+  \end{axis}
+  \node[align=center] at (112mm,-19mm) {دو نیم‌پل با هم};
+  \begin{axis}[bookplot, at={(47mm,30mm)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-3, ymax=3, xtick={0,32,64}, xticklabels={},  clip=true]
+    \addplot[s1, solid, line width=.7pt] table[col sep=comma,x=t,y=vh] {data/ch31-ripple.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(47mm,0)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-60, ymax=60, xtick={0,32,64}, xlabel={زمان (میکروثانیه)},  clip=true]
+    \addplot[s1, solid] table[col sep=comma,x=t,y=ih] {data/ch31-ripple.csv};
+  \end{axis}
+  \node[align=center] at (65mm,-19mm) {دو نیم‌پل به نوبت};
+  \begin{axis}[bookplot, at={(0mm,30mm)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-3, ymax=3, xtick={0,32,64}, xticklabels={}, ylabel={ولتاژ (کیلوولت)}, clip=true]
+    \addplot[s3, solid, line width=.7pt] table[col sep=comma,x=t,y=v4] {data/ch31-ripple.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,0)}, width=48mm, height=36mm, xmin=0, xmax=64, ymin=-60, ymax=60, xtick={0,32,64}, xlabel={زمان (میکروثانیه)}, ylabel={تموج (آمپر)}, clip=true]
+    \addplot[s3, solid] table[col sep=comma,x=t,y=i4] {data/ch31-ripple.csv};
+  \end{axis}
+  \node[align=center] at (18mm,-19mm) {دو پل به نوبت};
+\end{tikzpicture}}
+\end{document}

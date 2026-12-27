@@ -1,0 +1,27 @@
+map of 120 points, noise 200 ppm; moments free, no limits, no rounding
+
+weight   left at the    left at points   true peak to    total moment
+beta     points used    held out (ppm)   peak (ppm)      (6 mm cubes)
+    1          121             373            1089           6452
+    2          133             333            1022           3469
+    5          150             299            1017           1534
+   10          164             280             945            792
+   20          178             267             886            413
+   50          197             258             860            204
+  100          214             263             901            141
+  200          238             280            1075            106
+  500          320             364            1441             72
+
+held-out points choose beta = 50
+
+exact map, unlimited moments: what each further step costs
+beta   true peak to peak (ppm)   total moment (6 mm cubes)   mass (g)
+ 300             891                          113                184
+ 150             695                          154                249
+  80             579                          207                335
+  40             466                          287                465
+  20             401                          401                650
+  10             359                          554                898
+   5             326                          791               1281
+   2             309                         1268               2054
+   1             305                         1644               2663

@@ -1,0 +1,11 @@
+- {id: ch13-b1, kind: bullet, text: "Derive the MR signal equation and the k-space formalism rigorously.", sections: [sec-ch13-a-sum, sec-ch13-b-gradient, sec-ch13-c-equation, sec-ch13-derivations]}
+- {id: ch13-b2, kind: bullet, text: "Show how gradients move through k-space.", sections: [sec-ch13-d-journey, sec-ch13-f-second, sec-ch13-j-coverage]}
+- {id: ch13-x1, kind: audit, text: "Old chapter: Faraday, reciprocity, slowly varying envelope, only transverse magnetization", sections: [sec-ch13-a-sum, sec-ch13-derivations]}
+- {id: ch13-x2, kind: audit, text: "Old chapter: decay and off-resonance in the signal equation", sections: [sec-ch13-c-equation]}
+- {id: ch13-x3, kind: audit, text: "Old chapter: position, speed, acceleration in k; first moment and flow", sections: [sec-ch13-d-journey, sec-ch13-exercises]}
+- {id: ch13-x4, kind: audit, text: "Old chapter: field of view, pixel, readout design, oversampling, bandwidth", sections: [sec-ch13-e-readout, sec-ch13-i-bandwidth, sec-ch13-examples]}
+- {id: ch13-x5, kind: audit, text: "Old chapter: phase encoding and scan time", sections: [sec-ch13-f-second]}
+- {id: ch13-x6, kind: audit, text: "Old chapter: centre and periphery, Hermitian symmetry, partial Fourier", sections: [sec-ch13-g-regions, sec-ch13-h-hermitian]}
+- {id: ch13-x7, kind: audit, text: "Old chapter: Cartesian, EPI, radial, spiral; radial Nyquist; golden angle", sections: [sec-ch13-j-coverage, sec-ch13-derivations]}
+- {id: ch13-x9, kind: audit, text: "Old chapter: image by the inverse transform of the data", sections: [sec-ch13-f-second]}
+- {id: ch13-x8, kind: audit, text: "Old chapter: projection-slice theorem", sections: [sec-ch13-derivations]}

@@ -1,0 +1,11 @@
+- {id: ch35-b1, kind: bullet, text: "Design kW-class RF power amplifiers, directional couplers, and the T/R switch.", sections: [sec-ch35-a-quarter, sec-ch35-b-bias, sec-ch35-c-bench, sec-ch35-f-transistor, sec-ch35-g-shape, sec-ch35-h-heat, sec-ch35-i-reflect, sec-ch35-j-size]}
+- {id: ch35-b2, kind: bullet, text: "Handle blanking and protection.", sections: [sec-ch35-d-wait, sec-ch35-e-silence, sec-ch35-i-reflect, sec-ch35-j-size]}
+- {id: ch35-x1, kind: audit, text: "Old chapter: peak and mean power budget, specification table", sections: [sec-ch35-j-size, sec-ch35-h-heat]}
+- {id: ch35-x2, kind: audit, text: "Old chapter: classes, conduction angle, LDMOS stage", sections: [sec-ch35-f-transistor, sec-ch35-derivations]}
+- {id: ch35-x3, kind: audit, text: "Old chapter: pulsed thermal model, droop", sections: [sec-ch35-h-heat]}
+- {id: ch35-x4, kind: audit, text: "Old chapter: compression, intermodulation, predistortion, Cartesian feedback", sections: [sec-ch35-g-shape]}
+- {id: ch35-x5, kind: audit, text: "Old chapter: combiners", sections: [sec-ch35-f-transistor, sec-ch35-derivations]}
+- {id: ch35-x6, kind: audit, text: "Old chapter: directional coupler, directivity, VSWR protection", sections: [sec-ch35-i-reflect, sec-ch35-derivations]}
+- {id: ch35-x7, kind: audit, text: "Old chapter: quarter-wave switch, isolation, insertion loss, PIN bias, time budget", sections: [sec-ch35-a-quarter, sec-ch35-b-bias, sec-ch35-d-wait]}
+- {id: ch35-x8, kind: audit, text: "Old chapter: blanking and synchronisation", sections: [sec-ch35-e-silence]}
+- {id: ch35-x9, kind: audit, text: "Old chapter: GaN, near-coil amplifiers, low field", sections: [sec-ch35-k-oncoil, sec-ch35-c-bench]}

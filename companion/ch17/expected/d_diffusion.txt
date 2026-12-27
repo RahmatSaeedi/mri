@@ -1,0 +1,29 @@
+b(40 mT/m, 20, 30) = 1069; root mean square displacement in 30 ms at 0.70: 6.5
+    um, free water 37 C 13.4 um
+b   ln S   S   ADC from b=0
+  500   -0.3777  0.6855   0.755
+ 1000   -0.7006  0.4963   0.701
+ 1500   -0.9690  0.3795   0.646
+ 2000   -1.1826  0.3065   0.591
+ 3000   -1.4459  0.2355   0.482
+solve: D 0.810  K 1.000
+turning point of the parabola b = 3/(DK) = 3704
+K 0.7: D 0.769, ADC(2000) 0.631
+K 1.0: D 0.809, ADC(2000) 0.591
+K 1.3: D 0.860, ADC(2000) 0.540
+best bD 1.109 -> b 1584 at 0.70; relative error at SNR0 30: b=200 36.3 %,
+    b=1000 10.7 %, best 9.6 %, 3000 13.1 %
+clinical SNR0 5 (not averaged), b=3000, D=0.70 without kurtosis: magnitude
+    bias ADC 0.439
+noise alone, D 0.70, no kurtosis, magnitude images: SNR0 6: b=1000 0.657,
+    b=2000 0.593; SNR0 20: b=1000 0.696, b=2000 0.690
+TE for the pair with 500 mT/m instead of 40: b=2000 with delta: 
+  G 40 mT/m, gap 10 ms: delta 25.4 ms, TE at least 61 ms, share left with T2
+    70: 0.42
+  G 80 mT/m, gap 10 ms: delta 14.8 ms, TE at least 40 ms, share left with T2
+    70: 0.57
+  G 200 mT/m, gap 10 ms: delta 6.9 ms, TE at least 24 ms, share left with T2
+    70: 0.71
+  G 500 mT/m, gap 10 ms: delta 3.0 ms, TE at least 16 ms, share left with T2
+    70: 0.79
+ice water 1.10: b=1000 S 0.333, b=2000 S 0.111

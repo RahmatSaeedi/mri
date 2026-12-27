@@ -1,0 +1,82 @@
+{
+  "clinic_excitation_duration": {
+    "value": 0.002,
+    "unit": "s",
+    "note": "90 degree SLR pulse of the clinical design, 5 mm, 9.4 mT/m",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_excitation_peak": {
+    "value": 1.2069864542770416e-05,
+    "unit": "T",
+    "note": "its largest B1",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_excitation_energy": {
+    "value": 62.080745299852616,
+    "unit": "uT^2 ms",
+    "note": "its integral of B1^2",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_refocusing_duration": {
+    "value": 0.004,
+    "unit": "s",
+    "note": "120 degree SLR pulse with VERSE, 5 mm",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_refocusing_peak_verse": {
+    "value": 4.025724846591305e-06,
+    "unit": "T",
+    "note": "its largest B1",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_transmit_share": {
+    "value": 0.33,
+    "unit": "1",
+    "note": "share of time with RF on: 20 slices, 1 + 16 pulses, TR 4 s",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_slice_pulse_duration": {
+    "value": 0.0018789276136713573,
+    "unit": "s",
+    "note": "90 degree SLR pulse for 5 mm at 10 mT/m, time-bandwidth product 4",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_slice_pulse_peak": {
+    "value": 1.2847609939785101e-05,
+    "unit": "T",
+    "note": "its largest B1",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_refocusing_energy_verse": {
+    "value": 37.57975392553659,
+    "unit": "uT^2 ms",
+    "note": "120 degrees, 5 mm, 4 ms, VERSE below 7 mT/m",
+    "tag": "computed",
+    "source": "companion/ch14/pulses.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_b1rms_criterion": {
+    "value": 2e-06,
+    "unit": "T",
+    "note": "design criterion of this book, no limit of the body: at 3 T two simulated bodies reach a whole-body, head or partial-body SAR limit of the normal mode at this B1+rms or above; no implant, no local burn",
+    "tag": "document",
+    "source": "Yao et al. 2021 (yao2021induced)",
+    "retrieved": "2026-12-24"
+  }
+}

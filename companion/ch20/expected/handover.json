@@ -1,0 +1,74 @@
+{
+  "clinical_required_field": {
+    "value": 3.0,
+    "unit": "T",
+    "note": "central field asked for",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_required_deviation": {
+    "value": 10.0,
+    "unit": "ppm",
+    "note": "largest peak-to-peak deviation on the 45 cm sphere",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_required_drift": {
+    "value": 0.1,
+    "unit": "ppm/h",
+    "note": "largest drift of the closed magnet",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_patient_bore": {
+    "value": 0.7,
+    "unit": "m",
+    "note": "diameter free for the patient",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_lift_distance": {
+    "value": 15.0,
+    "unit": "m",
+    "note": "smallest distance of a lift from the centre, worst case, before the site is measured",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_required_deviation_40cm": {
+    "value": 3.4,
+    "unit": "ppm",
+    "note": "largest peak-to-peak deviation on the 40 cm sphere, for fat suppression",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "bench_required_deviation": {
+    "value": 1600.0,
+    "unit": "ppm",
+    "note": "largest peak-to-peak deviation on the 20 cm sphere, for a readout gradient of 10 mT/m",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "bench_readout_gradient": {
+    "value": 0.01,
+    "unit": "T/m",
+    "note": "readout gradient on which both bench limits rest",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  },
+  "bench_required_temperature_drift": {
+    "value": 0.3,
+    "unit": "K",
+    "note": "largest change of magnet temperature between two frequency updates, for a readout gradient of 10 mT/m",
+    "tag": "assumed",
+    "source": "requirement chosen in Ch 20",
+    "retrieved": "2026-12-24"
+  }
+}

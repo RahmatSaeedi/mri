@@ -1,0 +1,7 @@
+Hann 180, 1.88 ms: peak 24.7 uT, width of |b|^2 3.32 mm, energy 228
+SLR 180, 1.88 ms: peak 41.4 uT, width of |b|^2 4.76 mm, energy 432
+bench: at 20 uT at least 3.89 ms, band 1027 Hz, G 4.83 mT/m, fat shift 2.11 mm
+clinic: at 15 uT at least 5.19 ms, band 770 Hz, G 3.62 mT/m, fat shift 2.82 mm
+errors 0.1% inside, 1.0% outside: peak 47.2 uT, shortest at 15 uT 5.92 ms
+errors 5.0% inside, 1.0% outside: peak 35.1 uT, shortest at 15 uT 4.40 ms
+errors 1.0% inside, 0.1% outside: peak 36.9 uT, shortest at 15 uT 4.62 ms

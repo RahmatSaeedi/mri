@@ -1,0 +1,7 @@
+P = 1.7435e-07; populations 1/2 +- 8.717e-08
+after 90: populations 0.5000000000 0.5000000000, coherence down-up
+    0.000e+00+8.718e-08j
+vector / P = [0. 1. 0.]
+3 T, 30 degrees: rho_uu - 1/2 = 4.281e-06, rho_du = 0.000e+00+2.472e-06j
+purity - 1/2 = 1.52e-14
+scatter of the sum over the ball, part of the signal: 1.08e-05

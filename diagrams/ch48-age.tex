@@ -1,0 +1,36 @@
+% Chapter 48: five steps of one image, scene and graphics processor
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \filldraw[draw=c3, fill=c3!35, line width=.5pt] (0.00mm,20mm) rectangle (25.40mm,28mm);
+  \node[font=\footnotesize] at (12.70mm,24.0mm) {$254$};
+  \filldraw[draw=c1, fill=c1!35, line width=.5pt] (25.40mm,20mm) rectangle (32.11mm,28mm);
+  \filldraw[draw=c4, fill=c4!60, line width=.5pt] (32.11mm,20mm) rectangle (65.57mm,28mm);
+  \node[font=\footnotesize] at (48.84mm,24.0mm) {$335$};
+  \filldraw[draw=c2, fill=c2!60, line width=.5pt] (65.57mm,20mm) rectangle (66.52mm,28mm);
+  \filldraw[draw=cInkB, fill=cInkB!12, line width=.5pt] (66.52mm,20mm) rectangle (117.72mm,28mm);
+  \node[font=\footnotesize] at (92.12mm,24.0mm) {$512$};
+  \filldraw[draw=c3, fill=c3!35, line width=.5pt] (0.00mm,0mm) rectangle (25.40mm,8mm);
+  \node[font=\footnotesize] at (12.70mm,4.0mm) {$254$};
+  \filldraw[draw=c1, fill=c1!35, line width=.5pt] (25.40mm,0mm) rectangle (32.11mm,8mm);
+  \filldraw[draw=c4, fill=c4!60, line width=.5pt] (32.11mm,0mm) rectangle (34.11mm,8mm);
+  \filldraw[draw=c2, fill=c2!60, line width=.5pt] (34.11mm,0mm) rectangle (34.88mm,8mm);
+  \filldraw[draw=cInkB, fill=cInkB!12, line width=.5pt] (34.88mm,0mm) rectangle (86.08mm,8mm);
+  \node[font=\footnotesize] at (60.48mm,4.0mm) {$512$};
+  \draw[draw=cRule, line width=.6pt] (0,-3mm) -- (120.0mm,-3mm);
+  \draw[draw=cRule] (0.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (0.00mm,-7.5mm) {$0$};
+  \draw[draw=cRule] (20.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (20.00mm,-7.5mm) {$200$};
+  \draw[draw=cRule] (40.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (40.00mm,-7.5mm) {$400$};
+  \draw[draw=cRule] (60.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (60.00mm,-7.5mm) {$600$};
+  \draw[draw=cRule] (80.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (80.00mm,-7.5mm) {$800$};
+  \draw[draw=cRule] (100.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (100.00mm,-7.5mm) {$1000$};
+  \draw[draw=cRule] (120.00mm,-3mm) -- +(0,-1.5mm); \node[note] at (120.00mm,-7.5mm) {$1200$};
+  \node[note] at (60mm,-13mm) {زمان پس از ثبت سطر میانی (میلی‌ثانیه)};
+  \node[anchor=west] at (0,31.5mm) {برنامه نخست}; \node[anchor=west] at (0,11.5mm) {محاسبه روی پردازنده گرافیکی};
+  \filldraw[draw=c3, fill=c3!35] (104mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (109.5mm,-20mm) {بقیه ثبت};
+  \filldraw[draw=c1, fill=c1!35] (78mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (83.5mm,-20mm) {کابل};
+  \filldraw[draw=c4, fill=c4!60] (52mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (57.5mm,-20mm) {محاسبه};
+  \filldraw[draw=c2, fill=c2!60] (26mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (31.5mm,-20mm) {صفحه نمایش};
+  \filldraw[draw=cInkB, fill=cInkB!12] (0mm,-22mm) rectangle +(5mm,4mm); \node[anchor=west, font=\footnotesize] at (5.5mm,-20mm) {تا تصویر بعد};
+\end{tikzpicture}}
+\end{document}

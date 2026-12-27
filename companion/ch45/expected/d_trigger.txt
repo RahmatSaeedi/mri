@@ -1,0 +1,12 @@
+triggered vessel: every line 1.55 except the wrong ones 0.45; copies relative
+    to the vessel's mean signal
+  0 wrong of 128: centre 1.550, others rms 0.0000 (formula 0.0000), usual
+    largest 0.000
+  1 wrong of 128: centre 1.541, others rms 0.0086 (formula 0.0086), usual
+    largest 0.009
+  6 wrong of 128: centre 1.498, others rms 0.0206 (formula 0.0206), usual
+    largest 0.042
+  13 wrong of 128: centre 1.438, others rms 0.0295 (formula 0.0295), usual
+    largest 0.063
+  32 wrong of 128: centre 1.275, others rms 0.0423 (formula 0.0423), usual
+    largest 0.092

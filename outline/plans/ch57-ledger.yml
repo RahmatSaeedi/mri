@@ -1,0 +1,8 @@
+- {id: A-1140, chapter: 57, date: "2026-12-24", text: "Opening question: every image is simulated. Signal 1000, noise 10 in each part, one factor per image with standard deviation 1.73 % on signal and noise together (like a receiver gain), independent from image to image. The series shown is the one of 200 nearest to the medians of four results (seed 145)."}
+- {id: A-1141, chapter: 57, date: "2026-12-24", text: "The demand SNR at least 80, for following a signal from image to image, is a demand of the group in the story, not of a standard."}
+- {id: A-1142, chapter: 57, date: "2026-12-24", text: "Leads and contacts of 0.200 ohm and scatter of 0.003 ohm in the resistance example are assumed."}
+- {id: A-1143, chapter: 57, date: "2026-12-24", text: "Power example: oscilloscope error within 2 %, resistor within 1 %, scatter 0.5 %, all assumed; limits taken as uniform."}
+- {id: A-1144, chapter: 57, date: "2026-12-24", text: "Probe of 12 pF, two equal probes, and an oscilloscope with a one-pole response are assumed; velocity in the cable 0.66 of light."}
+- {id: A-1145, chapter: 57, date: "2026-12-24", text: "Errors of the network analyser (0.05, 0.9, 0.1) are real numbers chosen for hand calculation; true ones are complex and change with frequency."}
+- {id: A-1146, chapter: 57, date: "2026-12-24", text: "T1 of pure water 2.5 s and T1 wanted 300 ms in the phantom example; viscosity 1.0e-6 and thermal diffusivity 1.43e-7 m2/s, water still, no convection."}
+- {id: A-1147, chapter: 57, date: "2026-12-24", text: "The new series on which the reference tube is accepted is the next seed (146), not selected."}

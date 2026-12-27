@@ -1,0 +1,27 @@
+% The birdcage in perspective: rung currents, ring currents, capacitors.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x={(1mm,0mm)}, y={(0.30mm,0.36mm)}, z={(0mm,1mm)}]
+  \def\rad{30}\def\hgt{42}
+  \pgfmathsetmacro{\stp}{22.5}
+  \foreach \k in {0,...,8} {\pgfmathsetmacro{\p}{\stp*\k}\pgfmathsetmacro{\w}{0.5+2.2*abs(cos(\p))}
+    \draw[c2!45, line width=\w pt] ({\rad*cos(\p)},{\rad*sin(\p)},0) -- ({\rad*cos(\p)},{\rad*sin(\p)},\hgt);}
+  \foreach \h in {0,\hgt} \draw[c2!45, line width=1.6pt] plot[domain=0:180, samples=60] ({\rad*cos(\x)},{\rad*sin(\x)},\h);
+  \foreach \u in {-14,0,14} \draw[->, c2, line width=1.1pt] (\u,18,21) -- (\u,-18,21);
+  
+  \draw[cRule, densely dashed] (0,0,-8) -- (0,0,58) node[above, text=cInkB] {محور $z$};
+  \foreach \k in {9,...,15} {\pgfmathsetmacro{\p}{\stp*\k}\pgfmathsetmacro{\w}{0.5+2.2*abs(cos(\p))}
+    \draw[c2, line width=\w pt] ({\rad*cos(\p)},{\rad*sin(\p)},0) -- ({\rad*cos(\p)},{\rad*sin(\p)},\hgt);}
+  \draw[c2, line width=2.7pt] (\rad,0,0) -- (\rad,0,\hgt) (-\rad,0,0) -- (-\rad,0,\hgt);
+  \foreach \h in {0,\hgt} \draw[c2, line width=1.6pt] plot[domain=180:360, samples=60] ({\rad*cos(\x)},{\rad*sin(\x)},\h);
+  \node[fill=white, inner sep=0.7mm] at (11.9,0,9) {$\mathbf B_1$};
+  \foreach \h in {0,\hgt} \foreach \k in {8,...,15} {\pgfmathsetmacro{\p}{\stp*(\k+0.5)}
+    \fill[white] ({\rad*cos(\p)},{\rad*sin(\p)},\h) circle (1.1mm); \draw[cInk, line width=0.7pt] ({\rad*cos(\p)-0.55},{\rad*sin(\p)},\h-1.7) -- ++(0,0,3.4) ({\rad*cos(\p)+0.55},{\rad*sin(\p)},\h-1.7) -- ++(0,0,3.4);}
+  \draw[->, cInk, line width=0.9pt] (\rad+4,0,12) -- (\rad+4,0,30); \draw[->, cInk, line width=0.9pt] (-\rad-4,0,30) -- (-\rad-4,0,12);
+  \draw[->, cInk, line width=0.9pt] plot[domain=300:240, samples=20] ({(\rad+5)*cos(\x)},{(\rad+5)*sin(\x)},\hgt-1);
+  \draw[->, cInk, line width=0.9pt] plot[domain=240:300, samples=20] ({(\rad+8)*cos(\x)},{(\rad+8)*sin(\x)},-1);
+  \node[anchor=west, align=right] at (\rad+7,0,21) {میله با بیشترین جریان\\$I_0=1$};
+  \node[anchor=east, align=right] at (-\rad-6,0,21) {جریان مخالف\\$-1$};
+  \draw[cInkB, line width=0.4pt] ({\rad*cos(270)},{\rad*sin(270)},\hgt) -- (30,30,\hgt+4) node[anchor=west, align=right] {حلقه انتهایی: بیشترین جریان آن\\در $90$ درجه از میله پرجریان است};
+\end{tikzpicture}}
+\end{document}

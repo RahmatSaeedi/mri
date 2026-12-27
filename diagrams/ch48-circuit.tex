@@ -1,0 +1,13 @@
+% Chapter 48: weighted sum, one receiver per tick
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=20mm] (a) at (110mm,10mm) {نمونه\\گیرنده $c$}; \node[blk, minimum width=20mm] (w) at (110mm,-10mm) {وزن\\گیرنده $c$};
+  \node[blkD, minimum width=22mm, minimum height=16mm] (m) at (78mm,0) {ضرب مختلط\\{\footnotesize\color{cInkB}۴ ضرب‌کننده}}; \node[draw=cInk, fill=cInk!15, minimum width=4mm, minimum height=20mm] (r) at (60mm,0) {};
+  \node[blkD, minimum width=14mm] (s) at (42mm,0) {$+$}; \node[draw=cInk, fill=cInk!15, minimum width=4mm, minimum height=20mm] (q) at (26mm,0) {};
+  \node[blkD, minimum width=22mm] (e) at (4mm,0) {گرد کردن،\\حد بالا و پایین};
+  \draw[flow] (a.west) -| ([xshift=4mm]m.north); \draw[flow] (w.west) -| ([xshift=4mm]m.south); \draw[flow] (m) -- (r); \draw[flow] (r) -- (s); \draw[flow] (s) -- (q); \draw[flow] (q) -- (e); \draw[flow] (e.west) -- +(-9mm,0);
+  \draw[flow] (q.south) -- +(0,-7mm) -| (s.south); \node[note] at (34mm,-21mm) {حاصل جمع تا اینجا، ۳۸ بیت};
+  \node[note] at (60mm,14mm) {ثبّات\\۳۲ بیت}; \node[note] at (26mm,14mm) {ثبّات}; \node[note] at (-10mm,9mm) {پیکسل\\۱۶ بیت};
+\end{tikzpicture}}
+\end{document}

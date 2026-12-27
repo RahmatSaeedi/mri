@@ -1,0 +1,27 @@
+% Chapter 64: residual
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[font=\footnotesize\bfseries, align=center] at (102,19) {کار عادی};
+  \draw[line width=1pt] (86,8) -- (118,8) (86,0) -- (118,0);
+  \draw[c4, line width=2pt] (102,4) ellipse (3.6 and 8.5); \draw[line width=1pt] (102,8) -- (118,8) (102,0) -- (118,0);
+  \draw[->, line width=1pt] (108,8) -- (113,8); \draw[->, line width=1pt] (113,0) -- (108,0);
+  \node[font=\footnotesize, anchor=south] at (92,8) {$5.00\ \mathrm A$}; \node[font=\footnotesize, anchor=north] at (92,0) {$5.00\ \mathrm A$};
+  
+  \node[note, text=cInk, align=center, anchor=north] at (102,-13) {جریان باقی‌مانده: صفر\\قطع نمی‌کند};
+  \node[font=\footnotesize\bfseries, align=center] at (58,19) {مسیری به زمین};
+  \draw[line width=1pt] (42,8) -- (74,8) (42,0) -- (74,0);
+  \draw[c4, line width=2pt] (58,4) ellipse (3.6 and 8.5); \draw[line width=1pt] (58,8) -- (74,8) (58,0) -- (74,0);
+  \draw[->, line width=1pt] (64,8) -- (69,8); \draw[->, line width=1pt] (69,0) -- (64,0);
+  \node[font=\footnotesize, anchor=south] at (48,8) {$5.23\ \mathrm A$}; \node[font=\footnotesize, anchor=north] at (48,0) {$5.00\ \mathrm A$};
+  \draw[c5, line width=1.2pt, ->] (70,8) -- (74,8) -- (74,-9); \draw (71,-9.5) -- (77,-9.5) (72,-10.5) -- (76,-10.5) (73,-11.5) -- (75,-11.5);
+  \node[note, text=cInk, align=center, anchor=north] at (58,-13) {جریان باقی‌مانده: $230\ \mathrm{mA}$\\قطع می‌کند};
+  \node[font=\footnotesize\bfseries, align=center] at (14,19) {مسیری از فاز به نول};
+  \draw[line width=1pt] (-2,8) -- (30,8) (-2,0) -- (30,0);
+  \draw[c4, line width=2pt] (14,4) ellipse (3.6 and 8.5); \draw[line width=1pt] (14,8) -- (30,8) (14,0) -- (30,0);
+  \draw[->, line width=1pt] (20,8) -- (25,8); \draw[->, line width=1pt] (25,0) -- (20,0);
+  \node[font=\footnotesize, anchor=south] at (4,8) {$5.23\ \mathrm A$}; \node[font=\footnotesize, anchor=north] at (4,0) {$5.23\ \mathrm A$};
+  \draw[c5, line width=1.2pt, ->] (29,8) -- (29,0.6);
+  \node[note, text=cInk, align=center, anchor=north] at (14,-13) {جریان باقی‌مانده: صفر\\قطع نمی‌کند};
+\end{tikzpicture}}
+\end{document}

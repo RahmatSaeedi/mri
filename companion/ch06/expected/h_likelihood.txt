@@ -1,0 +1,17 @@
+weighted mean of 22 (8) and 14 (4): 15.60 +- 3.58; plain mean 18 +- 4.47
+four magnitudes: mean 17.00, sum of squares 1294, second moment estimate
+    11.11, ML 12.22
+ln L relative to its maximum: A=0 -0.698, A=17 -0.310
+values with ln L within 0.5 of the maximum: above 0 to 18.2
+true A, 4 magnitudes, 4000 trials: average of the estimates (mean magnitude,
+    second moment, ML), share of zeros of ML
+A  0: exact mean magnitude 12.53, simulated 12.58   3.76   3.97   zeros 0.56
+    rms error 12.98 6.55  (+- 0.08)
+A  5: exact mean magnitude 13.30, simulated 13.39   5.03   5.29   zeros 0.46
+    rms error 9.09 5.87  (+- 0.09)
+A 10: exact mean magnitude 15.49, simulated 15.40   8.33   8.63   zeros 0.27
+    rms error 6.67 6.85  (+- 0.11)
+A 20: exact mean magnitude 22.72, simulated 22.73  19.09  19.58   zeros 0.01
+    rms error 5.28 5.87  (+- 0.09)
+A 30: exact mean magnitude 31.73, simulated 31.59  29.35  29.78   zeros 0.00
+    rms error 5.03 5.15  (+- 0.08)

@@ -1,0 +1,13 @@
+% Inverse square of the resonance against the added capacitance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, height=56mm, xmin=0, xmax=27, ymin=0, ymax=0.6, xtick={0,12,24}, ytick={0,0.2,0.4,0.6}, yticklabel style={/pgf/number format/fixed}, xlabel={ظرفیت اضافه‌شده ($\mathrm{pF}$)}, ylabel={$1/f^2$ ($1/\mathrm{MHz}^2$)}]
+    \addplot[s1, domain=12:24, samples=2] table[col sep=comma, x=c, y=inv, restrict x to domain=12:24] {data/ch57-loading.csv};
+    \addplot[s1, densely dashed] table[col sep=comma, x=c, y=inv, restrict x to domain=0:12] {data/ch57-loading.csv};
+    \fill[cInk] (axis cs:12,0.3796) circle (0.9mm); \fill[cInk] (axis cs:24,0.5388) circle (0.9mm); \draw[cInk, fill=white, line width=0.8pt] (axis cs:0,0.2206) circle (0.9mm);
+    \node[anchor=north west, align=center] at (axis cs:12.2,0.37) {یک پراب\\$1.62\ \mathrm{MHz}$}; \node[anchor=north, align=center] at (axis cs:24,0.51) {دو پراب\\$1.36\ \mathrm{MHz}$};
+    \node[anchor=north west, align=center] at (axis cs:0.4,0.195) {بدون پراب (محاسبه)\\$2.13\ \mathrm{MHz}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

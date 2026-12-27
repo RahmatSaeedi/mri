@@ -1,0 +1,12 @@
+% Chapter 41: translate
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=38mm, minimum height=17mm] (f) at (92mm,18mm) {پرونده توالی\\{\footnotesize\color{cInkB}درجه، میلی‌تسلا بر متر،}\\{\footnotesize\color{cInkB}میلی‌ثانیه}};
+  \node[blkC, minimum width=42mm, minimum height=17mm] (m) at (92mm,-3mm) {داده‌های دستگاه\\{\footnotesize\color{cInkB}گام‌های زمانی، تأخیرها، حدها،}\\{\footnotesize\color{cInkB}میدان گرادیان بر آمپر}};
+  \node[blkB, minimum width=38mm, minimum height=17mm] (o) at (92mm,-24mm) {کالیبراسیون با این جسم\\{\footnotesize\color{cInkB}عدد کالیبراسیون}};
+  \node[blk, minimum width=28mm, minimum height=20mm] (c) at (44mm,-3mm) {کامپایلر توالی};
+  \node[blkD, minimum width=34mm, minimum height=20mm] (t) at (0,-3mm) {جدول رویداد\\{\footnotesize\color{cInkB}گام ساعت، خروجی،}\\{\footnotesize\color{cInkB}عدد صحیح}};
+  \draw[flow] (f.west) -| (c.north); \draw[flow] (m) -- (c); \draw[flow] (o.west) -| (c.south); \draw[flow] (c) -- (t);
+\end{tikzpicture}}
+\end{document}

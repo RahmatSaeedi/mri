@@ -1,0 +1,36 @@
+places 10000, 0.01 false spots per examination: threshold 4.75 sd; 5 sd:
+    0.0029 false spots; 3 sd: 13; 2 sd: 228
+FLAIR, W against white: difference 0.151, 46.3 sd per voxel, 96 % of white;
+    smallest ball 1.15 mm on a pixel, 1.43 mm at a corner
+   ball 2 mm: ideal ratio 13.8, largest share of a voxel 0.18 (between
+    slices), 0.36 (centred), 0.105 (corner, between slices); difference 18 %
+   ball 3 mm: ideal ratio 33.8, largest share of a voxel 0.29 (between
+    slices), 0.58 (centred), 0.249 (corner, between slices); difference 28 %
+   ball 4 mm: ideal ratio 62.5, largest share of a voxel 0.39 (between
+    slices), 0.78 (centred), 0.364 (corner, between slices); difference 38 %
+   ball 8 mm: ideal ratio 258.4, largest share of a voxel 0.80 (between
+    slices), 1.00 (centred), 0.783 (corner, between slices); difference 77 %
+DWI, F against white: difference 0.052, 34.7 sd per voxel, 55 % of white;
+    smallest ball 1.98 mm on a pixel, 2.50 mm at a corner
+   ball 2 mm: ideal ratio 5.1, largest share of a voxel 0.10 (between slices),
+    0.21 (centred), 0.026 (corner, between slices); difference 6 %
+   ball 3 mm: ideal ratio 12.5, largest share of a voxel 0.25 (between
+    slices), 0.50 (centred), 0.088 (corner, between slices); difference 14 %
+   ball 4 mm: ideal ratio 20.7, largest share of a voxel 0.36 (between
+    slices), 0.73 (centred), 0.209 (corner, between slices); difference 20 %
+   ball 8 mm: ideal ratio 93.5, largest share of a voxel 0.78 (between
+    slices), 1.00 (centred), 0.729 (corner, between slices); difference 43 %
+GRE, B against white: difference 0.211, 91.6 sd per voxel, 79 % of white;
+    smallest ball 0.90 mm on a pixel, 1.14 mm at a corner
+   ball 2 mm: ideal ratio 27.4, largest share of a voxel 0.18 (between
+    slices), 0.36 (centred), 0.105 (corner, between slices); difference 14 %
+   ball 3 mm: ideal ratio 66.8, largest share of a voxel 0.29 (between
+    slices), 0.58 (centred), 0.249 (corner, between slices); difference 23 %
+   ball 4 mm: ideal ratio 123.6, largest share of a voxel 0.39 (between
+    slices), 0.78 (centred), 0.364 (corner, between slices); difference 31 %
+   ball 8 mm: ideal ratio 511.4, largest share of a voxel 0.80 (between
+    slices), 1.00 (centred), 0.783 (corner, between slices); difference 63 %
+ball far smaller than the slice: 1 mm against 0.5 mm: ideal ratio 8.0 times,
+    time 63 times
+4 mm against 2 mm: ideal ratio 4.5 times, time 20 times
+20 mm against 10 mm: ideal ratio 3.1 times

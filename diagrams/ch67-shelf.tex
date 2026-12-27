@@ -1,0 +1,19 @@
+% Chapter 67: three different modules or three equal ones
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \foreach \s/\t in {64/{سه نوع: قطعه یدکی فقط برای یکی},0/{یک نوع: قطعه یدکی برای هر سه}} \node[font=\small\bfseries, anchor=south] at (\s+26,42) {\t};
+  \begin{scope}[shift={(64,0)}]
+    \node[blkA, minimum width=14mm] (x) at (8,33) {$x$}; \node[blkC, minimum width=14mm] (y) at (26,33) {$y$}; \node[blkD, minimum width=14mm] (z) at (44,33) {$z$};
+    \node[blkA, minimum width=24mm] (p) at (26,8) {قطعه یدکی\\نوع $x$};
+    \draw[flow] (p) -- (x);
+    \draw[flow, draw=c5, densely dashed] (p) -- (y); \draw[flow, draw=c5, densely dashed] (p) -- (z);
+    \node[text=cInk, font=\footnotesize, anchor=west] at (39,18) {جفت نمی‌شود};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \node[blkA, minimum width=14mm] (x) at (8,33) {$x$}; \node[blkA, minimum width=14mm] (y) at (26,33) {$y$}; \node[blkA, minimum width=14mm] (z) at (44,33) {$z$};
+    \node[blkA, minimum width=24mm] (p) at (26,8) {قطعه یدکی\\یک نوع};
+    \draw[flow] (p) -- (x); \draw[flow] (p) -- (y); \draw[flow] (p) -- (z);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

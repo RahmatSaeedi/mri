@@ -1,0 +1,18 @@
+% Point spread function for 101 and 25 spokes (logarithmic grey, black = 0.001 of the peak) and the picture from 25 spokes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(96mm,0mm)}, width=45mm, height=45mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-3, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-psf-101.csv};
+  \end{axis}
+  \node[align=center] at (118.5mm,-5mm) {تابع پخش نقطه، $101$ خط};
+  \begin{axis}[at={(48mm,0mm)}, width=45mm, height=45mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=-3, point meta max=0]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-psf-25.csv};
+  \end{axis}
+  \node[align=center] at (70.5mm,-5mm) {تابع پخش نقطه، $25$ خط};
+  \begin{axis}[at={(0mm,0mm)}, width=45mm, height=45mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.8]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-few.csv};
+  \end{axis}
+  \node[align=center] at (22.5mm,-5mm) {تصویر با $25$ خط};
+\end{tikzpicture}}
+\end{document}

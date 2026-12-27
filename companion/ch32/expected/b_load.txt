@@ -1,0 +1,25 @@
+2.13 MHz gap 0 mm: static 8.241 mohm, wave 7.264, change of L -0.04 nH
+2.13 MHz gap 5 mm: static 6.694 mohm, wave 6.089, change of L -0.03 nH
+2.13 MHz gap 10 mm: static 5.599 mohm, wave 5.005, change of L -0.03 nH
+2.13 MHz gap 20 mm: static 4.139 mohm, wave 3.563, change of L -0.03 nH
+2.13 MHz gap 50 mm: static 2.191 mohm, wave 1.666, change of L -0.02 nH
+127.73 MHz gap 0 mm: static 2.967e+04 mohm, wave 2.176e+04, change of L -2.42
+    nH
+127.73 MHz gap 5 mm: static 2.41e+04 mohm, wave 1.712e+04, change of L -3.18
+    nH
+127.73 MHz gap 10 mm: static 2.016e+04 mohm, wave 1.297e+04, change of L -3.51
+    nH
+127.73 MHz gap 20 mm: static 1.49e+04 mohm, wave 7775, change of L -3.36 nH
+127.73 MHz gap 50 mm: static 7887 mohm, wave 2117, change of L -1.98 nH
+3 cm loop, 1.0 T, gap 2 mm: Rc 0.028, Rb 0.062, loss 1.60 dB (reported 3.0);
+    resistance of the real coil / model 2.23
+3 cm loop, 1.0 T, gap 5 mm: Rc 0.028, Rb 0.043, loss 2.15 dB (reported 3.0);
+    resistance of the real coil / model 1.55
+3 cm loop, 1.5 T, gap 2 mm: Rc 0.037, Rb 0.141, loss 1.02 dB (reported 1.9);
+    resistance of the real coil / model 2.08
+3 cm loop, 1.5 T, gap 5 mm: Rc 0.037, Rb 0.098, loss 1.40 dB (reported 1.9);
+    resistance of the real coil / model 1.44
+3 cm loop, 3.0 T, gap 2 mm: Rc 0.063, Rb 0.611, loss 0.43 dB (reported 0.8);
+    resistance of the real coil / model 1.95
+3 cm loop, 3.0 T, gap 5 mm: Rc 0.063, Rb 0.424, loss 0.60 dB (reported 0.8);
+    resistance of the real coil / model 1.36

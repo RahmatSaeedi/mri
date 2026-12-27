@@ -1,0 +1,31 @@
+jet, opening 10 cm2, helium 15 K, slope 0.24 (nozzle) / 0.31 (opening in the
+    wall of a pipe): oxygen on the centre line
+ 0.5 m: 2.6 / 3.9 %, -191 C
+ 1.0 m: 6.3 / 7.8 %, -132 C
+ 2.0 m: 10.4 / 11.9 %, -78 C
+ 3.0 m: 12.7 / 14.1 %, -52 C
+ 5.0 m: 15.2 / 16.3 %, -27 C
+ 7.0 m: 16.6 / 17.4 %, -15 C
+18 % reached at 11.2, 8.7 m; for 5 and 1 cm2 6.1, 2.7 m
+diameter 3.6 cm, density of the gas 3.25, effective diameter 5.9 cm
+by hand: 39 m3 in 142 m3: 15.9 %; only in the upper 1.4 m (69 m3): 11.9 %
+mixing m2/s: first time below 18 % at 0.5, 1.5, 2.6 m; alarm of the sensor (15
+    s, 19.5 %) at 1.5 m; oxygen there then; after 60 s at 0.5, 1.5, 2.6 m
+ 0.003:   nan   nan   4.5 |  56.0 s, 18.8 % | 20.9 18.7 11.2 | coldest layer
+    -107 C
+ 0.030:  51.5  18.2   4.5 |  21.2 s, 17.4 % | 17.7 16.6 15.6 | coldest layer
+    -73 C
+ 0.100:  23.0  12.8   5.0 |  17.0 s, 17.2 % | 16.5 16.5 16.5 | coldest layer
+    -49 C
+ 0.300:  15.0  11.2   6.0 |  15.8 s, 17.1 % | 16.4 16.4 16.4 | coldest layer
+    -33 C
+ 1.000:  11.8  10.8   8.6 |  15.1 s, 17.1 % | 16.3 16.3 16.3 | coldest layer
+    -27 C
+jet at the peak: 0.52 kg/s, 205 m/s, 106 N; carries 10, 16 kg/s of air at 3
+    and 5 m; room 171 kg
+jet points down, 0.03:   9.5   9.8  14.5 |  14.5 s
+jet points down, 0.1:   9.5  10.0  12.8 |  14.8 s
+jet points down, 0.3:  10.0  10.2  11.5 |  15.0 s
+jet points down, 1.0:  10.3  10.6  10.8 |  14.9 s
+air pushed out of the room: up to 0.9 m3/s; openings 0.05 m2: 542 Pa, 1084 N
+    on 2 m2; openings 0.25 m2: 22 Pa, 43 N on 2 m2

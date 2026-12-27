@@ -1,0 +1,6 @@
+free - shielded proton at 3 T: 3.28 kHz of 127.732 MHz
+field (T)   3.4 ppm (Hz)   in phase again after (ms)
+   0.050          7.2           138.16
+   1.500        217.1             4.61
+   3.000        434.3             2.30
+   7.000       1013.3             0.99

@@ -1,0 +1,22 @@
+W at           shield     cold
+blankets           21.00    0.950
+supports            2.17    0.094
+neck tube           1.46    0.073
+gas in neck         0.66    0.036
+residual gas        0.00    0.083
+seams               0.00    0.042
+wires               1.00    0.020
+leads               0.00    0.000
+sum                26.29    1.299
+
+1.5 W, state 1.0: shield 45.6 K, loads 26.3 / 1.08 W, stage 2 3.78 K, capacity
+    at 4.2 K 1.44 W, margin +0.35
+1.5 W, state 0.855: shield 49.5 K, loads 26.3 / 1.27 W, stage 2 4.24 K,
+    capacity at 4.2 K 1.25 W, margin -0.03
+1.8 W, state 1.0: shield 42.9 K, loads 26.4 / 0.96 W, stage 2 3.37 K, capacity
+    at 4.2 K 1.71 W, margin +0.75
+1.8 W, state 0.855: shield 45.1 K, loads 26.4 / 1.06 W, stage 2 3.69 K,
+    capacity at 4.2 K 1.45 W, margin +0.39
+
+steel tube 293-4.2 K: 2924 W/m, cooled by its own vapour 90 W/m
+neck tube 0.60 m without shield contact: 0.77 W, with vapour 0.023 W

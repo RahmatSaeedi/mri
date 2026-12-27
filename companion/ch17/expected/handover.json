@@ -1,0 +1,258 @@
+{
+  "vfa_nominal_angles_tr": {
+    "value": 10.0,
+    "unit": "ms",
+    "note": "repetition time of the two-angle T1 map, nominal angles 4 and 20 degrees",
+    "tag": "assumed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "vfa_t1_white_angle_error": {
+    "value": 709.02552,
+    "unit": "ms",
+    "note": "apparent T1 of white matter (true 840) at 0.90 of the nominal angle, phase step 117 degrees",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "vfa_t1_white_corrected_angle": {
+    "value": 877.03284,
+    "unit": "ms",
+    "note": "the same after the B1 map; the rest is incomplete spoiling",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "adc_white_b1000": {
+    "value": 0.70065,
+    "unit": "1e-3 mm2/s",
+    "note": "from b = 0 and 1000 with D 0.81 and kurtosis 1.0",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "adc_white_b2000": {
+    "value": 0.5913,
+    "unit": "1e-3 mm2/s",
+    "note": "from b = 0 and 2000, same tissue",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "kurtosis_model_d": {
+    "value": 0.81,
+    "unit": "1e-3 mm2/s",
+    "note": "diffusivity of white matter in the kurtosis model",
+    "tag": "assumed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "kurtosis_model_k": {
+    "value": 1.0,
+    "unit": "",
+    "note": "kurtosis of white matter in the same model",
+    "tag": "assumed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_efficiency": {
+    "value": 0.85,
+    "unit": "",
+    "note": "labelling efficiency (A-704)",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_partition": {
+    "value": 0.9,
+    "unit": "mL/g",
+    "note": "water of tissue over water of blood (A-704)",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_blood_t1": {
+    "value": 1.65,
+    "unit": "s",
+    "note": "arterial blood at 3 T (A-704)",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_label_duration": {
+    "value": 1.8,
+    "unit": "s",
+    "note": "duration of the labelling",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_post_label_delay": {
+    "value": 1.8,
+    "unit": "s",
+    "note": "delay after the labelling, healthy persons under 70",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "asl_label_share_60": {
+    "value": 0.00695,
+    "unit": "",
+    "note": "label difference over M0 for 60 mL/100 g/min, 3 T, label 1.8 s, delay 1.8 s",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "bold_rate_change_3t": {
+    "value": 0.98,
+    "unit": "1/s",
+    "note": "size of the change of R2* in a motor task at 3 T",
+    "tag": "document",
+    "source": "van der Zwaag et al. 2009, abstract",
+    "retrieved": "2026-12-24"
+  },
+  "motion_phase_per_mm_s": {
+    "value": 6.42046,
+    "unit": "rad per mm/s",
+    "note": "diffusion pair 40 mT/m, 20 ms, 30 ms",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "venc_moment_150": {
+    "value": 7.82895,
+    "unit": "mT ms2/m",
+    "note": "difference of first moments for half a turn at 1.5 m/s",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_b_value": {
+    "value": 419.85687,
+    "unit": "s/mm2",
+    "note": "10 mT/m, delta 40 ms, Delta 50 ms at 50 mT",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "epi_shift_half_microtesla": {
+    "value": 0.70848,
+    "unit": "pixel",
+    "note": "shift in the phase direction by 0.5 uT with the head readout of chapter 15",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_naa_ppm": {
+    "value": 2.02,
+    "unit": "ppm",
+    "note": "NAA in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_naa_concentration": {
+    "value": 14.26,
+    "unit": "mmol per kg tissue water",
+    "note": "NAA in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_naa_t2": {
+    "value": 264.0,
+    "unit": "ms",
+    "note": "NAA in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_creatine_ppm": {
+    "value": 3.03,
+    "unit": "ppm",
+    "note": "creatine in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_creatine_concentration": {
+    "value": 7.1,
+    "unit": "mmol per kg tissue water",
+    "note": "creatine in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_creatine_t2": {
+    "value": 155.0,
+    "unit": "ms",
+    "note": "creatine in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_choline_ppm": {
+    "value": 3.2,
+    "unit": "ppm",
+    "note": "choline in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_choline_concentration": {
+    "value": 2.65,
+    "unit": "mmol per kg tissue water",
+    "note": "choline in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_choline_t2": {
+    "value": 202.0,
+    "unit": "ms",
+    "note": "choline in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_lactate_ppm": {
+    "value": 1.33,
+    "unit": "ppm",
+    "note": "lactate doublet in white matter, 3 T, as drawn in chapter 17",
+    "tag": "document",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_lactate_concentration": {
+    "value": 3.0,
+    "unit": "mmol per kg tissue water",
+    "note": "lactate doublet in white matter, 3 T, as drawn in chapter 17",
+    "tag": "assumed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "mrs_lactate_t2": {
+    "value": 240.0,
+    "unit": "ms",
+    "note": "lactate doublet in white matter, 3 T, as drawn in chapter 17",
+    "tag": "assumed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "fingerprint_share_5_vectors": {
+    "value": 0.99978,
+    "unit": "",
+    "note": "share of the energy of 7790 normalized fingerprints in the first 5 singular vectors",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  },
+  "naa_over_water": {
+    "value": 0.00039,
+    "unit": "",
+    "note": "proton signal of 14.26 mmol/kg NAA over that of tissue water, no relaxation",
+    "tag": "computed",
+    "source": "companion/ch17/quantify.py",
+    "retrieved": "2026-12-24"
+  }
+}

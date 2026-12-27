@@ -1,0 +1,60 @@
+best plan 14.95 min, begins with: two files
+best plan                        mean 14.95 min; with the exchange of a bad
+    preamplifier or cable 36.95
+bits per minute                  mean 15.15 min; with the exchange of a bad
+    preamplifier or cable 37.15
+most frequent first              mean 88.50 min; with the exchange of a bad
+    preamplifier or cable 88.50
+exact instrument first           mean 53.80 min; with the exchange of a bad
+    preamplifier or cable 75.80
+preamplifier first               mean 65.50 min; with the exchange of a bad
+    preamplifier or cable 69.50
+repeat first                     mean 22.95 min
+ 1 count 1 best  19, bits a minute  19, frequent 125: two files; label; known
+    signal
+ 2 count 1 best   4, bits a minute   4, frequent  86: two files; label
+ 3 count 1 best  13, bits a minute  13, frequent 125: two files; 50 ohm for
+    the coil
+ 4 count 4 best  19, bits a minute  19, frequent  80: two files; label; known
+    signal
+ 5 count 6 best  13, bits a minute  17, frequent  80: two files; 50 ohm for
+    the coil   | bits: two files; noise, amplifiers off; 50 ohm for the coil
+ 6 count 3 best  17, bits a minute  17, frequent  94: two files; 50 ohm for
+    the coil; noise, amplifiers off   | bits: two files; noise, amplifiers
+    off; 50 ohm for the coil
+ 7 count 1 best  21, bits a minute  11, frequent  94: two files; 50 ohm for
+    the coil; noise, amplifiers off; noise, gradient on   | bits: two files;
+    noise, amplifiers off; noise, gradient on
+ 8 count 1 best  21, bits a minute  11, frequent  94: two files; 50 ohm for
+    the coil; noise, amplifiers off; noise, gradient on   | bits: two files;
+    noise, amplifiers off; noise, gradient on
+ 9 count 1 best  13, bits a minute  13, frequent  70: two files; 50 ohm for
+    the coil
+10 count 1 best   3, bits a minute   3, frequent  94: two files
+first two files                then best: 14.95
+first label                    then best: 15.50
+first noise, amplifiers off    then best: 15.30
+first noise, gradient on       then best: 16.00
+first noise, transmitter on    then best: 16.00
+first old data, new program    then best: 19.80
+first 50 ohm for the coil      then best: 17.40
+first known signal             then best: 25.45
+first pickup loop              then best: 25.15
+first exchange cable           then best: 29.95
+first network analyser         then best: 53.80
+first exchange preamplifier    then best: 65.50
+first log                      then best: 17.95
+first repeat                   then best: 22.95
+two files in 2 min: first 13.95, noise with amplifiers off first 14.85, best
+    starts with two files
+two files in 3 min: first 14.95, noise with amplifiers off first 15.30, best
+    starts with two files
+two files in 4 min: first 15.95, noise with amplifiers off first 15.70, best
+    starts with noise, amplifiers off
+two files in 5 min: first 16.95, noise with amplifiers off first 16.10, best
+    starts with noise, amplifiers off
+two files in 6 min: first 17.95, noise with amplifiers off first 16.50, best
+    starts with noise, amplifiers off
+two files in 8 min: first 19.95, noise with amplifiers off first 17.30, best
+    starts with noise, amplifiers off
+the two files are the best start up to 3.58 min

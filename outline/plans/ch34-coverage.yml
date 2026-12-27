@@ -1,0 +1,11 @@
+- {id: ch34-b1, kind: bullet, text: "Design high-density (64–128ch) receive arrays with decoupling and active detuning.", sections: [sec-ch34-a-tiles, sec-ch34-b-combine, sec-ch34-c-shared, sec-ch34-e-overlap, sec-ch34-f-block, sec-ch34-h-protect, sec-ch34-i-count, sec-ch34-l-accept]}
+- {id: ch34-b2, kind: bullet, text: "Design low-noise preamplifiers and the noise budget.", sections: [sec-ch34-g-chain, sec-ch34-f-block, sec-ch34-k-range]}
+- {id: ch34-x1, kind: audit, text: "Old chapter: small loops, scaling, diminishing returns, ultimate SNR", sections: [sec-ch34-a-tiles, sec-ch34-i-count]}
+- {id: ch34-x2, kind: audit, text: "Old chapter: optimum combination, derivation, root sum of squares", sections: [sec-ch34-b-combine, sec-ch34-d-rss, sec-ch34-derivations]}
+- {id: ch34-x3, kind: audit, text: "Old chapter: noise covariance and noise correlation", sections: [sec-ch34-c-shared]}
+- {id: ch34-x4, kind: audit, text: "Old chapter: overlap, bridging capacitor, S21", sections: [sec-ch34-e-overlap, sec-ch34-l-accept, sec-ch34-exercises]}
+- {id: ch34-x5, kind: audit, text: "Old chapter: preamplifier decoupling", sections: [sec-ch34-f-block, sec-ch34-derivations]}
+- {id: ch34-x6, kind: audit, text: "Old chapter: noise parameters, Friis, position of the preamplifier", sections: [sec-ch34-g-chain]}
+- {id: ch34-x7, kind: audit, text: "Old chapter: PIN trap, crossed diodes, cable traps", sections: [sec-ch34-h-protect]}
+- {id: ch34-x8, kind: audit, text: "Old chapter: stability, linearity, semiconductors in the field", sections: [sec-ch34-k-range]}
+- {id: ch34-x9, kind: audit, text: "Old chapter: acceptance table, products, flexible and digital coils", sections: [sec-ch34-l-accept]}

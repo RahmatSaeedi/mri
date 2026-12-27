@@ -1,0 +1,30 @@
+% Three arrangements and the region of answers that the reading errors allow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s in {-44,0,44} { \foreach \x in {-9,9} \draw[cInkB, line width=0.8pt, fill=c1!12] ($(\s mm,0)+(\x mm,0)$) circle (4mm); }
+  \begin{scope}[xshift=44mm]
+    \draw[c2, line width=1.6pt] (-8mm,9mm) -- (1mm,9mm) (-1mm,11.5mm) -- (8mm,11.5mm);
+    \node at (0,18mm) {دو سیم‌پیچ کنار هم};
+  \end{scope}
+  \begin{scope}[xshift=0mm]
+    \draw[c2, line width=1.6pt] (-8mm,9mm) -- (1mm,9mm) (-1mm,11.5mm) -- (8mm,11.5mm);
+    \draw[c2, line width=1.6pt] (-9mm,-8mm) .. controls (-4mm,-4.5mm) and (4mm,-11.5mm) .. (9mm,-8mm) .. controls (4mm,-4.5mm) and (-4mm,-11.5mm) .. (-9mm,-8mm);
+    \node at (0,18mm) {با سیم‌پیچ هشتی‌شکل};
+  \end{scope}
+  \begin{scope}[xshift=-44mm]
+    \draw[c2, line width=1.6pt] (-16mm,-5mm) -- (-16mm,5mm) (16mm,-5mm) -- (16mm,5mm);
+    \node at (0,18mm) {سیم‌پیچ‌ها در دو طرف};
+  \end{scope}
+  \foreach \s/\f in {44/near, 0/three, -44/apart} {
+    \begin{scope}[xshift=\s mm, yshift=-34mm, x=15mm, y=15mm]
+      \draw[cRule, line width=0.6pt] (-1.1,-1.1) rectangle (1.1,1.1);
+      \fill[c5!55] plot file {data/ch03-error-\f.dat} -- cycle;
+      \fill[cInk] (0,0) circle (0.5mm);
+      \foreach \v in {-1,0,1} \node[below, font=\footnotesize, text=cInkB] at (\v,-1.1) {$\v$};
+      \foreach \v in {-1,0,1} \node[left, font=\footnotesize, text=cInkB] at (-1.1,\v) {$\v$};
+      \node[text=cInkB, font=\footnotesize] at (0,-1.6) {خطای $x_1$ ($\mathrm{ml}$)};
+    \end{scope}}
+  \node[text=cInkB, font=\footnotesize, rotate=90] at (-67mm,-34mm) {خطای $x_2$ ($\mathrm{ml}$)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+readout  0 (kx = -32 steps) replaced by zero: 0.8 %
+readout 16 (kx = -16 steps) replaced by zero: 1.4 %
+readout 28 (kx = -4 steps) replaced by zero: 6.3 %
+readout 31 (kx = -1 steps) replaced by zero: 25.0 %
+readout 32 (kx = +0 steps) replaced by zero: 79.5 %
+readout 20 lost, the rest numbered by arrival: 8 %
+readout 28 lost, old content of the memory (readout 27) used: 8.9 %
+values at the marker: right 1.79, readout 28 zero 1.75

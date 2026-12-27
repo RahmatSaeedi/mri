@@ -1,0 +1,19 @@
+old: out 5/50/95 % 154 181 218; up to 60 s 0 %; table later than trolley 0 %
+new: out 5/50/95 % 53 62 73; up to 60 s 36 %; table later than trolley 39 %
+  team before the lock 0.05 %; connected 5/50/95 % 73 85 98
+new, trolley 8 s: median 58, up to 60 s 63 %
+  factor 0.7 / 1 / 1.8: old 181, new 62 (53 to 73), ratio 2.92, new up to 60 s
+    36 %
+  factor 0.7 / 1 / 1.3: old 157, new 53 (48 to 58), ratio 2.98, new up to 60 s
+    99 %
+  factor 0.8 / 1 / 2.5: old 221, new 77 (62 to 95), ratio 2.87, new up to 60 s
+    3 %
+  factor lognormal 0.3: old 161, new 56 (45 to 73), ratio 2.86, new up to 60 s
+    66 %
+  factor lognormal 0.5: old 170, new 62 (42 to 96), ratio 2.73, new up to 60 s
+    44 %
+  factor one common factor: old 179, new 59 (43 to 83), ratio 3.02, new up to
+    60 s 52 %
+night, nothing: median 84; near+fixed: median 64, later than 72 s 12 %
+all 1.5 times slower: out 78, lock 85.5, team 150.0
+team already in the corridor, travel 20 s: team 45, lock 57

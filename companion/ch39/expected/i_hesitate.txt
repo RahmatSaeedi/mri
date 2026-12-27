@@ -1,0 +1,38 @@
+settling 0.1 ns, tau 30 ps: 8.92e-06 per start; one start per second: once in
+    1.12e+05 s = 31.1 h = 0.00355 years
+settling 0.1 ns, tau 47 ps: 2.98e-05 per start; one start per second: once in
+    3.36e+04 s = 9.33 h = 0.00106 years
+settling 0.1 ns, tau 90 ps: 8.23e-05 per start; one start per second: once in
+    1.22e+04 s = 3.38 h = 0.000385 years
+settling 0.5 ns, tau 30 ps: 1.44e-11 per start; one start per second: once in
+    6.92e+10 s = 1.92e+07 h = 2.19e+03 years
+settling 0.5 ns, tau 47 ps: 5.99e-09 per start; one start per second: once in
+    1.67e+08 s = 4.63e+04 h = 5.29 years
+settling 0.5 ns, tau 90 ps: 9.66e-07 per start; one start per second: once in
+    1.03e+06 s = 287 h = 0.0328 years
+settling 1.0 ns, tau 30 ps: 8.35e-19 per start; one start per second: once in
+    1.2e+18 s = 3.33e+14 h = 3.8e+10 years
+settling 1.0 ns, tau 47 ps: 1.44e-13 per start; one start per second: once in
+    6.96e+12 s = 1.93e+09 h = 2.2e+05 years
+settling 1.0 ns, tau 90 ps: 3.74e-09 per start; one start per second: once in
+    2.68e+08 s = 7.43e+04 h = 8.48 years
+settling 6.0 ns, tau 30 ps: 3.46e-91 per start; one start per second: once in
+    2.89e+90 s = 8.03e+86 h = 9.16e+82 years
+settling 6.0 ns, tau 47 ps: 9.04e-60 per start; one start per second: once in
+    1.11e+59 s = 3.07e+55 h = 3.51e+51 years
+settling 6.0 ns, tau 90 ps: 2.79e-33 per start; one start per second: once in
+    3.59e+32 s = 9.97e+28 h = 1.14e+25 years
+one start per second, hours between two errors:
+  margin 0.05, 0.1, 0.2, 0.3 ns: 3.22, 9.33, 78.3, 657
+  margin 0.1 ns, window 1, 2, 3 ps: 18.7, 9.33, 6.22; tau 30, 47, 90 ps: 31.1,
+    9.33, 3.38
+  margin 5.14 ns (wires of 0.5 ns): 10^44 years
+  a raw wire to two places: 9.3 h would need ways equal to 0.24 ps
+first start circuit in the simulation, edges at 10 and 30: starts [11, 31]; no
+    fault visible
+probability to fall into the window 2.50e-04; no register, 0.5 ns between two
+    ways: 0.0625 per start
+stop address 1887 = 11101011111: 9 ones, 511 wrong first rows; example 768
+wrong start: gain on after 1.0 us (right: 326.3), pulse part of 1113 us (right
+    1879)
+of the wrong first rows 503 lie inside the pulse

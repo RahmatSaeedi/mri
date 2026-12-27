@@ -1,0 +1,10 @@
+% Chapter 40: phase error at the edge of the image against bits of the gradient output
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=56mm, ymode=log, xmin=7, xmax=19, ymin=0.0002, ymax=1, xtick={8,10,12,14,16,18}, xlabel={بیت خروجی گرادیان}, ylabel={بیشترین خطای فاز\\در لبه تصویر ($\mathrm{rad}$)}, ylabel style={align=center}]
+    \addplot[s3, solid, mark=*, mark options={solid, fill=c3, scale=0.8}] table[col sep=comma, x=bits, y=rad] {data/ch40-step.csv};
+    \draw[c5, densely dashed, line width=1pt] (axis cs:7,0.1) -- (axis cs:19,0.1); \node[anchor=south east] at (axis cs:18.8,0.11) {معیار گروه: ۰٫۱ رادیان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

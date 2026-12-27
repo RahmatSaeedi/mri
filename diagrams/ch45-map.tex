@@ -1,0 +1,17 @@
+% Chapter 45 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=35mm, minimum height=24mm] (a) at (112mm,0) {خطا در سطرها\\{\footnotesize\color{cInkB}ثابت، خطی}\\{\footnotesize\color{cInkB}تناوبی، نامنظم}};
+  \node[blkA, minimum width=35mm, minimum height=24mm] (b) at (68mm,0) {خطا در طول خوانش\\{\footnotesize\color{cInkB}چربی، خطای میدان}\\{\footnotesize\color{cInkB}خوانش اکوپلنار}};
+  \node[blkWarn, minimum width=33mm, minimum height=24mm] (c) at (25mm,0) {خطای افزوده\\{\footnotesize\color{cInkB}جرقه، موج بیگانه}\\{\footnotesize\color{cInkB}و تداخل برش‌ها}};
+  \node[blkD, minimum width=50mm, minimum height=20mm] (d) at (92mm,-32mm) {اصلاح\\{\footnotesize\color{cInkB}چه می‌خواهد، چه چیزی از دست رفته،}\\{\footnotesize\color{cInkB}آیا چیزی ساخته است}};
+  \node[blk, minimum width=46mm, minimum height=20mm] (e) at (31mm,-32mm) {از تصویر به علت\\{\footnotesize\color{cInkB}آزمایش‌هایی که علت‌ها را}\\{\footnotesize\color{cInkB}از هم جدا می‌کنند}};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (a.south |- d.north);
+  \draw[flow] (b.south) |- ++(0,-3mm) -| ([xshift=-6mm]d.north);
+  \draw[flow] (c.south) -- (c.south |- e.north);
+  \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

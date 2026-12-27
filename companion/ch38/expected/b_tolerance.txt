@@ -1,0 +1,24 @@
+carrier 3 T                            f    127732435.0 Hz  tolerance
+    0.125 ns
+phase encoding 3 T, 45 mT/m, 112 mm    f       214590.5 Hz  tolerance
+    74.167 ns
+readout edge 3 T                       f       100000.0 Hz  tolerance
+    159.155 ns
+carrier bench                          f      2128874.0 Hz  tolerance
+    7.476 ns
+phase encoding bench, 10 mT/m, 64 mm   f        27249.6 Hz  tolerance
+    584.064 ns
+readout edge bench                     f        10000.1 Hz  tolerance
+    1591.541 ns
+slice 20 mm                            f         8515.5 Hz  tolerance
+    1869.004 ns
+field error 100 Hz, twice              f          200.0 Hz  tolerance
+    79577.472 ns
+energy out of place for 0.1 rad: 0.0100; for 0.05: 0.0025; 0.2: 0.0392; 0.18
+    rad (MaRCoS): 0.032
+whole row late, centre slice: signal changes at most by the share dTR/TR; 10 %
+    of 0.5 s = 50 ms; with T1 0.25 s the change for 10 ms is 0.61 %
+simulated with 0.1 rad, 2000 images: mean 0.0069, bound of the mean 0.0100;
+    one in ten above 0.0127, one in a hundred above 0.0245
+simulated with 0.3 rad, 2000 images: mean 0.0596, bound of the mean 0.0861;
+    one in ten above 0.1137, one in a hundred above 0.1877

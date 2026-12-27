@@ -1,0 +1,19 @@
+one winding, 1 mm: along z, in radius (ppm peak-to-peak on the 45 cm sphere)
+main 1    718.5   522.2
+main 2    499.7   659.1
+main 3    806.4   312.9
+shield     70.9   163.0
+all windings, random 0.05 mm: median 94 ppm, 95 % below 194 ppm
+all windings, random 0.2 mm: median 354 ppm, 95 % below 751 ppm
+all windings, random 0.5 mm: median 882 ppm, 95 % below 1873 ppm
+one winding, 1 mm sideways: main 1 668 ppm, main 2 373 ppm, main 3 488 ppm,
+    shield 48 ppm
+sensitivity matrix, ppm at 0.225 m per mm; orders 1, 2, 3, 4
+main 1  axial :      421      217     -142      -98
+main 1  radius:     -214      233      142      -59
+main 2  axial :      -31      262      143       -7
+main 2  radius:     -406     -153       73       77
+main 3  axial :     -422     -112        9       21
+main 3  radius:      -38     -128      -69      -18
+shield  axial :       32      -24      -10       -1
+shield  radius:       83       25       -1       -2

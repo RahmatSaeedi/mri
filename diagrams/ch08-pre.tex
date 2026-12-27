@@ -1,0 +1,10 @@
+% Command with overshoot, and the gradient without and with it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=64mm, xmin=0, xmax=30, ymin=0.94, ymax=1.065, xtick={0,8,16,24}, ytick={0.95,1,1.05}, xlabel={زمان پس از پله ($\mathrm{ms}$)}, ylabel={مقدار تقسیم بر مقدار نهایی}, yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2}]
+    \addplot[s4] table[col sep=comma,x=t,y=command] {data/ch08-pre.csv}; \addplot[s5] table[col sep=comma,x=t,y=plain] {data/ch08-pre.csv}; \addplot[s3,solid] table[col sep=comma,x=t,y=fixed] {data/ch08-pre.csv};
+    \node[anchor=west,text=cInk] at (axis cs:5,1.035) {جریان با پیش‌تأکید}; \node[anchor=south west,text=cInk] at (axis cs:18,1.002) {گرادیان با پیش‌تأکید}; \node[anchor=west,text=cInk] at (axis cs:9,0.975) {گرادیان بدون پیش‌تأکید};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

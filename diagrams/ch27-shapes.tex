@@ -1,0 +1,43 @@
+% Signs of four low fields on a circle of the sphere.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt, fill=cFill] (132mm,0) circle (13mm);
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(132mm,0)+(0:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(132mm,0)+(180:13mm)$) {$-$};
+  \node[note] at (132mm,-21mm) {$x$\\مرتبه ۱};
+  \draw[cInkB, ->, line width=0.4pt] (126mm,-6mm) -- +(8mm,0) node[right, font=\footnotesize, inner sep=1pt] {$x$}; \draw[cInkB, ->, line width=0.4pt] (126mm,-6mm) -- +(0,8mm) node[above, font=\footnotesize, inner sep=1pt] {$y$};
+  \draw[cInkB, line width=0.6pt, fill=cFill] (99mm,0) circle (13mm);
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(99mm,0)+(0:13mm)$) {$+$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(99mm,0)+(180:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(99mm,0)+(90:13mm)$) {$-$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(99mm,0)+(270:13mm)$) {$-$};
+  \node[note] at (99mm,-21mm) {$x^2-\tfrac12(y^2+z^2)$\\[3pt]مرتبه ۲};
+  \draw[cInkB, ->, line width=0.4pt] (93mm,-6mm) -- +(8mm,0) node[right, font=\footnotesize, inner sep=1pt] {$x$}; \draw[cInkB, ->, line width=0.4pt] (93mm,-6mm) -- +(0,8mm) node[above, font=\footnotesize, inner sep=1pt] {$y$};
+  \draw[cInkB, line width=0.6pt, fill=cFill] (66mm,0) circle (13mm);
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(66mm,0)+(0:13mm)$) {$+$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(66mm,0)+(180:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(66mm,0)+(90:13mm)$) {$-$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(66mm,0)+(270:13mm)$) {$-$};
+  \node[note] at (66mm,-21mm) {$z^2-y^2$\\[3pt]مرتبه ۲};
+  \draw[cInkB, ->, line width=0.4pt] (60mm,-6mm) -- +(8mm,0) node[right, font=\footnotesize, inner sep=1pt] {$z$}; \draw[cInkB, ->, line width=0.4pt] (60mm,-6mm) -- +(0,8mm) node[above, font=\footnotesize, inner sep=1pt] {$y$};
+  \draw[cInkB, line width=0.6pt, fill=cFill] (33mm,0) circle (13mm);
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(33mm,0)+(45:13mm)$) {$+$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(33mm,0)+(225:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(33mm,0)+(135:13mm)$) {$-$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(33mm,0)+(315:13mm)$) {$-$};
+  \node[note] at (33mm,-21mm) {$2yz$\\[3pt]مرتبه ۲};
+  \draw[cInkB, ->, line width=0.4pt] (27mm,-6mm) -- +(8mm,0) node[right, font=\footnotesize, inner sep=1pt] {$z$}; \draw[cInkB, ->, line width=0.4pt] (27mm,-6mm) -- +(0,8mm) node[above, font=\footnotesize, inner sep=1pt] {$y$};
+  \draw[cInkB, line width=0.6pt, fill=cFill] (0mm,0) circle (13mm);
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(0:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(45:13mm)$) {$-$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(90:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(135:13mm)$) {$-$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(180:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(225:13mm)$) {$-$};
+  \node[circle, draw=c2, fill=c2!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(270:13mm)$) {$+$};
+  \node[circle, draw=c1, fill=c1!12, line width=0.7pt, inner sep=0.6pt, minimum size=5mm] at ($(0mm,0)+(315:13mm)$) {$-$};
+  \node[note] at (0mm,-21mm) {یک شکل\\مرتبه ۴};
+  \draw[cInkB, ->, line width=0.4pt] (-6mm,-6mm) -- +(8mm,0) node[right, font=\footnotesize, inner sep=1pt] {$z$}; \draw[cInkB, ->, line width=0.4pt] (-6mm,-6mm) -- +(0,8mm) node[above, font=\footnotesize, inner sep=1pt] {$y$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Field of a lift against distance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=60mm, xmode=log, ymode=log, xmin=4.5, xmax=32, ymin=3, ymax=10000, xtick={5,10,15,20,30}, xticklabels={5,10,15,20,30}, ytick={10,100,1000,10000}, yticklabels={10,100,1000,10\,000}, minor tick style={draw=none}, xlabel={فاصله از آسانسور ($\mathrm{m}$)}, ylabel={تغییر میدان ($\mathrm{nT}$)}]
+    \addplot[s1] table[col sep=comma, x=r, y=nt] {data/ch20-lift.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(5,1000) (10,100) (20,10)};
+    \draw[sLimit] (axis cs:4.5,36.7) -- (axis cs:32,36.7);
+    \draw[sLimit] (axis cs:4.5,4000) -- (axis cs:32,4000);
+    \node[anchor=south west, text=cInk] at (axis cs:4.6,36.7) {حد دستگاه بالینی: ۳۷ نانوتسلا};
+    \node[anchor=south east, text=cInk] at (axis cs:32,4000) {حد دستگاه رومیزی: ۴۰۰۰ نانوتسلا};
+    \draw[dimline] (axis cs:15.03,3.4) -- (axis cs:15.03,34);
+    \node[anchor=west, text=cInk] at (axis cs:15.6,5) {حداقل ۱۵ متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

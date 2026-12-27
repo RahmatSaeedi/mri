@@ -1,0 +1,9 @@
+% Bars of equal length, load and sag: cross-sections and masses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\s/\n/\m/\c in {112/17.3/{کامپوزیت کربن}/0.24/c4, 86/19.2/{کامپوزیت شیشه}/0.36/c3, 60/17.3/{آلومینیوم}/0.40/c1, 34/15.6/{تیتانیوم}/0.55/c1, 6/35.2/{PEEK}/0.80/c2, -34/42.6/{PLA}/1.14/c2}
+    {\fill[\c!20, draw=\c, line width=0.9pt] (\x mm-0.4*\s mm,0) rectangle (\x mm+0.4*\s mm,0.8*\s mm); \node[font=\footnotesize, text=cInk] at (\x mm,-5mm) {\n}; \node[text=cInk] at (\x mm,-11mm) {$\m$};}
+  \node[note, anchor=west] at (124mm,-11mm) {جرم ($\mathrm{kg}$)};
+\end{tikzpicture}}
+\end{document}

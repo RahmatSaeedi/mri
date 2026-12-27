@@ -1,0 +1,23 @@
+spokes  time s  clean radius mm  distance at the edge / DK  difference %  big
+    empty
+  25     25     31.8     4.02    10.57   1.505   0.179
+   point spread, 6 to 20 mm: largest 3.8 % of the peak
+   point spread, 34 to 60 mm: largest 8.5 % of the peak
+  40     40     50.9     2.51     5.44   1.503   0.081
+  64     64     81.5     1.57     1.11   1.504   0.069
+  79     79    100.6     1.27     0.96   1.504   0.069
+ 101    101    128.6     1.00     0.96   1.504   0.069
+   point spread, 6 to 20 mm: largest 3.8 % of the peak
+   point spread, 34 to 60 mm: largest 0.4 % of the peak
+ 202    202    257.2     0.50     0.96   1.504   0.069
+golden angle, 101 spokes, equal weights: difference 3.1 %
+golden angle, 101 spokes, gap weights: difference 1.5 %
+half a sample along every spoke: rim / water 0.94, difference 12 %
+imaginary part without noise, because the last ring has one end only: at most
+    0.029
+noise of a pixel (one part): 64 lines 0.0400; 64 lines without corners 0.0354;
+    101 spokes 0.0289
+same total time as 64 lines: spokes 0.0363, over lines without corners 1.025
+101 spokes over the same number of samples spread evenly in the circle:
+    1.1547, root(4/3) 1.1547
+40 noise files through the gridding: 0.0288

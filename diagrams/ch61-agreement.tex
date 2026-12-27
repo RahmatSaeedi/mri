@@ -1,0 +1,19 @@
+% Chapter 61: agreement
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=l, bookplot, tick label style={font=\small}, width=66mm, height=62mm, xmin=50, xmax=300, ymin=50, ymax=300, xtick={100,200,300}, ytick={100,200,300}, xlabel={آب جابه‌جاشده (میلی‌لیتر)}, ylabel={تصویر (میلی‌لیتر)}]
+    \draw[cInkB] (axis cs:50,50) -- (axis cs:300,300);
+    \addplot[only marks, mark=*, mark size=1.7pt, color=c1] table[col sep=comma, x=water, y=image] {data/ch61-agreement.csv};
+    \node[anchor=west, align=right] at (axis cs:180,105) {خط برابری};
+  \end{axis}
+  \begin{axis}[at={(l.right of south east)}, anchor=left of south west, xshift=8mm, bookplot, tick label style={font=\small}, width=66mm, height=62mm, xmin=50, xmax=300, ymin=-10, ymax=20, xtick={100,200,300}, ytick={-8,0,8,16}, xlabel={میانگین دو روش (میلی‌لیتر)}, ylabel={تصویر منهای آب (میلی‌لیتر)}]
+    \draw[sLimit] (axis cs:50,8) -- (axis cs:300,8); \draw[sLimit] (axis cs:50,-8) -- (axis cs:300,-8);
+    \draw[s2] (axis cs:50,10) -- (axis cs:300,10); \draw[s4] (axis cs:50,4.3) -- (axis cs:300,4.3); \draw[s4] (axis cs:50,15.7) -- (axis cs:300,15.7);
+    \addplot[only marks, mark=*, mark size=1.7pt, color=c1] table[col sep=comma, x=mean, y=diff] {data/ch61-agreement.csv};
+    \begin{scope}[every node/.append style={anchor=west, font=\small}]
+      \node at (axis cs:303,15.7) {حد توافق}; \node at (axis cs:303,11.4) {میانگین}; \node at (axis cs:303,7.6) {حد مجاز}; \node at (axis cs:303,3.7) {حد توافق}; \node at (axis cs:303,-8) {حد مجاز};
+    \end{scope}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

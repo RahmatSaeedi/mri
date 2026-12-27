@@ -1,0 +1,6 @@
+magnetic cooling, spins only: 4.2 K, 5 T to 0.5 T: 0.42 K; mu_B 5 T/(k 4.2 K)
+    = 0.80
+Bose-Einstein temperature of an ideal gas of helium density (146 kg/m3): 3.15
+    K
+Fermi energy of copper, 8.49e28 m^-3: 7.04 eV, 81740 K; pi2/2 R/T_F = 0.502
+    mJ/(mol K2)

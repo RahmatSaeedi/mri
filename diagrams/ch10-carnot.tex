@@ -1,0 +1,12 @@
+% Least work for one joule against the cold temperature.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=46mm, xmode=log, ymode=log, xmin=4, xmax=300, ymin=0.05, ymax=150, restrict y to domain=-3:10, xtick={4.2,10,20,50,77.36,150,293}, xticklabels={4.2,10,20,50,77,150,293}, ytick={0.1,1,10,100}, yticklabels={0.1,1,10,100}, xlabel={دمایی که گرما در آن گرفته می‌شود ($\mathrm{K}$)}, ylabel={کمترین کار / گرما}]
+    \addplot[s1] table[col sep=comma, x=t, y=w] {data/ch10-carnot.csv};
+    \fill[c1] (axis cs:4.2,68.8) circle (1.8pt); \node[fill=white, inner sep=1.5pt, anchor=west] at (axis cs:4.9,85) {$69$ در $4.2\ \mathrm{K}$};
+    \fill[c1] (axis cs:50,4.86) circle (1.8pt); \node[fill=white, inner sep=1.5pt, anchor=south west] at (axis cs:51,4.9) {$4.9$ در $50\ \mathrm{K}$};
+    \fill[c1] (axis cs:77.36,2.79) circle (1.8pt); \node[fill=white, inner sep=1.5pt, anchor=north east] at (axis cs:74,2.6) {$2.8$ در $77\ \mathrm{K}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

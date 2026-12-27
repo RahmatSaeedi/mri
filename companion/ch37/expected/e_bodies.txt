@@ -1,0 +1,9 @@
+case          kg    B1/uT  hottest 10 g  at x, z (cm)  absorbed/supplied
+apart         67.6   1.83      23.1       -18    21     0.999 0.996
+touch         67.6   1.82     116.4        18   -19     0.999 0.996
+apart-muscle  67.6   1.50      31.1       -17    22     0.998 0.998
+touch-muscle  67.6   1.49     176.5        17   -19     0.998 0.998
+touch-wide    67.7   1.81      29.7        17   -20     0.999 0.996
+apart-stout   78.7   1.66      25.2       -19    22     1.000 0.992
+touch-middle  67.6   2.98      33.2        17   -19     0.997 0.997
+touch over apart: 5.0 (0.5 S/m), 5.7 (muscle), wide contact 1.3

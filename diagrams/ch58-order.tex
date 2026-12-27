@@ -1,0 +1,12 @@
+% Two and three readings of a field difference while the magnet drifts.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=120mm, height=62mm, xmin=-0.3, xmax=5, ymin=-200, ymax=40, xtick={0,2,4}, ytick={-150,-100,-50,0}, xlabel={زمان (دقیقه)}, ylabel={میدان خوانده‌شده ($\mathrm{ppm}$)}]
+    \addplot[s1] coordinates {(0,0) (4,-128)}; \addplot[s2] coordinates {(0,-94) (3,-190)};
+    \fill[c1] (axis cs:0,0) circle (1.1mm) (axis cs:4,-128) circle (1.1mm); \fill[c2] (axis cs:2,-158) circle (1.1mm);
+    \draw[dimline] (axis cs:2,-64) -- (axis cs:2,-155); \node[anchor=west] at (axis cs:2.05,-103) {$-94$};
+    \node[anchor=south west] at (axis cs:0.05,2) {جای الف: خواندن اول}; \node[anchor=west] at (axis cs:4.1,-128) {خواندن سوم}; \node[anchor=east] at (axis cs:1.9,-168) {جای ب: خواندن دوم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+- {id: ch31-b1, kind: bullet, text: "Design switching amplifiers (IGBT/MOSFET) for hundreds of A / kV.", sections: [sec-ch31-a-energy, sec-ch31-b-switch, sec-ch31-c-steps, sec-ch31-h-heat, sec-ch31-j-sheet]}
+- {id: ch31-b2, kind: bullet, text: "Close the current-control loop; address protection and safety.", sections: [sec-ch31-d-tolerance, sec-ch31-e-loop, sec-ch31-f-forward, sec-ch31-g-field, sec-ch31-i-fault]}
+- {id: ch31-x1, kind: audit, text: "Old chapter: voltage and power requirement, energy recovery, capacitor", sections: [sec-ch31-a-energy, sec-ch31-j-sheet]}
+- {id: ch31-x2, kind: audit, text: "Old chapter: H-bridge, PWM, ripple, multilevel and interleaved bridges", sections: [sec-ch31-b-switch, sec-ch31-c-steps, sec-ch31-derivations]}
+- {id: ch31-x3, kind: audit, text: "Old chapter: conduction and switching losses, IGBT and SiC", sections: [sec-ch31-h-heat]}
+- {id: ch31-x4, kind: audit, text: "Old chapter: PI loop, delay, phase margin, feed-forward", sections: [sec-ch31-e-loop, sec-ch31-f-forward, sec-ch31-derivations]}
+- {id: ch31-x5, kind: audit, text: "Old chapter: pre-emphasis and GIRF", sections: [sec-ch31-g-field]}
+- {id: ch31-x6, kind: audit, text: "Old chapter: protection and interlocks", sections: [sec-ch31-i-fault]}
+- {id: ch31-x7, kind: audit, text: "Old chapter: bench and open-source amplifiers", sections: [sec-ch31-k-bench]}

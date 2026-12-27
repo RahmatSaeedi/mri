@@ -1,0 +1,14 @@
+% Chapter 72: waiting hours as an area, failures times delivery time
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \draw[cInkB, line width=.6pt, ->] (0,0)--(-128,0); \draw[cInkB, line width=.6pt, ->] (0,0)--(0,36);
+  \node[note, anchor=north east] at (-88,-6) {زمان تحویل، ساعت}; \node[note, anchor=south] at (0,37) {تعداد خرابی در سال};
+  \fill[c1, fill opacity=.22] (0,0) rectangle (-5,30);
+  \fill[c5, fill opacity=.2] (0,0) rectangle (-112,3.75); \draw[c5, line width=.8pt] (0,0) rectangle (-112,3.75); \draw[c1, line width=1pt] (0,0) rectangle (-5,30);
+  \foreach \y/\t in {7.5/۱,15/۲,22.5/۳,30/۴} {\draw[cInkB] (-.8,\y)--(.8,\y); \node[font=\footnotesize, anchor=west] at (1.5,\y) {\t};}
+  \foreach \x/\t in {-5/۳۰,-24/۱۴۴,-112/۶۷۲} {\draw[cInkB] (\x,-.8)--(\x,.8); \node[font=\footnotesize, anchor=north] at (\x,-1.2) {\t};}
+  \node[anchor=east, text=c1] at (-8,23) {فن: ۴ خرابی × ۳۰ ساعت};
+  \node[anchor=south, text=c5] at (-62,5) {برد کنترل: ۰٫۵ خرابی × ۶۷۲ ساعت};
+\end{tikzpicture}}
+\end{document}

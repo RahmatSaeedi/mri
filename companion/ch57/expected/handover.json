@@ -1,0 +1,89 @@
+{
+  "snr_two_images": {
+    "value": 100.2,
+    "unit": "",
+    "note": "image SNR (mean over noise inside one image): simulated bottle, difference of images 1 and 2, 400 pixels",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_pixel_series": {
+    "value": 51.0,
+    "unit": "",
+    "note": "temporal SNR, tSNR (mean over fluctuation from image to image): same series, middle pixel through 100 images",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "region_fluctuation": {
+    "value": 1.7,
+    "unit": "%",
+    "note": "mean of 400 pixels through the 100 images",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_with_reference_tube": {
+    "value": 99.6,
+    "unit": "",
+    "note": "temporal SNR of the middle pixel divided by the tube in the same image; found on this series, not yet an acceptance",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_with_reference_tube_new_series": {
+    "value": 102.3,
+    "unit": "",
+    "note": "the same, rule written first, next simulated series",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "background_correlation": {
+    "value": 0.82,
+    "unit": "",
+    "note": "means of bottle and empty background through the series, factor on signal and noise",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "temporal_snr_acceptance_limit": {
+    "value": 92.0,
+    "unit": "",
+    "note": "demand 80 plus two standard uncertainties of 7.1 %, rounded up; one pixel through 100 images",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_limit": {
+    "value": 80.0,
+    "unit": "",
+    "note": "temporal SNR: the group's own demand for following a signal from image to image; no value of a standard",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "snr_acceptance_limit": {
+    "value": 86.0,
+    "unit": "",
+    "note": "image SNR: demand 80 plus two standard uncertainties of 3.5 %, rounded up; for the two-image method with 400 pixels",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "plan_order": {
+    "value": [
+      "question",
+      "limit",
+      "allowed doubt",
+      "instrument",
+      "trial with a known answer",
+      "record"
+    ],
+    "unit": "",
+    "note": "order of a measurement plan",
+    "tag": "computed",
+    "source": "companion/ch57/series.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,7 @@
+- {id: ch27-b1, kind: bullet, text: "Design passive (steel) and active shim coils; map B0", sections: [sec-ch27-a-sphere, sec-ch27-c-probe, sec-ch27-d-hand, sec-ch27-e-program, sec-ch27-f-iron, sec-ch27-g-coils, sec-ch27-h-body]}
+- {id: ch27-b2, kind: bullet, text: "Introduce integrated field monitoring and real-time correction", sections: [sec-ch27-i-monitor, sec-ch27-k-slices]}
+- {id: ch27-x1, kind: audit, text: "Old chapter: solid harmonics, (N+1)^2, extraction by least squares", sections: [sec-ch27-a-sphere, sec-ch27-b-list, sec-ch27-examples]}
+- {id: ch27-x2, kind: audit, text: "Old chapter: passive shims, dipole, saturation, magic angle, sensitivity matrix, rounding", sections: [sec-ch27-d-hand, sec-ch27-e-program, sec-ch27-f-iron]}
+- {id: ch27-x3, kind: audit, text: "Old chapter: active shims, cross terms, heat, dynamic shims", sections: [sec-ch27-g-coils, sec-ch27-k-slices]}
+- {id: ch27-x4, kind: audit, text: "Old chapter: two-echo map, noise, wrapping, fat, dephasing", sections: [sec-ch27-h-body, sec-ch27-derivations]}
+- {id: ch27-x5, kind: audit, text: "Old chapter: field probes, navigators, loop delay", sections: [sec-ch27-i-monitor]}

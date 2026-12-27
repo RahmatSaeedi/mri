@@ -1,0 +1,20 @@
+% Cube magnet on a balance, screw fixed above it; the pull lowers the reading.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill, draw=cInkB, line width=0.6pt] (0,0) rectangle (44mm,9mm); \fill[cInkB] (8mm,9mm) rectangle (36mm,10.5mm);
+  \node[draw=cInkB, fill=white, font=\footnotesize] at (22mm,4.5mm) {$-2.36\ \mathrm g$};
+  \fill[brown!22, draw=cInkB, line width=0.6pt] (15mm,10.5mm) rectangle (29mm,35mm); \node[font=\footnotesize, rotate=90] at (22mm,21mm) {چوب};
+  \fill[c1!30, draw=c1, line width=0.8pt] (18mm,35mm) rectangle (26mm,43mm); \draw[->, c1, line width=1.1pt] (22mm,36mm) -- (22mm,42.4mm);
+  \fill[c5!75, draw=cInkB, line width=0.6pt] (18.7mm,52.3mm) rectangle (25.3mm,56.3mm); \fill[c5!28, draw=cInkB, line width=0.6pt] (20.4mm,56.3mm) rectangle (23.6mm,69.6mm);
+  \fill[brown!22, draw=cInkB, line width=0.6pt] (-14mm,62mm) rectangle (20.4mm,67mm); \fill[brown!22, draw=cInkB, line width=0.6pt] (-14mm,-2mm) rectangle (-8mm,62mm);
+  \draw[cInkB, line width=0.8pt] (-20mm,-2mm) -- (62mm,-2mm); \draw[cInkB, line width=0.6pt] (3mm,-2mm) rectangle (7mm,0) (37mm,-2mm) rectangle (41mm,0);
+  \draw[dimline] (33mm,39mm) -- (33mm,52.3mm); \draw[cInkB, line width=0.3pt] (26mm,39mm) -- (35mm,39mm) (25.3mm,52.3mm) -- (35mm,52.3mm); \node[anchor=west, font=\footnotesize] at (34mm,45.6mm) {$20\ \mathrm{mm}$};
+  \draw[->, c5, line width=1.3pt] (12mm,40mm) -- (12mm,50mm); \node[anchor=east, font=\footnotesize, align=center] at (11mm,45mm) {کشش\\رو به بالا};
+  \node[anchor=west, font=\footnotesize] at (30mm,64mm) {پیچ، ثابت روی پایه چوبی}; \node[anchor=west, font=\footnotesize] at (47mm,5mm) {ترازو، صفرشده با آهنربا};
+  \fill[c1!30, draw=c1, line width=0.8pt] (107mm,35mm) rectangle (115mm,43mm); \draw[->, c1, line width=1.1pt] (111mm,36mm) -- (111mm,42.4mm);
+  \fill[c5!28, draw=cInkB, line width=0.6pt] (104.3mm,54mm) rectangle (117.7mm,57.3mm); \fill[c5!75, draw=cInkB, line width=0.6pt] (117.7mm,52.3mm) rectangle (121.7mm,59mm);
+  \draw[dimline] (126mm,39mm) -- (126mm,52.3mm); \draw[cInkB, line width=0.3pt] (115mm,39mm) -- (128mm,39mm) (121.7mm,52.3mm) -- (128mm,52.3mm); \node[anchor=west, font=\footnotesize] at (127mm,45.6mm) {$20\ \mathrm{mm}$};
+  \node[font=\footnotesize] at (113mm,65mm) {سنجش سوم: پیچ خوابیده};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Running mean of two-wire readings settles beside the resistance of the coil.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=52mm, xmin=0, xmax=101, ymin=0.33, ymax=0.60, xtick={1,25,50,75,100}, ytick={0.35,0.40,0.45,0.50,0.55,0.60}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill}, xlabel={شماره خواندن}, ylabel={مقاومت ($\Omega$)}]
+    \addplot[only marks, mark=*, mark size=0.7pt, c4!60] table[col sep=comma, x=n, y=one] {data/ch57-readings.csv};
+    \addplot[s1] table[col sep=comma, x=n, y=mean] {data/ch57-readings.csv};
+    \draw[c5, densely dashed, line width=0.9pt] (axis cs:0,0.364) -- (axis cs:101,0.364);
+    \node[anchor=north east] at (axis cs:100,0.553) {میانگین خواندن‌های دوسیمه};
+    \node[anchor=south east] at (axis cs:100,0.366) {مقاومت سیم‌پیچ: $0.364\ \Omega$};
+    \draw[dimline] (axis cs:30,0.366) -- (axis cs:30,0.561) node[midway, right] {سیم‌ها و اتصال‌ها: $0.200\ \Omega$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

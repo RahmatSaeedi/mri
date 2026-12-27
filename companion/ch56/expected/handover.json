@@ -1,0 +1,58 @@
+{
+  "series_magnets": {
+    "value": 10,
+    "unit": "1",
+    "note": "bench magnets in the imagined series",
+    "tag": "assumed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "series_opened_magnets": {
+    "value": 4,
+    "unit": "1",
+    "note": "magnets to be opened besides magnet 7",
+    "tag": "computed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "series_rings_replaced": {
+    "value": 91,
+    "unit": "1",
+    "note": "rings with cubes of the changed delivery, of 250",
+    "tag": "computed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "one_cube_turn_ppm": {
+    "value": 40,
+    "unit": "ppm",
+    "note": "largest change on the 20 cm sphere, one cube of ring 14 turned 0.95 degrees; median cube",
+    "tag": "computed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "joint_stress": {
+    "value": 0.09,
+    "unit": "MPa",
+    "note": "largest force on one cube over one face of it",
+    "tag": "computed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "joint_edge_stress": {
+    "value": 0.9,
+    "unit": "MPa",
+    "note": "largest torque on one cube, glued on one face, 6 M / a^3",
+    "tag": "computed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  },
+  "joint_strength_required": {
+    "value": 4.0,
+    "unit": "MPa",
+    "note": "smallest strength of a glued joint after ageing, choice of the story",
+    "tag": "assumed",
+    "source": "companion/ch56/series.py",
+    "retrieved": "2026-12-24"
+  }
+}

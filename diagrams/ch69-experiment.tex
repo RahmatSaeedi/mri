@@ -1,0 +1,17 @@
+% Chapter 69: four periods, two changes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, hide axis, scale only axis, width=108mm, height=52mm, xmin=0, xmax=8, ymin=18, ymax=28]
+    \fill[c2!10] (axis cs:0,18) rectangle (axis cs:2,28); \fill[c2!10] (axis cs:6,18) rectangle (axis cs:8,28);
+  \end{axis}
+  \begin{axis}[bookplot, scale only axis, width=108mm, height=52mm, xmin=0, xmax=8, ymin=18, ymax=28, xtick={0,2,4,6,8}, ytick={20,24,28}, ymajorgrids=false, xlabel={هفته، از نصب ماژول پنجم}, ylabel={گرم شدن (K)}]
+    \addplot[only marks, mark=*, mark size=1.1pt, cInkB] table[col sep=comma, x=week, y=rise] {data/ch69-experiment.csv};
+    \addplot[sInk, c1] table[col sep=comma, x=week, y=rise] {data/ch69-fit1.csv}; \addplot[sInk, c1] table[col sep=comma, x=week, y=rise] {data/ch69-fit2.csv};
+    \addplot[sInk, c1] table[col sep=comma, x=week, y=rise] {data/ch69-fit3.csv}; \addplot[sInk, c1] table[col sep=comma, x=week, y=rise] {data/ch69-fit4.csv};
+    \node[align=center, font=\footnotesize, anchor=south] at (axis cs:1,28.1) {نسخه تازه\\کوره خاموش}; \node[align=center, font=\footnotesize, anchor=south] at (axis cs:3,28.1) {نسخه پیشین\\کوره روشن};
+    \node[align=center, font=\footnotesize, anchor=south] at (axis cs:5,28.1) {نسخه پیشین\\کوره خاموش}; \node[align=center, font=\footnotesize, anchor=south] at (axis cs:7,28.1) {نسخه تازه\\کوره روشن};
+    \node[font=\footnotesize] at (axis cs:1,19) {شیب $1.13$}; \node[font=\footnotesize] at (axis cs:3,19) {شیب $-0.24$}; \node[font=\footnotesize] at (axis cs:5,19) {شیب $-0.20$}; \node[font=\footnotesize] at (axis cs:7,19) {شیب $1.39$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+static displacement 0.100 mm
+zeta 0.02: Q = 25.0, at w0 25.00; largest 25.005 at 0.9996 w0; time constant
+    1.581 s
+zeta 0.1: Q = 5.0, at w0 5.00; largest 5.025 at 0.9899 w0; time constant 0.316
+    s
+zeta 0.5: Q = 1.0, at w0 1.00; largest 1.155 at 0.7071 w0; time constant 0.063
+    s
+x = 0.200: gain 1.0408, phase -2.4
+x = 0.500: gain 1.3216, phase -7.6
+x = 1.000: gain 5.0000, phase -90.0
+x = 2.000: gain 0.3304, phase -172.4
+x = 3.000: gain 0.1246, phase -175.7
+x = 9.935: gain 0.0102, phase -178.8
+50 Hz: 1.02 um; 5 Hz: 0.502 mm
+half-power width, zeta 0.1: 0.2021 w0, estimate 0.2; zeta 0.02: 0.04002,
+    estimate 0.04
+coil of chapter 2: 2 L / R = 20.0 us; to 1 %: 92.1 us

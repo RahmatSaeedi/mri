@@ -1,0 +1,16 @@
+one ampere-second moves k by 1597 cycles/m; ghost below 5 % at x = 85 mm:
+    0.0937 cycles/m = 58.7 uA s
+one row of 224 mm: 4.46 cycles/m = 2.80 mA s
+two half-bridges together: area 217.80 uA s, k 0.3477 cycles/m, phase at 85 mm
+    0.1857 rad, share of limit 3.713
+two half-bridges in turn: area 27.23 uA s, k 0.0435 cycles/m, phase at 85 mm
+    0.0232 rad, share of limit 0.464
+two bridges in turn: area 3.40 uA s, k 0.0054 cycles/m, phase at 85 mm 0.0029
+    rad, share of limit 0.058
+0.3 A for 0.2 ms: area 60.00 uA s, k 0.0958 cycles/m, phase at 85 mm 0.0512
+    rad, share of limit 1.023
+0.3 A for 20 ms: area 6000.00 uA s, k 9.5798 cycles/m, phase at 85 mm 5.1163
+    rad, share of limit 102.283
+check: ripple 6.81 A pp integrated: 6.806 uA s pp, formula 6.806
+amplitude A at frequency f gives A/(2 pi f): 1 A at 1 kHz 159 uA s, at 125 kHz
+    1.27 uA s

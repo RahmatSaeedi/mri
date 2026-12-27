@@ -1,0 +1,20 @@
+% Bottle and tube, and the two results against the demand.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \fill[c1!12] (0,0) circle (15mm); \draw[cInkB, line width=0.7pt] (0,0) circle (15mm);
+    \draw[c4, line width=0.9pt] (-7.5mm,-7.5mm) rectangle (7.5mm,7.5mm);
+    \fill[c5] (0,0) circle (0.8mm);
+    \fill[c1!12] (21.7mm,0) circle (3.4mm); \draw[cInkB, line width=0.7pt] (21.7mm,0) circle (3.4mm);
+    \node at (0,11mm) {بطری}; \node[anchor=south] at (21.7mm,4mm) {لوله کوچک};
+    \node[anchor=north, align=center] at (0,-17mm) {مربع: $400$ پیکسل مریم\\نقطه: تک‌پیکسل نیلوفر};
+  \end{scope}
+  \begin{axis}[bookplot, at={(48mm,-20mm)}, width=78mm, height=56mm, xmin=0.4, xmax=2.6, ymin=0, ymax=120, xtick={1,2}, xticklabels={یک پیکسل در $100$ تصویر,تفاضل دو تصویر}, ytick={0,40,80,120}, ylabel={نسبت گزارش‌شده}]
+    \draw[c5, densely dashed, line width=0.9pt] (axis cs:0.4,80) -- (axis cs:2.6,80);
+    \node[anchor=south west] at (axis cs:0.42,81) {خواسته: دست‌کم $80$};
+    \addplot[only marks, mark=*, mark size=2pt, c4, error bars/.cd, y dir=both, y explicit, error bar style={line width=1pt}] coordinates {(1,51.0) +- (0,7.3) (2,100.2) +- (0,7.0)};
+    \node[anchor=west] at (axis cs:1.08,51) {$51$}; \node[anchor=west] at (axis cs:2.08,100) {$100$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

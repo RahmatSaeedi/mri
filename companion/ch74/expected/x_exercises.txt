@@ -1,0 +1,11 @@
+extracellular volume, T1 1200 -> 550 muscle, 1700 -> 420 blood, hematocrit
+    0.43: 31.3 %
+   hematocrit 0.38 instead: 34.1 %
+both lesions equal at b = 1000: T2 80, D 0.45 and T2 120: D 0.83
+echo 60 instead of 90: T2 part W/F 1.52, with diffusion 0.72, with 90: 0.88
+b = 2000: T2 and diffusion W/F 0.42, water and T1 included 0.47
+prior 2 %, sens 0.9, spec 0.9: after positive 16 %
+change of D 1.00 -> 1.06: 6 %; 1.00 -> 1.12: 12 %
+0.55 T: field error 1 ppm 23 Hz
+times: 372 s and 260 s: factor 0.70, SNR 16 % lower; DWI, GRE 190 s; DWI,
+    FLAIR 182 s

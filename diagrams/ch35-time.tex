@@ -1,0 +1,20 @@
+% Steps after the end of the pulse on linear axes, 3 T (top) and bench (bottom).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=top, width=126mm, height=50mm, xmin=0, xmax=60, ymin=0, ymax=4.6, ytick=\empty, xtick={0,10,20,30,40,50,60}, clip=false]
+    \node[anchor=east] at (axis cs:60,4.5) {\textbf{۳ تسلا}};
+    \fill[c2] (axis cs:0,2.6) rectangle (axis cs:0.85,3.2); \fill[c1] (axis cs:0.85,2.6) rectangle (axis cs:10.5,3.2);
+    \draw[c4, line width=1.6pt] (axis cs:26.5,2.4) -- (axis cs:26.5,3.4); \node[anchor=west] at (axis cs:27,2.9) {نخستین نمونه پاک، ۲۷};
+    \node[anchor=south west] at (axis cs:0,3.2) {قطع بهره سریع};
+    \fill[c2] (axis cs:0,0.6) rectangle (axis cs:25,1.2); \fill[c1] (axis cs:25,0.6) rectangle (axis cs:34.7,1.2);
+    \draw[c4, line width=1.6pt] (axis cs:50.7,0.4) -- (axis cs:50.7,1.4); \node[anchor=west] at (axis cs:51.2,0.9) {۵۱};
+    \node[anchor=south west] at (axis cs:0,1.2) {قطع بهره کند، تا ۲۵}; \node[anchor=south] at (axis cs:32,1.2) {تخلیه دیود، ۹٫۷};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, anchor=north west, yshift=-7mm, width=126mm, height=34mm, xmin=0, xmax=300, ymin=0, ymax=2.6, ytick=\empty, xtick={0,50,100,150,200,250,300}, xlabel={زمان پس از پایان پالس (میکروثانیه)}, clip=false]
+    \node[anchor=east] at (axis cs:300,2.5) {\textbf{رومیزی}};
+    \fill[cMuted] (axis cs:0,0.6) rectangle (axis cs:127,1.2); \node[anchor=south west] at (axis cs:0,1.2) {نوسان سیم‌پیچ تا نوفه، ۱۲۷};
+    \draw[c4, line width=1.6pt] (axis cs:287,0.4) -- (axis cs:287,1.4); \node[anchor=east] at (axis cs:284,0.9) {نخستین نمونه پاک، ۲۸۷};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

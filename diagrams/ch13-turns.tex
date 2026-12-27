@@ -1,0 +1,16 @@
+% Arrows at five places after three areas of the gradient, and their positions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \yy/\k/\lab in {0/0/{$0$}, -19/12.5/{$0.294$}, -38/25/{$0.587$}}{
+    \draw[cRule] (-52mm,\yy mm) -- (52mm,\yy mm);
+    \foreach \x in {-20,-10,0,10,20}{
+      \pgfmathsetmacro{\an}{-0.36*\k*\x}
+      \fill[cInkB] ({\x*2.2*1mm},\yy mm) circle (0.6mm);
+      \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] ({\x*2.2*1mm},\yy mm) -- ++(\an:7.5mm);}
+    \node[anchor=west] at (57mm,\yy mm) {\lab};}
+  \node[anchor=west] at (50mm,10mm) {زمان ($\mathrm{ms}$)};
+  \foreach \x in {-20,-10,0,10,20} \node[text=cInkB] at ({\x*2.2*1mm},-52mm) {$\x$};
+  \node at (0,-59mm) {$x$ ($\mathrm{mm}$)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+% Chapter 68: ten failures of each part by date
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=112mm, height=34mm, xmin=0, xmax=60, ymin=0.4, ymax=2.6, xtick={0,12,...,60}, ytick={1,2}, yticklabels={برد,پمپ}, yticklabel style={text=cInk}, xlabel={ماه از آغاز دفتر}]
+    \addplot[only marks, mark=*, mark size=1.7pt, c1] table[col sep=comma, x=date, y expr=2] {data/ch68-log-pump.csv};
+    \addplot[only marks, mark=square*, mark size=1.7pt, c2] table[col sep=comma, x=date, y expr=1] {data/ch68-log-board.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

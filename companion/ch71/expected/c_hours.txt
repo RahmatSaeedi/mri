@@ -1,0 +1,19 @@
+old line                        9191 min =  153.2 h
+old line, fourteen images       9295 min =  154.9 h
+no line                          483 min =    8.1 h
+old line, cause: assumed         483 min =    8.1 h
+cause with its evidence          183 min =    3.1 h
+link to the later row            183 min =    3.1 h
+repair and its tests 183 min: cable 20, look 10, rest 41, series 112
+search 2 h: old line 150.2, none 5.1, good 3.1
+search 5 h: old line 153.2, none 8.1, good 3.1
+search 20 h: old line 168.2, none 23.1, good 3.1
+wait 0 h: old line 9.2, worse than none if p is below 0.185
+wait 12 h: old line 21.2, worse than none if p is below 0.724
+wait 30 h: old line 39.2, worse than none if p is below 0.862
+wait 144 h: old line 153.2, worse than none if p is below 0.967
+wrong lead costs 60 min, right lead saves 300 min, worth it from p = 0.167
+p 0.1: mean saving -24 min
+p 0.3: mean saving 48 min
+p 0.65: mean saving 174 min
+p 0.9: mean saving 264 min

@@ -1,0 +1,24 @@
+% Two ways of admitting helium: flood, and slow flow from the bottom.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\g in {0/1, 70/2} {
+    \draw[cInkB, line width=1pt] (\s mm,0) rectangle ++(50mm,38mm);
+  }
+  \fill[c1!45] (0,0) rectangle (50mm,11mm); \fill[c2!45] (0,11mm) rectangle (50mm,38mm);
+  \foreach \k in {0,...,18} { \pgfmathsetmacro\p{100-5*\k} \fill[c1!\p!c2!45] (70mm,2mm*\k) rectangle ++(50mm,2.05mm); }
+  \draw[cInkB, line width=1pt] (0,0) rectangle (50mm,38mm); \draw[cInkB, line width=1pt] (70mm,0) rectangle (120mm,38mm);
+  \node[align=center] at (25mm,25mm) {فلز هنوز گرم است};
+  \node at (25mm,5.5mm) {مایع جوشان};
+  \draw[flow, draw=c1, line width=2.4pt] (43mm,11mm) -- (43mm,48mm);
+  \node[anchor=south, align=center] at (25mm,48.5mm) {گاز \textbf{سرد} بیرون می‌رود};
+  \draw[flow, draw=c4, line width=1.4pt] (-9mm,3mm) -- (0,3mm);
+  \draw[flow, draw=c4, line width=0.8pt] (61mm,3mm) -- (70mm,3mm);
+  \draw[flow, draw=c2, line width=1pt] (95mm,2mm) .. controls (88mm,14mm) and (102mm,24mm) .. (95mm,48mm);
+  \node[anchor=south, align=center] at (95mm,48.5mm) {گاز \textbf{تقریباً هم‌دمای بالای فلز} بیرون می‌رود};
+  \node[anchor=west] at (99mm,31mm) {بالا گرم};
+  \node[anchor=west] at (99mm,6mm) {پایین سرد};
+  \node[anchor=north] at (25mm,-1mm) {ورود تند هلیوم};
+  \node[anchor=north] at (95mm,-1mm) {ورود آهسته از پایین};
+\end{tikzpicture}}
+\end{document}

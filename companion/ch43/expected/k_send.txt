@@ -1,0 +1,4 @@
+connection accepted: True
+C-ECHO status 0x0000
+C-STORE status 0x0000
+pixels unchanged: True; marker [ 30. -12.  20.] pass

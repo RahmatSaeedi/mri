@@ -1,0 +1,15 @@
+% Chapter 75: last days of a report, invented complaint
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % 1 June at x=0, one day = 3.6 mm
+  \draw[cInkB, line width=0.8pt, ->] (-2,0) -- (121,0);
+  \foreach \d in {0,...,32} {\draw[cRule] (3.6*\d,0) -- (3.6*\d,-1.2);}
+  \foreach \d/\t in {0/{۱ ژوئن}, 8/{۹ ژوئن}, 15/{۱۶ ژوئن}, 23/{۲۴ ژوئن}, 30/{۱ ژوئیه}} {\draw[cInkB] (3.6*\d,0) -- (3.6*\d,-2); \node[anchor=north, font=\footnotesize] at (3.6*\d,-2.5) {\t};}
+  \node[blk, blkA, text width=25mm, minimum height=10mm] at (8,13) {تلفن بیمارستان}; \draw[flow, c1] (0,8) -- (0,0.6);
+  \node[blk, text width=28mm, minimum height=10mm] at (42,13) {برگه به واحد\\ کیفیت می‌رسد}; \draw[flow, cInkB] (28.8,7) -- (28.8,0.6);
+  \draw[c5, line width=2.2pt] (0,-13) -- (54,-13); \draw[c5, line width=2.2pt] (54,-11.3) -- (54,-14.7); \node[anchor=west, font=\footnotesize] at (55.5,-13) {اروپا: ۱۵ روز از آگاهی سازنده};
+  \draw[c4, line width=2.2pt] (0,-20) -- (108,-20); \draw[c4, line width=2.2pt] (108,-18.3) -- (108,-21.7); \node[anchor=south, font=\footnotesize] at (82,-20) {آمریکا: ۳۰ روز تقویمی};
+  \draw[cInkB, densely dashed, line width=1.2pt] (28.8,-28) -- (82.8,-28); \draw[cInkB, line width=1.2pt] (82.8,-26.3) -- (82.8,-29.7); \node[anchor=west, font=\footnotesize, align=right] at (84,-28) {اروپا، شمارش از ۹ ژوئن:\\ ۸ روز دیر};
+\end{tikzpicture}}
+\end{document}

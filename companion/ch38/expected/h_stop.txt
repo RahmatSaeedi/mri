@@ -1,0 +1,6 @@
+15 uT: 9490 W at the coil, 5694 W in 75 kg = 76 W/kg; 10 s limit 4 W/kg = 40
+    J/kg reached after 0.53 s; 10 ms give 0.76 J/kg
+whole amplifier: 19025 W at the coil, 11415 W in 75 kg = 152 W/kg; 10 s limit
+    4 W/kg = 40 J/kg reached after 0.26 s; 10 ms give 1.52 J/kg
+   largest computer delay measured 44 ms; zero wait in a 32 bit down counter
+    lasts 34 s

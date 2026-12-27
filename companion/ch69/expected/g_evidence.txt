@@ -1,0 +1,8 @@
+mean 12 weeks, constant rate, 12 weeks quiet: 0.368
+mean 12 weeks, constant rate, 24 weeks quiet: 0.135
+mean 12 weeks, constant rate, 36 weeks quiet: 0.050
+slope from 1 weeks: +- 1.11 K a week
+slope from 2 weeks: +- 0.29 K a week
+slope from 3 weeks: +- 0.15 K a week
+slope from 4 weeks: +- 0.10 K a week
+slope from 6 weeks: +- 0.05 K a week

@@ -1,0 +1,4 @@
+image 1, TI 2981 ms, echo 80 ms: Mz lesion 0.798, white 0.942; signal 0.410,
+    0.301, ratio 1.36
+image 2, 15 deg every 10 ms: lesion 0.0478, white 0.0673, ratio 0.71
+with more water in the lesion (x 0.82/0.70): ratios 1.60, 0.83

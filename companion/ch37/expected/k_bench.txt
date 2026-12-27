@@ -1,0 +1,4 @@
+bench, solenoid, r = 6 cm, B1+ 12.8 uT: 10.3 V/m, 0.027 W/kg during the peak
+0.27 W for 1 s in 1 kg of water: 0.065 mK
+head of 7.5 cm, 20 uT without a pause: 0.102 W/kg at the edge
+the same at 200 uT: 10.2 W/kg

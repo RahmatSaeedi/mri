@@ -1,0 +1,16 @@
+% Lesson j: deepest false place in A, the added spot in A and in B; 400 files each.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=56mm, scale only axis, xmin=0, xmax=0.15, ymin=0, ymax=55, xtick={0,0.02,0.04,0.06,0.08,0.1,0.12,0.14}, xticklabel style={/pgf/number format/fixed}, xlabel={عمق در تصویر}, ylabel={درصد پرونده‌ها}]
+    \addplot[s2, mark=square*, mark size=1.4pt, mark options={solid}] table[col sep=comma, x=x, y=a] {data/ch46-answer.csv};
+    \addplot[s1, mark=*, mark size=1.4pt, mark options={solid}] table[col sep=comma, x=x, y=b] {data/ch46-answer.csv};
+    \addplot[s4, mark=diamond*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=x, y=c] {data/ch46-answer.csv};
+    \draw[c5, line width=1pt, dashed] (axis cs:0.077,0) -- (axis cs:0.077,50);
+    \node[anchor=south] at (axis cs:0.077,50) {پرونده هادی: $0.077$};
+  \end{axis}
+  \draw[s2] (88mm,-16mm) -- (98mm,-16mm); \node[anchor=west] at (99mm,-16mm) {بی‌لکه، $A$: بیشترین عمق};
+  \draw[s1] (44mm,-16mm) -- (54mm,-16mm); \node[anchor=west] at (55mm,-16mm) {با لکه، $A$};
+  \draw[s4] (0mm,-16mm) -- (10mm,-16mm); \node[anchor=west] at (11mm,-16mm) {با لکه، $B$};
+\end{tikzpicture}}
+\end{document}

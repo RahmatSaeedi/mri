@@ -1,0 +1,16 @@
+% Pressure of helium in the vacuum space for three leaks.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, clip=false, height=64mm, xmode=log, ymode=log, xmin=1, xmax=3650, ymin=1e-7, ymax=1, xtick={1,10,100,365,3650}, xticklabels={1,10,100,365,3650}, ytick={1e-6,1e-4,1e-2,1}, xlabel={زمان (روز)}, ylabel={فشار هلیوم ($\mathrm{Pa}$)}]
+    \addplot[s2] table[col sep=comma, x=day, y=p9] {data/ch25-leak.csv};
+    \addplot[s1] table[col sep=comma, x=day, y=p10] {data/ch25-leak.csv};
+    \addplot[s3] table[col sep=comma, x=day, y=p11] {data/ch25-leak.csv};
+    \addplot[sLimit, domain=1:3650] {1e-4};
+    \node[note, anchor=north east] at (axis cs:3400,8e-5) {فشار فرض‌شده};
+    \node[anchor=west] at (axis cs:3900,2.2e-1) {$10^{-9}\ \mathrm{Pa\,m^3/s}$};
+    \node[anchor=west] at (axis cs:3900,2.2e-2) {$10^{-10}$};
+    \node[anchor=west] at (axis cs:3900,2.2e-3) {$10^{-11}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

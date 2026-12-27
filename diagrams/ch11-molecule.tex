@@ -1,0 +1,23 @@
+% One water molecule: which magnetic moments are left over.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[fill=cFill, draw=cRule, line width=0.6pt] (0,0) circle (15mm);
+  \draw[fill=cFill, draw=cRule, line width=0.6pt] (-19mm,-14mm) circle (9mm);
+  \draw[fill=cFill, draw=cRule, line width=0.6pt] (19mm,-14mm) circle (9mm);
+  \draw[fill=white, draw=cInkB, line width=0.6pt] (0,0) circle (5.2mm);
+  \node at (0,0) {${}^{16}\mathrm{O}$};
+  \foreach \x/\y in {-9/7,9/7,0/11.5,-10/-6,10/-6}{
+     \draw[-{Stealth[length=1.4mm]}, draw=cMuted, line width=0.6pt] (\x mm-1mm,\y mm-1.8mm) -- ++(0,3.6mm);
+     \draw[-{Stealth[length=1.4mm]}, draw=cMuted, line width=0.6pt] (\x mm+1mm,\y mm+1.8mm) -- ++(0,-3.6mm);}
+  \foreach \x/\a in {-19/50,19/160}{
+     \draw[fill=c1!20, draw=c1, line width=0.8pt] (\x mm,-14mm) circle (2.4mm);
+     \draw[-{Stealth[length=2.4mm]}, draw=c1, line width=1.4pt] ($(\x mm,-14mm)+(\a+180:6mm)$) -- ($(\x mm,-14mm)+(\a:7mm)$);}
+  \node[align=right, anchor=west] at (34mm,-14mm) {پروتون: گشتاور مغناطیسی\\خنثی نمی‌شود};
+  \draw[cInkB, line width=0.4pt] (33mm,-14mm) -- (28.6mm,-14mm);
+  \node[align=right, anchor=west] at (34mm,0mm) {هسته اکسیژن: اسپین صفر};
+  \draw[cInkB, line width=0.4pt] (33mm,0mm) -- (5.5mm,0mm);
+  \node[align=right, anchor=west] at (34mm,11.5mm) {الکترون‌ها: دوبه‌دو با\\گشتاورهای مخالف};
+  \draw[cInkB, line width=0.4pt] (33mm,11.5mm) -- (2.6mm,11.5mm);
+\end{tikzpicture}}
+\end{document}

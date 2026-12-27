@@ -1,0 +1,10 @@
+% Grid beside a metal ball at 1.5 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \x/\y/\f/\t in {96/0/true/{بدون خطا}, 64/0/titanium/{تیتانیوم،\\اکوی اسپینی معمولی}, 32/0/cobalt/{کبالت–کروم،\\اکوی اسپینی معمولی}, 0/0/bins/{کبالت–کروم،\\۲۵ نوار بسامد}} {
+    \node[inner sep=0, anchor=south west] at (\x mm,\y mm) {\includegraphics[width=30.5mm]{data/ch73-metal-\f.png}};
+    \node[align=center, anchor=north, text width=32mm, inner sep=0] at (\x mm+15.25mm,\y mm-1.2mm) {\t};
+  }
+\end{tikzpicture}}
+\end{document}

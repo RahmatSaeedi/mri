@@ -1,0 +1,18 @@
+% Sideways push of the x coil along the tube and the bent axis of the tube.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=48mm, xmin=-76, xmax=76, ymin=-120, ymax=120, xtick={-75,-50,-25,0,25,50,75}, xticklabels={$-75$,$-50$,$-25$,$0$,$25$,$50$,$75$}, ytick={-100,-50,0,50,100}, yticklabels={$-100$,$-50$,$0$,$50$,$100$},
+      xlabel={فاصله از مرکز در راستای $z$ ($\mathrm{cm}$)}, ylabel={فشار روی لوله ($\mathrm{kPa}$)}]
+    \draw[cInkB, line width=0.5pt] (axis cs:-76,0) -- (axis cs:76,0);
+    \addplot[s3, solid] table[col sep=comma, x=z, y=p] {data/ch30-push.csv};
+  \end{axis}
+  \begin{scope}[shift={(52.7mm,-29mm)}, x=0.70mm, y=1mm]
+    \draw[cRule, dashed, line width=0.8pt] (-75,-6) rectangle (75,6);
+    \draw[cInk, line width=1pt, fill=cFill] plot[smooth, domain=-75:75, samples=61] (\x,{6+4.5-9*(\x/75)^2*(1.35-0.35*(\x/75)^2)}) -- plot[smooth, domain=75:-75, samples=61] (\x,{-6+4.5-9*(\x/75)^2*(1.35-0.35*(\x/75)^2)}) -- cycle;
+    \foreach \x in {-20,20} \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (\x,-4) -- (\x,7.5);
+    \foreach \x in {-50,50} \draw[c5, line width=2pt, -{Stealth[length=3mm]}] (\x,5) -- (\x,-6.5);
+    \node[note, anchor=north] at (0,-10) {خمش بسیار بزرگ‌تر از واقعیت رسم شده است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

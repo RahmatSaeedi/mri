@@ -1,0 +1,11 @@
+chiller: 3 a year x 9 h, 0.25 x 120 h: 57 h; A 0.9935
+exercise availability 1500/30: 0.9804; per year 5.73 failures, 172 h
+exercise 80 machines, 3 failures each year of 4 h median, mean 11 h: 33 h;
+    width 1.42
+exercise 2-year test: 200 pumps, 4380 h, 6 failures: MTBF 146000 h = 16.7
+    years
+exercise cut: 1.2 a year x 30 h, contact 0.2 x 15 h: n* 3.46: 2:21.0, 3:18.0,
+    4:18.0, 5:19.2
+example naming: visit 5, part 20, find 3, isolate 1, name .5: old 30, right
+    21.5, wrong 45.5; no gain at 0.65
+exercise 99.5 %: 44 h a year

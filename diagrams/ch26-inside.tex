@@ -1,0 +1,22 @@
+% Magnetization, B and H of one cube.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \X/\lab/\cc in {0/$\mathbf H$/c5, 48/$\mathbf B$/c1, 96/$\mu_0\mathbf M$/cInk} {
+    \begin{scope}[xshift=\X mm]
+      \draw[draw=cInkB, line width=0.7pt, fill=cFill] (-11mm,-11mm) rectangle (11mm,11mm);
+      \node[font=\footnotesize, text=cInkB] at (-14mm,9mm) {$+$};
+      \node[font=\footnotesize, text=cInkB] at (-14mm,-9mm) {$-$};
+      \node[anchor=north, text=\cc] at (0,-20mm) {\lab};
+    \end{scope}}
+  \foreach \q in {-6,0,6} {
+    \draw[->, line width=1.2pt, cInk] (96mm+\q mm,-8mm) -- ++(0,16mm);
+    \draw[->, line width=1.2pt, c1] (48mm+\q mm,-6mm) -- ++(0,11mm);
+    \draw[->, line width=1.2pt, c5] (\q mm,3mm) -- ++(0,-6mm);}
+  \foreach \X/\cc in {0/c5, 48/c1} {
+    \draw[->, line width=0.9pt, \cc] (\X mm,12.5mm) -- ++(0,6mm);
+    \draw[->, line width=0.9pt, \cc] (\X mm,-19mm) -- ++(0,6mm);
+    \draw[->, line width=0.9pt, \cc] (\X mm+19mm,3mm) -- ++(0,-6mm);
+    \draw[->, line width=0.9pt, \cc] (\X mm-19mm,3mm) -- ++(0,-6mm);}
+\end{tikzpicture}}
+\end{document}

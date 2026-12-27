@@ -1,0 +1,18 @@
+% Pairs of T2 and D that look equally bright at b = 1000.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, height=62mm, xmin=60, xmax=220, ymin=0, ymax=1.8, xlabel={$T_2$ لکه ($\mathrm{ms}$)}, ylabel={$D$ لکه ($10^{-3}\,\mathrm{mm^2/s}$)}]
+    \addplot[s2, restrict x to domain=60:220] table[col sep=comma, x=t2, y=high] {data/ch74-shine.csv};
+    \addplot[s1, restrict x to domain=60:220] table[col sep=comma, x=t2, y=low] {data/ch74-shine.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(80,0.45)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=c2] coordinates {(180,1.20)};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=cInk] coordinates {(70,0.70)};
+    \node[anchor=west, font=\footnotesize] at (axis cs:83,0.38) {ایسکمی تازه};
+    \node[anchor=south, font=\footnotesize] at (axis cs:172,1.30) {آب بیشتر میان سلول‌ها};
+    \node[anchor=south, font=\footnotesize] at (axis cs:78,0.80) {ماده سفید سالم};
+    \node[anchor=north west, font=\footnotesize, text=cInkB] at (axis cs:135,0.80) {همه نقطه‌های یک خط در};
+    \node[anchor=north west, font=\footnotesize, text=cInkB] at (axis cs:135,0.64) {تصویر دیفیوژن یک روشنایی دارند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,52 @@
+% Chapter 66: both networks on one time axis. \task{lane}{start}{end}{style}{label}; the numbers are tested against the program
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=0.8mm, y=1mm,
+   crit/.style={draw=c5, fill=c5!28, line width=1.2pt}, free/.style={draw=c1, fill=c1!12, line width=.6pt}]
+  \newcommand{\task}[5]{\draw[#4] (#2,#1-3.4) rectangle (#3,#1+3.4); \node at ({(#2+#3)/2},#1) {#5};}
+  \newcommand{\lane}[2]{\node[anchor=east, font=\small] at (-2,#1) {#2}; \draw[cGridline] (0,#1-4.7) -- (176,#1-4.7);}
+  \foreach \x in {0,20,...,160} {\draw[cGridline] (\x,-48) -- (\x,39);}
+  % old
+  \node[font=\small\bfseries, anchor=west] at (0,43) {برگه نخست};
+  \lane{33}{نیلوفر}\lane{23}{کارشناس دوم}\lane{13}{پرستار}\lane{3}{تیم احیا}
+  \task{33}{0}{5}{crit}{۱}
+  \task{33}{5}{13}{free}{۲}
+  \task{33}{13}{28}{free}{۳ تخت}
+  \draw[dashed, cMuted] (28,33) -- (135,33); \node[fill=white, text=cInkB] at (80,33) {برانکار نیست (در بیمار واقعی: احیا در اتاق)};
+  \task{33}{135}{147}{crit}{۹}
+  \task{33}{147}{157}{crit}{۱۰}
+  \task{23}{5}{25}{crit}{۴ تلفن}
+  \draw[dashed, cMuted] (25,23) -- (100,23); \node[fill=white, text=cInkB] at (62,23) {منتظر تیم در ورودی ناحیه ۳};
+  \task{23}{100}{110}{crit}{۶}
+  \task{23}{110}{135}{crit}{۷ برانکار}
+  \task{23}{135}{147}{crit}{۹}
+  \task{23}{147}{157}{crit}{۱۰}
+  \task{13}{5}{35}{free}{۸}
+  \draw[dashed, cMuted] (35,13) -- (157,13); \node[fill=white, text=cInkB] at (128,13) {منتظر بیمار};
+  \task{13}{157}{172}{free}{۱۲}
+  \task{3}{25}{100}{crit}{۵ رسیدن تیم}
+  \draw[c5, line width=1pt, ->] (25,19.6) -- (25,6.4); \draw[c5, line width=1pt, ->] (100,6.4) -- (100,19.6);
+  \draw[cInk, line width=1pt] (157,-2) -- (157,39) node[above, font=\small] {$157\ \mathrm s$};
+  % new
+  \node[font=\small\bfseries, anchor=west] at (0,-6.5) {برگه تازه};
+  \lane{-14}{نیلوفر}\lane{-24}{کارشناس دوم}\lane{-34}{پرستار}\lane{-44}{تیم احیا}
+  \task{-14}{0}{5}{crit}{۱}
+  \task{-14}{5}{13}{free}{۲}
+  \task{-14}{13}{28}{free}{۳ تخت}
+  \task{-14}{30}{42}{crit}{۹}
+  \task{-14}{42}{52}{crit}{۱۰}
+  \task{-14}{52}{57}{free}{۱۱}
+  \task{-24}{5}{30}{crit}{۷ برانکار}
+  \task{-24}{30}{42}{crit}{۹}
+  \task{-24}{42}{52}{crit}{۱۰}
+  \task{-34}{5}{25}{free}{۴ تلفن}
+  \task{-34}{25}{55}{free}{۸}
+  \task{-34}{55}{70}{free}{۱۲}
+  \task{-44}{25}{100}{free}{۵ رسیدن تیم}
+  \draw[c5, line width=1pt, ->] (5,-17.4) -- (5,-20.6);
+  \draw[cInk, line width=1pt] (52,-27.4) -- (52,-9) node[above, font=\small] {$52\ \mathrm s$};
+  \node[anchor=west, align=right] at (104,-22) {اتاق آهنربا از ثانیه ۵۷ خالی و قفل است.\\تیم در ثانیه ۱۰۰ می‌رسد.};
+  \foreach \x in {0,20,...,160} {\node[text=cInkB, below] at (\x,-48.5) {$\x$};}
+  \node[below, font=\small] at (80,-54) {زمان پس از اعلام ($\mathrm s$)};
+\end{tikzpicture}}
+\end{document}

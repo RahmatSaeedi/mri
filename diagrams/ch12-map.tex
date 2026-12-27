@@ -1,0 +1,13 @@
+% Chapter 12 map: three processes behind the loop voltage and the lessons that treat them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=70mm] (v) at (0,0) {ولتاژ حلقه پس از پالس‌ها};
+  \node[blkA, minimum width=42mm, minimum height=25mm] (a) at (47mm,-27mm) {بازگشت مغناطش طولی\\$T_1$\\{\footnotesize\color{cInkB}تعیین سیگنال پالس بعدی}};
+  \node[blkB, minimum width=42mm, minimum height=25mm] (b) at (0,-27mm) {افت مغناطش عرضی\\$T_2$\\{\footnotesize\color{cInkB}حرکت مولکول‌ها،}\\{\footnotesize\color{cInkB}دیفیوژن}};
+  \node[blkD, minimum width=42mm, minimum height=25mm] (c) at (-47mm,-27mm) {ناهمگنی میدان ایستا\\$T_2'$\\{\footnotesize\color{cInkB}با پالس ۱۸۰ درجه}\\{\footnotesize\color{cInkB}جبران می‌شود}};
+  \draw[flow] (a.north) |- (v.east);
+  \draw[flow] (b.north) -- (v.south);
+  \draw[flow] (c.north) |- (v.west);
+\end{tikzpicture}}
+\end{document}

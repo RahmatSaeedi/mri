@@ -389,7 +389,7 @@ def audit(path: str) -> Audit:
     if problems.get("mathml"):
         n = len(problems["mathml"])
         a.add("WARN", "11.6", f"MathML present in {n} document(s)",
-              "supported only with Enhanced Typesetting; this book's 39,843 expressions "
+              "supported only with Enhanced Typesetting; a large book's 39,843 expressions "
               "did not convert at all -- build the Kindle edition without MathML")
         none("mathml-unsupported", "11.6", "no unsupported MathML tags")
     else:

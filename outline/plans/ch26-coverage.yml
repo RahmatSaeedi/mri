@@ -1,0 +1,13 @@
+- {id: ch26-b1, kind: bullet, text: "Design Halbach permanent-magnet arrays and resistive options.", sections: [sec-ch26-d-rotation, sec-ch26-e-cylinder, sec-ch26-f-radii, sec-ch26-j-options, sec-ch26-derivations]}
+- {id: ch26-b2, kind: bullet, text: "Make the low-field case as the realistic build stepping-stone.", sections: [sec-ch26-i-errors, sec-ch26-j-options, sec-ch26-summary]}
+- {id: ch26-x1, kind: audit, text: "Old chapter: B, H and M in a magnet, magnetic charge, demagnetizing factor", sections: [sec-ch26-a-current]}
+- {id: ch26-x2, kind: audit, text: "Old chapter: demagnetization curve, load line, energy product, materials, temperature", sections: [sec-ch26-b-grade, sec-ch26-derivations]}
+- {id: ch26-x3, kind: audit, text: "Old chapter: magnetic circuit, leakage, C and H yokes, pole shaping", sections: [sec-ch26-j-options, sec-ch26-examples, sec-ch26-derivations]}
+- {id: ch26-x4, kind: audit, text: "Old chapter: Halbach field, k = 2, other orders, zero outside", sections: [sec-ch26-d-rotation, sec-ch26-e-cylinder, sec-ch26-derivations]}
+- {id: ch26-x5, kind: audit, text: "Old chapter: finite length, segments, ring stack, optimization", sections: [sec-ch26-e-cylinder, sec-ch26-f-radii]}
+- {id: ch26-x6, kind: audit, text: "Old chapter: tolerance, sorting, need for shimming", sections: [sec-ch26-i-errors]}
+- {id: ch26-x7, kind: audit, text: "Old chapter: thermal drift and stabilization", sections: [sec-ch26-h-temperature]}
+- {id: ch26-x8, kind: audit, text: "Old chapter: resistive magnet, Fabry factor, cooling, prepolarized MRI", sections: [sec-ch26-j-options, sec-ch26-exercises]}
+- {id: ch26-x9, kind: audit, text: "Old chapter: forces, handling and safety of blocks", sections: [sec-ch26-g-forces]}
+- {id: ch26-x10, kind: audit, text: "Old chapter: low-field signal, advantages, decision table, commercial machines", sections: [sec-ch26-j-options]}
+- {id: ch26-x11, kind: audit, text: "Old chapter: Python field laboratory", sections: [sec-ch26-f-radii, sec-ch26-tools]}

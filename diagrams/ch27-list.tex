@@ -1,0 +1,12 @@
+% Eight low terms of the example magnet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xbar, bar width=4.4mm, xmin=-500, xmax=1050, ymin=0.4, ymax=8.6, y dir=reverse, ytick={1,...,8}, ymajorgrids=false, xmajorgrids=true, axis y line*=left,
+      xtick={-400,0,400,800}, xticklabels={$-400$,$0$,$400$,$800$},
+      yticklabels={$x$,$y$,$z$,$x^2-\frac12(y^2+z^2)$,$z^2-y^2$,$2xy$,$2xz$,$2yz$}, yticklabel style={text=cInk},
+      xlabel={ضریب جمله ($\mathrm{ppm}$ در شعاع ۱۰ سانتی‌متر)}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=0}]
+    \addplot[fill=c1!55, draw=c1] table[col sep=comma, x=v, y=i] {data/ch27-orders.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 39: swap
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=44mm, minimum height=30mm, align=center] (p) at (92mm,0) {\textbf{برنامه: پشت سر هم}\\[1mm] $a\leftarrow b$\\ $b\leftarrow a$\\[1mm] {\footnotesize از $3$ و $9$ به $9$ و $9$}};
+  \node[blkD, minimum width=15mm, minimum height=10mm] (a) at (0,0) {$a$};
+  \node[blkD, minimum width=15mm, minimum height=10mm] (b) at (34mm,0) {$b$};
+  \draw[flow] (a.east) -- ++(4mm,0) coordinate (ae) -- ++(0,11mm) -| ($(b.west)+(-5mm,0)$) -- (b.west);
+  \draw[flow] (b.east) -- ++(5mm,0) -- ++(0,-14mm) -| ($(a.west)+(-5mm,0)$) -- (a.west);
+  \node[note] at (17mm,17mm) {\textbf{\color{cInk}مدار: هر دو در یک لبه ساعت}};
+  \node[note] at (17mm,-19mm) {از $3$ و $9$ به $9$ و $3$};
+\end{tikzpicture}}
+\end{document}

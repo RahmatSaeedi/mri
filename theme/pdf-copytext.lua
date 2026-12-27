@@ -522,10 +522,15 @@ local function parse(head)
     return nil, reason
   end
 
-  -- glue and kerns carry no ink: a colour marker may move across them exactly
+  -- glue and kerns carry no ink: a colour marker may move across them exactly.
+  -- So may it across an EMPTY box (the paragraph-indent box that starts a
+  -- caption line: KOMA pushes the caption colour right after it and pops it
+  -- after the paragraph, so without this every figure/table caption was left
+  -- in logical order and copied reversed).
   local function is_ink(e)
     if e.n then
       local id = e.n.id
+      if (id == HLIST or id == VLIST) and not e.n.head then return false end
       return id ~= GLUE and id ~= KERN and id ~= MARGIN_KERN
     end
     return true   -- a group (dir/link/colour): treat as content
@@ -619,6 +624,9 @@ local function parse(head)
           while #stack > j do
             local g = stack[#stack]
             if g.dirgroup then return fail("unbalanced") end
+            -- a span that was already split once has no marker of its own yet
+            -- (g.open is nil until it is emitted): use the one it continues
+            local src = g.open or g.open_src
             if #g.items == 0 then
               -- nothing inside the run: the span really starts after it
               local parent = stack[#stack - 1]
@@ -628,12 +636,12 @@ local function parse(head)
               for _, m in ipairs(pending) do merged[#merged + 1] = m end
               pending = merged
               stack[#stack] = nil
-              reopen[#reopen + 1] = { src = g.open, move = true }
+              reopen[#reopen + 1] = { src = src, move = g.open ~= nil }
             else
-              local sc = synthetic_close(g.open)
+              local sc = synthetic_close(src)
               if not sc then return fail("unbalanced") end
               created[#created + 1] = sc
-              reopen[#reopen + 1] = { src = g.open }
+              reopen[#reopen + 1] = { src = src }
               close_top(sc)
             end
           end

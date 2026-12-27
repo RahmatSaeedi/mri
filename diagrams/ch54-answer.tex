@@ -1,0 +1,13 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=66mm, xbar, bar width=5mm, xmin=0, xmax=200, ymin=.4, ymax=5.6, ytick={1,2,3,4,5}, xmajorgrids=true, ymajorgrids=false,
+     yticklabels={{بدون هیچ رسانا}, {فیلتر سه‌قطعه‌ای}, {خازن، اتصال دورتادور}, {خازن، سیم اتصال ۵ سانتی‌متری}, {سیم تنها در لوله}}, yticklabel style={font=\small, text=cInk},
+     xlabel={تضعیف ($\mathrm{dB}$)}, nodes near coords, nodes near coords align={right}, nodes near coords style={font=\small, text=cInk, anchor=west}, point meta=explicit symbolic]
+    \addplot[draw=c1, fill=c1!30] coordinates {(16,5)[$16$] (30,4)[$30$] (60,3)[$60$] (117,2)[$117$] (192,1)[]};
+    \node[anchor=east] at (axis cs:190,1) {$192$، فقط لوله};
+    \draw[sLimit, draw=c5] (axis cs:85,.4) -- (axis cs:85,5.6);
+    \node[anchor=west] at (axis cs:87,4.6) {لازم: $85\ \mathrm{dB}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

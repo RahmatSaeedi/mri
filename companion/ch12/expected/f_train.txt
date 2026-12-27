@@ -1,0 +1,10 @@
+171 deg instead of 180, echoes every 10 ms (T1 = T2 = 3 s, T2' = 7.5 ms)
+echo   same phase (CP)   phase shifted (CPMG)    exp(-t/T2)
+   1          0.989              0.992              0.997
+   2          0.963              0.993              0.993
+   5          0.800              0.979              0.983
+  10          0.333              0.966              0.967
+  15          0.177              0.948              0.951
+  20          0.501              0.933              0.936
+  24          0.540              0.921              0.923
+CP is smallest at echo 13 and grows again to 0.55

@@ -1,0 +1,32 @@
+as in training: A 13.5 % (misfit 0.85), B 12.3 % (misfit 1.00), D 5.9 %
+    (misfit 0.91), E 9.9 % (misfit 0.82)
+   A: middle of the membranes 0.87 (full picture 0.68), middle of the peel
+    0.54 (full picture 0.55)
+   B: middle of the membranes 0.91 (full picture 0.68), middle of the peel
+    0.55 (full picture 0.55)
+   D: middle of the membranes 0.71 (full picture 0.68), middle of the peel
+    0.55 (full picture 0.55)
+   E: middle of the membranes 0.80 (full picture 0.68), middle of the peel
+    0.57 (full picture 0.55)
+noise 2 times: A 14.8 % (misfit 0.90), B 13.6 % (misfit 1.00), D 8.3 % (misfit
+    0.88), E 12.8 % (misfit 0.80)
+noise 1/5: A 12.9 % (misfit 0.91), B 11.6 % (misfit 0.99), D 5.0 % (misfit
+    1.75), E 8.7 % (misfit 1.30)
+spokes turned by half a step: A 13.5 % (misfit 0.85), B 12.2 % (misfit 1.00),
+    D 6.1 % (misfit 0.91), E 10.0 % (misfit 0.82)
+24 spokes: A 10.5 % (misfit 0.96), B 9.4 % (misfit 1.00), D 5.0 % (misfit
+    0.97), E 7.7 % (misfit 0.87)
+8 spokes: A 14.7 % (misfit 0.85), B 12.9 % (misfit 1.02), D 12.1 % (misfit
+    0.95), E 12.6 % (misfit 0.80)
+peel and membranes 0.75: A 10.8 % (misfit 0.89), B 7.9 % (misfit 1.00), D 10.9
+    % (misfit 1.25), E 5.8 % (misfit 0.80)
+   A: middle of the membranes 0.93 (full picture 0.82), middle of the peel
+    0.73 (full picture 0.75)
+   B: middle of the membranes 0.96 (full picture 0.82), middle of the peel
+    0.76 (full picture 0.75)
+   D: middle of the membranes 0.81 (full picture 0.82), middle of the peel
+    0.60 (full picture 0.75)
+   E: middle of the membranes 0.87 (full picture 0.82), middle of the peel
+    0.75 (full picture 0.75)
+0.75 and noise 1/5: A 9.9 % (misfit 0.96), B 7.2 % (misfit 1.00), D 10.4 %
+    (misfit 10.58), E 3.8 % (misfit 0.89)

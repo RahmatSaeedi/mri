@@ -1,0 +1,24 @@
+% Spectrum of the signal and what the samples know of it, for two rates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\hump}[2]{plot[smooth] coordinates {(#1-18mm,#2) (#1-14mm,#2+3mm) (#1-7mm,#2+9mm) (#1,#2+13mm) (#1+7mm,#2+11mm) (#1+13mm,#2+5mm) (#1+18mm,#2)}}
+  \foreach \y in {0,-23mm,-46mm} { \draw[-{Stealth[length=2mm]}, cRule] (-62mm,\y) -- (64mm,\y) node[right, text=cInk] {$f$}; \draw[cRule] (0,\y) -- (0,{\y+16mm}); }
+  \draw[c4, line width=1.4pt] \hump{0mm}{0mm};
+  \node[anchor=west] at (-62mm,12mm) {طیف سیگنال};
+  \begin{scope} \clip (-62mm,-24mm) rectangle (62mm,-5mm);
+  \foreach \c in {-46mm,46mm} \draw[c4!55, line width=1.2pt, densely dashed] \hump{\c}{-23mm};
+  \draw[c4, line width=1.4pt] \hump{0mm}{-23mm}; \end{scope}
+  \draw[c1, line width=1pt] (-23mm,-24mm) -- (-23mm,-7.5mm) (23mm,-24mm) -- (23mm,-7.5mm);
+  \draw[dimline] (0,-26mm) -- (46mm,-26mm) node[midway, below] {$f_s$};
+  \node[text=cInk] at (0,-25mm) [below left] {$0$};
+  \node[anchor=west] at (-62mm,-5mm) {نرخ کافی};
+  \begin{scope} \clip (-62mm,-47mm) rectangle (62mm,-28mm);
+  \foreach \c in {-52mm,-26mm,26mm,52mm} \draw[c4!55, line width=1.2pt, densely dashed] \hump{\c}{-46mm};
+  \draw[c4, line width=1.4pt] \hump{0mm}{-46mm};
+  \foreach \c in {-39mm,-13mm,13mm,39mm} \fill[c5, opacity=0.35] (\c-5mm,-46mm) -- (\c-2.5mm,-44.1mm) -- (\c+0.4mm,-41.2mm) -- (\c+3mm,-43.9mm) -- (\c+5mm,-46mm) -- cycle; \end{scope}
+  \draw[c1, line width=1pt] (-13mm,-47mm) -- (-13mm,-30.5mm) (13mm,-47mm) -- (13mm,-30.5mm);
+  \draw[dimline] (0,-49mm) -- (26mm,-49mm) node[midway, below] {$f_s$};
+  \node[anchor=west] at (-62mm,-29mm) {نرخ ناکافی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+r 1: program 1 347, weights 80, prepared, all at the end 104, after the last
+    line 23.6, one line 0.10 ms
+      ratio 3.4, 14.7
+      card: collect 3.01, in 2.24, start_and_calculate 1.74, out 1.32,
+    calculate 0.52, all 8.91
+r 4: program 1 223, weights 153, prepared, all at the end 22, after the last
+    line 7.8, one line 0.12 ms
+      ratio 10.2, 28.5
+      card: collect 0.76, in 1.31, start_and_calculate 1.36, out 1.13,
+    calculate 0.18, all 4.95
+raw bytes per image 8388608, cable 67.1 ms, one line 0.524 ms, R=4 16.8
+noise against all lines, r 2: mean 1.42, worst 1.45; g 1.00; centre, radius 60
+    mm: 1.42
+noise against all lines, r 4: mean 2.74, worst 3.27; g 1.37; centre, radius 60
+    mm: 2.99
+noise against all lines, r 8: mean 30.96, worst 62.72; g 10.95; centre, radius
+    60 mm: 43.57

@@ -1,0 +1,12 @@
+% Chapter 13 map: from the voltage to the choice of a path in k-space.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=46mm, minimum height=19mm] (a) at (52mm,0) {ولتاژ حلقه\\{\footnotesize\color{cInkB}جمع سیگنال همه نقطه‌ها}};
+  \node[blkC, minimum width=46mm, minimum height=19mm] (b) at (0,0) {گرادیان و فاز\\{\footnotesize\color{cInkB}تعریف $k$، معادله سیگنال}};
+  \node[blkD, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0) {حرکت در فضای $k$\\{\footnotesize\color{cInkB}خوانش، راستای دوم}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (d) at (-52mm,-28mm) {زمان اندازه‌گیری\\{\footnotesize\color{cInkB}مرکز و کناره‌ها، تقارن،}\\{\footnotesize\color{cInkB}پهنای باند}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (e) at (0,-28mm) {انتخاب مسیر\\{\footnotesize\color{cInkB}چند برانگیزش؟}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

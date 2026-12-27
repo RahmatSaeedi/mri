@@ -1,0 +1,23 @@
+% Two tubes, one with a plug, and the signals after the rectangular pulse with a gradient.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \foreach \x/\nm in {0/{لوله کامل},26/{لوله توپی‌دار}}{
+    \draw[cInkB, line width=0.8pt, fill=c1!25] (\x mm,0) rectangle +(8mm,50mm);
+    \node at (\x mm+4mm,-5mm) {\nm};}
+  \fill[cInkB] (26mm,22.5mm) rectangle +(8mm,5mm);
+  \draw[flow, cMuted] (-9mm,0) -- (-9mm,54mm) node[left, text=cInkB] {$z$};
+  \draw[cMuted] (-10mm,25mm) -- (-8mm,25mm) node[left=2mm, text=cInkB] {$0$};
+  \draw[c2, densely dashed, line width=0.8pt] (-4mm,26.25mm) -- (39mm,26.25mm) (-4mm,23.75mm) -- (39mm,23.75mm);
+  \node[anchor=west, align=right, text=cInk] at (39mm,25mm) {برش مطلوب،\\۵ میلی‌متر};
+  \begin{scope}[xshift=92mm]
+    \draw[cRule, line width=0.6pt] (0,0) -- (40mm,0);
+    \draw[draw=c1, fill=c1!30, line width=0.8pt] (5mm,0) rectangle (15mm,33.2mm);
+    \draw[draw=c5, fill=c5!25, line width=0.8pt] (25mm,0) rectangle (35mm,37.6mm);
+    \node[anchor=south] at (10mm,33.2mm) {$0.83$}; \node[anchor=south] at (30mm,37.6mm) {$0.94$};
+    \node at (10mm,-5mm) {لوله کامل}; \node at (31mm,-5mm) {لوله توپی‌دار};
+    \node[align=center] at (20mm,49mm) {سیگنال، بر حسب میلی‌متر آب};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

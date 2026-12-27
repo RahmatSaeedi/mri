@@ -1,0 +1,121 @@
+{
+  "exchange_hours": {
+    "value": {
+      "after failure": 54.0,
+      "planned": 6.0
+    },
+    "unit": "h",
+    "note": "one exchange of a part of the story, eight parts of chapter 67",
+    "tag": "assumed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "exchange_brings_failure": {
+    "value": 0.04,
+    "unit": "",
+    "note": "share of exchanges that bring a new failure; story",
+    "tag": "assumed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "yearly_exchange_failures": {
+    "value": {
+      "pump before": 52,
+      "pump after": 8,
+      "board before": 52,
+      "board after": 55
+    },
+    "unit": "",
+    "note": "expected failures in 100 machine-years, exchange at the age of 12 months, two parts with mean life 24 months, Weibull shape 4 and 1",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "yearly_exchange_hours": {
+    "value": {
+      "pump": [
+        28.1,
+        10.2
+      ],
+      "board": [
+        28.1,
+        34.4
+      ]
+    },
+    "unit": "h/year",
+    "note": "per machine: only after failure, exchange at the age of 12 months; same model",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "best_exchange_age": {
+    "value": 13,
+    "unit": "month",
+    "note": "wearing part of the story, flat minimum: within 10 per cent of the least hours from about 9.7 to 16.5 months",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_head_margin_slope": {
+    "value": 18,
+    "unit": "mW/month",
+    "note": "loss of heater power if 10 per cent of capacity in 10 000 h (upper limit, chapter 25) comes uniformly; an assumption",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_head_heater_action_level": {
+    "value": 0.2,
+    "unit": "W",
+    "note": "group's own level for ordering the exchange, paper 3 T magnet; no value of a maker",
+    "tag": "assumed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_head_maker_interval": {
+    "value": 10000,
+    "unit": "h",
+    "note": "maintenance interval printed for two two-stage Gifford-McMahon coolers, 1.5 and 1.8 W at 4.2 K",
+    "tag": "document",
+    "source": "refs.bib: shi2026rde418, shi2026rdk415",
+    "retrieved": "2026-12-24"
+  },
+  "hold_days_level_70": {
+    "value": 5.6,
+    "unit": "day",
+    "note": "tank at 70 per cent when the cooler stops: 550 L usable at the mean loss of chapter 25; about 10 days hold only for a full tank",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "yearly_date_hours": {
+    "value": {
+      "pump": 10.5,
+      "board": 36.2
+    },
+    "unit": "h/year",
+    "note": "per machine, all parts exchanged on one date of the year instead of at the age of 12 months",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_head_part_wait": {
+    "value": [
+      156.0,
+      42.0
+    ],
+    "unit": "h",
+    "note": "visit plus factory, visit plus regional store; waits of chapter 67",
+    "tag": "assumed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  },
+  "level_loss_per_watt": {
+    "value": 33.7,
+    "unit": "L/day",
+    "note": "liquid helium for each watt that the cooler does not take; no cooling by the vapour",
+    "tag": "computed",
+    "source": "companion/ch68/interval.py",
+    "retrieved": "2026-12-24"
+  }
+}

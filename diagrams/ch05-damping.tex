@@ -1,0 +1,26 @@
+% Four damping ratios in time, and the roots in the complex plane.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,0)}, width=80mm, height=66mm, xmin=0, xmax=25, ymin=-0.85, ymax=1.1, xtick={0,5,10,15,20,25}, ytick={-0.5,0,0.5,1}, xlabel={$\omega_0t$}, ylabel={جابه‌جایی نسبت به آغاز},
+      legend style={at={(1.0,1.08)}, anchor=north east, legend columns=1}]
+    \addplot[s2, solid, line width=0.7pt] table[col sep=comma, x=s, y=a] {data/ch05-damping.csv};
+    \addplot[s3] table[col sep=comma, x=s, y=b] {data/ch05-damping.csv};
+    \addplot[s1, black, line width=1.6pt] table[col sep=comma, x=s, y=c] {data/ch05-damping.csv};
+    \addplot[s4] table[col sep=comma, x=s, y=d] {data/ch05-damping.csv};
+    \legend{$\zeta=0.1$,$\zeta=0.7$,$\zeta=1$,$\zeta=5$}
+  \end{axis}
+  \begin{scope}[xshift=-34mm, yshift=25mm]
+    \draw[cRule, line width=0.8pt] (0,16mm) arc (90:270:16mm);
+    \draw[-{Stealth[length=2mm]}, cRule] (-33mm,0) -- (9mm,0); \draw[-{Stealth[length=2mm]}, cRule] (0,-21mm) -- (0,22mm);
+    \foreach \x/\y/\c in {-1.6/15.92/c2,-1.6/-15.92/c2,-11.2/11.43/c3,-11.2/-11.43/c3,-16/0/black,-1.6/0/c4}
+      \draw[\c, line width=1.5pt] (\x mm-1.3mm,\y mm-1.3mm) -- (\x mm+1.3mm,\y mm+1.3mm) (\x mm-1.3mm,\y mm+1.3mm) -- (\x mm+1.3mm,\y mm-1.3mm);
+    \node[anchor=east, font=\footnotesize] at (-3mm,19mm) {$\zeta=0.1$};
+    \node[anchor=east, font=\footnotesize] at (-13mm,12.5mm) {$\zeta=0.7$};
+    \node[anchor=south east, font=\footnotesize] at (-17mm,0.6mm) {$\zeta=1$};
+    \node[anchor=south, font=\footnotesize] at (-6mm,1.2mm) {$\zeta=5$};
+    \node[anchor=north west, font=\footnotesize, text=cInkB] at (0.5mm,-1mm) {بخش حقیقی};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (-4mm,25mm) {بخش موهومی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

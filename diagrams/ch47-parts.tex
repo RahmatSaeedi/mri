@@ -1,0 +1,20 @@
+% The orange of the story = the part that 12 spokes measure + the part that changes no sample.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{pic/.style={width=44mm, height=44mm, scale only axis, xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true}}
+  \begin{axis}[pic, at={(104mm,0mm)}, point meta min=0, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-parts-ref.csv};
+  \end{axis}
+  \begin{axis}[pic, at={(52mm,0mm)}, point meta min=0, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-parts-measured.csv};
+  \end{axis}
+  \begin{axis}[pic, at={(0mm,0mm)}, point meta min=-0.3, point meta max=0.3]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-parts-missing.csv};
+  \end{axis}
+  \node[font=\Large] at (100mm,22mm) {$=$}; \node[font=\Large] at (48mm,22mm) {$+$};
+  \node[anchor=north, align=center] at (126mm,-1.5mm) {پرتقال};
+  \node[anchor=north, align=center] at (74mm,-1.5mm) {بخش ثبت‌شده};
+  \node[anchor=north, align=center] at (22mm,-1.5mm) {بخش ثبت‌نشده};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+dp/dT = 95.2 kPa/K; 4.8 kPa is 50 mK
+copper link 1.5 m, 0.2 K, 0.96 W: 110 cm2, 148 kg
+thermosiphon 0.96 W: 0.047 g/s of vapour
+7 L: latent 17.9 kJ; cold mass 4.2 to 4.5 K 1.01 kJ, to 5 K 2.96 kJ, to 6 K
+    7.61 kJ
+0.7 L, 1.03 W: 0.48 h
+7 L, 1.03 W: 4.83 h
+dry, metal only to 5 K: 0.82 h

@@ -1,0 +1,17 @@
+% From current to ear; each measure works at one link.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=25mm] (a) at (112mm,0) {جریان\\و گرادیان};
+  \node[blk, minimum width=25mm] (b) at (79mm,0) {نیرو};
+  \node[blk, minimum width=25mm] (c) at (46mm,0) {لرزش لوله\\و فلزها};
+  \node[blk, minimum width=25mm] (d) at (13mm,0) {فشار هوا};
+  \node[blkWarn, minimum width=25mm] (e) at (-20mm,0) {گوش};
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow] (\u.west) -- (\v.east);
+  \node[note, text width=29mm, anchor=north] (n1) at (112mm,-13mm) {شیب آهسته، فاصله اکوهای دیگر};
+  \node[note, text width=29mm, anchor=north] (n3) at (46mm,-13mm) {سختی، جرم، پوشش توری};
+  \node[note, text width=29mm, anchor=north] (n4) at (13mm,-13mm) {محفظه خلأ};
+  \node[note, text width=29mm, anchor=north] (n5) at (-20mm,-13mm) {محافظ گوش};
+  \foreach \i/\n in {1/a,3/c,4/d,5/e} \draw[flowinfo] (n\i.north) -- (\n.south);
+\end{tikzpicture}}
+\end{document}

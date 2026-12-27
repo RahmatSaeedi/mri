@@ -1,0 +1,13 @@
+A: up 85374 h, MTBF 2134 h, MDT 55.66 h, A = 0.9746
+A by parts: 0.9746
+ 90.0 %:  36.50 days a year,   730 patients at 20 a day
+ 95.0 %:  18.25 days a year,   365 patients at 20 a day
+ 97.0 %:  10.95 days a year,   219 patients at 20 a day
+ 98.0 %:   7.30 days a year,   146 patients at 20 a day
+ 99.0 %:   3.65 days a year,    73 patients at 20 a day
+ 99.5 %:   1.83 days a year,    37 patients at 20 a day
+ 99.9 %:   0.37 days a year,     7 patients at 20 a day
+Canada 102.5 h: of 8760 h 1.17 %, of 97.4 h a week 2.02 %
+A in staffed hours at 97.4 h a week: 129 h; B 66 h
+UK linacs: 1.46 long faults per 1000 h = 1.46; at 2600 h a year 3.8
+MTBF 1000, MDT 20: 0.9804; 2000,20 0.9901; 1000,10 0.9901

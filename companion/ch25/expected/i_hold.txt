@@ -1,0 +1,28 @@
+use of gas 1.0: 15.3 days; shield 59 K, bath 1.95 W, 66 L/day at the end; 65
+    L/day mean
+use of gas 0.5: 10.2 days; shield 72 K, bath 3.00 W, 101 L/day at the end; 98
+    L/day mean
+use of gas 0.0: 3.7 days; shield 135 K, bath 14.04 W, 473 L/day at the end;
+    270 L/day mean
+clean bare foil on the cold side, 1.0 and 0.5: 18.1, 11.6 days
+maker, 3 percent per day: 45 L/day, 22 days
+starting with 1000 L in the vessel (500 usable), 0.5: 5.2 days
+7 L (heat below 4.5 K as latent heat), vapour stays inside: 3.5 h
+without a warm shield: 1500 L at 1.5 W 30 days, 1000 L at 1.06 W 28 days
+one assumption changed, days:
+  use of the vapour 0.25                 7.1
+  use of the vapour 0.75                12.9
+  use of the vapour 1.0                 15.3
+  usable 600 L                           6.2
+  usable 700 L                           7.2
+  usable 800 L                           8.2
+  usable 1200 L                         12.2
+  cold flux 25 mW/m2                    12.0
+  cold flux 35 mW/m2                    11.1
+  cold flux 70 mW/m2                     9.3
+  foil, use 0.5                         11.6
+  foil, use 1                           18.1
+  stopped cooler conducts twice          9.3
+  helium 1e-3 Pa                         9.0
+  scanning goes on, 1 W on the bath      8.8
+after two days: shield 71.8 K, 2.98 W

@@ -1,0 +1,25 @@
+bottle: 5.82 kg, tube 0.65 m, radius 0.055, wall 0.0033
+z m   B mT      G T/m     saturated  tube    ball    tube second route
+3.5     2.148  0.00319    0.0708    0.0127    0.0002    0.0127  hand 0.72 N
+3.0     4.879  0.00885    0.1968    0.0788    0.0013    0.0788  hand 4.50 N
+2.5    13.442  0.03040    0.6756    0.5629    0.0127    0.5629  hand 32.12 N
+2.0    47.950  0.13666    3.0373    3.5053    0.2032    3.5049  hand 200.02 N
+1.8    87.057  0.27129    6.0293    7.3774    0.7324    7.3766  hand 420.98 N
+1.5   234.758  0.81715   18.1611   22.5216    5.9490   22.5197  hand 1285.17 N
+1.2   682.618  2.41685   53.7141   56.8530   51.1622   56.8539  hand 3244.25 N
+1.0  1334.157  4.07917   90.6588   76.1736   90.6588   76.1789  hand 4346.75 N
+0.9  1769.684  4.53456  100.7798   77.0180  100.7798   77.0233  hand 4394.94 N
+ratios 3.0->2.5: 7.1, 2.5->2.0: 6.2, 2.0->1.5: 6.4, 2.5->1.5: 40.0; field
+    2.5->1.5: 17.5, gradient 26.9
+tube pulled with 0.1 weights at 2.94 m
+tube pulled with 0.5 weights at 2.53 m
+tube pulled with 1.0 weights at 2.34 m
+mean magnetization of the tube over saturation: 3.0 m 0.35, 2.5 m 0.69, 2.0 m
+    0.90, 1.5 m 0.98; growth 2.5->1.5 1.43; largest slice at 2.5 m 0.84
+mean gradient over the tube: 2.5 m 0.0353, 1.5 m 1.023 T/m, ratio 29.0; near
+    half at 1.5 m 1.57
+field times gradient 2.5->1.5: 469; ball 469
+upright tube, long and thin, estimate: 2.5 m 0.070, 2.0 m 1.129; polarization
+    of the wall at 2.0 m near 0.80 T mean, 1.02 largest
+axis: largest gradient 4.55 T/m at 0.88 m, B 1.86; largest product 9.44 at
+    0.79 m, B 2.26

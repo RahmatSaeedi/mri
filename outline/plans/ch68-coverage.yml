@@ -1,0 +1,7 @@
+- {id: ch68-b1, kind: bullet, text: "Build preventive-maintenance schedules: cryogen/cold-head service, consumables, calibration.", sections: [sec-ch68-d-best, sec-ch68-g-head, sec-ch68-h-stop, sec-ch68-i-calendar]}
+- {id: ch68-b2, kind: bullet, text: "Define maintenance intervals and records.", sections: [sec-ch68-b-record, sec-ch68-d-best, sec-ch68-f-check, sec-ch68-i-calendar]}
+- {id: ch68-x1, kind: audit, text: "Old chapter: failure rate with age, Weibull model", sections: [sec-ch68-a-age, sec-ch68-derivations]}
+- {id: ch68-x2, kind: audit, text: "Old chapter: best interval of exchange, renewal reward", sections: [sec-ch68-c-same, sec-ch68-d-best, sec-ch68-derivations]}
+- {id: ch68-x3, kind: audit, text: "Old chapter: maintenance after failure, by calendar, by condition", sections: [sec-ch68-f-check, sec-ch68-j-answer]}
+- {id: ch68-x4, kind: audit, text: "Old chapter: helium level, boil-off, cold head and time without cooling", sections: [sec-ch68-g-head, sec-ch68-h-stop]}
+- {id: ch68-x5, kind: audit, text: "Old chapter: master table of the machine, records, calibration after service", sections: [sec-ch68-i-calendar]}

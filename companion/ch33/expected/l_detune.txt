@@ -1,0 +1,6 @@
+field of the current induced in a tuned, loaded body coil over the field that
+    drives it: 38
+parallel inductor that blocks one ring capacitor: 36.8 nH; blocked impedance
+    at Q 100: 2954 ohm
+  resistance of the whole mode 38.7 ohm, referred to the rung current
+charge of half a period: rung 18.8 A 47 nC, ring 29.0 A 72 nC

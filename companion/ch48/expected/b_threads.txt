@@ -1,0 +1,5 @@
+undivided sum 2.4 of 50.3 ms: share 0.048, limit 21
+1 threads: median 50.3, min 33.6, max 99.1; faster 1.00, rule 1.00
+2 threads: median 35.7, min 24.9, max 78.4; faster 1.41, rule 1.91
+4 threads: median 24.3, min 14.5, max 42.1; faster 2.07, rule 3.50
+8 threads: median 28.0, min 19.1, max 39.5; faster 1.80, rule 6.00

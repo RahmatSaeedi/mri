@@ -1,0 +1,5 @@
+250 Hz above the reference, 1 ms, T1 300, T2 100 ms: Mx 0.0000, My -0.9900, Mz
+    0.0033
+rectangular pulse 833.3 Hz, 0.3 ms: My 1.000000, Mz 0.000000
+833.3 Hz are 19.57 uT
+the same pulse for a spin 500 Hz off: size of Mxy 0.9957, Mz 0.0761

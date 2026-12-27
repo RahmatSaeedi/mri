@@ -1,0 +1,74 @@
+{
+  "clinical_allowed_field": {
+    "value": 0.204,
+    "unit": "uV/m",
+    "note": "rms field of a steady wave at the coil whose line adds 5 % to the noise of its column; loop of chapter 32, 200 kHz, 256 pixels",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_required_attenuation": {
+    "value": 84.7,
+    "unit": "dB",
+    "note": "for 3.5 mV/m rms outside (10 W at 5 km in free sight)",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "slot_over_holes_field": {
+    "value": 78,
+    "unit": "",
+    "note": "field behind a slot 100 x 5 mm over that behind 20 squares of 5 mm, same open area",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "wire_attenuation_left": {
+    "value": 16.2,
+    "unit": "dB",
+    "note": "wire 3 m outside, 2 m inside, through a pipe of 5 x 30 cm, 1 m from the coil; no echoes of the room",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_field_equal_to_noise": {
+    "value": 4.5,
+    "unit": "uV/m",
+    "note": "rms field in 20 kHz that gives as much noise as the solenoid of chapter 33 itself",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_axial_03mT": {
+    "value": 5.28,
+    "unit": "m",
+    "note": "distance of 0.3 mT from the centre, design of chapter 22, no iron",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_radial_03mT": {
+    "value": 2.91,
+    "unit": "m",
+    "note": "distance of 0.3 mT from the centre, design of chapter 22, no iron",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_axial_01mT": {
+    "value": 6.87,
+    "unit": "m",
+    "note": "distance of 0.1 mT from the centre, design of chapter 22, no iron",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_radial_01mT": {
+    "value": 3.38,
+    "unit": "m",
+    "note": "distance of 0.1 mT from the centre, design of chapter 22, no iron",
+    "tag": "computed",
+    "source": "companion/ch54/room.py",
+    "retrieved": "2026-12-24"
+  }
+}

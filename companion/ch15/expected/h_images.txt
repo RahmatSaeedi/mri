@@ -1,0 +1,8 @@
+cart    samples 4096, centre 0.988; change by 50 Hz 2.3 %, 2 us 0.1 %, 10 us
+    0.4 %; time 1.97 ms
+epi     samples 4096, centre 0.988; change by 50 Hz 27.7 %, 2 us 35.6 %, 10 us
+    57.9 %; time 33.28 ms
+radial  samples 12928, centre 0.916; change by 50 Hz 3.0 %, 2 us 2.1 %, 10 us
+    17.2 %; time 1.98 ms
+spiral  samples 8591, centre 0.904; change by 50 Hz 22.2 %, 2 us 2.8 %, 10 us
+    13.6 %; time 25.77 ms

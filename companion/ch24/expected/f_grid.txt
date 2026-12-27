@@ -1,0 +1,3 @@
+book grid, 10 ms       100.6 K, 633 V, half at 8.04 s, energy 11.077 MJ
+book grid, 5 ms        100.6 K, 636 V, half at 8.03 s, energy 11.065 MJ
+cells of 8 mm, 10 ms   101.5 K, 643 V, half at 8.05 s, energy 11.078 MJ

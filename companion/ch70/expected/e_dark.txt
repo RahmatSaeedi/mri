@@ -1,0 +1,18 @@
+17.875 ('look', 'pickup loop', 'search frequency', 'known signal')
+19.250 ('pickup loop', 'look', 'search frequency', 'known signal')
+19.750 ('look', 'pickup loop', 'known signal', 'search frequency')
+20.375 ('look', 'known signal', 'search frequency', 'pickup loop')
+worst (32.5, ('search frequency', 'known signal', 'pickup loop', 'look'))
+look                 1 min 0.544 bit 0.5436
+pickup loop         15 min 1.000 bit 0.0667
+known signal        15 min 0.811 bit 0.0541
+search frequency    10 min 0.544 bit 0.0544
+repeat               8 min 0.000 bit 0.0000
+after look: look 0.000 0.0000, pickup loop 0.985 0.0657, known signal 0.863
+    0.0575, search frequency 0.592 0.0592, repeat 0.000 0.0000
+17.875 ('look', 'pickup loop', 'search frequency', 'known signal')
+21.000 ('look', 'search frequency', 'pickup loop', 'known signal')
+19.250 ('pickup loop', 'look', 'search frequency', 'known signal')
+22.750 ('pickup loop', 'known signal', 'look', 'search frequency')
+frequency in 8 min: bits/min 0.0740; look, frequency, loop 19.250; look, loop,
+    frequency 17.125

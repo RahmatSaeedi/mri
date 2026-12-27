@@ -1,0 +1,42 @@
+strong and weak: factors 1 and 0.2, true (1, 1), data 1 and 0.4 (noise 0 and
+    +0.2)
+  round 0: x2 0.00, error 1.00, misses the data by 0.400
+  round 1: x2 0.08, error 0.92, misses the data by 0.384
+  round 5: x2 0.37, error 0.63, misses the data by 0.326
+  round 10: x2 0.67, error 0.33, misses the data by 0.266
+  round 17: x2 1.00, error 0.00, misses the data by 0.200
+  round 30: x2 1.41, error 0.41, misses the data by 0.118
+  round 60: x2 1.83, error 0.83, misses the data by 0.035
+  round 100: x2 1.97, error 0.97, misses the data by 0.007
+  round 200: x2 2.00, error 1.00, misses the data by 0.000
+gradient: smallest error 10.9 % at round 49; misfit reaches the noise at round
+    24 (error 11.5 %, misfit 0.99)
+  round 1: error 44.3 %, misfit 63.498
+  round 2: error 36.7 %, misfit 39.336
+  round 3: error 31.2 %, misfit 25.279
+  round 4: error 27.0 %, misfit 16.883
+  round 5: error 23.8 %, misfit 11.723
+  round 6: error 21.4 %, misfit 8.457
+  round 8: error 18.1 %, misfit 4.894
+  round 10: error 16.0 %, misfit 3.203
+  round 20: error 12.0 %, misfit 1.157
+  round 40: error 10.9 %, misfit 0.761
+  round 60: error 10.9 %, misfit 0.695
+  round 100: error 11.1 %, misfit 0.664
+  round 200: error 11.5 %, misfit 0.653
+  round 400: error 12.0 %, misfit 0.648
+conjugate: smallest error 11.1 % at round 6; misfit reaches the noise at round
+    5 (error 11.1 %, misfit 0.84)
+  round 1: error 44.2 %, misfit 63.238
+  round 2: error 20.2 %, misfit 6.646
+  round 3: error 13.7 %, misfit 1.987
+  round 4: error 12.3 %, misfit 1.262
+  round 5: error 11.1 %, misfit 0.842
+  round 6: error 11.1 %, misfit 0.726
+  round 8: error 11.2 %, misfit 0.679
+  round 10: error 11.4 %, misfit 0.661
+  round 20: error 12.9 %, misfit 0.646
+  round 40: error 18.8 %, misfit 0.635
+  round 60: error 25.6 %, misfit 0.631
+3048 samples, 2304 pixels; squared singular values: middle 4.5e-05, over 0.01
+    1037, over 0.001 1100, over 0.1 34

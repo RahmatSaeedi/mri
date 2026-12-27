@@ -1,0 +1,180 @@
+{
+  "disk_one_largest": {
+    "value": 1.683,
+    "unit": "s",
+    "note": "largest of 229 forced writes of 1 readout(s) of 229376 bytes on one busy server; not an upper limit",
+    "tag": "data",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "disk_many_largest": {
+    "value": 1.375,
+    "unit": "s",
+    "note": "largest of 69 forced writes of 64 readout(s) of 229376 bytes on one busy server; not an upper limit",
+    "tag": "data",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "buffer_example": {
+    "value": {
+      "interval_ms": 10,
+      "save_ms": 4,
+      "pause_ms": 50,
+      "places": 6
+    },
+    "unit": "",
+    "note": "teaching values",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_buffer_choice": {
+    "value": "the whole scan in memory",
+    "unit": "",
+    "note": "one-by-one writing (47 ms) is slower than the readouts (7 ms); the longest pause seen is no upper limit",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "write_order": {
+    "value": [
+      "temporary name",
+      "after the last readout: number of readouts and hash",
+      "force to the disk",
+      "read back and compare",
+      "final name",
+      "free the memory"
+    ],
+    "unit": "",
+    "note": "a file with its final name is never half written",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "buffer_rule": {
+    "value": "places = (pause + save time)/interval, rounded up",
+    "unit": "",
+    "note": "loses nothing in one pause, buffer empty before",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "overflow_rule": {
+    "value": [
+      "mark the readout as invalid",
+      "never fill silently",
+      "tell the operator",
+      "write it into the image file"
+    ],
+    "unit": "",
+    "note": "what has to happen when the buffer is full",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "position_codes": {
+    "value": {
+      "HFS": [
+        1,
+        1,
+        1
+      ],
+      "FFS": [
+        -1,
+        1,
+        -1
+      ],
+      "HFP": [
+        -1,
+        -1,
+        1
+      ],
+      "FFP": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    "unit": "",
+    "note": "signs of (x, y, z) of the patient against (X, Y, Z) of the machine; X, Y, Z: the axes of somebody head first, face up",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "position_error_is_rotation": {
+    "value": true,
+    "unit": "",
+    "note": "a wrong position code never gives a mirror image: determinant +1 for all 64 pairs of eight codes",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "patient_axes": {
+    "value": "x to the left hand, y to the back, z to the head",
+    "unit": "",
+    "note": "DICOM PS3.3 2026e, C.7.6.2.1.1",
+    "tag": "document",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "marker_position": {
+    "value": [
+      30.0,
+      -12.0,
+      20.0
+    ],
+    "unit": "mm",
+    "note": "capsule of the simulated test object, patient coordinates",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "marker_rule": {
+    "value": "a marker on one side; none of its three coordinates is zero, no two have the same size",
+    "unit": "",
+    "note": "every exchange or reversal of axes changes its position (48 cases)",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "pixel_to_patient": {
+    "value": "first + row direction * column spacing * column + column direction * row spacing * row",
+    "unit": "",
+    "note": "columns and rows from 0; Pixel Spacing gives the distance of the rows first",
+    "tag": "document",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "exam_raw_bytes": {
+    "value": 9248440320,
+    "unit": "byte",
+    "note": "MPRAGE and three 20-slice protocols of chapter 16, 64 channels, 8 bytes per number",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "exam_image_bytes": {
+    "value": 18063360,
+    "unit": "byte",
+    "note": "the same exam as images, 2 bytes per pixel, one image per slice",
+    "tag": "computed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  },
+  "row_labels": {
+    "value": [
+      "number in k-space from the sequencer",
+      "running number",
+      "time in the body",
+      "valid or not",
+      "channel",
+      "slice, echo, average",
+      "purpose: image, noise, calibration"
+    ],
+    "unit": "",
+    "note": "stored with each readout",
+    "tag": "assumed",
+    "source": "companion/ch43/archive.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,11 @@
+% Map of chapter 20.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=30mm] (a) at (104mm,0) {نیازها\\{\footnotesize\color{cInkB}زمان و نوفه}\\{\footnotesize\color{cInkB}بدن بیمار}\\{\footnotesize\color{cInkB}جای درست هر نقطه}\\{\footnotesize\color{cInkB}فاز ثابت}\\{\footnotesize\color{cInkB}افراد بیرون اتاق}};
+  \node[blkA, minimum width=37mm, minimum height=30mm] (b) at (61mm,0) {خواسته‌های آهنربا\\{\footnotesize\color{cInkB}شدت میدان}\\{\footnotesize\color{cInkB}یکنواختی}\\{\footnotesize\color{cInkB}رانش و اغتشاش}\\{\footnotesize\color{cInkB}میدان پراکنده}};
+  \node[blkWarn, minimum width=32mm, minimum height=30mm] (c) at (18mm,0) {اثر هر خواسته\\{\footnotesize\color{cInkB}انرژی و سیم}};
+  \node[blkD, minimum width=28mm, minimum height=30mm] (d) at (-20mm,0) {برگه مشخصات\\دو آهنربا};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

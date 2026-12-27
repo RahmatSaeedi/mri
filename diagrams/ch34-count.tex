@@ -1,0 +1,12 @@
+% SNR against the number of loops, relative to 8 loops: 3 T and 50 mT.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \f/\x/\t in {{ch34-count}/74/{۳ تسلا}, {ch34-count-bench}/0/{۵۰ میلی‌تسلا}} {
+  \begin{axis}[bookplot, at={(\x mm,0)}, width=64mm, height=58mm, xmode=log, log basis x=2, xmin=7, xmax=300, ymin=0, ymax=4, xtick={8,32,128}, xticklabels={8,32,128}, minor tick style={draw=none}, xlabel={تعداد حلقه}, title={\t}, clip=true]
+    \addplot[s1, mark=*, mark size=1.1pt] table[col sep=comma,x=n,y=centre] {data/\f.csv}; \addplot[s2, mark=square*, mark size=1.1pt] table[col sep=comma,x=n,y=mid] {data/\f.csv}; \addplot[s4, mark=triangle*, mark size=1.5pt] table[col sep=comma,x=n,y=edge] {data/\f.csv};
+  \end{axis}}
+  \node[anchor=south] at (90mm,34mm) {عمق ۲ سانتی‌متر}; \node[anchor=south] at (111mm,20.5mm) {عمق ۴ سانتی‌متر}; \node[anchor=north] at (111mm,11.5mm) {مرکز گوی};
+  \node[anchor=south] at (18mm,18.5mm) {عمق ۲ سانتی‌متر}; \node[anchor=west] at (47.5mm,11.5mm) {عمق ۴ سانتی‌متر}; \node[anchor=north] at (22mm,8.5mm) {مرکز گوی};
+\end{tikzpicture}}
+\end{document}

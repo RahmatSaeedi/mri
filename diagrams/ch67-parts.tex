@@ -1,0 +1,28 @@
+% Chapter 67: parts of the down time of one failure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % 181 h -> 108 mm ; upper: to scale, lower: the 25 hours without waiting, enlarged
+  \def\k{0.6}
+  \node[anchor=south west, font=\footnotesize] at (0,46) {کل ۱۸۱ ساعت، با یک مقیاس};
+  \draw[fill=c1!45, draw=cInk] (0,36) rectangle (1*\k,45);
+  \draw[fill=c2!55, draw=cInk] (1*\k,36) rectangle (13*\k,45);
+  \draw[fill=c1!45, draw=cInk] (13*\k,36) rectangle (18*\k,45);
+  \draw[fill=c2!55, draw=cInk] (18*\k,36) rectangle (162*\k,45);
+  \draw[fill=c1!45, draw=cInk] (162*\k,36) rectangle (163*\k,45);
+  \draw[fill=c3!55, draw=cInk] (163*\k,36) rectangle (171*\k,45);
+  \draw[fill=c4!45, draw=cInk] (171*\k,36) rectangle (181*\k,45);
+  \node[font=\footnotesize] at (90*\k,40.5) {انتظار برای قطعه: ۱۴۴ ساعت};
+  \node[font=\footnotesize, anchor=north] (v) at (14*\k+6,31) {انتظار برای سرویس‌کار: ۱۲ ساعت};
+  \draw[cInkB, line width=0.4pt] (7*\k,36) -- (7*\k,30.5);
+  \node[font=\footnotesize, anchor=north] at (92,31) {۲۵ ساعت دیگر، بزرگ‌تر:};
+  % lower: 25 h -> 108 mm
+  \def\m{4.32}
+  \foreach \a/\b/\c/\t in {0/1/c1/۱,1/3/c1/۲,3/7/c1/۴,7/13/c3/۶,13/15/c3/۲,15/21/c4/۶,21/25/c4/۴} {
+    \draw[fill=\c!45, draw=cInk] (\a*\m,8) rectangle (\b*\m,17);
+    \node[font=\footnotesize] at (\a*\m/2+\b*\m/2,12.5) {\t}; }
+  \foreach \x/\y/\t in {0.5/3/{آگاهی},2/-2/{جدا کردن\\انرژی},5/3/{یافتن},10/3/{دسترسی و بازگرداندن},14/-2/{تعویض},18/3/{تنظیم},23/3/{آزمون دوباره}} {
+    \draw[cInkB, line width=0.4pt] (\x*\m,8) -- (\x*\m,\y+1.5);
+    \node[font=\footnotesize, anchor=north, align=center] at (\x*\m,\y+2) {\t}; }
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+% Cut through the clinical magnet along its axis, and the current pulse of the question.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s in {1,-1}{
+    \fill[c1!22,draw=c1,line width=0.7pt] (-29mm,\s*25mm) rectangle (29mm,\s*33mm);
+    \fill[c5!75,draw=c5] (-32mm,\s*20mm) rectangle (32mm,\s*21.6mm);
+    \foreach \x in {-13,13}{ \draw[c3,fill=c3!30,line width=0.9pt] (\x mm,\s*16.5mm) circle (1.6mm); }
+  }
+  \draw[cInkB,line width=0.4pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (-36mm,0) -- (36mm,0);
+  \fill[cInk] (0,0) circle (1mm); \node[anchor=north] at (0,-1mm) {مرکز};
+  \node at (0,29mm) {سیم‌پیچ آهنربا}; 
+  \draw[cInkB,line width=0.4pt] (-32mm,20.8mm) -- (-38mm,14mm); \node[anchor=north] at (-41mm,14mm) {دیواره تونل};
+  \draw[cInkB,line width=0.4pt] (13mm,15mm) -- (17mm,9.5mm); \node[anchor=north] at (15mm,10mm) {سیم‌پیچ گرادیان};
+  \draw[dimline] (-22mm,0) -- (-22mm,20mm) node[midway,left,text=cInkB] {$45\,\mathrm{cm}$};
+  \draw[dimline] (-32mm,-37mm) -- (32mm,-37mm) node[midway,below,text=cInkB] {$1.8\,\mathrm m$};
+  \begin{axis}[bookplot, at={(56mm,-24mm)}, width=68mm, height=56mm, xmin=0, xmax=1.6, ymin=0, ymax=1.25, xtick={0,0.225,1.225}, xticklabels={0,0.225,1.225}, ytick={0,1}, xlabel={زمان ($\mathrm{ms}$)}, ylabel={جریان تقسیم بر مقدار نهایی}]
+    \addplot[s3,solid] coordinates {(0,0)(0.225,1)(1.6,1)};
+    \draw[cInkB,line width=0.6pt,densely dashed] (axis cs:1.225,0) -- (axis cs:1.225,1.08);
+    \node[text=cInk] at (axis cs:1.225,1.17) {گرادیان مرکز؟};
+    \draw[dimline] (axis cs:0.225,0.3) -- (axis cs:1.225,0.3) node[midway,above,text=cInkB] {$1\,\mathrm{ms}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

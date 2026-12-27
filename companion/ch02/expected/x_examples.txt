@@ -1,0 +1,12 @@
+mirror 1 %, 1 deg: exact 0.01005, estimate 0.01006, 40.0 dB
+mirror 2 %, 2 deg: exact 0.02007, estimate 0.02012, 34.0 dB
+a b = +6.928 +4.000 i; a/b = +0.000 +0.500 i; a^3 = -8.000 +0.000 i
+z^4 = -16: +1.414 +1.414 i, -1.414 +1.414 i, -1.414 -1.414 i, +1.414 -1.414 i
+4 readings exercise: 5+0i -> +2.939 +4.045 i in 0.2 ms: -750 Hz
+exercise 13, 8 Hz apart, T2 50 ms, height 1 each: middle 0.775, centre 1.137
+exercise 14, slow term after the mean over 3 fast periods: 0.967, 0.972
+T2* 50 ms: 6.37 Hz; decay to 1 / e
+water and fat 1.5 T: 217.1 Hz; 1.8 ms: 141 deg; length 1 and 0.5: 0.690
+two tubes 20 mm, 1 mT/m: 852 Hz, first zero 0.587 ms, 1.174 ms
+cos^3: 3cos - ... at 0.7: -0.504846 = -0.504846
+echo pair: 1.2 rad in 1 ms at 50 mT: 191 Hz = 90 ppm

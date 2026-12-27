@@ -1,0 +1,11 @@
+field (T)   frequency (MHz)
+   0.000        0.002
+   0.050        2.129
+   0.064        2.725
+   0.550       23.418
+   1.500       63.866
+   3.000      127.732
+   7.000      298.042
+  11.700      498.156
+one turn at 50 mT: 469.7 ns
+error if gamma is used as if it were in Hz/T: 6.283 times

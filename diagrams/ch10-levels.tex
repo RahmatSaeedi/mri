@@ -1,0 +1,17 @@
+% Population of equally spaced levels at three temperatures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t/\r in {0/{k_BT=3\,hf}/0.7165, 45/{k_BT=hf}/0.3679, 90/{k_BT=0.2\,hf}/0.0067} {
+    \foreach \n in {0,...,5} {
+      \pgfmathsetmacro\y{8*\n}
+      \pgfmathsetmacro\len{(1-\r)*28*pow(\r,\n)}
+      \draw[cRule, line width=0.6pt] (\x mm,\y mm) -- ++(30mm,0);
+      \fill[c1!65] (\x mm,\y mm) rectangle ++(\len mm,4.5mm);
+    }
+    \node[anchor=north] at (\x mm+15mm,-2mm) {$\t$};
+  }
+  \draw[flow] (-6mm,0) -- (-6mm,46mm); \node[anchor=south] at (-6mm,46mm) {انرژی};
+  \draw[dimline] (124mm,0) -- (124mm,8mm); \node[anchor=west] at (125mm,4mm) {$hf$};
+\end{tikzpicture}}
+\end{document}

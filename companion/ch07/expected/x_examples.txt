@@ -1,0 +1,4 @@
+50 mT coil, 60 cm long, R = 15 cm: n I = 44485 A/m, N I = 26691 A
+copper 3 cm thick, filled 0.6: J = 2.471 A/mm^2, copper 11.20 L = 100 kg, loss
+    1179 W
+centre factor 0.8944; with the mean radius 16.5 cm 0.8762

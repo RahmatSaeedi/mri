@@ -1,0 +1,27 @@
+% Chapter 67: one bar for every failure in ten years
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \pgfplotsset{yr/.style={bookplot, scale only axis, xbar stacked, bar width=1.05mm, y dir=reverse, height=82mm, ymin=-1, ymax=53, ymajorgrids=false, xmajorgrids=true, ytick=\empty, xlabel={ساعت}, enlarge x limits=false}}
+  \begin{axis}[yr, width=81.45mm, at={(0,0)}, xmin=0, xmax=181, xtick={0,48,96,144,181}, name=a]
+    \addplot[draw=none, fill=c1!75] table[col sep=comma, x=find, y=y] {data/ch67-bars-a.csv};
+    \addplot[draw=none, fill=c2!75] table[col sep=comma, x=wait, y=y] {data/ch67-bars-a.csv};
+    \addplot[draw=none, fill=c3!85] table[col sep=comma, x=reach, y=y] {data/ch67-bars-a.csv};
+    \addplot[draw=none, fill=c4!75] table[col sep=comma, x=test, y=y] {data/ch67-bars-a.csv};
+    \node[anchor=west, font=\footnotesize] at (axis cs:19,7.5) {۱۶ خرابی فن}; \node[anchor=west, font=\footnotesize] at (axis cs:56,21.5) {۹ منبع تغذیه};
+    \node[anchor=west, font=\footnotesize] at (axis cs:62,30.5) {۶ ماژول RF}; \node[anchor=south east, font=\footnotesize] at (axis cs:181,35) {۵ ماژول گرادیان};
+    \node[anchor=west, font=\footnotesize] at (axis cs:58,43.5) {۴ برد کنترل};
+    \node[font=\small\bfseries, anchor=south] at (axis cs:90,-1) {نقشه A، در مجموع ۲۲۲۷ ساعت};
+  \end{axis}
+  \begin{axis}[yr, width=21.6mm, at={(97mm,0)}, xmin=0, xmax=48, xtick={0,24,48}]
+    \addplot[draw=none, fill=c1!75] table[col sep=comma, x=find, y=y] {data/ch67-bars-b.csv};
+    \addplot[draw=none, fill=c2!75] table[col sep=comma, x=wait, y=y] {data/ch67-bars-b.csv};
+    \addplot[draw=none, fill=c3!85] table[col sep=comma, x=reach, y=y] {data/ch67-bars-b.csv};
+    \addplot[draw=none, fill=c4!75] table[col sep=comma, x=test, y=y] {data/ch67-bars-b.csv};
+    \node[anchor=west, font=\footnotesize] at (axis cs:38,7.5) {فن}; \node[anchor=west, font=\footnotesize] at (axis cs:38,21.5) {منبع تغذیه}; \node[anchor=west, font=\footnotesize] at (axis cs:38,30.5) {ماژول RF};
+    \node[anchor=west, font=\footnotesize] at (axis cs:38,37.5) {ماژول گرادیان}; \node[anchor=west, font=\footnotesize] at (axis cs:38,43.5) {برد کنترل}; \node[anchor=west, font=\footnotesize] at (axis cs:38,50) {۶ اتصال};
+    \node[font=\small\bfseries, anchor=south] at (axis cs:28,-1) {نقشه B، در مجموع ۱۱۴۶ ساعت};
+  \end{axis}
+  \foreach \x/\c/\t in {112/c1/{آگاهی، جدا کردن، یافتن},70/c2/{انتظار},50/c3/{دسترسی و تعویض},16/c4/{تنظیم و آزمون}} { \fill[\c!75] (\x,-18) rectangle (\x+3.5,-14.5); \node[anchor=east, font=\footnotesize] at (\x-0.5,-16.2) {\t}; }
+\end{tikzpicture}}
+\end{document}

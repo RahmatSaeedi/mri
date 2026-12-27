@@ -1,0 +1,20 @@
+% Liquid left and shield temperature after the cooler stops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=l, width=74mm, height=64mm, xmin=0, xmax=16, ymin=0, ymax=1600, xtick={0,4,8,12,16}, ytick={0,500,1000,1500}, xlabel={زمان پس از خاموش شدن سردساز (روز)}, title={هلیوم مایع ($\mathrm{L}$)}]
+    \addplot[s3] table[col sep=comma, x=day, y=L] {data/ch25-hold-10.csv};
+    \addplot[s1] table[col sep=comma, x=day, y=L] {data/ch25-hold-05.csv};
+    \addplot[s2] table[col sep=comma, x=day, y=L] {data/ch25-hold-00.csv};
+    \addplot[sLimit, domain=0:16] {500};
+    \node[note, anchor=north] at (axis cs:8,480) {کمترین سطح مجاز (فرض)};
+    \node[anchor=west] at (axis cs:9.6,1090) {$\eta=1$}; \node[anchor=west] at (axis cs:3.7,680) {$\eta=0.5$}; \node[anchor=west] at (axis cs:0.5,250) {$\eta=0$}; \draw[cInkB, line width=.4pt] (axis cs:2.6,330) -- (axis cs:3.5,590);
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.outer north east)}, anchor=outer north west, width=74mm, height=64mm, xmin=0, xmax=16, ymin=0, ymax=150, xtick={0,4,8,12,16}, ytick={0,50,100,150}, xlabel={زمان پس از خاموش شدن سردساز (روز)}, title={دمای سپر ($\mathrm{K}$)}]
+    \addplot[s3] table[col sep=comma, x=day, y=T] {data/ch25-hold-10.csv};
+    \addplot[s1] table[col sep=comma, x=day, y=T] {data/ch25-hold-05.csv};
+    \addplot[s2] table[col sep=comma, x=day, y=T] {data/ch25-hold-00.csv};
+    \node[anchor=north, fill=white, inner sep=1pt] at (axis cs:13.5,55) {$\eta=1$}; \node[anchor=south] at (axis cs:8,73) {$\eta=0.5$}; \node[anchor=west] at (axis cs:4,133) {$\eta=0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

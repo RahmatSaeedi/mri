@@ -1,0 +1,8 @@
+Blood
+above fully oxygenated blood: vein 0.52 ppm, artery 0.03 ppm
+vein at 0.0 deg: +22.0 Hz at 3 T
+vein at 30.0 deg: +13.7 Hz at 3 T
+vein at 54.7 deg: +0.0 Hz at 3 T
+vein at 90.0 deg: -11.0 Hz at 3 T
+phase of half a turn after 22.7 ms
+blood T2 at 1.5 T: 259 ms at 0.98, 113 ms at 0.65

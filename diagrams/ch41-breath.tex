@@ -1,0 +1,12 @@
+% Chapter 41: breath
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=56mm, xmin=0, xmax=4, ymin=-16, ymax=16, xtick={0,1,2,3,4}, ytick={-15,-10,-5,0,5,10,15}, xlabel={زمان (ثانیه)}, ylabel={محل دیافراگم (میلی‌متر)}]
+    \addplot[sInk] table[col sep=comma, x=t, y=true] {data/ch41-breath-path.csv};
+    \addplot[s5] table[col sep=comma, x=t, y=late] {data/ch41-breath-path.csv};
+    \node[font=\footnotesize, anchor=west] at (axis cs:1.35,13.5) {محل واقعی}; \node[font=\footnotesize, anchor=west] at (axis cs:2.35,1.5) {محلی که برنامه به کار می‌برد};
+    \draw[dimline] (axis cs:2.0,0) -- (axis cs:2.0,2.38); \node[font=\footnotesize, anchor=east] at (axis cs:1.95,-1.5) {$2.4\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,61 @@
+{
+  "daily_ratio_mean": {
+    "value": 100.0,
+    "unit": "",
+    "note": "daily image SNR of the bottle, bench machine, mean of 20 healthy days, simulated",
+    "tag": "computed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "daily_ratio_scatter": {
+    "value": 2.0,
+    "unit": "",
+    "note": "standard deviation from day to day of the same number",
+    "tag": "computed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "alarm_limit_single": {
+    "value": 94.0,
+    "unit": "",
+    "note": "mean minus three standard deviations; alarm limit, not the acceptance limit 86",
+    "tag": "computed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "running_sum_rule": {
+    "value": [
+      0.5,
+      5.0
+    ],
+    "unit": "standard deviations",
+    "note": "allowance and limit of the running sum",
+    "tag": "assumed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "false_alarms_single": {
+    "value": 0.67,
+    "unit": "per year",
+    "note": "one number a day, 250 days, limit three standard deviations, both sides, mean and scatter known",
+    "tag": "computed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "false_alarms_double": {
+    "value": 1.1,
+    "unit": "per year",
+    "note": "one quantity a day, 250 days, limit three standard deviations or running sum 5, exact baseline",
+    "tag": "computed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  },
+  "coil_contact_loss": {
+    "value": 2.5,
+    "unit": "%",
+    "note": "loss of image SNR put into the story by a contact of the receive cable",
+    "tag": "assumed",
+    "source": "companion/ch60/scene.py",
+    "retrieved": "2026-12-24"
+  }
+}

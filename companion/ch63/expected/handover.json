@@ -1,0 +1,149 @@
+{
+  "largest_spatial_gradient_r00": {
+    "value": 4.55,
+    "unit": "T/m",
+    "note": "gradient of |B| of the 3 T paper magnet, radius 0.0 m, everywhere along the bore",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "largest_spatial_gradient_r20": {
+    "value": 5.4,
+    "unit": "T/m",
+    "note": "gradient of |B| of the 3 T paper magnet, radius 0.2 m, everywhere along the bore",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "largest_spatial_gradient_r35": {
+    "value": 8.83,
+    "unit": "T/m",
+    "note": "gradient of |B| of the 3 T paper magnet, radius 0.35 m, everywhere along the bore",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_pull_1cm": {
+    "value": [
+      20.4,
+      252.4
+    ],
+    "unit": "weights",
+    "note": "pull on a small steel ball and on fully magnetized steel 1 cm from a cube of the bench magnet, no yoke or cover",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bottle_pull_weights": {
+    "value": {
+      "3.0": 0.079,
+      "2.5": 0.56,
+      "2.0": 3.5,
+      "1.5": 23.0
+    },
+    "unit": "weights",
+    "note": "steel gas cylinder (tube 0.65 m, 5.8 kg, assumed) on the axis of the 3 T paper magnet; distance of its middle from the magnet centre in m",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "bottle_fall_2m0": {
+    "value": [
+      0.18,
+      27.3
+    ],
+    "unit": "s, m/s",
+    "note": "free slide of the gas cylinder from rest at 2.0 m to the mouth of the bore at 0.9 m, reached by its MIDDLE; no friction",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "cylinder_front_at_mouth_2m0": {
+    "value": [
+      0.17,
+      17.3
+    ],
+    "unit": "s, m/s",
+    "note": "the same slide until the FRONT END is at the mouth of the bore (middle at 1.225 m); the value used in the text",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "hard_stop_three_axes": {
+    "value": [
+      168,
+      0.46
+    ],
+    "unit": "T/s, share",
+    "note": "hard stop of all three axes together: largest dB/dt on the cylinder of radius 0.20 m and its share of the cardiac limit",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "steel_pull_per_gradient": {
+    "value": 22.2,
+    "unit": "weights per T/m",
+    "note": "fully magnetized steel, 2.15 T",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "largest_axis_gradient": {
+    "value": [
+      4.55,
+      0.88
+    ],
+    "unit": "T/m, m",
+    "note": "gradient of the field on the axis of the 3 T paper magnet and its place",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "largest_axis_product": {
+    "value": 9.4,
+    "unit": "T2/m",
+    "note": "largest product of field and gradient on the axis",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "compliance_field_per_gradient": {
+    "value": {
+      "x": 0.374,
+      "y": 0.363,
+      "z": 0.315
+    },
+    "unit": "m",
+    "note": "largest |B| on a cylinder of radius 0.20 m per unit gradient, coils of chapter 29; dB/dt = value x slew rate",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "cardiac_formula": {
+    "value": "dB/dt < 20 / (1 - exp(-ts/3 ms)) T/s",
+    "unit": "",
+    "note": "as Klein 2026 quotes IEC 60601-2-33; the guide of the MHRA prints a square root over the denominator, a misprint: Klein 2022 gives 144 T/s at 0.45 ms, which only the form without a root gives; standard not seen",
+    "tag": "document",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "hard_stop_nerve_heart": {
+    "value": [
+      1.54,
+      0.27
+    ],
+    "unit": "",
+    "note": "hard stop of y of chapter 31 over the mean nerve threshold and over the cardiac limit",
+    "tag": "computed",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  },
+  "dual_hearing_rule": {
+    "value": "better protection + 5 dB",
+    "unit": "",
+    "note": "MHRA 2026",
+    "tag": "document",
+    "source": "companion/ch63/safety.py",
+    "retrieved": "2026-12-24"
+  }
+}

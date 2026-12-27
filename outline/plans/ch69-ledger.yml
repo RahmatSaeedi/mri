@@ -1,0 +1,8 @@
+- {id: A-1380, chapter: 69, date: "2026-12-24", text: "The supply module, its three failures, all readings, the oven and both software versions are invented; readings come from companion/ch69/signs.py with fixed seeds."}
+- {id: A-1381, chapter: 69, date: "2026-12-24", text: "Thermal numbers: 0.5 K/W, 40 W in a scan, 28 W between scans with the output on, scatter 0.5 K, time constant 2 minutes, scan and pause of 10 minutes; assumptions. Speed and size of the wear come from no experiment."}
+- {id: A-1382, chapter: 69, date: "2026-12-24", text: "Wear 1.08 and 0.04 K a week, growing with the rise (scale 32 K), oven without effect; failures at 35.2, 36.6 and 35.9 K; assumptions."}
+- {id: A-1383, chapter: 69, date: "2026-12-24", text: "Action limit 30 K is the group's own; it serves planning, not safety."}
+- {id: A-1384, chapter: 69, date: "2026-12-24", text: "Trade of the alarm limit: 10 of 1000 weeks near a failure, worn module 3 standard deviations away, 2 h for a check, 48 h more for a missed failure; optimum printed also for 0.5 and 8 h."}
+- {id: A-1385, chapter: 69, date: "2026-12-24", text: "Chance 0.3 that an unrelated reading looks unusual before a failure; 40 readings."}
+- {id: A-1386, chapter: 69, date: "2026-12-24", text: "Correlation 0.5 from one morning to the next is an example: error of an effect 0.42 instead of 0.29, bands hold the date in 78 instead of 95 per cent (straight trend)."}
+- {id: A-1387, chapter: 69, date: "2026-12-24", text: "The oven runs every day in the 2 + 4 weeks after the correction; the maker of the module agreed to both versions and settings; phantoms only."}

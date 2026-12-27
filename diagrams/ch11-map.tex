@@ -1,0 +1,15 @@
+% Chapter 11 map: the voltage as a product of three factors, and the lessons that find them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=62mm] (v) at (0,0) {ولتاژ حلقه سیم پس از پالس};
+  \node[blkA, minimum width=40mm, minimum height=23mm] (a) at (46mm,-25mm) {مغناطش چقدر است؟\\$M_0$\\{\footnotesize\color{cInkB}گشتاور هسته، قطبش}};
+  \node[blkB, minimum width=40mm, minimum height=23mm] (b) at (0,-25mm) {مغناطش عرضی\\چه کسری از آن است؟\\$M_{xy}/M_0$\\{\footnotesize\color{cInkB}تشدید، چارچوب چرخان،}\\{\footnotesize\color{cInkB}زاویه چرخش، خارج از تشدید}};
+  \node[blkD, minimum width=40mm, minimum height=23mm] (c) at (-46mm,-25mm) {با چه بسامدی می‌چرخد؟\\$\omega_0$\\{\footnotesize\color{cInkB}حرکت تقدیمی، سیگنال}};
+  \draw[flow] (a.north) |- (v.east);
+  \draw[flow] (b.north) -- (v.south);
+  \draw[flow] (c.north) |- (v.west);
+  \node[font=\large] at (23mm,-25mm) {$\times$};
+  \node[font=\large] at (-23mm,-25mm) {$\times$};
+\end{tikzpicture}}
+\end{document}

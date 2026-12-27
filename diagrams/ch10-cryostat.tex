@@ -1,0 +1,21 @@
+% Nested shells and the heat that crosses each gap.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!14] (-60mm,-30mm) rectangle (60mm,30mm); \draw[cInkB, line width=1.4pt] (-60mm,-30mm) rectangle (60mm,30mm);
+  \fill[white] (-56mm,-26mm) rectangle (56mm,26mm);
+  \draw[c3, line width=2pt] (-40mm,-18mm) rectangle (40mm,18mm);
+  \fill[c1!14] (-22mm,-9mm) rectangle (22mm,9mm); \draw[c1, line width=1.2pt] (-22mm,-9mm) rectangle (22mm,9mm);
+  \node[align=center] at (0,0) {جرم سرد\\$4.2\ \mathrm{K}$};
+  \node[anchor=south] at (0,18.6mm) {سپر گرمایی، $50\ \mathrm{K}$};
+  \node[anchor=south] at (0,31mm) {دیواره بیرونی، $293\ \mathrm{K}$};
+  \draw[flow, draw=c5, line width=2.6pt] (-56mm,0) -- (-41.5mm,0);
+  \draw[flow, draw=c5, line width=0.8pt] (-39mm,0) -- (-22.8mm,0);
+  \node[anchor=north] at (-48.5mm,-2mm) {$23\ \mathrm{W}$};
+  \node[anchor=north] at (-31mm,-1.5mm) {$0.5\ \mathrm{W}$};
+  \fill[c4!60] (40.8mm,-3mm) rectangle (56mm,-0.5mm); \fill[c4!60] (22.4mm,-3mm) rectangle (39.4mm,-0.5mm);
+  \node[anchor=north, align=center] at (31mm,-3.4mm) {تکیه‌گاه};
+  \node at (0,-22mm) {خلأ};
+  \node at (0,-13.5mm) {خلأ};
+\end{tikzpicture}}
+\end{document}

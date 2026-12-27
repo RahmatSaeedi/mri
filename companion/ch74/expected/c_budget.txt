@@ -1,0 +1,5 @@
+half the pixel side, same slice, same SNR: 16 times the time; half all three
+    sides: 64
+one more minute on 126 s: SNR 21 % higher
+one minute more on T2 (56 s): 44 % higher
+signal lost by one third of the time: 18 %

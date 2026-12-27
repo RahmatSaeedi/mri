@@ -1,0 +1,16 @@
+% Chapter 49: two scenes with the same slices
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {96, 56} { \draw[cRule] (\x mm,-14mm) rectangle +(22mm,28mm); }
+  \fill[c4!70] (96mm,1.8667mm) rectangle +(22mm,1.8667mm); \fill[c4!70] (96mm,-3.7333mm) rectangle +(22mm,1.8667mm);
+  \fill[c4!70] (56mm,-1.8667mm) rectangle +(22mm,3.7333mm);
+  \draw[cRule] (12mm,-14mm) rectangle +(22mm,28mm);
+  \fill[c4!28] (12mm,-4.667mm) rectangle +(22mm,9.333mm); \node at (23mm,0) {$0.4$}; \node at (23mm,9.3mm) {$0$}; \node at (23mm,-9.3mm) {$0$};
+  \foreach \x in {94, 54, 10} { \foreach \y in {-14,-4.667,4.667,14} \draw[cInkB, line width=.5pt] (\x mm,\y mm) -- +(26mm,0); }
+  \node[align=center, anchor=north] at (107mm,-16mm) {جسم الف:\\دو لایه ۱ میلی‌متری}; \node[align=center, anchor=north] at (67mm,-16mm) {جسم ب:\\یک لایه ۲ میلی‌متری};
+  \node[align=center, anchor=north] at (23mm,-16mm) {عدد هر برش،\\یکسان برای هر دو};
+  \draw[flow] (51mm,0) -- (39mm,0);
+  \draw[dimline] (123mm,-4.667mm) -- node[right, font=\footnotesize] {$5\ \mathrm{mm}$} (123mm,4.667mm);
+\end{tikzpicture}}
+\end{document}

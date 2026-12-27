@@ -1,0 +1,58 @@
+mprage, 276 s: white 0.0309  grey 0.0224  CSF 0.0070  fat 0.0711  lesion
+    0.0233
+  WG 7.2 sd 28 %; LW 6.4 sd 24 %; LC 13.8 sd 70 %; LF 40.2 sd 67 %
+    separated: WG LW LF
+flair, 126 s: white 0.1560  grey 0.1832  CSF 0.0006  fat 0.0183  lesion 0.2361
+  WG 8.4 sd 15 %; LW 24.7 sd 34 %; LC 72.4 sd 100 %; LF 67.0 sd 92 %
+    separated: WG LW LC LF
+t2, 56 s: white 0.1743  grey 0.2560  CSF 0.4863  fat 0.2136  lesion 0.3249
+  WG 25.1 sd 32 %; LW 46.3 sd 46 %; LC 49.6 sd 33 %; LF 34.3 sd 34 %
+    separated: WG LW LF
+gre, 134 s: white 0.2653  grey 0.2472  CSF 0.1956  fat 0.4184  lesion 0.2805
+  WG 7.9 sd 7 %; LW 6.6 sd 5 %; LC 36.9 sd 30 %; LF 60.0 sd 33 %
+    separated: LC LF
+t2: mixture of CSF and white that equals the lesion: 0.48 CSF
+se: mixture of CSF and white that equals the lesion: -0.00 CSF
+total 592 s = 9.87 min
+unit 28: mprage LF, flair LW LC LF, t2 WG LW LF, gre LC LF
+unit 227: mprage WG LW LF, flair WG LW LC LF, t2 WG LW LF, gre LC LF
+B1rms: t2 1.82 uT, flair 1.40 uT; criterion 2.0
+other lesions in FLAIR, over white: T1 1066 T2 105: 1.57, T1 1300 T2 120:
+    1.51, T1 1578 T2 170: 1.55, T1 2500 T2 400: 1.00, T1 4000 T2 1500: 0.12
+bench STIR, 576 s, reading 7.2 s, null of fat 90.1: white 0.278  grey 0.356
+    CSF 0.195  fat 0.000  lesion 0.431
+  WG 5.7 sd 22 %; LW 11.2 sd 36 %; LC 17.2 sd 55 %; LF 31.4 sd 100 %
+    separated: WG LW LC LF
+  without inversion: white 0.616  grey 0.710  CSF 0.242  fat 0.805  lesion
+    0.692   WG 6.9 sd 13 %; LW 5.6 sd 11 %; LC 32.8 sd 65 %; LF 8.3 sd 14 %
+    separated: WG LW LC LF
+  lesson pair not asked, lesion-grey with inversion: 5.5 sd
+  lesson pair not asked, lesion-grey without: 1.3 sd
+  inversion 0.9: white 0.233  grey 0.302  CSF 0.173  fat 0.040  lesion 0.375WG
+    5.1 sd 23 %; LW 10.4 sd 38 %; LC 14.7 sd 54 %; LF 24.5 sd 89 % separated:
+    WG LW LC LF
+  inversion 0.78: white 0.179  grey 0.238  CSF 0.147  fat 0.088  lesion
+    0.307WG 4.3 sd 25 %; LW 9.4 sd 42 %; LC 11.7 sd 52 %; LF 16.0 sd 71 %
+    separated: LW LC LF
+base: MPRAGE white-grey 7.2 sd 28 %; FLAIR lesion-white 24.7 sd 34 %
+unit 45: MPRAGE white-grey 5.0 sd 28 %; FLAIR lesion-white 17.1 sd 34 %
+unit 40: MPRAGE white-grey 4.4 sd 28 %; FLAIR lesion-white 15.2 sd 34 %
+white T1 1000: MPRAGE white-grey 3.0 sd 14 %; FLAIR lesion-white 28.1 sd 39 %
+white T2 110: MPRAGE white-grey 7.2 sd 28 %; FLAIR lesion-white 1.7 sd 2 %
+lesion T2 90 water .75: MPRAGE white-grey 7.2 sd 28 %; FLAIR lesion-white 4.5
+    sd 9 %
+  unit 0.4: WG 3.9 sd 22 %; LW 7.7 sd 36 %; LC 11.9 sd 55 %; LF 21.7 sd 100 %
+    separated: LW LC LF
+  unit 0.5: WG 4.9 sd 22 %; LW 9.6 sd 36 %; LC 14.9 sd 55 %; LF 27.1 sd 100 %
+    separated: LW LC LF
+  unit 0.7: WG 6.9 sd 22 %; LW 13.5 sd 36 %; LC 20.8 sd 55 %; LF 37.9 sd 100 %
+    separated: WG LW LC LF
+clinical FLAIR times on the bench: white 0.257  grey 0.301  CSF 0.059  fat
+    0.296  lesion 0.409
+clinical MPRAGE times on the bench: white 0.0442  grey 0.0490  CSF 0.0052  fat
+    0.0698  lesion 0.0400
+clinical T2 times on the bench: white 0.258  grey 0.302  CSF 0.612  fat 0.296
+    lesion 0.416; W/G 0.85 = water ratio 0.85
+clinical FLAIR times at 1.5 T: white 0.191  grey 0.222  CSF 0.001  fat 0.216;
+    null there 2377
+SE 800/23 at 1.5 T: white 0.366  grey 0.326  CSF 0.163  fat 0.604

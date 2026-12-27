@@ -1,0 +1,10 @@
+copper     1000 Hz: 2.09 mm  2.129e+06 Hz: 0.04529 mm  1.277e+08 Hz: 0.005847
+    mm
+aluminium  1000 Hz: 3.183 mm  2.129e+06 Hz: 0.06899 mm  1.277e+08 Hz: 0.008906
+    mm
+steel      1000 Hz: 13.48 mm  2.129e+06 Hz: 0.2921 mm  1.277e+08 Hz: 0.03771
+    mm
+wall aluminium: d = 5 mm, crossing time 79.58 us, mu0 sigma = 31.416 s/m^2
+wall steel: d = 3 mm, crossing time 1.60 us, mu0 sigma = 1.753 s/m^2
+copper foil 0.1 mm at 1 kHz: 0.048 of delta; at 127.7 MHz 17.1, at 2.129 MHz
+    2.21

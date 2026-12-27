@@ -1,0 +1,12 @@
+% Chapter 46 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=46mm, minimum height=19mm] (a) at (52mm,0mm) {داده و جریمه\\{\footnotesize\color{cInkB}کدام تصویر از میان بی‌شمار}};
+  \node[blkC, minimum width=46mm, minimum height=19mm] (b) at (0mm,0mm) {محاسبه دور به دور\\{\footnotesize\color{cInkB}آیا دور بیشتر بهتر است؟}};
+  \node[blkD, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0mm) {دو جریمه\\{\footnotesize\color{cInkB}مقدارهای کم، لبه‌های کم}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (d) at (-52mm,-28mm) {ضریب و آزمون\\{\footnotesize\color{cInkB}لکه‌ای که خودمان می‌گذاریم}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (e) at (0mm,-28mm) {پاسخ\\{\footnotesize\color{cInkB}یک پرونده، دو تصویر}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

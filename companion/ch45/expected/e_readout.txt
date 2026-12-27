@@ -1,0 +1,19 @@
+fat at 3 T, pixel 2 mm: band (Hz/pixel), readout (ms), gradient (mT/m), shift
+    (mm), relative noise
+  100: 10.00, 1.17, -8.68, 1.00
+  200: 5.00, 2.35, -4.34, 1.41
+  400: 2.50, 4.70, -2.17, 2.00
+  800: 1.25, 9.39, -1.08, 2.83
+slice 5 mm, pulse of 1000 Hz: gradient 4.70 mT/m, fat slice -2.17 mm
+slice 5 mm, pulse of 2000 Hz: gradient 9.39 mT/m, fat slice -1.08 mm
+1.5 T: first opposed echo 2.30 ms, first in-phase echo 4.61 ms
+3 T: first opposed echo 1.15 ms, first in-phase echo 2.30 ms
+pixel with water 0.5, fat 0.5: opposed 0.0
+pixel with water 0.7, fat 0.3: opposed 0.4
+pixel with water 0.9, fat 0.1: opposed 0.8
+bench 50 mT, 312.5 Hz per pixel: fat 7.2 Hz, 0.023 pixel
+readout 10 ms, T2* 5 ms: width of one point 1.41 pixel
+readout 10 ms, T2* 10 ms: width of one point 1.26 pixel
+readout 10 ms, T2* 20 ms: width of one point 1.22 pixel
+readout 10 ms, T2* 50 ms: width of one point 1.21 pixel
+readout 10 ms, T2* 1000000000 ms: width of one point 1.21 pixel

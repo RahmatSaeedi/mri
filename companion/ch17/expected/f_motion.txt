@@ -1,0 +1,11 @@
+diffusion pair 40 mT/m, 20 ms, 30 ms at 0.1 mm/s: 0.642 rad = 36.8 deg; half a
+    turn at 0.49 mm/s
+M1 difference for venc 1.5 m/s: 7.83 mT/m ms2; two lobes of 20 mT/m, equal
+    width w: w = 0.442 ms (measured with +M1 and -M1)
+1.8 m/s at venc 1.5 is shown as -1.20; 2.2 as -0.80; 1.3 at 0.8 as -0.30
+velocity noise, SNR 30: venc 1.5 2.25 cm/s; venc 0.15 0.23 cm/s
+vessel 25 mm, mean 0.20 m/s: 5.89 L/min; phase offset 0.6 cm/s of the
+    background adds 0.177 L/min (3 %)
+EPI readout 33.3 ms: 30.0 Hz per pixel in the phase direction; residual field
+    0.5 uT = 21.3 Hz = 0.71 pixel = 2.5 mm
+concomitant field at 50 mT, G 10 mT/m, 5 cm: 2.50 uT = 106 Hz

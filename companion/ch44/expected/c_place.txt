@@ -1,0 +1,9 @@
+file 1: step along kx 3.9062 -> 256 mm, along ky 7.8125 -> 128 mm; pixels 2.0
+    and 2.0 mm
+forward instead of inverse transform: picture turned by 180 degrees about
+    pixel N/2, difference 4.8e-03
+pixel centres -64 to 62 mm; frame -65 to +63 mm; with 128 pixels -64.5 to 63.5
+    mm
+ramp exp(-i 2 pi kx 1 mm) moves the picture by +1 mm: difference 4.9e-15
+wrong gradient +5 %: true step 8.203 per m, field of view 121.9 mm: 100 mm is
+    drawn as 105.0 mm

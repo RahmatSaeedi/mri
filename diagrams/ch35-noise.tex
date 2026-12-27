@@ -1,0 +1,12 @@
+% Noise density of the amplifier against that of the coil.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=52mm, xmin=-200, xmax=-70, ymin=0, ymax=4.2, ytick=\empty, xtick={-190,-170,-150,-130,-110,-90}, xlabel={توان نوفه در هر هرتز ($\mathrm{dBm}$)}, clip=false]
+    \draw[cInkB, densely dashed, line width=1pt] (axis cs:-173.5,0) -- (axis cs:-173.5,3.5); \node[anchor=south] at (axis cs:-173.5,3.5) {سیم‌پیچ و گیرنده};
+    \draw[c5, line width=5pt] (axis cs:-96.2,2.7) -- (axis cs:-136.2,2.7); \node[anchor=south] at (axis cs:-106,2.85) {بهره وصل: پیش و پس از ۴۰ دسی‌بل};
+    \draw[c3, line width=5pt] (axis cs:-154,1.1) -- (axis cs:-194,1.1); \node[anchor=west] at (axis cs:-152,1.1) {قطع بهره: پیش و پس از ۴۰ دسی‌بل};
+    \draw[flow, draw=c5] (axis cs:-136,2.7) -- (axis cs:-139,2.7); \draw[flow, draw=c3] (axis cs:-194,1.1) -- (axis cs:-197,1.1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

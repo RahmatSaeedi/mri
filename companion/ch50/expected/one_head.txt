@@ -1,0 +1,6 @@
+moment of one head lying along B0 9.37 mA m2
+distance   30 mm: along B0   1387.7, beside   -693.8 ppm
+distance   40 mm: along B0    585.4, beside   -292.7 ppm
+distance   60 mm: along B0    173.5, beside    -86.7 ppm
+distance   80 mm: along B0     73.2, beside    -36.6 ppm
+distance  120 mm: along B0     21.7, beside    -10.8 ppm

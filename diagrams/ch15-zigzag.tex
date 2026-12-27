@@ -1,0 +1,20 @@
+% Two lines of the echo-planar path with real pulses: gradient, blip, position, samples.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=130mm, y=0.42mm]
+    \foreach \y/\n in {60/{$G_x$}, 8/{$G_y$}} {\draw[cRule] (0,\y) -- (0.79,\y); \node[anchor=east] at (-0.005,\y) {\n};}
+    \fill[c5!12] (0,60) -- (0.15,90) -- (0.15,60) (0.2237,60) -- (0.2237,90) -- (0.3737,60) (0.3737,60) -- (0.5237,30) -- (0.5237,60) (0.5974,60) -- (0.5974,30) -- (0.7474,60);
+    \draw[c3, line width=1.5pt] (0,60) -- (0.15,90) -- (0.2237,90) -- (0.3737,60) -- (0.5237,30) -- (0.5974,30) -- (0.7474,60);
+    \draw[c3, line width=1.3pt, fill=c3!25] (0.3508,8) -- (0.3737,20) -- (0.3966,8);
+    \node[anchor=south, font=\footnotesize] at (0.187,90) {$30\ \mathrm{mT/m}$}; \node[anchor=west, font=\footnotesize] at (0.4,20) {یک گام $\Delta k_y$};
+  \end{scope}
+  \begin{scope}[x=130mm, y=0.075mm, yshift=-13mm]
+    \draw[cRule] (0,0) -- (0.79,0); \node[anchor=east] at (-0.005,0) {$k_x$};
+    \draw[c4, line width=1.1pt] plot[smooth] coordinates {(0,-142.9) (0.03,-139.1) (0.06,-127.5) (0.09,-108.4) (0.12,-81.6) (0.15,-47.1) (0.2237,47.1) (0.2537,81.6) (0.2837,108.4) (0.3137,127.5) (0.3437,139.1) (0.3737,142.9) (0.4037,139.1) (0.4337,127.5) (0.4637,108.4) (0.4937,81.6) (0.5237,47.1) (0.5974,-47.1) (0.6274,-81.6) (0.6574,-108.4) (0.6874,-127.5) (0.7174,-139.1) (0.7474,-142.9)};
+    \fill[c4] (0.0000,-142.9) circle (0.8mm); \fill[c4] (0.0311,-138.7) circle (0.8mm); \fill[c4] (0.0623,-126.3) circle (0.8mm); \fill[c4] (0.0934,-105.7) circle (0.8mm); \fill[c4] (0.1246,-76.8) circle (0.8mm); \fill[c4] (0.1557,-39.8) circle (0.8mm); \fill[c4] (0.1868,0.0) circle (0.8mm); \fill[c4] (0.2180,39.8) circle (0.8mm); \fill[c4] (0.2491,76.8) circle (0.8mm); \fill[c4] (0.2803,105.7) circle (0.8mm); \fill[c4] (0.3114,126.3) circle (0.8mm); \fill[c4] (0.3425,138.7) circle (0.8mm); \fill[c4] (0.3737,142.9) circle (0.8mm); \fill[c4] (0.7474,-142.9) circle (0.8mm); \fill[c4] (0.7162,-138.7) circle (0.8mm); \fill[c4] (0.6851,-126.3) circle (0.8mm); \fill[c4] (0.6539,-105.7) circle (0.8mm); \fill[c4] (0.6228,-76.8) circle (0.8mm); \fill[c4] (0.5917,-39.8) circle (0.8mm); \fill[c4] (0.5605,0.0) circle (0.8mm); \fill[c4] (0.5294,39.8) circle (0.8mm); \fill[c4] (0.4982,76.8) circle (0.8mm); \fill[c4] (0.4671,105.7) circle (0.8mm); \fill[c4] (0.4360,126.3) circle (0.8mm); \fill[c4] (0.4048,138.7) circle (0.8mm); \draw[c2, line width=0.9pt] (0.79,-142.9) -- (0.815,-142.9); \draw[c2, line width=0.9pt] (0.79,-138.7) -- (0.815,-138.7); \draw[c2, line width=0.9pt] (0.79,-126.3) -- (0.815,-126.3); \draw[c2, line width=0.9pt] (0.79,-105.7) -- (0.815,-105.7); \draw[c2, line width=0.9pt] (0.79,-76.8) -- (0.815,-76.8); \draw[c2, line width=0.9pt] (0.79,-39.8) -- (0.815,-39.8); \draw[c2, line width=0.9pt] (0.79,0.0) -- (0.815,0.0); \draw[c2, line width=0.9pt] (0.79,39.8) -- (0.815,39.8); \draw[c2, line width=0.9pt] (0.79,76.8) -- (0.815,76.8); \draw[c2, line width=0.9pt] (0.79,105.7) -- (0.815,105.7); \draw[c2, line width=0.9pt] (0.79,126.3) -- (0.815,126.3); \draw[c2, line width=0.9pt] (0.79,138.7) -- (0.815,138.7); \draw[c2, line width=0.9pt] (0.79,142.9) -- (0.815,142.9);
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (0,-190) -- (0.83,-190) node[right, text=cInkB] {زمان ($\mathrm{ms}$)};
+    \foreach \t/\l in {0/0, 0.3737/0.374, 0.7474/0.747} \draw[cInkB] (\t,-180) -- (\t,-200) node[below, font=\footnotesize] {$\l$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

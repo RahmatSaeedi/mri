@@ -1,0 +1,2 @@
+coil noise -103.1 dB, converter noise with the low gain -94.1 dB, with 22 dB
+    more -116.1 dB (0 = echo at the centre)

@@ -1,0 +1,11 @@
+% Shift inside a straight vein.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=105mm, height=48mm, xmin=0, xmax=90, ymin=-15, ymax=25, xtick={0,30,54.7,90}, xticklabels={$0$,$30$,$54.7$,$90$}, xlabel={زاویه رگ با میدان (درجه)}, ylabel={اختلاف بسامد ($\mathrm{Hz}$)}]
+    \addplot[sLimit, domain=0:90, samples=2] {0};
+    \addplot[s2] table[col sep=comma, x=angle, y=shift] {data/ch73-vein.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(54.7,0)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,2 @@
+readout gradient 10 mT/m: 570 ppm = 28.5 uT = 1213 Hz = 2.8 mm, 1690 ppm =
+    84.5 uT = 3598 Hz = 8.4 mm

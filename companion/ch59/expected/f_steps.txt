@@ -1,0 +1,4 @@
+package B with a smaller step
+step 0.10: ratio 89, found 96 %
+step 0.15: ratio 211, found 86 %
+step 0.20: ratio 263, found 49 %

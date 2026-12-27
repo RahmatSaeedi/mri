@@ -1,0 +1,28 @@
+aluminium: sum of alpha 0.5330; modes (ms, alpha) (21.781, +0.3124), (12.371,
+    +0.2383), (6.037, -0.0197), (8.186, +0.0057)
+   after the ramp (ms: fraction) 0: 0.4704, 0.5: 0.4852, 1: 0.4997, 2: 0.5275,
+    3: 0.5537, 5: 0.6020, 10: 0.7009, 20: 0.8293, 50: 0.9645, 100: 0.9968
+   three modes only, 1 ms: 0.5017; endless wall, step, 1 ms: 0.4976; this
+    wall, step: 0.4965
+   99 % reached 75.99 ms after the ramp
+steel: sum of alpha 0.5378; modes (ms, alpha) (0.728, +0.3148), (0.414,
+    +0.2413), (0.202, -0.0202), (0.274, +0.0058)
+   after the ramp (ms: fraction) 0: 0.5534, 0.5: 0.8086, 1: 0.9148, 2: 0.9811,
+    3: 0.9955, 5: 0.9997, 10: 1.0000, 20: 1.0000, 50: 1.0000, 100: 1.0000
+   three modes only, 1 ms: 0.9149; endless wall, step, 1 ms: 0.8981; this
+    wall, step: 0.8987
+   99 % reached 2.44 ms after the ramp
+aluminium 3 mm: 1 ms 0.5161; steel 5 mm 0.8273
+ramp 0.225 ms; coil radius 0.38 m, distance 0.658 m
+shield 1/20: steel shortfall 0.43 %, aluminium 2.50 %; position error at 20
+    cm: 17 mm, 0.9 mm; aluminium 5.0 mm
+aluminium at 1 ms, shares: +0.2969, +0.2178, -0.0164
+aluminium wall + cold shield: 0 ms 0.4698, 1 ms 0.4963, 5 ms 0.5560, 10 ms
+    0.5880, 50 ms 0.7070; shortfall / 20 at 1 ms 2.52 %, at 10 ms 2.06 %
+aluminium: slowest pattern of the 1.8 m wall in a uniform field 29.80 ms;
+    alternating field at 1 kHz that gets in 0.39 %
+steel wall + cold shield: 0 ms 0.5253, 1 ms 0.5853, 5 ms 0.6005, 10 ms 0.6188,
+    50 ms 0.7372; shortfall / 20 at 1 ms 2.07 %, at 10 ms 1.91 %
+steel: slowest pattern of the 1.8 m wall in a uniform field 1.00 ms;
+    alternating field at 1 kHz that gets in 13.23 %
+cold shield alone, long tube 226 ms

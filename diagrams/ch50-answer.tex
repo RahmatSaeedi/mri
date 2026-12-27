@@ -1,0 +1,15 @@
+% Field change of four screws against susceptibility, with the candidates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=78mm, xmode=log, ymode=log, xmin=1e-5, xmax=1, ymin=0.02, ymax=3000, xtick={1e-5,1e-4,1e-3,1e-2,1e-1,1}, ytick={0.1,1,10,100,1000}, yticklabels={$0.1$,$1$,$10$,$100$,$1000$}, xlabel={پذیرفتاری مغناطیسی ماده پیچ}, ylabel={قله‌به‌قله چهار پیچ ($\mathrm{ppm}$)}]
+    \addplot[sInk] table[col sep=comma, x=chi, y=ppm] {data/ch50-ladder.csv};
+    \draw[s5] (axis cs:1e-5,20) -- (axis cs:1,20); \node[anchor=south west, font=\footnotesize] at (axis cs:1.2e-5,21) {سهم پیچ‌ها و مهره‌ها، ۲۰};
+    \draw[c4, line width=5pt, opacity=0.4] (axis cs:1e-4,0.234) -- (axis cs:0.2,436);
+    \node[anchor=north west, font=\footnotesize] at (axis cs:3e-2,55) {برنج‌های گوناگون};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(1.82e-4,0.427) (0.004,9.38) (0.015,35)};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=c5] coordinates {(0.50,863)};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:2.1e-4,0.42) {تیتانیوم}; \node[anchor=south east, font=\footnotesize] at (axis cs:0.0145,38) {فولاد A4، مقدار نوعی}; \node[anchor=north west, font=\footnotesize] at (axis cs:4.6e-3,8.6) {فولاد ۳۰۴ بازپخت‌شده}; \node[anchor=south east, font=\footnotesize] at (axis cs:0.5,1000) {پیچ‌ها با عددهای مقاله};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

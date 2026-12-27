@@ -1,0 +1,15 @@
+% Chapter 22 map: requirements, the shape of the windings, checks of the design, the answer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=26mm] (a) at (100mm,0) {خواسته‌ها\\{\footnotesize\color{cInkB}۳ تسلا}\\{\footnotesize\color{cInkB}یکنواختی}\\{\footnotesize\color{cInkB}میدان پراکنده}};
+  \node[blkA, minimum width=36mm, minimum height=26mm] (b) at (59mm,0) {شکل سیم‌پیچ‌ها\\{\footnotesize\color{cInkB}سیملوله، هارمونیک‌ها}\\{\footnotesize\color{cInkB}جفت حلقه، بهینه‌سازی}\\{\footnotesize\color{cInkB}پوشش فعال}};
+  \node[blkWarn, minimum width=33mm, minimum height=26mm] (c) at (16mm,0) {بررسی سیم\\{\footnotesize\color{cInkB}بیشینه میدان}\\{\footnotesize\color{cInkB}نیرو و تنش}};
+  \node[blkD, minimum width=30mm, minimum height=26mm] (d) at (-24mm,0) {انرژی ذخیره‌شده\\و القاوری};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.west) -- (d.east);
+  \draw[flowinfo] (c.south) -- ++(0,-6mm) -| (b.south);
+  \node[note, anchor=north] at (37.5mm,-20.5mm) {اگر حدی رعایت نشود، شکل عوض می‌شود};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Temperature along the wire 0.12 s after the start, heat equation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=60mm, xmin=0, xmax=100, ymin=0, ymax=32, xtick={0,20,40,60,80,100}, ytick={0,10,20,30},
+      xlabel={فاصله از محل آغاز ($\mathrm{cm}$)}, ylabel={دما ($\mathrm{K}$)}, clip=false]
+    \addplot[s1, color=c5, line width=1.5pt, restrict x to domain=0:100] table[col sep=comma, x=x, y=t] {data/ch24-front.csv};
+    \draw[sLimit] (axis cs:0,7.12) -- (axis cs:100,7.12);
+    \node[anchor=south east] at (axis cs:100,7.4) {دمای بحرانی};
+    \node at (axis cs:28,3.4) {عادی: گرما تولید می‌شود};
+    \node at (axis cs:85,2) {ابررسانا};
+    \draw[flow, draw=c5] (axis cs:66,12) -- (axis cs:80,12);
+    \node[anchor=south] at (axis cs:73,12.5) {مرز جلو می‌رود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

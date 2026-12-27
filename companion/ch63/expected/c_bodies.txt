@@ -1,0 +1,21 @@
+titanium at the largest product of the axis: 0.0306 weights; steel there 93
+1 cm3 steel (7.85 g) rod across 45 deg at 3 T, N .02 and .49: torque 0.864 N
+    m; titanium shape part 5.5e-08 N m; scale chi^2
+radius 0.00 m: gradient 4.55 T/m at 0.89 m, B 1.84; product 9.4 at 0.79;
+    titanium 0.031
+radius 0.10 m: gradient 4.73 T/m at 0.88 m, B 1.90; product 10.0 at 0.79;
+    titanium 0.033
+radius 0.20 m: gradient 5.40 T/m at 0.85 m, B 2.05; product 12.3 at 0.78;
+    titanium 0.040
+radius 0.30 m: gradient 7.08 T/m at 0.82 m, B 2.41; product 18.6 at 0.76;
+    titanium 0.060
+radius 0.35 m: gradient 8.83 T/m at 0.80 m, B 2.71; product 25.7 at 0.74;
+    titanium 0.084
+aluminium sheet radius 15 cm, 2 mm, flat-on at the largest gradient: 288 N at
+    1 m/s, 58 N at 0.2 m/s; weight 3.7 N
+half wavelength in muscle at 63.9 MHz: 20 cm
+half wavelength in muscle at 127.7 MHz: 12 cm
+deflection 12.0 deg: force 0.213 weights; tested at 1.5 T bore, G 3.0:
+    saturated at 4.55: 0.32; at 8.8: 0.63
+thread: all steel at 3 T/m would be 67 weights, angle 89.1 deg; share of steel
+    0.32 per cent

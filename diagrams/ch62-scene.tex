@@ -1,0 +1,12 @@
+% Chapter 62: scene
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=26mm] (cmd) at (108mm,0) {برد فرمان}; \node[blkB, minimum width=28mm] (amp) at (62mm,0) {تقویت‌کننده}; \node[blk, minimum width=26mm] (load) at (12mm,0) {مقاومت آزمون\\۵۰ اهمی};
+  \draw[flow] (cmd) -- (amp); \draw[flow] (amp) -- (load);
+  \node[blkWarn, minimum width=34mm] (b) at (108mm,-27mm) {کانال زمان\\مدت پالس}; \node[blkWarn, minimum width=34mm] (a) at (12mm,-27mm) {کانال توان\\میانگین توان}; \node[blkD, minimum width=30mm] (l) at (62mm,-27mm) {خط توقف\\قطع بهره};
+  \draw[flowinfo] (cmd) -- (b); \draw[flowinfo] (37mm,0) -- (37mm,-12mm) -| (a.north);
+  \draw[flow, draw=c5] (a) -- (l); \draw[flow, draw=c5] (b) -- (l); \draw[flow, draw=c5] (l) -- (amp);
+  \node[blk, minimum width=24mm, minimum height=9mm] (k) at (62mm,-46mm) {دکمه توقف}; \draw[flow, draw=c5] (k) -- (l);
+\end{tikzpicture}}
+\end{document}

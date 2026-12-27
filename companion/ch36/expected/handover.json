@@ -1,0 +1,338 @@
+{
+  "bench_converter_bits": {
+    "value": 14,
+    "unit": "bit",
+    "note": "nominal; the board that exists, Red Pitaya with LTC2145-14",
+    "tag": "document",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_converter_full_scale": {
+    "value": 10.0,
+    "unit": "dBm",
+    "note": "largest sine at the converter, on 50 ohm",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_converter_snr": {
+    "value": 63.0,
+    "unit": "dB",
+    "note": "full scale over the converter noise from 0 to half the sampling rate; measured on such a board",
+    "tag": "document",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_seen_frequency": {
+    "value": 2128874,
+    "unit": "Hz",
+    "note": "where the samples show the Larmor frequency: Nyquist zone 1, not reversed",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_register_bits": {
+    "value": 52,
+    "unit": "bit",
+    "note": "CIC registers, four stages, rounded up",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_fir_taps": {
+    "value": 61,
+    "unit": "",
+    "note": "second filter, symmetric",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_filter_fill_time": {
+    "value": 0.000319968,
+    "unit": "s",
+    "note": "length of both filters together, twice the delay: earlier outputs after a start are not valid",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_sampling_rate": {
+    "value": 125000000.0,
+    "unit": "1/s",
+    "note": "real samples per second of the converter",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_image_bandwidth": {
+    "value": 20000.0,
+    "unit": "Hz",
+    "note": "whole readout bandwidth",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_decimation_cic": {
+    "value": 625,
+    "unit": "",
+    "note": "four stages, differential delay 1",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_decimation_fir": {
+    "value": 5,
+    "unit": "",
+    "note": "61 taps, corrects the droop of the CIC filter",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_output_rate": {
+    "value": 40000.0,
+    "unit": "1/s",
+    "note": "complex samples per second and channel, twice the image bandwidth",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_filter_delay": {
+    "value": 0.000159984,
+    "unit": "s",
+    "note": "CIC and FIR together; the same for all frequencies",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_gain_total": {
+    "value": 60.0,
+    "unit": "dB",
+    "note": "from the preamplifier input to the converter, includes +25 dB of preamplifier and cable; largest signal",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_largest_signal": {
+    "value": -61.4,
+    "unit": "dBm",
+    "note": "1 litre of water, 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_noise": {
+    "value": -129.7,
+    "unit": "dBm",
+    "note": "with preamplifier, referred to its input, in the image bandwidth",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_data_rate_per_channel": {
+    "value": 320000.0,
+    "unit": "byte/s",
+    "note": "during the readout; complex number of 2 x 32 bits",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_converter_bits": {
+    "value": 16,
+    "unit": "bit",
+    "note": "nominal; chosen on paper",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_converter_full_scale": {
+    "value": 12.9,
+    "unit": "dBm",
+    "note": "largest sine at the converter, on 50 ohm",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_converter_snr": {
+    "value": 80.1,
+    "unit": "dB",
+    "note": "full scale over the converter noise from 0 to half the sampling rate; data sheet at 9.7 MHz; near 128 MHz it prints 75.0",
+    "tag": "document",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_seen_frequency": {
+    "value": 27732435,
+    "unit": "Hz",
+    "note": "where the samples show the Larmor frequency: Nyquist zone 3, not reversed",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_register_bits": {
+    "value": 39,
+    "unit": "bit",
+    "note": "CIC registers, four stages, rounded up",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_fir_taps": {
+    "value": 61,
+    "unit": "",
+    "note": "second filter, symmetric",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_filter_fill_time": {
+    "value": 3.196e-05,
+    "unit": "s",
+    "note": "length of both filters together, twice the delay: earlier outputs after a start are not valid",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_sampling_rate": {
+    "value": 100000000.0,
+    "unit": "1/s",
+    "note": "real samples per second of the converter",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_image_bandwidth": {
+    "value": 200000.0,
+    "unit": "Hz",
+    "note": "whole readout bandwidth",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_decimation_cic": {
+    "value": 50,
+    "unit": "",
+    "note": "four stages, differential delay 1",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_decimation_fir": {
+    "value": 5,
+    "unit": "",
+    "note": "61 taps, corrects the droop of the CIC filter",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_output_rate": {
+    "value": 400000.0,
+    "unit": "1/s",
+    "note": "complex samples per second and channel, twice the image bandwidth",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_filter_delay": {
+    "value": 1.598e-05,
+    "unit": "s",
+    "note": "CIC and FIR together; the same for all frequencies",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_gain_ball_centre": {
+    "value": 27.3,
+    "unit": "dB",
+    "note": "from the preamplifier input to the converter, includes +25 dB of preamplifier and cable; ONLY for the ball of 9 cm and its lines nearer than 12; the others have 14 dB more; human scans: clinical_gain_human",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_largest_signal": {
+    "value": -17.4,
+    "unit": "dBm",
+    "note": "chapter 34, one of 32 loops, ball of 9 cm, 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_noise": {
+    "value": -120.5,
+    "unit": "dBm",
+    "note": "with preamplifier, referred to its input, in the image bandwidth",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_data_rate_per_channel": {
+    "value": 3200000.0,
+    "unit": "byte/s",
+    "note": "during the readout; complex number of 2 x 32 bits",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "human_range_3t": {
+    "value": 80.0,
+    "unit": "dB",
+    "note": "design value, ratio of powers in the image band, one channel; largest measured 87.6 dB as 2 S0/sigma of one channel = 78.6 dB here (Gabr 2009)",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_gain_human": {
+    "value": 50.4,
+    "unit": "dB",
+    "note": "highest total gain for D = 80 dB, 16 bits; includes +25 dB of preamplifier and cable",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_variable_gain_min": {
+    "value": 2.3,
+    "unit": "dB",
+    "note": "variable stage alone, ball; preamplifier and cable (+25 dB) not included",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_variable_gain_max": {
+    "value": 25.4,
+    "unit": "dB",
+    "note": "variable stage alone, human; preamplifier and cable (+25 dB) not included",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_channels": {
+    "value": 64,
+    "unit": "channels",
+    "note": "head array of chapter 34, one converter each",
+    "tag": "computed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_gain_step": {
+    "value": 14.0,
+    "unit": "dB",
+    "note": "second gain for 3-D scans of large signal; must be calibrated in gain and phase",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_low_gain_radius": {
+    "value": 12,
+    "unit": "lines",
+    "note": "phase-encoding lines nearer than this to the centre get the low gain",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  },
+  "receiver_snr_loss_limit": {
+    "value": 0.05,
+    "unit": "",
+    "note": "the group's own criterion for the loss through the noise of the converter",
+    "tag": "assumed",
+    "source": "companion/ch36/receiver.py",
+    "retrieved": "2026-12-24"
+  }
+}

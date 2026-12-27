@@ -1,0 +1,281 @@
+{
+  "whole_body_share_of_coil_length": {
+    "value": 0.82,
+    "unit": "",
+    "note": "share of the watts that lies within the length of the coil; model body, quadrature",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hottest_ten_grams_apart": {
+    "value": 23.1,
+    "unit": "W/kg",
+    "note": "largest SAR averaged over 10 g (not a temperature) at 2 W/kg whole body, arms apart from the trunk, uniform tissue 0.5 S/m, 3 T, quadrature, belly in the middle of the coil",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hottest_ten_grams_contact": {
+    "value": 116.4,
+    "unit": "W/kg",
+    "note": "same, hand and thigh joined by a bridge of tissue 2 cm long, 2 cm by 2 cm wide, 19 cm below the middle of the coil, near the end ring; capacitor fields missing",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hottest_ten_grams_wide_contact": {
+    "value": 29.7,
+    "unit": "W/kg",
+    "note": "same, 4 cm by 4 cm",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "contact_rise_15min": {
+    "value": 18.4,
+    "unit": "K",
+    "note": "same, 15 min at 2 W/kg, constant blood flow of resting muscle; 12 K with three times the flow, as resting skin; no time allowed: finer published models are 3 to 15 times faster",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "apart_rise_15min": {
+    "value": 5.0,
+    "unit": "K",
+    "note": "arms apart, hottest place (armpit), 15 min at 2 W/kg",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "b1rms_at_2_w_per_kg": {
+    "value": 1.83e-06,
+    "unit": "T",
+    "note": "mean in the belly of the model body, no property of a patient",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "muscle_perfusion_time": {
+    "value": 1473,
+    "unit": "s",
+    "note": "heat capacity over blood flow, IT'IS 5.0",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "muscle_perfusion_length": {
+    "value": 0.014,
+    "unit": "m",
+    "note": "square root of conduction over blood flow",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "hottest_ten_grams_contact_middle": {
+    "value": 33.2,
+    "unit": "W/kg",
+    "note": "same contact of 2 cm by 2 cm, but in the middle of the coil",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "contact_rise_15min_range": {
+    "value": [
+      12.0,
+      18.4
+    ],
+    "unit": "K",
+    "note": "blood flow three times that of resting muscle, and once; model, no time allowed",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "absorbed_split_field_directions": {
+    "value": 0.71,
+    "unit": "",
+    "note": "share of the front-to-back field in quadrature, heat in the body only, ellipse 34 x 22 cm; no split between two cables",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "cable_split_symmetric": {
+    "value": 0.5,
+    "unit": "",
+    "note": "quadrature, two cables at 45 degrees to the front-back line, body with equal sides",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "peak_per_cable_15uT_poor_coil": {
+    "value": 12000.0,
+    "unit": "W",
+    "note": "at the amplifier with 1 dB of cable and about 3 % reflection, quadrature, 0.110 uT per root watt, cables at 45 degrees; just at the 12 kW of chapter 35, no margin",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_drive": {
+    "value": [
+      2.38,
+      80.0
+    ],
+    "unit": "1, degree",
+    "note": "current of field direction 2 (side to side) over direction 1 (front to back), and its phase; least local SAR among drives more even than quadrature; paper design, no use on people",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_repetition_time": {
+    "value": 4.5,
+    "unit": "s",
+    "note": "with margin, worst of three simple bodies 1.7 W/kg; paper design, no use on people",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "partial_body_limit_formulas": {
+    "value": [
+      "10 - 8 r",
+      "10 - 6 r"
+    ],
+    "unit": "W/kg",
+    "note": "normal, first level; r = exposed mass / body mass, exposed = takes 95 % of the watts",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "ten_second_factor": {
+    "value": 2,
+    "unit": "",
+    "note": "mean of any 10 s over the 6 min limit; the 6 min limit holds as well",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "room_temperature_rule": {
+    "value": [
+      25,
+      0.25
+    ],
+    "unit": "degC, W/kg per degC",
+    "note": "first level whole body falls above 25 degC until the normal mode value",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "absorbed_energy_indication": {
+    "value": 120,
+    "unit": "W min/kg",
+    "note": "the machine tells the operator, scanning is not interrupted by it; no permitted time",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "local_tissue_temperature_limits": {
+    "value": [
+      38,
+      39,
+      40
+    ],
+    "unit": "degC",
+    "note": "head, trunk, extremities; the same in normal and first level",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "local_sar_limits": {
+    "value": [
+      [
+        10,
+        10,
+        20
+      ],
+      [
+        20,
+        20,
+        40
+      ]
+    ],
+    "unit": "W/kg",
+    "note": "10 g, 6 min, head, trunk, extremities; normal, first level; column local RF transmit coil",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "volume_coil_definition": {
+    "value": "homogeneous field over an extended volume: body coil and most head and extremity transmit/receive coils",
+    "unit": "",
+    "note": "local = any other, e.g. a surface coil that transmits",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "monitor_test_list": {
+    "value": [
+      "each port alone",
+      "both ports at 0 and at 90 degrees",
+      "zero watts during a pulse is a fault",
+      "trip of the 10 s mean",
+      "trip of the 6 min mean",
+      "trip of the watchdog"
+    ],
+    "unit": "",
+    "note": "for the bench tests, phantom only",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "rf_hazards": {
+    "value": [
+      "skin contact",
+      "cable or loop",
+      "receive coil that fails to detune",
+      "wrong weight",
+      "wrong body share",
+      "dead power sensor",
+      "one port lost",
+      "wrong phase between ports"
+    ],
+    "unit": "",
+    "note": "for the risk file; not complete",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "calibration_needed": {
+    "value": [
+      "directional coupler of each port",
+      "power sensor of each port",
+      "phase between the ports"
+    ],
+    "unit": "",
+    "note": "whole-body SAR rests on them",
+    "tag": "computed",
+    "source": "companion/ch37/heat.py",
+    "retrieved": "2026-12-24"
+  },
+  "limit_whole_body_normal": {
+    "value": 2.0,
+    "unit": "W/kg",
+    "note": "volume transmit coils, 6 min, as given by MHRA 2026",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "limit_whole_body_first": {
+    "value": 4.0,
+    "unit": "W/kg",
+    "note": "volume transmit coils, 6 min, as given by MHRA 2026; lower above 25 degC",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  },
+  "limit_head": {
+    "value": 3.2,
+    "unit": "W/kg",
+    "note": "volume transmit coils, 6 min, normal and first level, as given by MHRA 2026",
+    "tag": "document",
+    "source": "mhra2026mri",
+    "retrieved": "2026-12-24"
+  }
+}

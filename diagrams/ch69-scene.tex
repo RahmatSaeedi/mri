@@ -1,0 +1,18 @@
+% Chapter 69: what changed, on one time axis
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, scale only axis, width=110mm, height=26mm, xmin=-62, xmax=40, ymin=17, ymax=30, xtick={-60,-40,-20,0,20,40}, ytick={19,28}, ylabel={دمای اتاق ($^\circ\mathrm C$)}, xlabel={هفته، از هفته آغاز نسخه تازه و کوره}]
+    \addplot[sInk] table[col sep=comma, x=week, y=room] {data/ch69-room.csv};
+  \end{axis}
+  \begin{scope}[x=1.0784mm, shift={(62,0)}]
+    \fill[c4!14, draw=c4] (-62,30) rectangle (0,37); \fill[c4!45, draw=c4] (0,30) rectangle (40,37);
+    \node[font=\footnotesize] at (-31,33.5) {نسخه پیشین نرم‌افزار}; \node[font=\footnotesize] at (20,33.5) {نسخه تازه};
+    \fill[cFill, draw=cInkB] (0,40) rectangle (40,47); \node[font=\footnotesize] at (20,43.5) {کوره کارگاه همسایه روشن};
+    \draw[cRule] (-62,54) -- (40,54);
+    \foreach \x/\n in {9.2/۱,21.6/۲,33.6/۳} { \draw[c5, line width=1.4pt] (\x,50.5) -- (\x,57.5); \node[anchor=south, font=\footnotesize] at (\x,57.5) {\n}; }
+    \node[anchor=east, font=\footnotesize] at (-2,57.5) {خرابی و تعویض ماژول};
+    \draw[sLimit] (38.6,0) -- (38.6,60); \node[anchor=south, font=\footnotesize] at (40,61) {امروز};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

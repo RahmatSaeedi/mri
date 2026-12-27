@@ -1,0 +1,19 @@
+% Phase spread of the wanted echo and of the unwanted signal, with two crushers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=11mm, y=0.75mm]
+    \draw[cRule] (0,62) -- (10,62); \node[anchor=east] at (-0.1,62) {RF};
+    \draw[c2, line width=2.4pt] (0.6,62) -- (0.6,69); \node[anchor=south] at (0.6,69) {$90^\circ$}; \draw[c2, line width=2.4pt] (5,62) -- (5,74); \node[anchor=south] at (5,74) {$180^\circ$};
+    \draw[cRule] (0,44) -- (10,44); \node[anchor=east] at (-0.1,44) {$G_z$};
+    \draw[c3, line width=1.3pt, fill=c3!18] (3,44) -- (3.4,53) -- (4.1,53) -- (4.5,44) (5.5,44) -- (5.9,53) -- (6.6,53) -- (7,44);
+    \draw[cRule] (0,18) -- (10,18); \node[anchor=east, align=center] at (-0.1,18) {اختلاف فاز\\دو لبه وکسل\\(دور)};
+    \foreach \v in {-4,4} \node[anchor=east, font=\footnotesize, text=cMuted] at (-0.1,{18+3.6*\v}) {$\v$};
+    \draw[c4, line width=1.5pt] (0.6,18) -- (3,18) -- (3.4,14) -- (4.1,7) -- (4.5,3.6) -- (5,3.6); \draw[c4, densely dotted, line width=1pt] (5,3.6) -- (5,32.4);
+    \draw[c4, line width=1.5pt] (5,32.4) -- (5.5,32.4) -- (5.9,28) -- (6.6,21.4) -- (7,18) -- (10,18);
+    \draw[s5, line width=1.5pt] (5,17.3) -- (5.5,17.3) -- (5.9,13.2) -- (6.6,6.8) -- (7,3.6) -- (10,3.6);
+    \node[anchor=south, text=cInk] at (8.8,19) {اکوی اسپینی}; \node[anchor=south, text=cInk] at (8.6,4.4) {FID پالس $180^\circ$};
+    \draw[-{Stealth[length=1.8mm]}, cInkB] (0,-2) -- (10,-2) node[below, text=cInkB] {$t$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

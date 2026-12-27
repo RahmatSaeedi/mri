@@ -1,0 +1,8 @@
+cell/mm  steps/period  watts/exact  field at 10 cm/exact  field2/watts
+     20        168         1.51             1.23              1.000
+     10        336         1.21             1.10              1.005
+      5        672         1.14             1.07              1.004
+metal tube 14 instead of 2 cm behind the coil, 10 mm: watts 1.02, field 1.01
+largest step: 10 mm, slice 23.6 ps, space 19.3 ps; period 7829 ps
+3 % beyond the limit, one period: 10^71 V/m
+pulse sent back by the edge of the grid: metal 100 %, absorbing 0.03 %

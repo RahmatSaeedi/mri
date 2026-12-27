@@ -1,0 +1,6 @@
+3 T, 32            out 400 kS/s: 102.40 MB/s = 0.819 Gbit/s
+3 T, 64            out 400 kS/s: 204.80 MB/s = 1.638 Gbit/s
+3 T, 128, 1 MHz    out 2000 kS/s: 2048.00 MB/s = 16.384 Gbit/s
+bench, 1           out 40 kS/s: 0.32 MB/s = 0.003 Gbit/s
+raw at 100 MS/s, 16 bits: 1.6 Gbit/s per channel, 32: 51.2; factor 62.5
+range that the output number must hold, 3 T ball: 116 dB = 19.2 bits

@@ -1,0 +1,9 @@
+exact u(400 s) = 25.284822
+ h (s)   steps    Euler      error     midpoint error      RK4 error
+ 200.0      2    30.0000   +4.7152    24.3750   -0.90982     -1.17e-02
+ 100.0      4    27.3438   +2.0589    25.0988   -0.18598     -5.90e-04
+  50.0      8    26.2556   +0.9708    25.2427   -0.04215     -3.32e-05
+  25.0     16    25.7570   +0.4722    25.2748   -0.01004     -1.97e-06
+  12.5     32    25.5178   +0.2330    25.2824   -0.00245     -1.20e-07
+Euler needs about 12464 steps for the error of RK4 with h = 100 s (16 slopes)
+first draft, lambda -2, T 3: orders from pairs 0.50, 0.78, 0.90, 0.95, 0.98

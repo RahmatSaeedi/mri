@@ -1,0 +1,17 @@
+% Chapter 39: fanout
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[note] at (92mm,24mm) {\textbf{\color{cInk}یک ثبّات}};
+  \node[blkWarn, minimum width=14mm, minimum height=10mm] (r) at (112mm,0) {ثبّات};
+  \draw[flow] (127mm,0) -- (r.east); \node[note, anchor=south] at (125mm,2mm) {از بیرون};
+  \node[blkD, minimum width=20mm, minimum height=8mm] (x) at (76mm,13mm) {«اجرا»}; \node[blkD, minimum width=20mm, minimum height=8mm] (y) at (76mm,0) {نشانی، بیت $6$}; \node[blkD, minimum width=20mm, minimum height=8mm] (z) at (76mm,-13mm) {نشانی، بیت $8$};
+  \draw[flow] (r.west) -- (x.east); \draw[flow] (r.west) -- (y.east); \draw[flow, draw=c5] (r.west) .. controls (99mm,-19mm) and (94mm,-5mm) .. (z.east);
+  \node[note, anchor=east] at (65mm,13mm) {نو: $1$}; \node[note, anchor=east] at (65mm,0) {نو: $0$}; \node[note, anchor=east, text=c5!80!black] at (65mm,-13mm) {کهنه: $1$};
+  \draw[boundary] (49mm,26mm) -- (49mm,-19mm);
+  \node[note] at (20mm,24mm) {\textbf{\color{cInk}دو ثبّات}};
+  \node[blkWarn, minimum width=14mm, minimum height=10mm] (a) at (35mm,0) {اول}; \node[blkC, minimum width=14mm, minimum height=10mm] (b) at (13mm,0) {دوم}; \draw[flow] (47mm,0) -- (a.east); \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (-5mm,13mm); \draw[flow] (b.west) -- (-5mm,0); \draw[flow] (b.west) -- (-5mm,-13mm); \node[note, anchor=east] at (-6mm,0) {همه یک\\مقدار};
+  \node[note] at (24mm,-11mm) {فرصت نشست: حدود $6\ \mathrm{ns}$};
+\end{tikzpicture}}
+\end{document}

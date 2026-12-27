@@ -1,0 +1,18 @@
+% Steady-state signal against flip angle, TR 10 ms, white and grey matter at 3 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=52mm, xmin=0, xmax=90, ymin=0, ymax=0.09, xtick={0,15,30,45,60,75,90}, ytick={0,0.02,0.04,0.06,0.08}, scaled y ticks=false, yticklabel style={/pgf/number format/fixed},
+      xlabel={زاویه چرخش (درجه)}, ylabel={$M_{xy}/M_0$ پس از هر پالس}]
+    \addplot[s1] table[col sep=comma, x=a, y=wm] {data/ch12-ernst.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=gm] {data/ch12-ernst.csv};
+    \fill[c1] (axis cs:8.82,0.0772) circle [radius=0.8mm];
+    \fill[c2] (axis cs:7.02,0.0613) circle [radius=0.8mm];
+    \node[anchor=south west, text=cInk] at (axis cs:9.5,0.077) {زاویه ارنست: ۸٫۸ درجه};
+    \node[anchor=west, text=cInk] at (axis cs:25,0.052) {ماده سفید};
+    \node[anchor=north east, text=cInk] at (axis cs:21,0.030) {ماده خاکستری};
+    \fill[c1] (axis cs:90,0.0118) circle [radius=0.8mm];
+    \node[anchor=south east, text=cInk] at (axis cs:90,0.018) {پالس $90^\circ$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

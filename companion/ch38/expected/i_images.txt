@@ -1,0 +1,31 @@
+slice offset 8515.5 Hz, tolerance 1.87 us; 4257.748 turns per row: step 269.2
+    degree = -269.2 in the sense of the phase
+image of the counted scan moves by +95.7 mm, the same as -32.3 mm in a field
+    of view of 128
+centre     energy out of place 0.0000
+computer   energy out of place 0.4232
+counter    energy out of place 0.7515
+repaired   energy out of place 0.0000
+phaseonly  energy out of place 0.0000
+watch      energy out of place 0.7475
+centre slice: strength of the rows varies by 0.58 % (usual), smallest 0.975
+    largest 1.022
+first eight rows: late (us) 479, 605, 472, 4381, 437, 710, 286, 295
+   turns -4.08, -5.15, -4.02, -37.30, -3.72, -6.05, -2.43, -2.51; angle less
+    whole turns -28, -55, -7, -109, 100, -17, -156, 175
+   with the 0.748 turn per row: angle -28, 36, 174, 163, 103, 77, 29, 91
+   counted rows: angle 0, 91, -178, -88, 3, 94, -175, -85
+row 1: centre of the pulse 0.000479 s, -4.078 turns, rest -28 degree; counted
+    from the centre: 0
+row 4: centre of the pulse 1.504381 s, -12810.546 turns, rest 163 degree;
+    counted from the centre: 0
+rival: slice gradient wrong by 1 % in one row, both lobes: 0.0 degree at 20 mm
+    (from the areas; Bloch in i_bloch)
+rival: slice gradient wrong by 1 % in one row, one lobe: 28.8 degree at 20 mm
+    (from the areas; Bloch in i_bloch)
+receiver moved by 20 mm: 3125 Hz, 1562.5 turns per row, start may err by 5.1
+    us
+0.1 ms more repetition time moves the image by another 0.85 field of view;
+    example 1: 10 us more give 0.24
+TR for whole turns near 0.5 s: 0.499912, 0.500030 s; receiver also at the
+    offset: image moves 27.2 pixels in the readout direction

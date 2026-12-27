@@ -1,0 +1,14 @@
+% Matching network, port of the coil and the current on the outside of the cable.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{circuitikz}[>=Stealth, font=\small, line width=0.6pt]
+  \ctikzset{bipoles/length=9mm}
+  \draw (0,0) to[C, l_={$12.3\ \mathrm{pF}$}] (0,2.4); \draw (0,2.4) -- (2.2,2.4) to[R, l={$119\ \Omega$}] (2.2,0) -- (0,0);
+  \draw (0,2.4) to[L, l_={$73\ \mathrm{nH}$}] (-3,2.4); \draw (0,0) -- (-3,0);
+  \draw[cInkB, line width=0.8pt] (-3,2.4) -- (-3.6,1.35) -- (-9.2,1.35); 
+  \draw[c1, line width=1.4pt] (-3,0) -- (-3.6,1.05) -- (-9.2,1.05) (-3.6,1.65) -- (-9.2,1.65); \draw[c1, line width=1.4pt] (-3.6,1.65) to[out=0,in=0] (-3.6,1.05);
+  \draw[->, c5, line width=1pt] (-4.1,2.0) -- (-5.2,2.0); \node[anchor=south, align=center] at (-4.9,2.1) {جریان مد مشترک\\روی غلاف};
+  \draw[cInk, fill=c3!12, line width=0.8pt] (-8.2,1.8) rectangle (-6.6,2.5); \draw[cInk, fill=c3!12, line width=0.8pt] (-8.2,0.2) rectangle (-6.6,0.9); \node[anchor=south] at (-7.4,2.6) {تله کابل}; 
+  \node[anchor=north] at (-7.4,0.1) {کابل $50\ \Omega$}; \node[anchor=north] at (1.4,-0.2) {درگاه سیم‌پیچ با فانتوم};
+\end{circuitikz}}
+\end{document}

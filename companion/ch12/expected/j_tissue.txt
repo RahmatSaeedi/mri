@@ -1,0 +1,8 @@
+exponent of T1 against field, 0.55 to 7 T: wm 0.34, gm 0.38, csf 0.00, fat
+    0.44
+white matter law 0.583 B^0.382: 3 T 887, 0.064 T 204 ms
+grey - white: 50 mT 0.138, 3 T 0.583 of white; 50 mT to 3 T: field x 60, white
+    x 2.90
+blood 22 ms per degree of 1650: 1.33 % per degree
+best contrast after 90 deg, 50 mT: t = 309 ms, difference 0.048; 3 T: t = 1048
+    ms, 0.168

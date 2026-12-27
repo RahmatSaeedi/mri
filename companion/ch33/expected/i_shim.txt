@@ -1,0 +1,14 @@
+                    spread lowest highest loss peak(point)
+quadrature           0.33   0.43   1.91   1.00   1.00
+pads 20 mm, 110      0.23   0.64   1.58   1.01   0.69
+pads 30 mm, 110      0.24   0.68   1.72   1.08   0.86
+pads 10 mm, 300      0.23   0.68   1.61   1.05   0.72
+pads 20 mm, 300      0.31   0.51   1.93   1.14   0.79
+2 channels           0.22   0.61   1.64   0.99   0.77
+  weights: ratio 0.46, phase 66 degrees
+8 channels           0.21   0.68   1.57   0.97   0.70
+two-channel settings that are more even than quadrature: 108;
+  highest point loss 0.61 to 1.34, total 0.96 to 1.22
+  largest lowest value among them: 0.71, spread 0.27, highest point loss 1.11
+0.5 S/m, quadrature  0.25   0.53   1.65   1.00   1.00
+0.5 S/m, 2 channels  0.13   0.74   1.39   1.01   0.86

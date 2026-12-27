@@ -1,0 +1,4 @@
+100 oranges with spot 0.13: verdict 'spot' in 87, at the right place in 87;
+    estimated depth of these 0.131 +- 0.022
+100 oranges without spot: verdict 'spot' in 5, at the right place in 0;
+    estimated depth of these 0.095 +- 0.003

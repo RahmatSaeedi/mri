@@ -1,0 +1,12 @@
+% Task, response and noisy volumes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=33mm, xmin=0, xmax=120, ymin=-3, ymax=4.6, xtick={0,20,...,120}, xlabel={زمان (ثانیه)}, ylabel={تغییر سیگنال (درصد)}]
+    \foreach \a in {20,60,100} {\edef\t{\noexpand\fill[c1!12] (axis cs:\a,-3) rectangle (axis cs:\number\numexpr\a+20\relax,3.6);}\t}
+    \addplot[only marks, mark=*, mark size=1.1pt, cInkB] table[col sep=comma, x=t, y=y] {data/ch17-boldpoints.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=resp] {data/ch17-bold.csv};
+    \node[anchor=south, text=cInk] at (axis cs:30,3.6) {کار}; \node[anchor=south, text=cInk] at (axis cs:70,3.6) {کار}; \node[anchor=south, text=cInk] at (axis cs:110,3.6) {کار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,3 @@
+file 9174 B, pixels 8192 B, the rest 982 B; starts with 128 bytes and b'DICM'
+element Rows: 28 00 10 00 55 53 02 00 40 00
+UID example 64 characters, root 2.25 or registered: 1.2.826.0.1.3680...

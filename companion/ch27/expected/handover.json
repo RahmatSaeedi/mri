@@ -1,0 +1,186 @@
+{
+  "bench_shimmed_homogeneity_20cm": {
+    "value": 660.0,
+    "unit": "ppm",
+    "note": "peak to peak after two rounds, median of 40 simulated magnets",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_homogeneity_20cm_p5": {
+    "value": 490.0,
+    "unit": "ppm",
+    "note": "the same, 5 % are below",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_homogeneity_20cm_p95": {
+    "value": 900.0,
+    "unit": "ppm",
+    "note": "the same, 95 % are below",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_example_20cm": {
+    "value": 590.0,
+    "unit": "ppm",
+    "note": "column shimmed_mT of companion/ch27/field_map_shimmed.csv; B0 only, no errors of the gradient coils",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shim_warm_top_20cm": {
+    "value": 790.0,
+    "unit": "ppm",
+    "note": "median after shimming when the top is 1 K warmer than the bottom",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_mean_field": {
+    "value": 50.015,
+    "unit": "mT",
+    "note": "mean on the 20 cm sphere, example magnet after shimming, 20 C",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_rms_surface": {
+    "value": 91,
+    "unit": "ppm",
+    "note": "standard deviation on the 20 cm sphere, example magnet",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_rms_inside": {
+    "value": 42,
+    "unit": "ppm",
+    "note": "the same over the 20 mm grid inside the sphere",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_gradient_x": {
+    "value": -0.0138,
+    "unit": "mT/m",
+    "note": "linear term left after shimming, example magnet; x along the bore, y up, z along B0",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_gradient_y": {
+    "value": -0.009,
+    "unit": "mT/m",
+    "note": "linear term left after shimming, example magnet; x along the bore, y up, z along B0",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shimmed_gradient_z": {
+    "value": 0.0057,
+    "unit": "mT/m",
+    "note": "linear term left after shimming, example magnet; x along the bore, y up, z along B0",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_outer_diameter_with_trays": {
+    "value": 0.54,
+    "unit": "m",
+    "note": "smallest value: 12 mm cubes at 0.26 m, stacks lying along the tray width, 3 mm of cover",
+    "tag": "assumed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_map_points": {
+    "value": 200,
+    "unit": "",
+    "note": "points on the 20 cm sphere",
+    "tag": "assumed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_map_noise": {
+    "value": 20.0,
+    "unit": "ppm",
+    "note": "standard deviation of one reading",
+    "tag": "assumed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shim_tray_radius": {
+    "value": 0.26,
+    "unit": "m",
+    "note": "centres of the shim cubes, outside the main array",
+    "tag": "assumed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_shim_mass": {
+    "value": 0.6,
+    "unit": "kg",
+    "note": "shim cubes, median",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_example_gradient_x": {
+    "value": 0.178,
+    "unit": "mT/m",
+    "note": "linear term of the example magnet before shimming",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_example_gradient_y": {
+    "value": 0.054,
+    "unit": "mT/m",
+    "note": "the same",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_example_gradient_z": {
+    "value": -0.146,
+    "unit": "mT/m",
+    "note": "the same",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_drift_rate": {
+    "value": 1.14,
+    "unit": "Hz/s",
+    "note": "fastest drift after a 2 K step of the air temperature",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_frequency_update_interval": {
+    "value": 1.2,
+    "unit": "s",
+    "note": "phase error at most 10 degrees at an echo time of 20 ms",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_shim_z2_strength": {
+    "value": 490.0,
+    "unit": "uT/m2",
+    "note": "enough for 95 % of 418 heads at 3 T (Clare 2005)",
+    "tag": "document",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_iron_temperature": {
+    "value": -95,
+    "unit": "ppm/K",
+    "note": "relative change of the moment of saturated iron near 300 K; estimate from T^1.5; the fitted function of Evans 2014 gives -87",
+    "tag": "computed",
+    "source": "companion/ch27/bench.py",
+    "retrieved": "2026-12-24"
+  }
+}

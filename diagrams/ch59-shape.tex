@@ -1,0 +1,36 @@
+% Five points of the phantom and their places in two images; both lengths are 102 mm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.5pt, dash pattern=on 3pt off 2pt] (-50mm,-31mm) -- (-50mm,5mm);
+  \draw[cRule, line width=0.5pt, dash pattern=on 3pt off 2pt] (-25mm,-31mm) -- (-25mm,5mm);
+  \draw[cRule, line width=0.5pt, dash pattern=on 3pt off 2pt] (0mm,-31mm) -- (0mm,5mm);
+  \draw[cRule, line width=0.5pt, dash pattern=on 3pt off 2pt] (25mm,-31mm) -- (25mm,5mm);
+  \draw[cRule, line width=0.5pt, dash pattern=on 3pt off 2pt] (50mm,-31mm) -- (50mm,5mm);
+  \draw[cRule, line width=0.6pt] (-60mm,0mm) -- (60mm,0mm); \node[anchor=west] at (62mm,0mm) {جای درست};
+  \fill[cInkB] (-50.00mm,0mm) circle [radius=1.5mm];
+  \fill[cInkB] (-25.00mm,0mm) circle [radius=1.5mm];
+  \fill[cInkB] (0.00mm,0mm) circle [radius=1.5mm];
+  \fill[cInkB] (25.00mm,0mm) circle [radius=1.5mm];
+  \fill[cInkB] (50.00mm,0mm) circle [radius=1.5mm];
+  \draw[cRule, line width=0.6pt] (-60mm,-13mm) -- (60mm,-13mm); \node[anchor=west] at (62mm,-13mm) {گرادیان مثبت};
+  \fill[c3] (-48.50mm,-13mm) circle [radius=1.5mm];
+  \fill[c3] (-24.88mm,-13mm) circle [radius=1.5mm];
+  \fill[c3] (0.00mm,-13mm) circle [radius=1.5mm];
+  \fill[c3] (26.12mm,-13mm) circle [radius=1.5mm];
+  \fill[c3] (53.50mm,-13mm) circle [radius=1.5mm];
+  \draw[cRule, line width=0.6pt] (-60mm,-26mm) -- (60mm,-26mm); \node[anchor=west] at (62mm,-26mm) {گرادیان وارونه};
+  \fill[c2] (-53.50mm,-26mm) circle [radius=1.5mm];
+  \fill[c2] (-26.12mm,-26mm) circle [radius=1.5mm];
+  \fill[c2] (0.00mm,-26mm) circle [radius=1.5mm];
+  \fill[c2] (24.88mm,-26mm) circle [radius=1.5mm];
+  \fill[c2] (48.50mm,-26mm) circle [radius=1.5mm];
+  \draw[dimline] (-48.50mm,-18mm) -- (53.50mm,-18mm) node[midway, fill=white, inner sep=1.5pt] {$102\ \mathrm{mm}$};
+  \draw[dimline] (-53.50mm,-31mm) -- (48.50mm,-31mm) node[midway, fill=white, inner sep=1.5pt] {$102\ \mathrm{mm}$};
+  \node[note, font=\small] at (-50mm,8mm) {$-50$};
+  \node[note, font=\small] at (-25mm,8mm) {$-25$};
+  \node[note, font=\small] at (0mm,8mm) {$0$};
+  \node[note, font=\small] at (25mm,8mm) {$25$};
+  \node[note, font=\small] at (50mm,8mm) {$50$};
+\end{tikzpicture}}
+\end{document}

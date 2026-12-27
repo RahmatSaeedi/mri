@@ -1,0 +1,12 @@
+% Map of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=33mm, minimum height=30mm] (a) at (114mm,0) {حد بخش\\{\small\color{cInkB}خواسته تصویر}\\{\small\color{cInkB}بودجه خطا}};
+  \node[blk, minimum width=33mm, minimum height=30mm] (b) at (74mm,0) {کمیت\\{\small\color{cInkB}آیا قطعه سالم و معیوب}\\{\small\color{cInkB}در آن فرق دارند؟}};
+  \node[blk, minimum width=33mm, minimum height=30mm] (c) at (34mm,0) {شرط آزمون\\{\small\color{cInkB}دما و ترتیب خواندن}\\{\small\color{cInkB}سطح خروجی، تعداد}\\{\small\color{cInkB}مدت انتظار}};
+  \node[blk, minimum width=27mm, minimum height=30mm] (d) at (-3mm,0) {ابزار\\{\small\color{cInkB}آیا علت خرابی}\\{\small\color{cInkB}در آن اثر دارد؟}};
+  \node[blkD, minimum width=23mm, minimum height=30mm] (e) at (-35mm,0) {پاسخ\\{\small\color{cInkB}کدام آزمون؟}\\{\small\color{cInkB}چه تغییری؟}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east); \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

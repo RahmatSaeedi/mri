@@ -14,10 +14,15 @@ page does not mirror the geometry. SVGs are emitted as outlined glyphs
 (`text_as_path`), which also avoids browsers re-applying bidi to <text>.
 
 Usage:
-    python tools/build_diagrams.py [GLOB]      # default GLOB='*'
-    python tools/build_diagrams.py '33-*'
+    python tools/build_diagrams.py [GLOB ...]      # default GLOB='*'
+    python tools/build_diagrams.py 'ch33-*' ch12-repeat
+
+Up to six figures are built side by side. A failed compile is a failure even if an older PDF exists.
+An SVG over about 1 MB (heat maps) is written as a 300 dpi picture inside the SVG; the PDF stays vector.
 """
-import os, sys, glob, fnmatch, subprocess
+import base64, os, sys, glob, fnmatch, subprocess
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 
 try:
     import pymupdf as fitz  # PyMuPDF
@@ -28,6 +33,8 @@ except ImportError:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIAG = os.path.join(ROOT, "diagrams")
 BORDER = 4.0  # pt margin around the cropped content
+MAX_SVG = 1_000_000  # characters; a heat map of vector cells (pgfplots "matrix plot") reaches 17 MB
+MUPDF = Lock()  # PyMuPDF must not run in two threads at once
 
 # On Windows, TinyTeX lives per-user and may not be on PATH; add it. On Linux
 # (CI) lualatex is already on PATH and this dir simply does not exist.
@@ -51,12 +58,18 @@ def build_one(base):
     r = subprocess.run(["lualatex", "-interaction=nonstopmode", "-halt-on-error", base + ".tex"],
                        cwd=DIAG, capture_output=True, text=True, errors="replace")
     pdf = os.path.join(DIAG, base + ".pdf")
-    if not os.path.exists(pdf):
+    if r.returncode != 0 or not os.path.exists(pdf):
         # Surface the real LaTeX error (e.g. a missing package on a CI runner)
         # instead of swallowing it — the last lines of lualatex's output say why.
         tail = "\n".join((r.stdout or "").splitlines()[-25:])
         print(f"--- lualatex FAILED for {base}.tex (exit {r.returncode}) ---\n{tail}\n--- end ---")
         return "PDF-FAIL"
+    with MUPDF:
+        return crop(base, pdf)
+
+
+def crop(base, pdf):
+    """Crop the compiled page to its ink and write PDF and SVG."""
     doc = fitz.open(pdf)
     page = doc[0]
     # Content bbox by *rendered pixels*, not vector ops: TikZ/pgfplots sometimes
@@ -79,6 +92,12 @@ def build_one(base):
     # and all viewers honour the CropBox, so this crops correctly everywhere.
     page.set_cropbox(cr)
     svg = page.get_svg_image(text_as_path=True)
+    if len(svg) > MAX_SVG:  # web version only: the same page as one picture; the PDF for print stays vector
+        png = base64.b64encode(page.get_pixmap(dpi=300).tobytes("png")).decode("ascii")
+        w, h = page.rect.width, page.rect.height
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="{w:.2f}" height="{h:.2f}" '
+               f'viewBox="0 0 {w:.2f} {h:.2f}"><image width="{w:.2f}" height="{h:.2f}" '
+               f'href="data:image/png;base64,{png}"/></svg>\n')
     pdf_bytes = doc.tobytes(garbage=4, deflate=True)
     doc.close()
     with open(pdf, "wb") as f:
@@ -89,23 +108,25 @@ def build_one(base):
 
 
 def main():
-    filt = sys.argv[1] if len(sys.argv) > 1 else "*"
+    if any(x.startswith("-") for x in sys.argv[1:]):
+        sys.exit(__doc__)
+    filters = [os.path.splitext(os.path.basename(a))[0] for a in sys.argv[1:]] or ["*"]
     bases = sorted(os.path.splitext(os.path.basename(f))[0]
                    for f in glob.glob(os.path.join(DIAG, "*.tex"))
                    if not os.path.basename(f).startswith("_"))
-    bases = [b for b in bases if fnmatch.fnmatch(b, filt)]
-    fails = []
-    for i, b in enumerate(bases, 1):
-        st = build_one(b)
-        if st != "ok":
-            fails.append((b, st))
-        print(f"[{i:3d}/{len(bases)}] {b}: {st}")
-    # tidy LaTeX intermediates (gitignored anyway)
-    for ext in ("aux", "log", "out"):
-        for f in glob.glob(os.path.join(DIAG, "*." + ext)):
-            if not os.path.basename(f).startswith("_"):
-                try: os.remove(f)
-                except OSError: pass
+    unknown = [f for f in filters if not any(fnmatch.fnmatch(b, f) for b in bases)]
+    bases = [b for b in bases if any(fnmatch.fnmatch(b, f) for f in filters)]
+    fails = [(f, "NO SUCH FIGURE") for f in unknown]
+    with ThreadPoolExecutor(int(os.environ.get("MRI_JOBS", "6"))) as pool:
+        for i, (b, st) in enumerate(zip(bases, pool.map(build_one, bases)), 1):
+            if st != "ok":
+                fails.append((b, st))
+            print(f"[{i:3d}/{len(bases)}] {b}: {st}", flush=True)
+    # tidy the LaTeX intermediates of these figures only: another writer may be compiling
+    for b in bases:
+        for ext in ("aux", "log", "out"):
+            try: os.remove(os.path.join(DIAG, f"{b}.{ext}"))
+            except OSError: pass
     print(f"=== {len(bases)} figures built, {len(fails)} failure(s): {fails} ===")
     sys.exit(1 if fails else 0)
 

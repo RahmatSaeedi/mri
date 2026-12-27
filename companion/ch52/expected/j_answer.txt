@@ -1,0 +1,21 @@
+noise of one column 18.4 nV rms; line current 3.84 uA peak
+A              emf    2.87 nV rms, line / noise   0.16
+B              emf  147.56 nV rms, line / noise   8.03
+strap supply   emf   10.63 nV rms, line / noise   0.58
+strap input    emf   32.00 nV rms, line / noise   1.74
+strap both     emf    4.49 nV rms, line / noise   0.24
+with choke  : A 0.04, B 1.9
+loop 10 nH  : A 0.62, B 32.1
+duty 0.50   : A 0.22, B 11.2
+duty 0.40   : A 0.00, B 0.0
+ripple 0.3 A: A 0.47, B 24.1
+0.3 A 10 nH choke: A 0.45, B 23.3
+10 nH choke : A 0.15, B 7.8
+ideal 10 uF : A 0.04, B 1.9
+share of the line in one column: 425.28 kHz 0.989 in column -8, 425.30 kHz
+    0.753 in column -8
+layout C, as drawn                    : M   2577 pH, |Z12|  34.50 mohm
+layout C, slot closed                 : M    781 pH, |Z12|  10.46 mohm
+layout C, supply moved, slot stays    : M    259 pH, |Z12|   3.48 mohm
+layout C, slot closed, supply moved   : M     75 pH, |Z12|   1.00 mohm
+line below a third of the noise needs M below 169 pH

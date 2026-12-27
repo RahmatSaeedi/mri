@@ -1,0 +1,14 @@
+% Patterns of two bench gradient coils on the unrolled cylinder.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=70mm, height=60mm, xmin=-180, xmax=180, ymin=-26, ymax=26, xtick={-180,-90,0,90,180}, xticklabels={$-180$,$-90$,$0$,$90$,$180$}, ytick={-20,0,20}, yticklabels={$-20$,$0$,$20$}, ymajorgrids=false,
+     xlabel={زاویه از راستای $B_0$ (درجه)}, ylabel={فاصله از مرکز تونل ($\mathrm{cm}$)}, title={گرادیان در راستای تونل}, unbounded coords=jump]
+    \addplot[c3, line width=0.7pt] table[col sep=comma, x=phi, y=z] {data/ch29-bench-bore.csv};
+  \end{axis}
+  \begin{axis}[xshift=78mm, bookplot, width=70mm, height=60mm, xmin=-180, xmax=180, ymin=-26, ymax=26, xtick={-180,-90,0,90,180}, xticklabels={$-180$,$-90$,$0$,$90$,$180$}, ytick={-20,0,20}, yticklabels={$-20$,$0$,$20$}, ymajorgrids=false,
+     xlabel={زاویه از راستای $B_0$ (درجه)}, title={گرادیان در راستای $B_0$}, unbounded coords=jump]
+    \addplot[c4, line width=0.7pt] table[col sep=comma, x=phi, y=z] {data/ch29-bench-b0.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

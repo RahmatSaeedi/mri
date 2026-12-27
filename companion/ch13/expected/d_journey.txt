@@ -1,0 +1,6 @@
+half of the readout: k = 250 /m, area 5.872 mT ms/m
+  flat pulse of 10.00 mT/m lasts 0.587 ms
+  flat pulse of 5.87 mT/m lasts 1.000 ms
+  bench limits: peak 10.00 mT/m, ramp 0.333, flat 0.254, total 0.920 ms
+speed 10 mT/m 425.8, 45 mT/m 1916 /m per ms
+decay by the centre of k 2.6 ms after excitation: 0.694

@@ -1,0 +1,104 @@
+depth in the story file: A -0.014, B -0.023, C 0.124, D -0.016, M 0.049;
+    residual of D compared with a pip -0.16
+picture D without pip, C: depth 0.100 +- 0.030, pip there 332 of 400, at least
+    as deep as in the story 86, at most 314, pip anywhere 397
+picture D with pip, C: depth 0.162 +- 0.013, pip there 400 of 400, at least as
+    deep as in the story 396, at most 4, pip anywhere 400
+picture D without pip, D: depth -0.020 +- 0.008, pip there 0 of 400, at least
+    as deep as in the story 118, at most 282, pip anywhere 0
+picture D without pip, residual of D compared with a pip: -0.558 +- 0.657, at
+    least the story value 93, at most 307; mean square residual 0.906 +- 0.024
+picture D with pip, D: depth 0.004 +- 0.012, pip there 0 of 400, at least as
+    deep as in the story 391, at most 9, pip anywhere 0
+picture D with pip, residual of D compared with a pip: 1.476 +- 0.563, at
+    least the story value 397, at most 3; mean square residual 0.908 +- 0.024
+picture D without pip, M: depth 0.033 +- 0.019, pip there 12 of 400, at least
+    as deep as in the story 86, at most 314, pip anywhere 17
+picture D with pip, M: depth 0.095 +- 0.023, pip there 348 of 400, at least as
+    deep as in the story 389, at most 11, pip anywhere 348
+picture D, residual of D, limit for 5 % false alarms 0.555: 377 of 400 pips
+    detected
+picture D, depth of D, limit for 5 % false alarms -0.007: 335 of 400 pips
+    detected
+true orange without pip, C: depth 0.073 +- 0.028, pip there 220 of 400, at
+    least as deep as in the story 18, at most 382, pip anywhere 395
+true orange with pip, C: depth 0.154 +- 0.017, pip there 400 of 400, at least
+    as deep as in the story 376, at most 24, pip anywhere 400
+true orange without pip, D: depth -0.019 +- 0.009, pip there 0 of 400, at
+    least as deep as in the story 139, at most 261, pip anywhere 0
+true orange without pip, residual of D compared with a pip: -0.889 +- 0.680,
+    at least the story value 57, at most 343; mean square residual 0.908 +-
+    0.024
+true orange with pip, D: depth 0.001 +- 0.010, pip there 0 of 400, at least as
+    deep as in the story 386, at most 14, pip anywhere 0
+true orange with pip, residual of D compared with a pip: 1.306 +- 0.643, at
+    least the story value 394, at most 6; mean square residual 0.909 +- 0.024
+true orange without pip, M: depth 0.018 +- 0.016, pip there 2 of 400, at least
+    as deep as in the story 11, at most 389, pip anywhere 12
+true orange with pip, M: depth 0.071 +- 0.023, pip there 201 of 400, at least
+    as deep as in the story 339, at most 61, pip anywhere 207
+true orange, residual of D, limit for 5 % false alarms 0.196: 382 of 400 pips
+    detected
+true orange, depth of D, limit for 5 % false alarms -0.005: 303 of 400 pips
+    detected
+12 spokes, picture D, A: without -0.016 +- 0.016, with 0.046 +- 0.016, pip 0
+    without and 6 with, of 100
+12 spokes, picture D, C: without 0.104 +- 0.033, with 0.164 +- 0.014, pip 83
+    without and 100 with, of 100
+12 spokes, true orange, A: without -0.042 +- 0.016, with 0.020 +- 0.016, pip 0
+    without and 0 with, of 100
+12 spokes, true orange, C: without 0.078 +- 0.031, with 0.156 +- 0.019, pip 64
+    without and 99 with, of 100
+24 spokes, picture D, A: without -0.019 +- 0.016, with 0.075 +- 0.016, pip 0
+    without and 62 with, of 100
+24 spokes, picture D, C: without 0.058 +- 0.025, with 0.156 +- 0.011, pip 27
+    without and 100 with, of 100
+24 spokes, true orange, A: without -0.013 +- 0.016, with 0.083 +- 0.017, pip 0
+    without and 78 with, of 100
+24 spokes, true orange, C: without 0.076 +- 0.021, with 0.159 +- 0.011, pip 60
+    without and 100 with, of 100
+   one new file of 24 spokes: A depth -0.043 (misfit 0.97, error 10.5 %), B
+    depth -0.021 (misfit 1.00, error 9.0 %), C depth 0.041 (misfit 0.95, error
+    5.0 %), D depth -0.014 (misfit 0.95, error 5.1 %)
+48 spokes, picture D, A: without -0.020 +- 0.018, with 0.112 +- 0.019, pip 0
+    without and 99 with, of 100
+48 spokes, picture D, C: without 0.048 +- 0.019, with 0.156 +- 0.009, pip 13
+    without and 100 with, of 100
+48 spokes, true orange, A: without 0.003 +- 0.019, with 0.136 +- 0.019, pip 0
+    without and 100 with, of 100
+48 spokes, true orange, C: without 0.069 +- 0.015, with 0.160 +- 0.009, pip 50
+    without and 100 with, of 100
+   one new file of 48 spokes: A depth -0.004 (misfit 0.95, error 7.5 %), B
+    depth -0.000 (misfit 1.00, error 6.9 %), C depth 0.043 (misfit 0.99, error
+    4.2 %), D depth -0.005 (misfit 0.99, error 4.2 %)
+96 spokes, picture D, A: without -0.029 +- 0.015, with 0.122 +- 0.014, pip 0
+    without and 100 with, of 100
+96 spokes, picture D, C: without 0.050 +- 0.014, with 0.158 +- 0.006, pip 8
+    without and 100 with, of 100
+96 spokes, true orange, A: without -0.002 +- 0.015, with 0.150 +- 0.014, pip 0
+    without and 100 with, of 100
+96 spokes, true orange, C: without 0.070 +- 0.011, with 0.162 +- 0.007, pip 51
+    without and 100 with, of 100
+   one new file of 96 spokes: A depth -0.000 (misfit 0.94, error 5.8 %), B
+    depth 0.002 (misfit 1.00, error 5.6 %), C depth 0.058 (misfit 1.01, error
+    4.0 %), D depth 0.000 (misfit 1.01, error 4.1 %)
+12 spokes: 663 measured directions, 248 stronger than the last m 0.087; pip
+    measured 43.7 %, of this in weaker directions 49 %
+12 spokes, picture D, C with trust numbers times 1: false pip 83 of 100,
+    misfit 0.93
+12 spokes, true orange, C with trust numbers times 1: false pip 64 of 100,
+    misfit 0.92
+12 spokes, picture D, C with trust numbers times 0.1: false pip 68 of 100,
+    misfit 0.80
+12 spokes, true orange, C with trust numbers times 0.1: false pip 39 of 100,
+    misfit 0.80
+96 spokes: 1944 measured directions, 46 stronger than the last m 0.087; pip
+    measured 99.4 %, of this in weaker directions 93 %
+96 spokes, picture D, C with trust numbers times 1: false pip 8 of 100, misfit
+    1.05
+96 spokes, true orange, C with trust numbers times 1: false pip 51 of 100,
+    misfit 1.03
+96 spokes, picture D, C with trust numbers times 0.1: false pip 0 of 100,
+    misfit 0.95
+96 spokes, true orange, C with trust numbers times 0.1: false pip 0 of 100,
+    misfit 0.94

@@ -1,0 +1,11 @@
+downward load at 3 g 144.2 kN; pull of a strap 51.0 kN; section 255 mm2
+static strength 1333 MPa / 200 MPa = 6.7
+stiffness 107 MN/m, frequency 23.5 Hz, sag 0.45 mm
+band integral 4.2-50 K 9.24, 50-293 K 152.1, 4.2-293 K 161.3 W/m
+steel  4.2-50 K 139.8, 50-293 K 2784 W/m
+axial strap: pull 72.1 kN, section 360 mm2, chosen 370 mm2: 195 MPa; radial at
+    chosen section 196 MPa
+own contraction of a strap 1.16 mm, between fixed ends 119 MPa; change of
+    stress at 3 g with preload 98 MPa up and down
+12 straps, 35.6 cm2: with intercept 2.17 W and 0.094 W; without 0.957 W
+304L at 150 MPa: 52.9 W and 1.90 W

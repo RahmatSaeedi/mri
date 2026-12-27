@@ -1,0 +1,6 @@
+4000 arrows, 640 steps: largest difference 7.3e-14
+concomitant bench, G r = 0.50 mT: 106 Hz
+concomitant clinical, G r = 4.50 mT: 144 Hz
+concomitant clinical, G r = 9.00 mT: 575 Hz
+bench, readout 3.67 mT/m at 5 cm: 14.3 Hz, in 3.2 ms 0.046 turn
+T2* of the water in the box 7.12 ms, half width 21.3 Hz

@@ -1,0 +1,13 @@
+% Chapter 70: weights as widths, chance of the answer as height
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \fill[cFill] (0,0) rectangle (-90,45);
+  \fill[c2!45] (0,0) rectangle (-60,2.25); \fill[c2!45] (-60,0) rectangle (-90,40.5);
+  \draw[cInkB] (0,0) rectangle (-60,45); \draw[cInkB] (-60,0) rectangle (-90,45); \draw[c2, line width=1pt] (0,2.25)--(-60,2.25) (-60,40.5)--(-90,40.5);
+  \node[font=\footnotesize] at (-30,24) {سیگنال معمول: ۳٫۸};
+  \node[font=\footnotesize] at (-75,48.5) {سیگنال معمول: ۰٫۲}; \node[font=\footnotesize] at (-75,20) {سیگنال ضعیف: ۱٫۸};
+  \node[font=\footnotesize, anchor=west] at (2,1.6) {سیگنال ضعیف: ۰٫۲};
+  \node[note] at (-30,-6) {پالس نمی‌رسد\\وزن ۴}; \node[note] at (-75,-6) {کابل گیرنده\\وزن ۲};
+\end{tikzpicture}}
+\end{document}

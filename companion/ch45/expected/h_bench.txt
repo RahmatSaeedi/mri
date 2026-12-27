@@ -1,0 +1,28 @@
+fit of the two maps up to order 8: largest rest inside 65 mm 0.28 uT = 12 Hz
+before shimming: field in the disc -703 to 842 Hz
+  312 Hz per pixel (3.67 mT/m, 3.2 ms): shift -2.2 to +2.7 pixels; 1 + du/dz
+    0.83 to 1.05; folded 0 of 2285; below one half 0 %
+    difference (%): noise alone 3, as it is 32, corrected 5, map with 15 Hz
+    noise 7, the same map smoothed 5; rest of the smoothed map 2.3 Hz
+  78 Hz per pixel (0.92 mT/m, 12.8 ms): shift -9.0 to +10.8 pixels; 1 + du/dz
+    0.30 to 1.21; folded 0 of 2285; below one half 13 %
+    difference (%): noise alone 2, as it is 75, corrected 10, map with 15 Hz
+    noise 23, the same map smoothed 10; rest of the smoothed map 2.4 Hz
+after shimming: field in the disc -30 to 31 Hz
+  312 Hz per pixel (3.67 mT/m, 3.2 ms): shift -0.1 to +0.1 pixels; 1 + du/dz
+    0.99 to 1.00; folded 0 of 2285; below one half 0 %
+    difference (%): noise alone 3, as it is 4, corrected 3, map with 15 Hz
+    noise 5, the same map smoothed 3; rest of the smoothed map 2.1 Hz
+  78 Hz per pixel (0.92 mT/m, 12.8 ms): shift -0.4 to +0.4 pixels; 1 + du/dz
+    0.98 to 1.02; folded 0 of 2285; below one half 0 %
+    difference (%): noise alone 2, as it is 6, corrected 3, map with 15 Hz
+    noise 16, the same map smoothed 4; rest of the smoothed map 2.0 Hz
+slice with 10 mT/m: 426 Hz per mm; the field before shimming moves the slice
+    by -1.7 to +2.0 mm
+concomitant field, bench, 10 mT/m, 10 cm: 425.8 Hz, shift in the readout 1.00
+    mm
+concomitant field, bench, 3.67 mT/m, 5 cm: 14.3 Hz, shift in the readout 0.09
+    mm
+concomitant field, 3 T, 45 mT/m, 20 cm: 574.8 Hz, shift in the readout 0.30 mm
+coil 1 mm off centre, 45 mT/m: 1916 Hz while it is on, shift in the readout
+    1.00 mm

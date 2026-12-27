@@ -1,0 +1,12 @@
+% Chapter 42: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=42mm, minimum height=20mm] (a) at (94mm,0) {از پرونده تا جریان\\{\footnotesize\color{cInkB}چه کسی چه را تعیین می‌کند،}\\{\footnotesize\color{cInkB}ساعت، یکاها، حدها}};
+  \node[blkD, minimum width=42mm, minimum height=20mm] (b) at (47mm,0) {از سیگنال تا نمونه\\{\footnotesize\color{cInkB}سه تأخیر،}\\{\footnotesize\color{cInkB}زمان هر نمونه}};
+  \node[blkA, minimum width=42mm, minimum height=20mm] (c) at (0,0) {مقایسه خروجی با خواسته\\{\footnotesize\color{cInkB}نردبان آزمون،}\\{\footnotesize\color{cInkB}هشت خطا}};
+  \node[blk, minimum width=136mm] (d) at (47mm,-21mm) {چرا فقط برش‌های ۵، ۱۰ و ۲۰ میلی‌متری مرکز خراب شدند؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (94mm,-15.3mm); \draw[flow] (b.south) -- (47mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

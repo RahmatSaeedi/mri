@@ -1,0 +1,3 @@
+- {id: A-040, chapter: 2, date: "2026-12-24", text: "Receiver readings (3, 4), (3.59, 3.48), (4.95, 0.71) at 0, 0.1 and 0.5 ms: water 250 Hz above the reference, no noise. Chosen for teaching."}
+- {id: A-041, chapter: 2, date: "2026-12-24", text: "Receive coil 10 uH with 1 ohm in series. Chosen for teaching."}
+- {id: A-042, chapter: 2, date: "2026-12-24", text: "Field error 700 x + 250 x^2 Hz along a 100 mm phantom, coil phase 0.6 + 0.9 x rad, echo times 2 and 3 ms. Chosen for teaching."}

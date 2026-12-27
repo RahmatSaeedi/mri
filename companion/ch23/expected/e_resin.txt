@@ -1,0 +1,5 @@
+minimum quench energy at 500 A (chapter 21): 0.605 mJ
+E (GPa)  mismatch  stress one way, two ways (MPa)  energy (J/m3)  volume with
+    that energy (mm3)
+6  9.0e-3  54  77  2.44e+05  2.48
+7  3.4e-3  24  34  4.07e+04  14.87

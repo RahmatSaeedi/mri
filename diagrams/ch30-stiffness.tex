@@ -1,0 +1,16 @@
+% Difference of the two trains against the assumed Young's modulus of the tube.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=58mm, xmin=10, xmax=30, ymin=-20, ymax=14, xtick={10,15,20,25,30}, ytick={-15,-10,-5,0,5,10}, yticklabels={$-15$,$-10$,$-5$,$0$,$5$,$10$},
+      xlabel={مدول یانگ لوله ($\mathrm{GPa}$)}, ylabel={اختلاف تراز ($\mathrm{dB}$)}]
+    \draw[draw=none, fill=c5!12] (axis cs:10,0) rectangle (axis cs:30,14);
+    \draw[draw=none, fill=c1!12] (axis cs:10,-20) rectangle (axis cs:30,0);
+    \draw[cInkB, line width=0.6pt] (axis cs:10,0) -- (axis cs:30,0);
+    \draw[sLimit] (axis cs:15,-20) -- (axis cs:15,14);
+    \addplot[s3, solid] table[col sep=comma, x=e, y=d] {data/ch30-stiffness.csv};
+    \node[note, anchor=east] at (axis cs:29.6,11) {صدای قطار $0.60$ میلی‌ثانیه بلندتر است};
+    \node[note, anchor=east] at (axis cs:29.6,-18) {صدای قطار $0.52$ میلی‌ثانیه بلندتر است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

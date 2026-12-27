@@ -1,0 +1,15 @@
+% One line of the head model: true, wrapped and unwrapped offset.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=-80, xmax=80, ymin=-260, ymax=460, xtick={-60,-30,0,30,60}, xticklabels={$-60$,$-30$,$0$,$30$,$60$}, ytick={-217,0,217,400}, yticklabels={$-217$,$0$,$217$,$400$}, xlabel={جای روی خط پشت به جلو ($\mathrm{mm}$)}, ylabel={اختلاف بسامد ($\mathrm{Hz}$)}, unbounded coords=jump]
+    \addplot[sInk, unbounded coords=jump] table[col sep=comma, x=y, y=true] {data/ch27-line.csv};
+    \addplot[only marks, mark=*, mark size=1.5pt, color=c2] table[col sep=comma, x=y, y=wrapped] {data/ch27-line.csv};
+    \addplot[only marks, mark=o, mark size=2.1pt, color=c1, line width=0.7pt] table[col sep=comma, x=y, y=unwrapped] {data/ch27-line.csv};
+    \draw[sLimit] (axis cs:-80,217) -- (axis cs:80,217); \draw[sLimit] (axis cs:-80,-217) -- (axis cs:80,-217);
+    \node[font=\footnotesize, anchor=south west] at (axis cs:-78,225) {مرز پرش فاز، ۲۱۷ هرتز};
+    \node[font=\footnotesize, anchor=east] at (axis cs:22,-120) {نقطه‌های پریده};
+    \node[font=\footnotesize, anchor=east] at (axis cs:18,330) {پس از بازکردن فاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

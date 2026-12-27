@@ -1,0 +1,15 @@
+% Loop, matching capacitor, series inductor and low-impedance preamplifier.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw (0,0) to[L, l={$L$}, color=cInk] (0,16mm) to[R, l={$R$}, color=cInk] (0,32mm) to[C, l={$C_t$}, color=cInk] (12mm,32mm) -- (24mm,32mm) to[C, l={$C_m$}, color=cInk] (24mm,0) -- (0,0);
+  \draw (24mm,32mm) to[L, l={$L_d$}, color=cInk] (42mm,32mm) -- (50mm,32mm) to[R, l={$R_{\mathrm{in}}$}, color=cInk] (50mm,0) -- (24mm,0);
+  \draw[c4, densely dashed, line width=0.8pt, rounded corners=3pt] (44.5mm,-4mm) rectangle (69mm,37mm); \node[anchor=north] at (56mm,-5mm) {پیش‌تقویت‌کننده};
+  \draw[c2, densely dashed, line width=0.8pt, rounded corners=3pt] (-12mm,-4mm) rectangle (13.5mm,42mm); \node[anchor=north] at (1mm,-5mm) {حلقه};
+  \begin{scope}[shift={(-86mm,-4mm)}]
+  \begin{axis}[bookplot, width=68mm, height=54mm, xmin=-8, xmax=8, ymin=-45, ymax=0, xtick={-8,-4,0,4,8}, xlabel={اختلاف بسامد ($\mathrm{MHz}$)}, ylabel={جریان حلقه ($\mathrm{dB}$)}, clip=true]
+    \addplot[s1] table[col sep=comma,x=df,y=fifty] {data/ch34-block.csv}; \addplot[s2] table[col sep=comma,x=df,y=low] {data/ch34-block.csv};
+    \node at (axis cs:0,-2.7) {$R_{\mathrm{in}}=50\ \Omega$}; \node at (axis cs:0,-35.5) {$R_{\mathrm{in}}=1.5\ \Omega$};
+  \end{axis}\end{scope}
+\end{tikzpicture}}
+\end{document}

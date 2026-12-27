@@ -1,0 +1,20 @@
+% Chapter 72: leaving at once against reading first, as two time bars from one start
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=4.3mm, y=1mm]
+  \tikzset{first/.style={draw=c1, fill=c1!18, line width=.7pt}, again/.style={draw=c5, fill=c5!9, dash pattern=on 3pt off 2pt, line width=.7pt}}
+  \node[note, anchor=east] at (0,43) {بی‌درنگ حرکت کند}; 
+  \draw[first] (0,30) rectangle (-12,39); \node[font=\footnotesize] at (-6,34.5) {سفر نخست، ۱۲ ساعت};
+  \draw[again] (-12,30) rectangle (-24,39); \node[font=\footnotesize] at (-15.9,34.5) {سفر دوم، ۱۲ ساعت};
+  \node[note] at (-12,24.5) {قطعه درست، ۳۰٪:\\پایان سفرها}; \node[note, text=c5] at (-18,43) {فقط با قطعه نادرست، ۷۰٪};
+  \node[note, anchor=east] at (0,14) {نخست یک ساعت بخواند};
+  \draw[draw=c4, fill=c4!30, line width=.7pt] (0,1) rectangle (-1,10);
+  \draw[first] (-1,1) rectangle (-13,10); \node[font=\footnotesize] at (-7,5.5) {سفر نخست، ۱۲ ساعت};
+  \draw[again] (-13,1) rectangle (-25,10); \node[font=\footnotesize] at (-20.3,5.5) {سفر دوم، ۱۲ ساعت};
+  \node[note] at (-12.7,-4.5) {قطعه درست، ۸۰٪:\\پایان سفرها}; \node[note, text=c5] at (-19,14) {فقط با قطعه نادرست، ۲۰٪};
+  \draw[c3, line width=1.6pt] (-20.4,28)--(-20.4,41); \node[note, text=c3, anchor=north] at (-20.4,28) {میانگین ۲۰٫۴ ساعت};
+  \draw[c3, line width=1.6pt] (-15.4,-1)--(-15.4,12); \node[note, text=c3, anchor=north] at (-18.9,-1) {میانگین ۱۵٫۴ ساعت};
+  \draw[cInkB, line width=.6pt, ->] (0,-13)--(-26.5,-13); \node[note, anchor=east] at (-26.8,-13) {ساعت};
+  \foreach \x/\t in {0/۰,-6/۶,-12/۱۲,-18/۱۸,-24/۲۴} {\draw[cInkB] (\x,-13.8)--(\x,-12.2); \node[font=\footnotesize, anchor=north] at (\x,-14.2) {\t};}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Specific heat of copper and steel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=54mm, xmode=log, ymode=log, xmin=4, xmax=330, ymin=0.05, ymax=1000, xtick={4,10,20,50,100,293}, xticklabels={4,10,20,50,100,293}, ytick={0.1,1,10,100}, yticklabels={0.1,1,10,100}, xlabel={دما ($\mathrm{K}$)}, ylabel={گرمای ویژه ($\mathrm{J/(kg\,K)}$)}]
+    \draw[sLimit] (axis cs:4,392.5) -- (axis cs:330,392.5);
+    \node[anchor=south west] at (axis cs:4.3,400) {حد کلاسیک مس، $3R$};
+    \addplot[s1] table[col sep=comma, x=t, y=cu] {data/ch10-capacity.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=ss] {data/ch10-capacity.csv};
+    \node[anchor=north west] at (axis cs:11,0.8) {مس};
+    \node[anchor=south west] at (axis cs:4.6,7) {فولاد زنگ‌نزن $304$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

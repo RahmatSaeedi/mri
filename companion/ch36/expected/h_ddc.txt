@@ -1,0 +1,18 @@
+bench: oscillator 2128874 Hz, word 73147554, step 0.0291 Hz; 125 MS/s /625 =
+    200 kS/s /5 = 40 kS/s
+   registers 52 bits (14 in), 54 (16 in); droop at the image edge -0.14 dB =
+    0.9837, at the output edge 0.9361; nearest folded band -102 dB, 3 stages
+    -77 dB
+   delay 9.98 + 150.00 = 159.98 us = 6.40 output samples
+3 T: oscillator 27732435 Hz, word 1191099014, step 0.0233 Hz; 100 MS/s /50 =
+    2000 kS/s /5 = 400 kS/s
+   registers 37 bits (14 in), 39 (16 in); droop at the image edge -0.14 dB =
+    0.9837, at the output edge 0.9361; nearest folded band -102 dB, 3 stages
+    -77 dB
+   delay 0.98 + 15.00 = 15.98 us = 6.39 output samples
+corrected: ripple up to 0.05 0.26 %; largest beyond 0.15 -50 dB; at 0.1 0.50
+simulated echo: error 1.4e-04 at most, rms 2.5e-05 of the peak with noise 1.25
+    steps; without noise 1.4e-04
+   rms of white noise through a filter as wide as the output band 8.9e-06;
+    output samples 176, clocks 550000
+   if the delay is forgotten: error 1.11 of the peak

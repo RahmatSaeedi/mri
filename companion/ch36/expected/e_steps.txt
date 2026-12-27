@@ -1,0 +1,45 @@
+ distance or more  one loop, dB  uniform, dB   (0 = echo at the centre of
+    k-space)
+                0           1.0          0.0
+                1           1.0         -6.2
+                2          -5.9        -21.3
+                3         -11.0        -29.0
+                4         -13.8        -33.5
+                8         -22.1        -44.1
+               12         -29.0        -50.3
+               16         -35.2        -54.9
+               32         -48.3        -66.9
+               64         -61.2        -79.0
+              126         -73.8        -90.7
+readout along the axis : 1: 1.0, 2: -5.9, 4: -23.9, 8: -37.1, 12: -45.0, 16:
+    -50.3, 32: -63.3
+readout across, 1      : 1: -2.1, 2: -7.2, 4: -13.8, 8: -22.1, 12: -29.0, 16:
+    -35.2, 32: -49.0
+readout across, 2      : 1: 1.0, 2: -5.9, 4: -13.8, 8: -22.1, 12: -29.0, 16:
+    -35.2, 32: -48.3
+edge of k-space, distance 124 to 128, in steps (echo of the centre 6214):
+    largest 1.32, median 0.14, 0.14, 0.26; lines below one step 100, 74, 69 %;
+    coil noise 0.031
+nearer than 8: 193 of 65536 lines = 0.29 %; largest echo outside -22.1 dB; 14
+    bits + 20 dB: 0.952, 14 bits + 22 dB: 0.965, 16 bits + 12 dB: 0.951, 16
+    bits + 14 dB: 0.968
+nearer than 10: 305 of 65536 lines = 0.47 %; largest echo outside -25.4 dB; 14
+    bits + 20 dB: 0.946, 14 bits + 22 dB: 0.959, 16 bits + 12 dB: 0.950, 16
+    bits + 14 dB: 0.967
+nearer than 12: 437 of 65536 lines = 0.67 %; largest echo outside -29.0 dB; 14
+    bits + 20 dB: 0.940, 14 bits + 22 dB: 0.952, 16 bits + 12 dB: 0.949, 16
+    bits + 14 dB: 0.965
+14 bits: step 0 dB: 0.334, step 6 dB: 0.573, step 12 dB: 0.802, step 14 dB:
+    0.855, step 20 dB: 0.940, step 22 dB: 0.952, step 26 dB: 0.965
+   low gain 24.4 dB; single gain leaves 0.334
+16 bits: step 0 dB: 0.621, step 6 dB: 0.843, step 12 dB: 0.949, step 14 dB:
+    0.965, step 20 dB: 0.987, step 22 dB: 0.990, step 26 dB: 0.993
+   low gain 27.3 dB; single gain leaves 0.621
+overload of a sine: 1 dB: 0.958, 3 dB: 0.819, 6 dB: 0.610, 12 dB: 0.316
+image good  : centre 1.000, rim (row 128, col 38) 1.000, outside 0.000
+image over6 : centre 0.786, rim (row 128, col 38) 0.854, outside 0.214
+   largest error 0.125 of the brightest pixel
+image over1 : centre 0.977, rim (row 128, col 38) 0.984, outside 0.023
+   largest error 0.014 of the brightest pixel
+image step  : centre 1.060, rim (row 128, col 38) 1.053, outside 0.000
+   largest error 0.061 of the brightest pixel

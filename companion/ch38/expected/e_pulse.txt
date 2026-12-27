@@ -1,0 +1,13 @@
+0.6 at 30 degree: I 0.5196 Q 0.3000; 14 bits: 4256 and 2457
+offset 8515.5 Hz: 30.7 degree in 10 us; next point 30 -0.7: I 0.6000 Q -0.0069
+full scale 20 uT: peak of the 90 degree pulse 5262 steps, 5 degree 292 steps
+two analogue channels, 1 % and 1 degree: mirror 0.0101; slice at +20 mm 1.000,
+    at -20 mm 0.0158 of M0
+sign of Q wrong: at +20 mm 0.000, at -20 mm 1.000
+3 T, slice at 60 mm (24.0 kHz), new value every 10 us: main slice 0.990,
+    second slice at -190 mm with up to 0.436 of M0 (flip 26 degree); ratio of
+    the lines 0.316
+3 T, slice at 60 mm (24.0 kHz), new value every 5 us: main slice 0.999, second
+    slice at -440 mm with up to 0.208 of M0 (flip 12 degree); ratio of the
+    lines 0.136
+   every 1 us: second line at -2.44 m, ratio 0.025

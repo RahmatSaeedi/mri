@@ -1,0 +1,51 @@
+% Section and length: shim trays outside the main array.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=7.2mm] (0,0) circle (19.4mm);
+  \draw[cInkB, line width=0.6pt] (0,0) circle (15mm); \draw[cInkB, line width=0.6pt] (0,0) circle (24mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=11.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(11.25:28mm)+(202.5:2.3mm)$) -- +(22.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=33.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(33.75:28mm)+(247.5:2.3mm)$) -- +(67.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=56.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(56.25:28mm)+(292.5:2.3mm)$) -- +(112.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=78.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(78.75:28mm)+(337.5:2.3mm)$) -- +(157.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=101.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(101.25:28mm)+(382.5:2.3mm)$) -- +(202.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=123.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(123.75:28mm)+(427.5:2.3mm)$) -- +(247.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=146.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(146.25:28mm)+(472.5:2.3mm)$) -- +(292.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=168.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(168.75:28mm)+(517.5:2.3mm)$) -- +(337.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=191.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(191.25:28mm)+(562.5:2.3mm)$) -- +(382.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=213.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(213.75:28mm)+(607.5:2.3mm)$) -- +(427.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=236.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(236.25:28mm)+(652.5:2.3mm)$) -- +(472.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=258.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(258.75:28mm)+(697.5:2.3mm)$) -- +(517.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=281.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(281.25:28mm)+(742.5:2.3mm)$) -- +(562.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=303.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(303.75:28mm)+(787.5:2.3mm)$) -- +(607.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=326.25] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(326.25:28mm)+(832.5:2.3mm)$) -- +(652.5:4.6mm);
+  \draw[c2, fill=c2!18, line width=0.6pt, rotate=348.75] (25mm,-3.4mm) rectangle (31mm,3.4mm);
+  \draw[cInk, ->, line width=0.7pt] ($(348.75:28mm)+(877.5:2.3mm)$) -- +(697.5:4.6mm);
+  \draw[cInkB, dash pattern=on 3pt off 2pt] (0,0) circle (10mm);
+  \draw[flow] (-6mm,-2.5mm) -- (6mm,-2.5mm); \node[font=\footnotesize] at (0,1.5mm) {$B_0$، $z$};
+  \node[note] at (0,-37mm) {مقطع: ۱۶ سینی و جهت گشتاور در هر کدام};
+  \begin{scope}[shift={(78mm,0)}]
+    \fill[cFill, draw=cInkB] (-27mm,15mm) rectangle (27mm,24mm); \fill[cFill, draw=cInkB] (-27mm,-24mm) rectangle (27mm,-15mm);
+    \node[font=\footnotesize] at (0,19.5mm) {مکعب‌های اصلی};
+    \draw[cInkB, dash pattern=on 3pt off 2pt] (0,0) circle (10mm); \node[font=\footnotesize] at (0,0) {کره};
+    \foreach \i in {-7,...,7} { \foreach \s in {1,-1} { \draw[c2, fill=c2!18, line width=0.6pt] (\i*3.6mm,\s*26.6mm) +(-1.4mm,-1.4mm) rectangle +(1.4mm,1.4mm); } }
+    \draw[flow] (-7mm,-12.5mm) -- (7mm,-12.5mm) node[right, font=\footnotesize] {$x$};
+    \node[note] at (0,-37mm) {برش طولی: ۱۵ حفره در هر سینی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

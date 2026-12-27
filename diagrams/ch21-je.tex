@@ -1,0 +1,23 @@
+% Critical current density of the whole wire at 4.2 K, measured points of the MagLab plot (2018).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=72mm, xmin=0, xmax=26, ymode=log, ymin=20, ymax=6000, xtick={0,5,10,15,20,25}, ytick={20,100,300,1000,3000}, yticklabels={20,100,300,1000,3000},
+      xlabel={میدان ($\mathrm{T}$)}, ylabel={$J_e$ ($\mathrm{A/mm^2}$)}, unbounded coords=jump]
+    \addplot[s1, restrict x to domain=1:26] table[col sep=comma, x=b, y=nbti] {data/ch21-je.csv};
+    \addplot[s4, solid, restrict x to domain=1:23] table[col sep=comma, x=b, y=nb3sn] {data/ch21-je.csv};
+    \addplot[s3, restrict x to domain=1:12] table[col sep=comma, x=b, y=mgb2] {data/ch21-je.csv};
+    \addplot[s2, restrict x to domain=1:26] table[col sep=comma, x=b, y=bi2223] {data/ch21-je.csv};
+    \addplot[s5, solid, restrict x to domain=1:25.9] table[col sep=comma, x=b, y=rebco] {data/ch21-je.csv};
+    \addplot[s5, restrict x to domain=1:26] table[col sep=comma, x=b, y=par] {data/ch21-je.csv};
+    \draw[sLimit] (axis cs:5.12,20) -- (axis cs:5.12,1150);
+    \node[anchor=west] at (axis cs:20.4,3150) {نوار، میدان موازی};
+    \node[anchor=west] at (axis cs:20.6,480) {نوار، میدان عمود};
+    \node[anchor=south west] at (axis cs:12.4,1650) {$\mathrm{Nb_3Sn}$};
+    \node[anchor=south west] at (axis cs:2.6,2150) {NbTi};
+    \node[anchor=south east] at (axis cs:4.7,340) {Bi-2223};
+    \node[anchor=north east] at (axis cs:9.3,130) {$\mathrm{MgB_2}$};
+    \node[anchor=south west] at (axis cs:5.3,21) {سیم‌پیچ انتهایی آهنربای ۳ تسلا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

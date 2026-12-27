@@ -1,0 +1,14 @@
+% ECG wires as a loop on the chest: the concomitant field By grows along z.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill,draw=cInkB,line width=0.7pt,rounded corners=5mm] (-22mm,-9mm) rectangle (58mm,7mm);
+  \draw[-{Stealth[length=2.6mm]},cInk,line width=0.8pt] (-28mm,0) -- (68mm,0) node[right] {$z$}; \draw[-{Stealth[length=2.6mm]},cInk,line width=0.8pt] (0,-12mm) -- (0,24mm) node[above] {$y$};
+  \draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (10mm,-1.1mm) -- (10mm,1.6mm);\draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (20mm,-2.2mm) -- (20mm,2.7mm);\draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (30mm,-3.3mm) -- (30mm,3.8mm);\draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (40mm,-4.4mm) -- (40mm,4.9mm);\draw[-{Stealth[length=2.6mm]},c3,line width=1.2pt] (50mm,-5.5mm) -- (50mm,6.0mm);
+  \draw[c4,line width=2.4pt] (30mm,8.2mm) -- (50mm,8.2mm); \fill[c4] (30mm,8.2mm) circle (1.1mm) (50mm,8.2mm) circle (1.1mm);
+  \node at (40mm,19mm) {حلقه سیم‌های نوار قلب}; \draw[cInkB,line width=0.4pt] (37mm,16mm) -- (35mm,9mm);
+  \node[anchor=west] at (51mm,-12.5mm) {$B_y$};
+  \draw[dimline] (0,-15mm) -- (40mm,-15mm) node[midway,below,text=cInkB] {$20\,\mathrm{cm}$}; \draw[cRule,line width=0.4pt] (40mm,-7mm) -- (40mm,-16mm);
+  \fill[cInk] (0,0) circle (0.9mm); \node[anchor=east] at (-2mm,11mm) {مرکز آهنربا};
+\end{tikzpicture}}
+\end{document}

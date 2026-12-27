@@ -1,0 +1,16 @@
+terms of one order on the 20 cm sphere, ppm peak to peak
+order    design   example magnet
+   1         0         941
+   2        25        2166
+   3         0         572
+   4        19         786
+   5         1         346
+   6        55         233
+   7         1         195
+   8         4          84
+   9         1          88
+  10       152         117
+ all       282        3304
+example magnet without the orders 1 to 1: 2918
+example magnet without the orders 1 to 2: 1415
+example magnet without the orders 1 to 3: 1192

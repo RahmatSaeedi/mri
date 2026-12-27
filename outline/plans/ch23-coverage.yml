@@ -1,0 +1,11 @@
+- {id: ch23-b1, kind: bullet, text: "Detail coil winding, formers, superconducting joints, persistent-current switch, training", sections: [sec-ch23-c-winding, sec-ch23-d-tension, sec-ch23-e-resin, sec-ch23-f-joint, sec-ch23-g-switch, sec-ch23-j-training]}
+- {id: ch23-b2, kind: bullet, text: "Walk through manufacturing tolerances and acceptance", sections: [sec-ch23-a-position, sec-ch23-c-winding, sec-ch23-h-tests, sec-ch23-i-assembly]}
+- {id: ch23-x1, kind: audit, text: "Old chapter: sensitivity of the field to position, harmonics of an error, random errors", sections: [sec-ch23-a-position, sec-ch23-c-winding]}
+- {id: ch23-x2, kind: audit, text: "Old chapter: tension control, graded tension, patterns of winding", sections: [sec-ch23-c-winding, sec-ch23-d-tension]}
+- {id: ch23-x3, kind: audit, text: "Old chapter: impregnation, resin, voids", sections: [sec-ch23-e-resin]}
+- {id: ch23-x4, kind: audit, text: "Old chapter: differential contraction, interference fit, bands, Lorentz forces", sections: [sec-ch23-d-tension, sec-ch23-i-assembly, sec-ch23-derivations]}
+- {id: ch23-x5, kind: audit, text: "Old chapter: joints, resistance budget, making, decay measurement", sections: [sec-ch23-c-winding, sec-ch23-f-joint]}
+- {id: ch23-x6, kind: audit, text: "Old chapter: persistent-current switch, heater, charging circuit", sections: [sec-ch23-g-switch]}
+- {id: ch23-x7, kind: audit, text: "Old chapter: training, wire motion, resin cracks, minimum quench energy", sections: [sec-ch23-b-slip, sec-ch23-e-resin, sec-ch23-j-training]}
+- {id: ch23-x8, kind: audit, text: "Old chapter: RRR, acceptance tests of the magnet", sections: [sec-ch23-h-tests]}
+- {id: ch23-x9, kind: audit, text: "Old chapter: Nb3Sn and high-temperature conductors, their joints", sections: [sec-ch23-e-resin, sec-ch23-f-joint]}

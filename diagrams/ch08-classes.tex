@@ -1,0 +1,17 @@
+% Magnetization against H for the three classes (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=l, width=70mm, height=60mm, xmin=-1.1, xmax=1.1, ymin=-1.1, ymax=1.1, axis lines=middle, ymajorgrids=false, xtick=\empty, ytick=\empty, xlabel={$H$}, ylabel={$M$}, xlabel style={at={(axis cs:1.12,0)},anchor=west}, ylabel style={at={(axis cs:0,1.12)},anchor=south}]
+    \addplot[s1,domain=-1:1,samples=2] {-0.35*x}; \addplot[s2,domain=-1:1,samples=2] {0.75*x};
+    \node[anchor=east,text=cInk] at (axis cs:0.72,0.86) {پارامغناطیس}; \node[anchor=north,text=cInk] at (axis cs:0.62,-0.34) {دیامغناطیس};
+  \end{axis}
+  \begin{axis}[bookplot, at={(82mm,0)}, width=70mm, height=60mm, xmin=-1.1, xmax=1.1, ymin=-1.1, ymax=1.1, axis lines=middle, ymajorgrids=false, xtick=\empty, ytick=\empty, xlabel={$H$}, ylabel={$M$}, xlabel style={at={(axis cs:1.12,0)},anchor=west}, ylabel style={at={(axis cs:0,1.12)},anchor=south}]
+    \addplot[s5,solid,domain=-1:1,samples=80] {0.9*tanh(5*(x-0.3))}; \addplot[s5,solid,domain=-1:1,samples=80] {0.9*tanh(5*(x+0.3))};
+    \draw[-{Stealth[length=2.6mm]},c5,line width=1.1pt] (axis cs:0.3,0) -- (axis cs:0.34,0.18); \draw[-{Stealth[length=2.6mm]},c5,line width=1.1pt] (axis cs:-0.3,0) -- (axis cs:-0.34,-0.18);
+    \fill[cInk] (axis cs:0,0.815) circle (1mm);
+    \draw[cInkB,line width=0.4pt] (axis cs:0.02,0.8) -- (axis cs:0.36,-0.42); \node[anchor=north,align=center,text=cInk] at (axis cs:0.62,-0.42) {مغناطش\\بدون میدان};
+    \node[anchor=east,text=cInk] at (axis cs:-0.18,0.98) {فرومغناطیس};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+- {id: A-1080, chapter: 54, date: "2026-12-24", text: "Criterion: a steady line may add 5 % to the noise of its column, so its power is a tenth of the noise power of one pixel (200 kHz / 256); loop of 5 cm of chapter 32 beside its load."}
+- {id: A-1081, chapter: 54, date: "2026-12-24", text: "Sender of the story: 10 W, 5 km, free sight, gain 1: 3.5 mV/m rms; story measurements are invented and the text says so."}
+- {id: A-1082, chapter: 54, date: "2026-12-24", text: "Pipe 5 x 30 cm; lead of radius 2 mm, 3 m outside and 2 m inside, straight and at right angles to the wall, electric field along the lead, coil 1 m from the lead; no echoes of the room."}
+- {id: A-1083, chapter: 54, date: "2026-12-24", text: "Room 7.0 x 7.0 x 2.9 m: length and height of chapter 20, width of the wall plate of chapter 28."}
+- {id: A-1084, chapter: 54, date: "2026-12-24", text: "Connection leads: 50 nH for 5 cm, 0.1 nH for a connection all around; copper wall 0.1 mm."}
+- {id: A-1085, chapter: 54, date: "2026-12-24", text: "Attenuation of holes is given for a point 3 m straight behind the hole, plane wave outside, endless wall."}
+- {id: A-1086, chapter: 54, date: "2026-12-24", text: "Empty bore as a pipe below cutoff: conducting shield of 0.65 to 0.70 m, 0.9 m from the end of the cryostat (1.8 m, chapter 22) to the centre: 35 to 39 dB; the body in the bore removes a part that is not calculated."}
+- {id: A-1087, chapter: 54, date: "2026-12-24", text: "Water at 127.7 MHz: relative permittivity 80 / 78 / 75 and conductivity 5e-6 / 0.05 / 1.5 S/m for pure / tap / salt water; the plastic of the hose is left out."}
+- {id: A-1088, chapter: 54, date: "2026-12-24", text: "Tube of salt water in the bench coil: three textbook capacitances, half of a 1 m x 10 cm tube outside, coil with one end on the box; order of magnitude only (total noise about 3 times in a city)."}

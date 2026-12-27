@@ -1,0 +1,11 @@
+% Chapter 55: noise
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=58mm, ybar, bar width=9mm, ymin=0, ymax=3, xmin=0.4, xmax=5.6, xtick={1,2,3,4,5}, xticklabels={{پیش‌تقویت‌کننده\\خاموش},{ورودی\\باز},{سالم},{بهره فرستنده\\قطع نشده},{بدون\\پوشش}}, xticklabel style={align=center, text=cInk}, ylabel={نوفه نسبت به حالت سالم}, x dir=reverse, yticklabel pos=left]
+    \addplot[draw=c4, fill=c4!35, bar shift=0pt] coordinates {(3,1.01)};
+    \addplot[draw=c5, fill=c5!30, bar shift=0pt] coordinates {(1,0.12) (2,0.52) (4,1.70) (5,2.53)};
+    \node at (axis cs:1,0.32) {۰٫۱۲}; \node at (axis cs:2,0.72) {۰٫۵۲}; \node at (axis cs:3,1.21) {۱}; \node at (axis cs:4,1.90) {۱٫۷}; \node at (axis cs:5,2.73) {۲٫۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

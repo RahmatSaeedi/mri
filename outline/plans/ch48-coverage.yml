@@ -1,0 +1,8 @@
+- {id: ch48-b1, kind: bullet, text: "Accelerate reconstruction on GPU/CUDA and FPGA; manage latency.", sections: [sec-ch48-a-age, sec-ch48-f-card, sec-ch48-h-circuit, sec-ch48-i-order]}
+- {id: ch48-b2, kind: bullet, text: "Design a real-time recon pipeline.", sections: [sec-ch48-d-before, sec-ch48-e-queue, sec-ch48-j-answer]}
+- {id: ch48-x1, kind: audit, text: "Old chapter: latency, throughput, jitter, percentiles, Little", sections: [sec-ch48-e-queue, sec-ch48-derivations]}
+- {id: ch48-x2, kind: audit, text: "Old chapter: roofline, arithmetic intensity, kernel fusion", sections: [sec-ch48-c-memory]}
+- {id: ch48-x3, kind: audit, text: "Old chapter: graphics processor, divergence, gridding, overlap of transfer and calculation", sections: [sec-ch48-f-card, sec-ch48-e-queue]}
+- {id: ch48-x4, kind: audit, text: "Old chapter: fixed point, bit growth, saturation, circuit, transpose memory", sections: [sec-ch48-g-bits, sec-ch48-h-circuit]}
+- {id: ch48-x5, kind: audit, text: "Old chapter: end-to-end delay budget and its check; state of the art", sections: [sec-ch48-j-answer, sec-ch48-l-today]}
+- {id: ch48-x6, kind: audit, text: "Promise of 44, 45, 46: line by line during the scan; field map and trajectory in the model", sections: [sec-ch48-d-before, sec-ch48-k-field]}

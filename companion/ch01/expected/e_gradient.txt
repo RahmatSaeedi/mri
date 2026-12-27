@@ -1,0 +1,8 @@
+wire 5 A at (3, 4) cm: B 20.000 uT, gradient (-2.400, -3.200) uT/cm, size
+    4.000, B/r 4.000
+5, 6, 7 cm: 20.0, 16.7, 14.3 uT; first cm removes 3.3
+5 mm along x: predicted -1.200 uT, true -1.186 uT
+G = (10, 20) mT/m: size 22.36, angle 63.4 deg
+probe 1 m/s outward, current falling 1 A/s: -16.661 + -0.222 = -16.883 mT/s
+1 mm and 0.05 A: -16.66 uT and 11.11 uT
+45 mT/m over 25 cm: 479.0 kHz

@@ -1,0 +1,12 @@
+liquid tube, echo in the steady state; number of spins in a voxel: signal
+  1 turns: 1: 0.3181, 2: 0.2046, 3: 0.1936, 4: 0.1926, 5: 0.1925, 7: 0.1925,
+    8: 0.1925, 11: 0.1925, 16: 0.1925, 32: 0.1925, 64: 0.1925
+  2 turns: 1: 0.3181, 2: 0.0425, 3: 0.1936, 4: 0.2046, 5: 0.1925, 7: 0.1925,
+    8: 0.1926, 11: 0.1925, 16: 0.1925, 32: 0.1925, 64: 0.1925
+  4 turns: 1: 0.3181, 2: 0.3181, 3: 0.1936, 4: 0.0425, 5: 0.1925, 7: 0.1925,
+    8: 0.2046, 11: 0.1925, 16: 0.1926, 32: 0.1925, 64: 0.1925
+100 Hz across the voxel, 10 even spins: at 100 ms 0.3679, true 1.4e-17;
+    exp(-1) 0.3679
+  100 random spins, 30 to 90 ms, before the decay: root mean square 0.083,
+    expected 0.1
+  20 even spins, largest error up to 160 ms 0.0120

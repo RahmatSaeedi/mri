@@ -1,0 +1,14 @@
+% Largest error of the answer against the penalty for two assumed pairs of volumes (all signs of the reading errors).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=66mm, xmode=log, xmin=0.01, xmax=1, ymin=0, ymax=1.6, ytick={0,0.2,0.5,1,1.5}, xtick={0.01,0.03,0.1,0.3,1}, xticklabels={$0.01$,$0.03$,$0.1$,$0.3$,$1$}, xlabel={پارامتر $\beta$}, ylabel={بزرگ‌ترین خطای پاسخ ($\mathrm{ml}$)}]
+    \addplot[s4, restrict x to domain=-4.7:0.01] table[col sep=comma, x=beta, y=equal] {data/ch03-tikhonov.csv};
+    \addplot[s5, restrict x to domain=-4.7:0.01, restrict y to domain=0:1.6] table[col sep=comma, x=beta, y=unequal] {data/ch03-tikhonov.csv};
+    \addplot[sLimit] coordinates {(0.01,0.2) (1,0.2)};
+    \node[anchor=south west] at (axis cs:0.0105,0.2) {خواسته گروه: $0.2$};
+    \node[anchor=south east] at (axis cs:0.22,1.09) {حجم‌ها ۶ و ۴ میلی‌لیتر};
+    \node[anchor=north east] at (axis cs:0.075,0.62) {حجم‌ها ۵ و ۵ میلی‌لیتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

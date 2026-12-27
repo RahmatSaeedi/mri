@@ -1,0 +1,17 @@
+% A blur in space and in k.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\col/\ttl/\top in {0/obj/جسم/1.3, 46mm/h/تابع پخش نقطه/1.3, 92mm/im/تصویر/1.3} {
+    \begin{axis}[bookplot, at={(\x,0)}, width=48mm, height=40mm, xmin=-8, xmax=8, ymin=0, ymax=\top, xtick={-5,0,5}, ytick={0,1}, xlabel={$x\ (\mathrm{mm})$}]
+      \addplot[s4, solid] table[col sep=comma, x=x, y=\col] {data/ch04-blur.csv};
+      \node[anchor=south] at (axis cs:0,\top) {\ttl};
+    \end{axis}}
+  \foreach \x/\col/\top/\tk in {0/obj/3.6/3, 46mm/h/1.2/1, 92mm/im/3.6/3} {
+    \begin{axis}[bookplot, at={(\x,-46mm)}, width=48mm, height=40mm, xmin=-1.5, xmax=1.5, ymin=0, ymax=\top, xtick={-1,0,1}, ytick={0,\tk}, xlabel={$k\ (\mathrm{mm^{-1}})$}]
+      \addplot[s4, solid] table[col sep=comma, x=k, y=\col] {data/ch04-blur-k.csv};
+    \end{axis}}
+  \node[font=\Large] at (37.5mm,13mm) {$*$}; \node[font=\Large] at (83.5mm,13mm) {$=$};
+  \node[font=\Large] at (37.5mm,-33mm) {$\times$}; \node[font=\Large] at (83.5mm,-33mm) {$=$};
+\end{tikzpicture}}
+\end{document}

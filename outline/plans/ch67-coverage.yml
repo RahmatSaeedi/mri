@@ -1,0 +1,9 @@
+- {id: ch67-b1, kind: bullet, text: "Design for maintainability: access, modularity, and service documentation.", sections: [sec-ch67-e-name, sec-ch67-f-reach, sec-ch67-g-cut, sec-ch67-h-plug, sec-ch67-k-life]}
+- {id: ch67-b2, kind: bullet, text: "Plan the maintenance lifecycle.", sections: [sec-ch67-a-parts, sec-ch67-i-spare, sec-ch67-k-life]}
+- {id: ch67-x1, kind: audit, text: "Old chapter: MTBF, MTTR, availability, series of subsystems", sections: [sec-ch67-b-share, sec-ch67-c-mean, sec-ch67-derivations]}
+- {id: ch67-x2, kind: audit, text: "Old chapter: Monte Carlo of availability, random repair times", sections: [sec-ch67-d-tail, sec-ch67-tools]}
+- {id: ch67-x3, kind: audit, text: "Old chapter: repair granularity and size of the replaceable unit", sections: [sec-ch67-g-cut]}
+- {id: ch67-x4, kind: audit, text: "Old chapter: self-test, swap search, test points", sections: [sec-ch67-e-name]}
+- {id: ch67-x5, kind: audit, text: "Old chapter: access, isolation of energy, keyed connectors, recalibration", sections: [sec-ch67-f-reach, sec-ch67-h-plug]}
+- {id: ch67-x6, kind: audit, text: "Old chapter: spare parts and one kind for several places", sections: [sec-ch67-i-spare]}
+- {id: ch67-x7, kind: audit, text: "Old chapter: phases of the life cycle, service manual, revision control", sections: [sec-ch67-k-life]}

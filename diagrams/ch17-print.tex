@@ -1,0 +1,15 @@
+% Fingerprints of three pairs.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=21mm, name=top, at={(0mm,24mm)}, xmin=0, xmax=240, ymin=0, ymax=60, ytick={0,30,60}, xticklabels={}, ylabel={زاویه}]
+    \addplot[sInk] table[col sep=comma, x=n, y=angle] {data/ch17-print.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=118mm, height=34mm, xmin=0, xmax=240, ymin=0, ymax=2.2, xlabel={شماره پالس}, ylabel={سیگنال}]
+    \addplot[s1] table[col sep=comma, x=n, y=white] {data/ch17-print.csv};
+    \addplot[s2] table[col sep=comma, x=n, y=grey] {data/ch17-print.csv};
+    \addplot[s4] table[col sep=comma, x=n, y=longt2] {data/ch17-print.csv};
+    \node[anchor=south east, text=cInk, align=right] at (axis cs:239,1.18) {\textcolor{c1}{خط پر: $840$ و $70$}\\\textcolor{c2}{خط‌چین: $1330$ و $90$}\\\textcolor{c4}{نقطه‌چین: $840$ و $140$}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

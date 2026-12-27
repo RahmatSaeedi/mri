@@ -1,0 +1,6 @@
+mass 67.6 kg; B1+rms for 2 W/kg 1.83 uT (mean in the belly)
+hottest cell 57.3, hottest ten grams 23.1 at [-0.175 -0.005  0.215]
+tissue inside the coil length 3.35, 33.2 kg
+95 % of the watts in 58 % of the mass, mean there 3.25; limit 10 - 8 r = 5.3,
+    10 - 6 r = 6.5
+head 0.04; whole body 2.00; watts 135

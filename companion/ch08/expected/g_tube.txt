@@ -1,0 +1,4 @@
+aluminium: sheet resistance 8.0 uohm, long tube 35.539 ms, crossing 79.58 us,
+    ratio 447
+steel: sheet resistance 239.0 uohm, long tube 1.187 ms, crossing 1.60 us,
+    ratio 743

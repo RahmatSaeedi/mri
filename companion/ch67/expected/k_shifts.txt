@@ -1,0 +1,6 @@
+round the clock: 2226 h; same 750, name 404, fans 132, reach 67, settings 65,
+    fast 15, name, right 90 % 261
+8 to 17, Monday to Friday: 3676 h; same 866, name 308, fans 262, reach 307,
+    settings 228, fast 47, name, right 90 % 101
+8 to 18, every day: 2938 h; same 820, name 500, fans 180, reach 221, settings
+    219, fast 15, name, right 90 % 327

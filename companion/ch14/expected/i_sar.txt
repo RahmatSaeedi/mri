@@ -1,0 +1,9 @@
+ 30 deg: alpha^2 0.27, SLR 0.26, lower bound for a perfect slice 0.28
+ 60 deg: alpha^2 1.10, SLR 1.08, lower bound for a perfect slice 1.15
+ 90 deg: alpha^2 2.47, SLR 2.53, lower bound for a perfect slice 2.77
+120 deg: alpha^2 4.39, SLR 4.84, lower bound for a perfect slice 5.55
+150 deg: alpha^2 6.85, SLR 8.70, lower bound for a perfect slice 10.81
+180 deg: alpha^2 9.87, SLR 14.53, lower bound for a perfect slice 165.79
+rectangular 90 deg, 1 ms: 34.5 uT^2 ms; 0.5 ms: 69.0
+(3/1.5)^2 = 4; from 3.5 and 2 uT: 3.06; (127.7/2.129)^2 = 3600
+2 W/kg for 6 minutes, 3.5 kJ/kg/K, no cooling: 0.21 K

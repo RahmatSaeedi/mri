@@ -1,0 +1,13 @@
+charging at 10 V: 4422 s = 1.23 h
+V  R (Ohm)  leakage (A)  power (W)  energy (kJ)  helium (L)
+10  0.05  200.00  2e+03  8.84e+03  3.42e+03
+10  2.2  4.55  45.5  201  77.6
+10  20.0  0.50  5  22.1  8.54
+5  0.05  100.00  500  4.42e+03  1.71e+03
+5  2.2  2.27  11.4  101  38.8
+5  20.0  0.25  1.25  11.1  4.27
+helium of one charge at 10 V: switch 8.5, leads 1.9 (chapter 25), wire at most
+    8.2, together 19 L, without the heater
+switch wire of US 4904970 (two parallel wires of 11.9 m: 2.2 Ohm): 108 m of
+    each for 20 Ohm
+switch turned off by mistake at 500 A, 20 Ohm: 10 kV, 5 MW

@@ -1,0 +1,8 @@
+W: best TE equal water 79.2, with water 29.3 ms
+L: best TE equal water 90.6, with water 64.0 ms
+white-grey, TE 10: largest difference at TR 620 (0.0433); per root time at TR
+    360 (0.0617); sign changes at [1670.]
+equal water: best TR 1050, formula 1048; per root time 520
+slices in TR 4000 with a train of 170 ms and 30 ms rest: 20; one slice only:
+    share of time used 0.043
+noise unit: signal 1 has SNR 308 for 5 mm3 and 0.896 s

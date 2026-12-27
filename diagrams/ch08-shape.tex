@@ -1,0 +1,13 @@
+% Shift of water protons in a ball and in two long tubes, against air.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\n/\s in {0/0/-401,44/\tfrac13/0,92/\tfrac12/+200}{
+    \draw[-{Stealth[length=3mm]},c1,line width=1.1pt] (\x mm-17mm,-17mm) -- (\x mm-17mm,19mm);
+    \node[anchor=north] at (\x mm,-22mm) {$N=\n$}; \node[anchor=north] at (\x mm,-29mm) {$\s\ \mathrm{Hz}$}; }
+  \node[anchor=south] at (-17mm,19mm) {$\mathbf B_0$};
+  \draw[cInkB,line width=1pt,fill=c1!14] (-4.5mm,-18mm) rectangle (4.5mm,18mm);
+  \draw[cInkB,line width=1pt,fill=c1!14] (44mm,0) circle (11mm);
+  \draw[cInkB,line width=1pt,fill=c1!14] (78.5mm,-4.5mm) rectangle (108mm,4.5mm);
+\end{tikzpicture}}
+\end{document}

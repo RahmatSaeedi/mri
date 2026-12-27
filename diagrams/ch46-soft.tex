@@ -1,0 +1,22 @@
+% Two rounds of data step and threshold on five pixels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(132mm,0mm)}, width=34mm, height=40mm, scale only axis, ybar, bar width=4.5mm, xmin=0.4, xmax=5.6, ymin=-1, ymax=4.2, xtick={1,2,3,4,5}, xlabel={پیکسل}, title={دور ۱، پس از گام داده}, title style={font=\footnotesize\bfseries}, extra y ticks={1}, extra y tick labels={}, extra y tick style={grid style={draw=c5, dashed, line width=0.8pt}}]
+    \addplot[draw=c1, fill=c1!35] table[col sep=comma, x expr=\thisrow{n}+1, y=b] {data/ch46-soft.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0.4,0) -- (axis cs:5.6,0);
+  \end{axis}
+  \begin{axis}[bookplot, at={(88mm,0mm)}, width=34mm, height=40mm, scale only axis, ybar, bar width=4.5mm, xmin=0.4, xmax=5.6, ymin=-1, ymax=4.2, xtick={1,2,3,4,5}, xlabel={پیکسل}, title={دور ۱، پس از آستانه}, title style={font=\footnotesize\bfseries}]
+    \addplot[draw=c3, fill=c3!35] table[col sep=comma, x expr=\thisrow{n}+1, y=c] {data/ch46-soft.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0.4,0) -- (axis cs:5.6,0);
+  \end{axis}
+  \begin{axis}[bookplot, at={(44mm,0mm)}, width=34mm, height=40mm, scale only axis, ybar, bar width=4.5mm, xmin=0.4, xmax=5.6, ymin=-1, ymax=4.2, xtick={1,2,3,4,5}, xlabel={پیکسل}, title={دور ۲، پس از گام داده}, title style={font=\footnotesize\bfseries}, extra y ticks={1}, extra y tick labels={}, extra y tick style={grid style={draw=c5, dashed, line width=0.8pt}}]
+    \addplot[draw=c1, fill=c1!35] table[col sep=comma, x expr=\thisrow{n}+1, y=d] {data/ch46-soft.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0.4,0) -- (axis cs:5.6,0);
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,0mm)}, width=34mm, height=40mm, scale only axis, ybar, bar width=4.5mm, xmin=0.4, xmax=5.6, ymin=-1, ymax=4.2, xtick={1,2,3,4,5}, xlabel={پیکسل}, title={دور ۲، پس از آستانه}, title style={font=\footnotesize\bfseries}]
+    \addplot[draw=c3, fill=c3!35] table[col sep=comma, x expr=\thisrow{n}+1, y=e] {data/ch46-soft.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0.4,0) -- (axis cs:5.6,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

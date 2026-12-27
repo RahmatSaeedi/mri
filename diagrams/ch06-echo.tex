@@ -1,0 +1,12 @@
+% Bound on the error of T2 against the distance of the echoes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=60mm, xmin=0, xmax=300, ymin=0, ymax=100, xtick={0,50,110,200,300}, ytick={0,25,50,75,100}, xlabel={فاصله دو اکو ($\mathrm{ms}$)}, ylabel={خطای نسبی $T_2$ (درصد)}]
+    \addplot[s4, solid, restrict y to domain=0:100] table[col sep=comma, x=dt, y=e] {data/ch06-echo.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] table[col sep=comma, x=dt, y=e] {data/ch06-echo-points.csv};
+    \draw[cInkB, densely dashed] (axis cs:110,0) -- (axis cs:110,28.8);
+    \node[anchor=south] at (axis cs:125,33) {کمترین خطا: ۲۹ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+- {id: ch03-b1, kind: bullet, text: "Treat matrices as transforms; cover bases, eigenvalues/vectors, and SVD", sections: [sec-ch03-a-columns, sec-ch03-c-rotation, sec-ch03-d-basis, sec-ch03-e-eigen, sec-ch03-g-svd]}
+- {id: ch03-b2, kind: bullet, text: "Connect to imaging: sensitivity matrices, least squares, conditioning", sections: [sec-ch03-b-solve, sec-ch03-f-squares, sec-ch03-h-condition, sec-ch03-i-regular, sec-ch03-j-lowrank]}
+- {id: ch03-x1, kind: audit, text: "Old chapter: rotation matrices, orthogonal and unitary matrices, order of operations", sections: [sec-ch03-c-rotation, sec-ch03-d-basis, sec-ch03-derivations]}
+- {id: ch03-x2, kind: audit, text: "Old chapter: discrete Fourier transform as a unitary change of basis", sections: [sec-ch03-d-basis, sec-ch03-exercises]}
+- {id: ch03-x3, kind: audit, text: "Old chapter: spectral theorem with proof, normal and defective matrices", sections: [sec-ch03-e-eigen, sec-ch03-derivations]}
+- {id: ch03-x4, kind: audit, text: "Old chapter: matrix exponential and eigenvalues of the Bloch matrix", sections: [sec-ch03-derivations, sec-ch03-exercises]}
+- {id: ch03-x5, kind: audit, text: "Old chapter: existence of the SVD, rank, null space, pseudoinverse, shortest solution", sections: [sec-ch03-g-svd, sec-ch03-derivations]}
+- {id: ch03-x6, kind: audit, text: "Old chapter: Eckart-Young theorem and coil compression", sections: [sec-ch03-j-lowrank, sec-ch03-derivations]}
+- {id: ch03-x7, kind: audit, text: "Old chapter: normal equations, QR, squared condition number", sections: [sec-ch03-f-squares, sec-ch03-derivations]}
+- {id: ch03-x8, kind: audit, text: "Old chapter: Tikhonov regularization, filter factors, choice of the parameter", sections: [sec-ch03-i-regular]}

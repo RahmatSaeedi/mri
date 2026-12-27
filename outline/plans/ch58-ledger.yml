@@ -1,0 +1,10 @@
+- {id: A-1160, chapter: 58, date: "2026-12-24", text: "Demand of the group: distance of two tubes 160 mm apart along the bore right within 4 mm, one voxel; not a value of a standard."}
+- {id: A-1161, chapter: 58, date: "2026-12-24", text: "Heat sink of the bench gradient amplifier 5 K/W and 270 J/K; the current-sense resistor has its temperature; own heating of the resistor neglected."}
+- {id: A-1162, chapter: 58, date: "2026-12-24", text: "Temperature coefficients 110 ppm/K (good) and 1400 ppm/K (built-in fault), inside the ranges of two data sheets."}
+- {id: A-1163, chapter: 58, date: "2026-12-24", text: "Shares of the 4 mm budget: 1.5, 1.6, 0.5, 0.4 mm; the software corrects the calculated bending of the gradient (chapter 45)."}
+- {id: A-1164, chapter: 58, date: "2026-12-24", text: "Placing errors of the bore coil: 0.5 mm for a bunch, 0.25 mm for a turn, each axis, standard deviations; efficiency read with 0.3 %."}
+- {id: A-1165, chapter: 58, date: "2026-12-24", text: "Resistance of a bunch scatters by 0.3 %, reading 0.1 %; every turn equally likely to be shorted; 5 % faulty before the test."}
+- {id: A-1166, chapter: 58, date: "2026-12-24", text: "Outside resistor 0.15 % and voltmeter 0.13 %, 0.2 % together (root of squares), standard uncertainties; the error of the gradient calibration itself is not in the budget."}
+- {id: A-1167, chapter: 58, date: "2026-12-24", text: "Transmit amplifier follows Rapp's curve with exponent 3; ceiling 16 V good, 8.4 V with the supply set too low; share of the amplifier in the pulse angle 5 %; one reading 0.5 %."}
+- {id: A-1168, chapter: 58, date: "2026-12-24", text: "Timing fault: one row in 1000 late by 20 us, rows independent."}
+- {id: A-1169, chapter: 58, date: "2026-12-24", text: "Field drift between probe readings steady at the value of chapter 27; 120 s between two readings."}

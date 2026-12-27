@@ -1,0 +1,9 @@
+readout 3.670 mT/m: ramp 0.1223 -> 0.13 ms, area of ramp 0.2385
+flat half 5.872, prephasing area 6.110 mT ms/m
+  exact: T 0.9444 ms, peak 10.00 mT/m, ramp 0.3333, flat 0.2777
+  raster: T 0.9600 ms, peak 9.86 mT/m, ramp 0.3400, flat 0.2800
+  slew after rounding 28.99
+phase, largest: T 0.9400 ms, peak 9.79 mT/m, ramp 0.3400, flat 0.2600
+echo after the pulse: 2.69 ms; end of readout ramp 4.42 ms
+ramp area forgotten: k error 10.16 /m = 1.30 steps, echo 65 us early
+phase pulse in the same shape: peak 9.47 mT/m, step 0.2960 mT/m

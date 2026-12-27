@@ -1,0 +1,11 @@
+% Chapter 62: chain
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=27mm, minimum height=16mm] (h) at (126mm,0) {توان فرستنده\\تا ۲۴ کیلووات}; \node[blk, minimum width=30mm, minimum height=16mm] (s) at (87mm,0) {پالس گیر می‌کند؛\\هیچ کانالی قطع نمی‌کند}; \node[blkB, minimum width=28mm, minimum height=16mm] (x) at (47mm,0) {بدن در میدان RF\\بیش از حد}; \node[blkWarn, minimum width=24mm, minimum height=16mm] (d) at (10mm,0) {سوختگی};
+  \draw[flow] (h) -- (s); \draw[flow] (s) -- (x); \draw[flow] (x) -- (d);
+  \node[note, font=\small\bfseries] at (126mm,13mm) {خطر}; \node[note, font=\small\bfseries] at (87mm,13mm) {توالی رویدادها}; \node[note, font=\small\bfseries] at (47mm,13mm) {موقعیت خطرناک}; \node[note, font=\small\bfseries] at (10mm,13mm) {آسیب};
+  \draw[decorate, decoration={brace, mirror, amplitude=2mm}, cInkB] (47mm,-11mm) -- (126mm,-11mm); \draw[decorate, decoration={brace, mirror, amplitude=2mm}, cInkB] (10mm,-11mm) -- (45mm,-11mm);
+  \node[note] at (86mm,-18mm) {احتمال رسیدن به موقعیت خطرناک: $P_1$}; \node[note] at (24mm,-18mm) {احتمال آسیب پس از آن: $P_2$};
+\end{tikzpicture}}
+\end{document}

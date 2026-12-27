@@ -1,0 +1,147 @@
+{
+  "cabinet_failures_ten_years": {
+    "value": {
+      "A": 40.0,
+      "B": 46.0
+    },
+    "unit": "",
+    "note": "story: equipment cabinet of the 3 T paper design, invented rates",
+    "tag": "assumed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "cabinet_down_hours_ten_years": {
+    "value": {
+      "A": 2226.5,
+      "B": 1145.5
+    },
+    "unit": "h",
+    "note": "calendar hours, reference case of chapter 67; all durations assumed",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "cabinet_availability": {
+    "value": {
+      "A": 0.9746,
+      "B": 0.9869
+    },
+    "unit": "",
+    "note": "same reference case, unplanned down time only",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "recovered_hours_one_change": {
+    "value": {
+      "all": 1113.2,
+      "same": 750.0,
+      "stages": 452.5,
+      "name": 404.0,
+      "fans": 132.0,
+      "reach": 67.0,
+      "settings": 65.0,
+      "fast": 15.2
+    },
+    "unit": "h",
+    "note": "drawing A, ten years, one change at a time",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "down_time_parts": {
+    "value": [
+      "notice",
+      "wait",
+      "isolate",
+      "find",
+      "access",
+      "exchange",
+      "adjust",
+      "retest"
+    ],
+    "unit": "",
+    "note": "order of the parts of one down time; chapters 68 to 72 use the same cut",
+    "tag": "assumed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "part_waits": {
+    "value": {
+      "visit": 12.0,
+      "regional store": 30.0,
+      "factory": 144.0
+    },
+    "unit": "h",
+    "note": "mean waits of the story",
+    "tag": "assumed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "mri_unplanned_downtime_canada": {
+    "value": 102.5,
+    "unit": "h/year",
+    "note": "mean of 103 sites, range 1 to 1500, all units of a site, 2022-2023; basis of the hours not stated",
+    "tag": "document",
+    "source": "refs.bib: cadth2024cmiimri",
+    "retrieved": "2026-12-24"
+  },
+  "long_faults_share_linac": {
+    "value": [
+      0.034,
+      0.746
+    ],
+    "unit": "",
+    "note": "share of faults longer than 60 min and their share of the lost hours, six UK linacs, 2011-2018",
+    "tag": "document",
+    "source": "refs.bib: wroe2020linac",
+    "retrieved": "2026-12-24"
+  },
+  "recovered_hours_message_90_percent": {
+    "value": 261.4,
+    "unit": "h",
+    "note": "as naming the module, but one message of ten is wrong",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "equal_factory_wait_days": {
+    "value": {
+      "message always right": 3.1,
+      "right in 90 percent": 2.3
+    },
+    "unit": "day",
+    "note": "below it the message saves more than one kind of module with a spare",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "recovered_hours_without_new_drawing": {
+    "value": {
+      "one spare for one of three kinds": 242,
+      "three spares": 725,
+      "contract 30 h": 570
+    },
+    "unit": "h",
+    "note": "drawing A, ten years",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  },
+  "recovered_hours_day_shift": {
+    "value": {
+      "same": 866,
+      "name": 308,
+      "fans": 262,
+      "reach": 307,
+      "settings": 228,
+      "fast": 47,
+      "name, right 90 %": 101
+    },
+    "unit": "h",
+    "note": "hands-on work only 8 to 17 h, Monday to Friday; second model",
+    "tag": "computed",
+    "source": "companion/ch67/service.py",
+    "retrieved": "2026-12-24"
+  }
+}

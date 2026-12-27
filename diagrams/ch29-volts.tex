@@ -1,0 +1,17 @@
+% Gradient, and voltage of one pulse of the clinical x coil.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=g, bookplot, width=120mm, height=32mm, xmin=0, xmax=1.0, ymin=0, ymax=1450, xtick={0,0.225,0.7,0.925}, xticklabels={}, ytick={0,1200}, ylabel={$I$ ($\mathrm{A}$)}]
+    \addplot[s3, solid] coordinates {(0,0) (0.225,1200) (0.7,1200) (0.925,0) (1,0)};
+    \node[anchor=south] at (axis cs:0.46,1200) {$G=45\ \mathrm{mT/m}$};
+  \end{axis}
+  \begin{axis}[at={(g.south west)}, anchor=north west, yshift=-7mm, bookplot, width=120mm, height=46mm, xmin=0, xmax=1.0, ymin=-2300, ymax=2500, xtick={0,0.225,0.7,0.925}, xticklabels={$0$,$0.225$,$0.7$,$0.925$}, ytick={-1840,0,1965,2089}, yticklabels={$-1840$,$0$,$1965$,$2089$},
+      yticklabel style={yshift={(\ticknum==2 ? -2pt : (\ticknum==3 ? 3pt : 0pt))}}, xlabel={زمان ($\mathrm{ms}$)}, ylabel={$V$ ($\mathrm{V}$)}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:1,0);
+    \addplot[s4, solid] coordinates {(0,0) (0,1965) (0.225,2089) (0.225,124) (0.7,124) (0.7,-1840) (0.925,-1965) (0.925,0) (1,0)};
+    \node[note, anchor=south] at (axis cs:0.46,150) {فقط $RI=124\ \mathrm{V}$};
+    \node[note, anchor=west] at (axis cs:0.245,1500) {$L\,dI/dt+RI$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

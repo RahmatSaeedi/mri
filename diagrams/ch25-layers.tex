@@ -1,0 +1,31 @@
+% Upper half of a longitudinal section of the cryostat.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1.8pt, fill=c2!6] (-56mm,24mm) rectangle (56mm,69mm);
+  \draw[c3, line width=1.4pt] (-50.5mm,29mm) rectangle (50.5mm,64mm);
+  \draw[c1, line width=1.4pt, fill=c1!14] (-45mm,34mm) rectangle (45mm,59mm);
+  \foreach \x in {-41,-24,-7,7,24,41} \fill[c1!75] (\x mm-3.6mm,35.4mm) rectangle (\x mm+3.6mm,39.5mm);
+  \foreach \x in {-33,33} \fill[c4!60] (\x mm-8mm,54.5mm) rectangle (\x mm+8mm,57.6mm);
+  % neck and cooler
+  \fill[white] (-6mm,58mm) rectangle (6mm,78mm); \fill[c1!14] (-6mm,57mm) rectangle (6mm,60mm);
+  \draw[cInkB, line width=0.9pt] (-6mm,59mm) -- (-6mm,78mm) (6mm,59mm) -- (6mm,78mm);
+  \draw[cInk, fill=cFill] (-8mm,78mm) rectangle (8mm,84mm);
+  \draw[cInk, fill=c3!35] (-3mm,64.5mm) rectangle (3mm,78mm); \draw[cInk, fill=c1!40] (-1.6mm,60.5mm) rectangle (1.6mm,64.5mm);
+  \draw[c3, line width=1.4pt] (-6mm,64mm) -- (-3mm,65mm) (6mm,64mm) -- (3mm,65mm);
+  % straps
+  \draw[c5, line width=1.6pt] (45mm,55mm) -- (56mm,42mm); \fill[c3] (50.5mm,48.5mm) circle (1.1mm);
+  \draw[c5, line width=1.6pt] (-45mm,55mm) -- (-56mm,42mm); \fill[c3] (-50.5mm,48.5mm) circle (1.1mm);
+  \draw[dash pattern=on 8pt off 2pt on 1pt off 2pt, cInkB] (-62mm,8mm) -- (62mm,8mm);
+  \node[note, anchor=south] at (0,9mm) {محور آهنربا};
+  \node[anchor=south] at (0,15.5mm) {تونل گرم، $293\ \mathrm{K}$};
+  \node at (0,47mm) {هلیوم مایع، $4.2\ \mathrm{K}$};
+  \node[anchor=west] at (9mm,81mm) {سردساز};
+  \draw[cInkB, line width=.4pt] (-6mm,71mm) -- (-14mm,75mm); \node[anchor=east] at (-14mm,75.5mm) {گلوگاه};
+  \draw[cInkB, line width=.4pt] (40mm,69mm) -- (43mm,74mm); \node[anchor=south] at (43mm,74mm) {مخزن خلأ، $293\ \mathrm{K}$};
+  \draw[cInkB, line width=.4pt] (-34mm,64mm) -- (-40mm,74mm); \node[anchor=south] at (-42mm,74mm) {سپر گرمایی، حدود $45\ \mathrm{K}$};
+  \draw[cInkB, line width=.4pt] (55mm,43.5mm) -- (61mm,38mm); \node[anchor=north, align=center] at (66mm,38mm) {تسمه\\نگه‌دارنده};
+  \draw[cInkB, line width=.4pt] (-41mm,37mm) -- (-60mm,33mm); \node[anchor=east, align=center] at (-59mm,33mm) {سیم‌پیچ\\اصلی};
+  \draw[cInkB, line width=.4pt] (-40mm,56mm) -- (-60mm,57mm); \node[anchor=east, align=center] at (-59mm,57mm) {سیم‌پیچ\\پوششی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,30 @@
+bench thin: L 294.3 nH, wL 3.937 ohm, C 1.899e+04 pF
+  R coil 43.73 mohm, R load 5.005 mohm, sum 48.73; share of load 0.103
+  Q empty 90.0, Q loaded 80.79; B per ampere 4.438 uT; B1+ 14.217 uT per
+    sqrt(W)
+  emf 6.237e-10 V, noise 2.808e-11 V/sqrt(Hz), SNR (4 mm, 1 s) 22.2
+  wire 39.79, capacitors 3.94, radiation 0.000 mohm; static load 5.599,
+    touching 8.241; ring-down 2L/R 12.080 us
+bench thick: L 181.8 nH, wL 2.431 ohm, C 3.075e+04 pF
+  R coil 8.82 mohm, R load 5.005 mohm, sum 13.83; share of load 0.362
+  Q empty 275.5, Q loaded 175.82; B per ampere 4.438 uT; B1+ 26.688 uT per
+    sqrt(W)
+  emf 6.237e-10 V, noise 1.496e-11 V/sqrt(Hz), SNR (4 mm, 1 s) 41.7
+  wire 6.39, capacitors 2.43, radiation 0.000 mohm; static load 5.599,
+    touching 8.241; ring-down 2L/R 26.289 us
+== bench: SNR thick / thin = 1.877; sqrt Q empty 1.749
+clinical thin: L 294.3 nH, wL 236.230 ohm, C 5.275 pF
+  R coil 596.18 mohm, R load 12968.108 mohm, sum 13564.29; share of load 0.956
+  Q empty 396.2, Q loaded 17.42; B per ampere 4.961 uT; B1+ 0.952 uT per
+    sqrt(W)
+  emf 2.509e-06 V, noise 4.685e-10 V/sqrt(Hz), SNR (4 mm, 1 s) 5.36e+03
+  wire 296.58, capacitors 236.23, radiation 63.365 mohm; static load
+    20157.762, touching 29666.659; ring-down 2L/R 0.043 us
+clinical thick: L 181.8 nH, wL 145.877 ohm, C 8.541 pF
+  R coil 258.43 mohm, R load 12968.108 mohm, sum 13226.54; share of load 0.980
+  Q empty 564.5, Q loaded 11.03; B per ampere 4.961 uT; B1+ 0.965 uT per
+    sqrt(W)
+  emf 2.509e-06 V, noise 4.626e-10 V/sqrt(Hz), SNR (4 mm, 1 s) 5.42e+03
+  wire 49.19, capacitors 145.88, radiation 63.365 mohm; static load 20157.762,
+    touching 29666.659; ring-down 2L/R 0.027 us
+== clinical: SNR thick / thin = 1.013; sqrt Q empty 1.194

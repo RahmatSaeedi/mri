@@ -1,0 +1,92 @@
+virtual channels 16 of 64 keep 98.912 per cent of the energy; signal 1 has SNR
+    842 at the centre
+image r1: error 2.0 per cent of the image
+image r2: error 2.8 per cent of the image
+image r4: error 7.2 per cent of the image
+image r22: error 3.9 per cent of the image
+array moved 0 mm after calibration, no noise: full scan with old maps 0.0
+   R 2: SENSE with old maps 0.0; GRAPPA with old calibration 0.0, with lines
+    of the scan itself 0.0
+   R 4: SENSE with old maps 0.0; GRAPPA with old calibration 0.2, with lines
+    of the scan itself 0.2
+array moved 2 mm after calibration, no noise: full scan with old maps 5.2
+   R 2: SENSE with old maps 2.3; GRAPPA with old calibration 1.9, with lines
+    of the scan itself 0.0
+   R 4: SENSE with old maps 12.1; GRAPPA with old calibration 10.4, with lines
+    of the scan itself 0.2
+array moved 5 mm after calibration, no noise: full scan with old maps 13.0
+   R 2: SENSE with old maps 5.3; GRAPPA with old calibration 4.3, with lines
+    of the scan itself 0.0
+   R 4: SENSE with old maps 25.6; GRAPPA with old calibration 21.7, with lines
+    of the scan itself 0.2
+array moved 10 mm after calibration, no noise: full scan with old maps 26.3
+   R 2: SENSE with old maps 9.7; GRAPPA with old calibration 7.9, with lines
+    of the scan itself 0.0
+   R 4: SENSE with old maps 50.1; GRAPPA with old calibration 41.8, with lines
+    of the scan itself 0.2
+GRAPPA R 2, 24 calibration lines, 4 x 5 kernel (1080 equations, 320 unknowns
+    each): error 0.02 without, 2.9 with noise
+GRAPPA R 2, 24 calibration lines, 2 x 5 kernel (1320 equations, 160 unknowns
+    each): error 0.03 without, 2.9 with noise
+GRAPPA R 2, 16 calibration lines, 2 x 5 kernel (840 equations, 160 unknowns
+    each): error 0.04 without, 2.9 with noise
+GRAPPA R 2, 48 calibration lines, 4 x 5 kernel (2520 equations, 320 unknowns
+    each): error 0.01 without, 2.8 with noise
+GRAPPA R 4, 24 calibration lines, 4 x 5 kernel (720 equations, 320 unknowns
+    each): error 2.58 without, 13.3 with noise
+GRAPPA R 4, 24 calibration lines, 2 x 5 kernel (1200 equations, 160 unknowns
+    each): error 0.34 without, 9.4 with noise
+GRAPPA R 4, 16 calibration lines, 2 x 5 kernel (720 equations, 160 unknowns
+    each): error 0.69 without, 9.9 with noise
+GRAPPA R 4, 48 calibration lines, 4 x 5 kernel (2160 equations, 320 unknowns
+    each): error 0.16 without, 8.1 with noise
+ESPIRiT: matrix 361 x 288, 62 of 288 singular values kept; largest eigenvalue
+    in tissue: median 0.9976, 5 per cent 0.9723; outside median 0.485; second
+    in tissue median 0.349, 95 per cent 0.641
+  agreement of the vector with the true sensitivities in tissue: median
+    0.99992, 5 per cent 0.99836
+  singular values down to 10.0 per cent of the largest: 45 kept, eigenvalue at
+    the centre 0.384
+  singular values down to 1.0 per cent of the largest: 79 kept, eigenvalue at
+    the centre 0.996
+  singular values down to 0.3 per cent of the largest: 97 kept, eigenvalue at
+    the centre 0.999
+  used: 3.2 per cent, eigenvalue at the centre 0.936, agreement there 0.9961;
+    length of the sensitivities at the centre over that near the edge 0.066
+g in the drawn slice, r2: mean 1.01, max 1.02, centre 1.01 (16 virtual
+    channels: 1.01)
+g in the drawn slice, r4: mean 1.45, max 1.96, centre 1.83 (16 virtual
+    channels: 2.06)
+g in the drawn slice, ap4: mean 1.08, max 1.32, centre 1.13 (16 virtual
+    channels: 1.15)
+g in the drawn slice, r22: mean 1.01, max 1.02, centre 1.01 (16 virtual
+    channels: 1.01)
+60 repeats of noise, R 4: g from the scatter over g from the formula: mean
+    0.997, scatter 0.063 (expected 0.065)
+spot 6 mm: 14 pixels, white matter share 1.00, length of c 1.93
+spot 3 mm: 4 pixels, white matter share 1.00, length of c 1.88
+random pattern 4: real factor 4.00
+random pattern 6: real factor 6.00
+point spread of the random pattern: largest beside the peak 0.41 next to it,
+    rms 0.014
+compressed sensing R 4, threshold 3 sigma, spot 6 mm: part of the difference
+    that returns, for 10 20 30 50 100 per cent of white: 58 63 71 79 89; noise
+    in deep white matter 1.59 per cent of white
+compressed sensing R 4, threshold 3 sigma, spot 3 mm: part of the difference
+    that returns, for 10 20 30 50 100 per cent of white: 48 50 58 74 86; noise
+    in deep white matter 1.59 per cent of white
+compressed sensing R 6, threshold 3 sigma, spot 3 mm: part of the difference
+    that returns, for 10 20 30 50 100 per cent of white: 39 39 41 59 79; noise
+    in deep white matter 1.58 per cent of white
+lesion against white: 24.5 per cent; full scan: error 1.6, spot below its
+    surroundings 23.9 per cent (exact 24.5), noise in deep white matter 3.24
+  R 4, threshold 0.001 sigma: error 8.71, spot 24.3 per cent, noise 13.91;
+    without the spot in the data, error against the truth with it 8.72
+  R 4, threshold 1 sigma: error 2.52, spot 22.0 per cent, noise 2.34; without
+    the spot in the data, error against the truth with it 2.55
+  R 4, threshold 2 sigma: error 3.49, spot 18.3 per cent, noise 1.64; without
+    the spot in the data, error against the truth with it 3.51
+  R 4, threshold 3 sigma: error 4.41, spot 14.2 per cent, noise 1.49; without
+    the spot in the data, error against the truth with it 4.42
+  R 4, threshold 5 sigma: error 6.04, spot 11.0 per cent, noise 1.14; without
+    the spot in the data, error against the truth with it 6.04

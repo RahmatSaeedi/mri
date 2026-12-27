@@ -1,0 +1,8 @@
+coil: 29 of 99 = 29 %
+software: 25 of 99 = 25 %
+cooling water: 15 of 99 = 15 %
+communication: 13 of 99 = 13 %
+RF module: 10 of 99 = 10 %
+people: 7 of 99 = 7 %
+sum 99
+no problem found 0.191

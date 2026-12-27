@@ -1,0 +1,6 @@
+slit parallel to two traces, 70 x 70 mm, 1.6 mm, 100 MHz (Iida 2012: measured,
+    read from the figure)
+slit  0 mm: M   15.9 pH, computed -74.0 dB, measured -72 dB
+slit 30 mm: M    4.5 pH, computed -84.9 dB, measured -80.5 dB
+slit 40 mm: M    4.1 pH, computed -85.8 dB, measured -81 dB
+slit 50 mm: M    9.1 pH, computed -78.8 dB, measured -78 dB

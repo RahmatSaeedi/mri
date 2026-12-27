@@ -1,0 +1,12 @@
+% Chapter 75: way through the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, text width=33mm, minimum height=15mm}}
+  \node[st, blkA] (a) at (84,0) {\textbf{کدام جمله؟}\\ کاربرد، انسان، طبقه};
+  \node[st, blkD] (b) at (42,0) {\textbf{کدام مدرک؟}\\ آمریکا، اروپا، ایران};
+  \node[st, blkC] (c) at (0,0) {\textbf{پس از فروش}\\ تغییر، شکایت، شمارش};
+  \node[st] (d) at (0,-24) {\textbf{پاسخ چهار جمله}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+\end{tikzpicture}}
+\end{document}

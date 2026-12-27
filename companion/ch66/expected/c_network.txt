@@ -1,0 +1,23 @@
+old: call 0-5, check 5-13, table 13-28, phone 5-25, travel 25-100, meet
+    100-110, trolley 110-135, bag 5-35, transfer 135-147, out 147-157, connect
+    157-172
+  chain call > phone > travel > meet > trolley > transfer > out; to connect:
+    call > phone > travel > meet > trolley > transfer > out > connect
+  slack out 0, transfer 0, table 107, trolley 0, meet 0, travel 0, phone 0,
+    check 107, call 0
+new: call 0-5, check 5-13, table 13-28, phone 5-25, travel 25-100, trolley
+    5-30, bag 25-55, transfer 30-42, out 42-52, lock 52-57, connect 55-70
+  chain call > trolley > transfer > out; to connect: call > phone > bag >
+    connect
+  slack out 0, transfer 0, table 2, trolley 0, call 0, check 2
+phone first: call 0-5, check 5-13, table 13-28, phone 5-25, travel 25-100,
+    trolley 25-50, bag 5-35, transfer 50-62, out 62-72, lock 72-77, connect
+    72-87
+  chain call > phone > trolley > transfer > out; to connect: call > phone >
+    trolley > transfer > out > connect
+  slack out 0, transfer 0, table 22, trolley 0, phone 0, check 22, call 0
+night: call 0-5, check 5-13, table 13-28, phone 5-25, travel 25-100, trolley
+    25-50, bag 77-107, transfer 50-62, out 62-72, lock 72-77, connect 107-122
+  chain call > phone > trolley > transfer > out; to connect: call > phone >
+    trolley > transfer > out > lock > bag > connect
+  slack out 0, transfer 0, table 22, trolley 0, phone 0, check 22, call 0

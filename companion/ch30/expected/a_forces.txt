@@ -1,0 +1,8 @@
+1 m of wire, 1200 A, 3 T: 3600 N; glue area 8.9 mm wide: 0.40 MPa
+x coil, middle band of one half: inner 87.5 kN, outer 67.3 kN, difference 20.2
+    kN; both halves 40.3 kN
+push of the tube changes sign at |z| = 0.08, 0.33, 0.67 m; force between the
+    sign changes (kN, both halves, cos phi summed as a sideways force): -7.1,
+    47.5, -47.5, 7.0; sum -0.02
+largest push 110 kPa at 45 mT/m; mass of the tube 693 kg
+reversals in a year: 960 Hz, 8 h, 250 days: 6.9e+09 cycles

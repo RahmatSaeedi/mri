@@ -1,0 +1,13 @@
+- {id: ch09-b1, kind: bullet, text: "Introduce spin, magnetic moment, populations, and the density operator.", sections: [sec-ch09-a-results, sec-ch09-b-state, sec-ch09-c-mean, sec-ch09-f-density, sec-ch09-g-ensemble]}
+- {id: ch09-b2, kind: bullet, text: "Bridge classical and quantum pictures used in later sequence design.", sections: [sec-ch09-d-field, sec-ch09-e-pulse, sec-ch09-g-ensemble, sec-ch09-h-pair]}
+- {id: ch09-x1, kind: audit, text: "Old chapter: Stern-Gerlach experiment", sections: [sec-ch09-a-results]}
+- {id: ch09-x2, kind: audit, text: "Old chapter: state space, two angles, spinor, global and relative phase", sections: [sec-ch09-b-state, sec-ch09-c-mean, sec-ch09-e-pulse]}
+- {id: ch09-x3, kind: audit, text: "Old chapter: Pauli matrices, commutators, ladder operators, uncertainty relation", sections: [sec-ch09-c-mean, sec-ch09-derivations]}
+- {id: ch09-x4, kind: audit, text: "Old chapter: Zeeman levels, Schroedinger equation, propagator, quantum precession", sections: [sec-ch09-d-field, sec-ch09-derivations]}
+- {id: ch09-x5, kind: audit, text: "Old chapter: Ehrenfest theorem and where the classical vector fails", sections: [sec-ch09-g-ensemble, sec-ch09-h-pair, sec-ch09-derivations]}
+- {id: ch09-x6, kind: audit, text: "Old chapter: density operator, properties, purity, entropy, one matrix for two mixtures", sections: [sec-ch09-f-density, sec-ch09-derivations]}
+- {id: ch09-x7, kind: audit, text: "Old chapter: Liouville-von Neumann equation", sections: [sec-ch09-derivations]}
+- {id: ch09-x8, kind: audit, text: "Old chapter: Gibbs state, polarization, coherence and signal", sections: [sec-ch09-g-ensemble]}
+- {id: ch09-x9, kind: audit, text: "Old chapter: J coupling, quadrupole nuclei, correlated and hyperpolarized states", sections: [sec-ch09-h-pair, sec-ch09-i-coupling, sec-ch09-j-higher]}
+- {id: ch09-x10, kind: audit, text: "Old chapter: simulation of the density matrix; Euler error", sections: [sec-ch09-tools, sec-ch09-exercises]}
+- {id: ch09-x11, kind: audit, text: "Old chapter: M0, Curie law and table of nuclei (Ch 11), SNR (Ch 32), relaxation (Ch 12)", sections: [sec-ch09-scope]}

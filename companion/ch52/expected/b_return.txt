@@ -1,0 +1,7 @@
+    f, Hz  R plane, mohm  L loop, nH  within 3.5 mm  lower 17 mm
+       50           1.21        69.3          0.125        0.537
+     1000           1.22        69.3          0.130        0.535
+    10000           1.76        63.6          0.333        0.414
+   100000           4.17        48.7          0.708        0.067
+  2128874           4.94        46.8          0.751        0.050
+infinite plane, no resistance, within 3.5 mm: 0.742

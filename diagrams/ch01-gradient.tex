@@ -1,0 +1,22 @@
+% Gradient is perpendicular to the level lines: field of a wire (equal steps of B), and a field made by two gradient coils.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=-36mm]
+    \foreach \r in {10,12.5,16.7,25} \draw[c1, line width=0.7pt] (0,0) circle (\r mm);
+    \fill[cInk] (0,0) circle (0.9mm);
+    \foreach \a/\r/\l in {53/16.7/8.1, 173/16.7/8.1, 293/16.7/8.1, 0/25/3.6, 113/25/3.6, 233/25/3.6} \draw[-{Stealth[length=2.4mm]}, c3, line width=1.3pt] (\a:\r mm) -- (\a:{(\r-\l)*1mm});
+    \node[anchor=north, align=center] at (0,-28mm) {سیم بلند: گرادیان اندازه میدان\\رو به سیم است};
+  \end{scope}
+  \begin{scope}[xshift=36mm]
+    \clip (-27mm,-24mm) rectangle (27mm,24mm);
+    \foreach \s in {-30,-20,...,30} \draw[c1, line width=0.7pt, shift={(63.4:\s mm)}] (153.4:45mm) -- (-26.6:45mm);
+  \end{scope}
+  \begin{scope}[xshift=36mm]
+    \draw[-{Stealth[length=2mm]}, cInkB, line width=0.6pt] (0,0) -- (8mm,0) node[below, text=cInk] {$G_x$};
+    \draw[-{Stealth[length=2mm]}, cInkB, line width=0.6pt] (0,0) -- (0,16mm) node[left, text=cInk] {$G_y$};
+    \draw[-{Stealth[length=3mm]}, c3, line width=1.8pt] (0,0) -- (8mm,16mm) node[right, text=cInk] {$\mathbf G$};
+    \node[anchor=north, align=center] at (0,-28mm) {دو سیم‌پیچ گرادیان با هم:\\گرادیان مایل و یکنواخت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

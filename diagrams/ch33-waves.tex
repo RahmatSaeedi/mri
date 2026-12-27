@@ -1,0 +1,17 @@
+% Waves from all sides, and the field along the two axes of the abdomen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[c1, fill=c1!8, line width=0.8pt] (0,0) circle (17mm);
+    \foreach \p in {0,45,...,315} \draw[->, c2, line width=0.9pt] (\p:25mm) -- (\p:18mm);
+    \foreach \r in {4,8.5,13} \draw[c2!60, line width=0.6pt] (0,0) circle (\r mm);
+    \fill[cInk] (0,0) circle (0.8mm); \draw[cInkB, line width=0.4pt] (0,0) -- (-24mm,-21mm) node[below] {مرکز: هم‌فاز};
+    \draw[cInkB, line width=0.4pt] (10.5mm,-2mm) -- (20mm,-21mm) node[below] {اینجا: ناهم‌فاز};
+  \end{scope}
+  \begin{axis}[bookplot, at={(44mm,-21mm)}, width=80mm, height=56mm, xmin=0, xmax=19, ymin=0, ymax=2, xtick={0,4,8,12,16}, ytick={0,0.5,1,1.5,2}, xlabel={فاصله از مرکز ($\mathrm{cm}$)}, ylabel={$B_1^+$ نسبت به میانگین}, unbounded coords=jump]
+    \addplot[s1] table[col sep=comma,x=r,y=x] {data/ch33-lines.csv}; \addplot[s2] table[col sep=comma,x=r,y=y] {data/ch33-lines.csv};
+    \node[anchor=east] at (axis cs:14.6,1.5) {به پهلو}; \node[anchor=north west] at (axis cs:7.2,0.48) {به جلو یا پشت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

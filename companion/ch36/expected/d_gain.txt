@@ -1,0 +1,34 @@
+margin for 5 % loss: 9.66 dB; for 1 %: 16.92; for 10 %: 6.30
+bench, board         gain   51.4 to   68.4 dB, width   17.0; SNR left at the
+    highest gain 0.999; needed effective bits 7.3
+3 T ball, chip 14    gain   43.1 to   24.4 dB, width  -18.7; SNR left at the
+    highest gain 0.334; needed effective bits 15.0
+3 T ball, 16 bits    gain   39.0 to   27.3 dB, width  -11.7; SNR left at the
+    highest gain 0.621; needed effective bits 15.0
+3 T human, board     gain   53.2 to   47.5 dB, width   -5.7; SNR left at the
+    highest gain 0.845; needed effective bits 11.1
+3 T human, chip 14   gain   43.1 to   47.5 dB, width    4.4; SNR left at the
+    highest gain 0.981; needed effective bits 11.1
+3 T human, 16 bits   gain   39.0 to   50.4 dB, width   11.4; SNR left at the
+    highest gain 0.996; needed effective bits 11.1
+bench, board, in steps of 122 uV:   gain   echo amplitude   coil noise in the
+    band   converter noise in the band   SNR left
+                                      40              221
+    0.060                         0.073      0.634
+                                      60             2210
+    0.602                         0.073      0.993
+                                      80            22096
+    6.020                         0.073      1.000
+cable and amplifiers of chapter 34 alone: 0.81 %; margin then 10.38 dB instead
+    of 9.66
+board: nominal bits fewer, all other noise the same: 1: 0.06 dB, 2: 0.31 dB,
+    3: 1.18 dB
+chip: nominal bits fewer, all other noise the same: 1: 0.61 dB, 2: 2.46 dB, 3:
+    6.23 dB
+bench, board: 30 dB: 0.251, 40 dB: 0.634, 48 dB: 0.900, 54 dB: 0.972, 60 dB:
+    0.993, 66 dB: 0.998
+3 T ball, chip: converter noise -87.1 dBm in the band, coil noise -96.1 dBm at
+    the highest gain
+  1 effective bit(s) fewer: human chip 0.930, ball 0.174, bench at 60 dB 0.972
+  2 effective bit(s) fewer: human chip 0.784, ball 0.088, bench at 60 dB 0.899
+  3 effective bit(s) fewer: human chip 0.534, ball 0.044, bench at 60 dB 0.716

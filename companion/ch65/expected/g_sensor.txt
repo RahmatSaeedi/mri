@@ -1,0 +1,20 @@
+time constant 5 s: alarm 12.0 s, oxygen at the sensor then 18.2 %
+time constant 10 s: alarm 14.8 s, oxygen at the sensor then 17.6 %
+time constant 15 s: alarm 17.0 s, oxygen at the sensor then 17.2 %
+time constant 20 s: alarm 19.0 s, oxygen at the sensor then 16.8 %
+time constant 30 s: alarm 22.8 s, oxygen at the sensor then 16.4 %
+without lag 8.0 s; near the ceiling with 15 s: 9.5 s
+step from 20.9 to 15 %, 15 s: 19.5 % after 4.1 s; to 10 %: 2.1 s; to 19.3 %:
+    31 s
+capillary sensor, true -> reading: 19.5 -> 20.1, 18 -> 19.2, 16 -> 17.9, 14 ->
+    16.6, 12 -> 15.1, 10 -> 13.5
+the same with the measured exponent 0.65: 19.5 -> 20.3, 18 -> 19.6, 16 ->
+    18.5, 14 -> 17.4, 12 -> 16.2, 10 -> 14.7
+exponent 0.5: reads 19.5 when the true value is 18.5 %
+exponent 0.5: reads 18.0 when the true value is 16.1 %
+exponent 0.65: reads 19.5 when the true value is 17.9 %
+exponent 0.65: reads 18.0 when the true value is 15.0 %
+cooler off: 98 L/day, 73 m3/day, 3.1 m3/h; into 142 m3 without ventilation
+    19.5 % after 3.2 h, 18 % after 6.9 h; with 12 air changes 20.86 %
+exhaust 34 m3/min = 0.57 m3/s against 3.1 m3/s: steady 0.0 % (helium flow
+    larger than the fan) ; mean leak 2.2 m3/s

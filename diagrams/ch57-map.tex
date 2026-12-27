@@ -1,0 +1,11 @@
+% Map of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=34mm, minimum height=30mm] (a) at (106mm,0) {عدد و عدم قطعیت آن\\{\small\color{cInkB}چه چیزی اندازه می‌گیریم؟}\\{\small\color{cInkB}سهم هر خطا}\\{\small\color{cInkB}تصمیم با یک حد}};
+  \node[blk, minimum width=34mm, minimum height=30mm] (b) at (65mm,0) {ابزارهای الکترونیک\\{\small\color{cInkB}اسیلوسکوپ و پراب}\\{\small\color{cInkB}تحلیلگر شبکه}\\{\small\color{cInkB}تحلیلگر طیف}};
+  \node[blk, minimum width=34mm, minimum height=30mm] (c) at (24mm,0) {فانتوم و تصویر\\{\small\color{cInkB}جسمی با ویژگی معلوم}\\{\small\color{cInkB}تفاضل دو تصویر}};
+  \node[blkD, minimum width=26mm, minimum height=30mm] (d) at (-15mm,0) {کدام عدد؟\\$100$ یا $51$};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

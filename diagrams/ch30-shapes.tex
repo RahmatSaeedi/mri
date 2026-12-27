@@ -1,0 +1,34 @@
+% Two bending modes that the x coil excites, and the section of the tube.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=104mm, height=54mm, xmin=-75, xmax=75, ymin=-1.1, ymax=1.1, xtick={-75,-50,-25,0,25,50,75}, xticklabels={$-75$,$-50$,$-25$,$0$,$25$,$50$,$75$}, ytick={-1,0,1}, yticklabels={$-1$,$0$,$1$},
+      xlabel={فاصله از مرکز در راستای $z$ ($\mathrm{cm}$)}, ylabel={جابه‌جایی نسبی دیواره}]
+    \draw[cInkB, line width=0.5pt] (axis cs:-75,0) -- (axis cs:75,0);
+    \addplot[s1] table[col sep=comma, x=z, y=one] {data/ch30-shapes.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=two] {data/ch30-shapes.csv};
+    \node[note, anchor=east] at (axis cs:-46,0.35) {$493\ \mathrm{Hz}$};
+    \draw[cInkB] (axis cs:-47,0.24) -- (axis cs:-45,-0.22);
+    \node[note, anchor=west] at (axis cs:12,0.95) {$822\ \mathrm{Hz}$};
+  \end{axis}
+  \begin{scope}[shift={(122mm,38mm)}]
+    \draw[cRule, dashed, line width=0.8pt] (0,0) circle (7mm);
+    \draw[cInk, line width=1pt] (2mm,0) circle (7mm);
+    \foreach \x in {-9,7} \draw[c5, line width=1.4pt, ->] (\x mm,0) -- (\x mm+5mm,0);
+    \node[note, anchor=west] at (15mm,0) {سیم‌پیچ $x$:\\جابه‌جا می‌شود};
+  \end{scope}
+  \begin{scope}[shift={(122mm,18mm)}]
+    \draw[cRule, dashed, line width=0.8pt] (0,0) circle (6mm);
+    \draw[cInk, line width=1pt] (0,0) circle (7.5mm);
+    \foreach \a in {0,90,180,270} \draw[c5, line width=1.4pt, ->] (\a:5.5mm) -- (\a:10.5mm);
+    \node[note, anchor=west] at (15mm,0) {سیم‌پیچ $z$:\\بزرگ و کوچک می‌شود};
+  \end{scope}
+  \begin{scope}[shift={(122mm,-3mm)}]
+    \draw[cRule, dashed, line width=0.8pt] (0,0) circle (7mm);
+    \draw[cInk, line width=1pt] (0,0) ellipse (8.6mm and 5.6mm);
+    \draw[c5, line width=1.4pt, ->] (6mm,0) -- (12mm,0);
+    \draw[c5, line width=1.4pt, ->] (-6mm,0) -- (-12mm,0);
+    \node[note, anchor=west] at (15mm,0) {بیضی: این دو سیم‌پیچ\\چنین نیرویی ندارند};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+- {id: A-6100, chapter: 61, date: "2026-12-24", text: "Story: days (cable 61, interlock switch 65, version 4 70), new daily baseline after the cable, 20 openings of the permission loops; all assumed."}
+- {id: A-6101, chapter: 61, date: "2026-12-24", text: "Current per command 2.5 % below design before calibration (converter and amplifier, sound coil); other values 0 to 3 % printed."}
+- {id: A-6102, chapter: 61, date: "2026-12-24", text: "Reading of the length: standard uncertainty 0.4 mm (share in the budget of chapter 58); accepted error 3.2 mm."}
+- {id: A-6103, chapter: 61, date: "2026-12-24", text: "Strength of a test: blind share 0.3 and chance 0.6 per repeat, for teaching only."}
+- {id: A-6104, chapter: 61, date: "2026-12-24", text: "Eight fruits: pairs of volumes and allowed difference 8 mL, assumed."}
+- {id: A-6105, chapter: 61, date: "2026-12-24", text: "Studio: decline of 5 % reported with at least 90 % chance; edge scatter 0.6 % of the volume (0.4 to 1.5 printed), hours and minutes of the tests, six fruits, one common scale error on three axes."}
+- {id: A-6106, chapter: 61, date: "2026-12-24", text: "Orange lesson: scale error of +1.5 % and -1.5 % in two weeks, chosen inside the demand of 4 mm in 160 mm."}
+- {id: A-6107, chapter: 61, date: "2026-12-24", text: "Example of the stop button: 100 ms, 99 %; room 18 to 26 C; loudness 60 dB: examples, no limits of a standard."}
+- {id: A-6108, chapter: 61, date: "2026-12-24", text: "Phantom moved out of place: uniformity 84 and 96 %, invented for teaching, not simulated; small chain of check numbers uses 96, 84, 97."}

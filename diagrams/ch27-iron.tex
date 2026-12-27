@@ -1,0 +1,16 @@
+% A piece of iron beside the bore: geometry and field at the centre.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt] (-24mm,17mm) -- (24mm,17mm); \draw[cInkB, line width=0.6pt] (-24mm,-17mm) -- (24mm,-17mm);
+  \draw[flow, draw=c1] (-20mm,0) -- (22mm,0) node[right] {$B_0$، $z$};
+  \draw[c2, fill=c2!25, line width=0.8pt] (12mm,18mm) rectangle (15mm,20mm);
+  \draw[cInk, line width=0.8pt] (0,0) -- (13.5mm,19mm); \draw[cInkB] (8mm,0) arc (0:54.6:8mm); \node at (27:11.5mm) {$\theta$};
+  \fill[cInk] (0,0) circle (0.9mm); \node[anchor=east, font=\footnotesize] at (4mm,10.5mm) {$d$};
+  \node[note, anchor=south] at (13mm,21mm) {تکه آهن}; \node[note] at (0,-23mm) {سینی‌های شیم، شعاع ۰٫۴۱۵ متر};
+  \begin{axis}[bookplot, at={(52mm,-26mm)}, width=86mm, height=62mm, xmin=0, xmax=0.6, ymin=-1.15, ymax=0.35, xtick={0,0.15,0.3,0.45,0.6}, ytick={-1,-0.5,0}, yticklabels={$-1.0$,$-0.5$,$0$}, xlabel={جای آهن در امتداد تونل، $z$ ($\mathrm{m}$)}, ylabel={اثر ۱۰ گرم در مرکز ($\mathrm{ppm}$)}]
+    \addplot[s2] table[col sep=comma, x=z, y=p] {data/ch27-iron.csv}; \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:0.6,0);
+    \draw[cInkB, densely dashed] (axis cs:0.293,-0.55) -- (axis cs:0.293,0.05); \node[font=\footnotesize, anchor=north] at (axis cs:0.35,-0.55) {$\theta=54.7^\circ$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

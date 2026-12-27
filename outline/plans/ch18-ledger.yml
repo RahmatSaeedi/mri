@@ -1,0 +1,10 @@
+- {id: A-360, chapter: 18, date: "2026-12-24", text: "Head for the g maps: ellipsoid with half axes 7.5 (left-right), 9 and 9 cm inside the ball of chapter 34; field of view 150 x 224 mm."}
+- {id: A-361, chapter: 18, date: "2026-12-24", text: "kappa = 65 at the centre of the head at 3 T, honest range 55 to 100: 32-channel measurement (178 to 438 in the cortex, 227 at 27 mm3) over 3.3, the ratio of the model between 2 cm depth and centre; thermal limit of the ball 101. The chosen plan needs 48."}
+- {id: A-362, chapter: 18, date: "2026-12-24", text: "The patient who moves after 180 s and the trust criterion (white-grey at least 5 sigma everywhere) belong to the story."}
+- {id: A-363, chapter: 18, date: "2026-12-24", text: "Calibration scan: 32 x 32 lines, TR 4 ms, 4.1 s."}
+- {id: A-364, chapter: 18, date: "2026-12-24", text: "Spot of 3 mm (4 pixels), 24.5 % below white matter, the lesion contrast of the MPRAGE of chapter 16."}
+- {id: A-365, chapter: 18, date: "2026-12-24", text: "Accelerated MPRAGE: 84 values of k, voxel 1 x 1 x 2 mm, field of view 168 mm left-right, R 2; refused first attempt 100 values of 1.5 mm for 150 mm."}
+- {id: A-366, chapter: 18, date: "2026-12-24", text: "Echo-planar series: 60 ms per slice, 33.3 ms of it the train of chapter 15; 60 slices; T1 1330 ms."}
+- {id: A-367, chapter: 18, date: "2026-12-24", text: "Channels compressed to 16 (images) and 8 (compressed sensing, ESPIRiT); g tables use all channels."}
+- {id: A-368, chapter: 18, date: "2026-12-24", text: "Compressed sensing: Haar wavelet, three levels, random shifts, threshold in units of the noise, random pattern with a full core."}
+- {id: A-369, chapter: 18, date: "2026-12-24", text: "One repetition without recorded data in MPRAGE (2.3 s) and in FLAIR (9 s) before the steady state; time zero is the start of the calibration."}

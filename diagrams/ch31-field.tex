@@ -1,0 +1,11 @@
+% Gradient over the flat top without pre-emphasis; current with it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=48mm, xmin=0, xmax=20, ymin=98, ymax=102, xlabel={زمان در بخش ثابت (میلی‌ثانیه)}, ylabel={درصد مقدار خواسته}, clip=true, legend style={at={(0.5,-0.38)}}]
+    \addplot[s3, solid] table[col sep=comma,x=t,y=missing] {data/ch31-field.csv}; \addlegendentry{گرادیان، بدون پیش‌تأکید}
+    \addplot[s1] table[col sep=comma,x=t,y=extra] {data/ch31-field.csv}; \addlegendentry{جریان، با پیش‌تأکید}
+    \addplot[sLimit, domain=0:20] {100}; \addlegendentry{مقدار خواسته}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

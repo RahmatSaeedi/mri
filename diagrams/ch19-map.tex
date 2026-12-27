@@ -1,0 +1,10 @@
+% Chapter 19 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=17mm] (a) at (44mm,0) {یک گام، یک پرونده\\{\footnotesize\color{cInkB}نوشتن شبیه‌ساز و توالی}};
+  \node[blkB, minimum width=40mm, minimum height=17mm] (b) at (0,0) {سه جای خطا\\{\footnotesize\color{cInkB}رابطه‌ها، گام، نشان دادن جسم}};
+  \node[blkD, minimum width=40mm, minimum height=17mm] (c) at (-44mm,0) {داوری\\{\footnotesize\color{cInkB}رابطه، پرونده، پیش‌بینی}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+example 1: bore radius 150 mm, 50 mT, fill 0.2665: ln = 0.1390, ro = 172.4 mm
+  length 540 mm at radius 161 mm: factor 0.971
+  magnet volume 3259 cm3, mass 24.4 kg
+example 2: 25 mm cube, moment 16.79 A m2; at 50 cm 26.9 uT on the axis; 0.5 mT
+    at 18.9 cm; force in contact 453 N (rule), 369 N (exact)
+yoke, no leakage: gap 30 cm, 50 mT: total magnet thickness 11.5 mm, poles of
+    70 cm: 33 kg
+yoke, no leakage: gap 29 cm, 55 mT: total magnet thickness 12.3 mm, poles of
+    70 cm: 36 kg
+largest energy product at Br 1.35 T: 363 kJ/m3
+solid cylinder ro/ri = 1.5: 0.55 T; ro/ri = 2: 0.94 T

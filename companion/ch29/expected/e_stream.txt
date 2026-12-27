@@ -1,0 +1,3 @@
+stream function between the rings, A, from the end of the coil: 10112 10189
+    10439 10681 10461 9486 7897 6081 4387 2998 1951 1204 685 320
+ampere-turns of one half 11249, sum 10112; steps of 1200 A: 8.9

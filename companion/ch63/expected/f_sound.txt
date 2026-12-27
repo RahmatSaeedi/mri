@@ -1,0 +1,16 @@
+level at the ear 115 with protection 0; time for the dose of 85 dB(A) in 8 h:
+    0.5 min
+level at the ear 99 with protection 16; time for the dose of 85 dB(A) in 8 h:
+    19.1 min
+level at the ear 95 with protection 20; time for the dose of 85 dB(A) in 8 h:
+    48.0 min
+level at the ear 90 with protection 25; time for the dose of 85 dB(A) in 8 h:
+    151.8 min
+level at the ear 85 with protection 30; time for the dose of 85 dB(A) in 8 h:
+    480.0 min
+99 dB(A): 8 h dose of 85 after 19 min; intensity against 80: 79
+two protectors 25 and 20: sum would be 45; rule better + 5 = 30; ways: plug
+    and muff in series 45, way through the bone 40 dB, leak: together 38.8
+way beside: level 70 + 70 = 73.0; 3 dB = 2.00, 10 dB = 10 times
+30 dB lost by one badly placed plug: 25 to 10 dB: level 90 to 105, intensity
+    32 times

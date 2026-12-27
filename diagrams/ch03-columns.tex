@@ -1,0 +1,24 @@
+% The answer as a sum of columns, for coils close together and far apart.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\p/\q/\t/\k in {30/3.6/3.24/{سیم‌پیچ‌ها کنار هم}/a, -36/3.6/0.72/{سیم‌پیچ‌ها در دو طرف}/b} {
+    \begin{scope}[xshift=\s mm, x=3.6mm, y=3.6mm]
+      \draw[-{Stealth[length=2mm]}, cRule] (0,0) -- (11.5,0) node[below, text=cInkB] {$b_1$};
+      \draw[-{Stealth[length=2mm]}, cRule] (0,0) -- (0,11) node[left, text=cInkB] {$b_2$};
+      \node at (5.5,-3.2) {\t};
+    \end{scope}}
+  \begin{scope}[xshift=30mm, x=3.6mm, y=3.6mm]
+    \fill[c4!14] (0,0) -- (6,5.4) -- (9.6,9.4) -- (3.6,4) -- cycle;
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.4pt] (0,0) -- (6,5.4) node[midway, below right, text=cInk] {$6\,\mathbf a_1$};
+    \draw[-{Stealth[length=2.6mm]}, c2, line width=1.4pt] (6,5.4) -- (9.6,9.4) node[midway, below right, text=cInk] {$4\,\mathbf a_2$};
+    \fill[cInk] (9.6,9.4) circle (0.8mm) node[above left] {$\mathbf b$};
+  \end{scope}
+  \begin{scope}[xshift=-36mm, x=3.6mm, y=3.6mm]
+    \fill[c4!14] (0,0) -- (6,1.2) -- (6.8,5.2) -- (0.8,4) -- cycle;
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.4pt] (0,0) -- (6,1.2) node[midway, above, text=cInk] {$6\,\mathbf a_1$};
+    \draw[-{Stealth[length=2.6mm]}, c2, line width=1.4pt] (6,1.2) -- (6.8,5.2) node[midway, right, text=cInk] {$4\,\mathbf a_2$};
+    \fill[cInk] (6.8,5.2) circle (0.8mm) node[above] {$\mathbf b$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

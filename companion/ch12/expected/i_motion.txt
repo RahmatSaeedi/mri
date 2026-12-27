@@ -1,0 +1,18 @@
+field of the partner 0.385 mT; gamma B = 1.031e+05 rad/s; frozen: 1 rad after
+    9.7 us
+step angle 2.23e-07 rad; 1 rad after 44 s
+pair of one molecule, tau 2.16 ps: 1/T1 = 0.1378, 1/T2 = 0.1378 1/s; T1 7.26
+    s; at 3 T 1/T1 0.1378
+measured, 298 K: 0.280 1/s, about one half from the partner in the molecule
+minimum of T1 at w0 tau = 0.6158: 50 mT 46.0 ns, 1.5 T 1.53 ns, 3 T 0.767 ns
+  T1 there: 50 mT 0.74 ms, 3 T 44.1 ms; T1/T2 1.603
+tau        T1, T2 at 50 mT (s)        T1, T2 at 3 T (s)
+1e-12  1.567e+01  1.567e+01  1.567e+01  1.567e+01
+1e-10  1.567e-01  1.567e-01  1.601e-01  1.580e-01
+1e-09  1.568e-02  1.568e-02  4.538e-02  2.374e-02
+1e-08  1.662e-03  1.603e-03  2.548e-01  5.082e-03
+1e-07  9.231e-04  3.111e-04  2.524e+00  5.223e-04
+1e-06  7.035e-03  5.171e-05  2.524e+01  5.224e-05
+activation energy from T1 of water 0 and 25 C (1.59, 3.37 s): 20.3 kJ/mol;
+    predicted at 35 C 4.40 s (4.30 measured)
+old exercise: tau0 = 1 ps, Ea = 18 kJ/mol gives tau(310 K) = 1079 ps

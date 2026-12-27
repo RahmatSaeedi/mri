@@ -1,0 +1,107 @@
+{
+  "train_second_echo_healthy": {
+    "value": 0.871,
+    "unit": "",
+    "note": "slice 10 mm from the centre, share of a full 5 mm slice, Bloch equation, T1 0.25 s, T2 0.2 s",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_second_echo_wrong_origin": {
+    "value": 0.552,
+    "unit": "",
+    "note": "slice 10 mm from the centre, share of a full 5 mm slice, Bloch equation, T1 0.25 s, T2 0.2 s",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_first_echo_healthy": {
+    "value": 0.784,
+    "unit": "",
+    "note": "slice 10 mm from the centre, share of a full 5 mm slice, Bloch equation, T1 0.25 s, T2 0.2 s",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_first_echo_wrong_origin": {
+    "value": 0.784,
+    "unit": "",
+    "note": "slice 10 mm from the centre, share of a full 5 mm slice, Bloch equation, T1 0.25 s, T2 0.2 s",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_image_wrong_origin": {
+    "value": {
+      "0": [
+        1.0,
+        0.018
+      ],
+      "5": [
+        0.516,
+        0.056
+      ],
+      "10": [
+        0.529,
+        0.053
+      ],
+      "15": [
+        0.997,
+        0.018
+      ],
+      "20": [
+        0.493,
+        0.057
+      ]
+    },
+    "unit": "",
+    "note": "brightness inside and outside the object over the healthy inside, for each slice position in mm",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "teaching_interpreter_receive_delay": {
+    "value": 71.0,
+    "unit": "us",
+    "note": "coil and filters for a dwell of 20 us: 71.0; the filters of chapter 36 (dwell 50 us) give 167",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_shortest_repetition": {
+    "value": 433,
+    "unit": "ms",
+    "note": "one shot of train.seq repeated, 3.1 A effective on the bore axis; Pulseq 1.5 file read by the teaching interpreter of the chapter; calculated, no console",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "train_table_rows": {
+    "value": 7190,
+    "unit": "row",
+    "note": "one shot of train.seq, one pulse number each 5 us; Pulseq 1.5 file read by the teaching interpreter of the chapter; calculated, no console",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "readout_number": {
+    "value": 16427,
+    "unit": "",
+    "note": "390625 Hz/m on the read axis, 1.22 mT/m per ampere, 32767 = 15 A; Pulseq 1.5 file read by the teaching interpreter of the chapter; calculated, no console",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  },
+  "record_limits": {
+    "value": {
+      "size": 0.02,
+      "time_us": 1.0,
+      "angle_rad": 0.1
+    },
+    "unit": "",
+    "note": "largest allowed difference between a recorded output and the wish of the file; own choice, the angle from chapter 38",
+    "tag": "computed",
+    "source": "companion/ch42",
+    "retrieved": "2026-12-24"
+  }
+}

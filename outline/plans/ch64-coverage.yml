@@ -1,0 +1,10 @@
+- {id: ch64-b1, kind: bullet, text: "Address high-voltage gradient/RF and mains hazards, grounding/bonding, insulation, fault protection.", sections: [sec-ch64-a-body, sec-ch64-b-loop, sec-ch64-c-residual, sec-ch64-d-direct, sec-ch64-e-leakage, sec-ch64-f-stored, sec-ch64-h-answer]}
+- {id: ch64-b2, kind: bullet, text: "Cover lockout/tagout, EMC/EMI, fire and thermal safety.", sections: [sec-ch64-g-isolate, sec-ch64-i-emc, sec-ch64-j-fire]}
+- {id: ch64-x1, kind: audit, text: "Old chapter: body model, thresholds, duration, frequency", sections: [sec-ch64-a-body, sec-ch64-data]}
+- {id: ch64-x2, kind: audit, text: "Old chapter: earth, touch voltage, loop, breaker, conductor size", sections: [sec-ch64-b-loop, sec-ch64-derivations]}
+- {id: ch64-x3, kind: audit, text: "Old chapter: residual-current device, types, blinding, isolated supply with monitor", sections: [sec-ch64-c-residual, sec-ch64-d-direct]}
+- {id: ch64-x4, kind: audit, text: "Old chapter: classes, B BF CF, means of protection, leakage, Y capacitor, microshock", sections: [sec-ch64-e-leakage, sec-ch64-h-answer]}
+- {id: ch64-x5, kind: audit, text: "Old chapter: bank, bleeder, active discharge", sections: [sec-ch64-f-stored, sec-ch64-derivations]}
+- {id: ch64-x6, kind: audit, text: "Old chapter: LOTO", sections: [sec-ch64-g-isolate]}
+- {id: ch64-x7, kind: audit, text: "Old chapter: EMC, common mode, single-point earth", sections: [sec-ch64-i-emc]}
+- {id: ch64-x8, kind: audit, text: "Old chapter: arc, fire, heating", sections: [sec-ch64-j-fire]}

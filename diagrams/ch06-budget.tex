@@ -1,0 +1,17 @@
+% Resistor as noise source, and the shares of the variance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=88mm, yshift=4mm]
+    \draw[cInk, line width=0.8pt] (0,0) to[R, l_={$R$}] (0,17mm) to[sV, l_={$v_n$}] (0,34mm) -- (15mm,34mm) (0,0) -- (15mm,0);
+    \fill (15mm,34mm) circle (0.8mm) (15mm,0) circle (0.8mm);
+  \end{scope}
+  \begin{scope}[yshift=12mm]
+    \fill[c1!25] (30.2mm,0) rectangle (65mm,12mm); \fill[c2!35] (25.8mm,0) rectangle (30.2mm,12mm); \fill[c5!25] (0,0) rectangle (25.8mm,12mm);
+    \draw[cInkB, line width=0.6pt] (0,0) rectangle (65mm,12mm) (30.2mm,0) -- (30.2mm,12mm) (25.8mm,0) -- (25.8mm,12mm);
+    \node at (47.6mm,6mm) {سیم‌پیچ: $53\%$}; \node at (12.9mm,6mm) {بیرون: $40\%$};
+    \draw[cInkB] (28mm,12mm) -- (28mm,17mm); \node[anchor=south] at (28mm,17mm) {تقویت‌کننده: $7\%$};
+    \draw[dimline] (0,-4mm) -- (65mm,-4mm); \node[anchor=north] at (32.5mm,-5mm) {واریانس کل: $17.4^2=303\ \mathrm{nV^2}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

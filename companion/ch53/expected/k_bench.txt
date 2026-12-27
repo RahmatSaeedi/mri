@@ -1,0 +1,12 @@
+two box beams 40x80x3 mm: I 1.117e+06 mm4, EI 76966 N m2, 3.69 kg/m
+magnet 75 kg over 0.54 m: sag 0.188 mm, f 38.5 Hz
+beams alone: f 222 Hz
+10 kg in the middle: 28 um, hand 27 um
+20 kg in the middle: 56 um, hand 53 um
+30 kg in the middle: 84 um, hand 80 um
+40 kg in the middle: 112 um, hand 106 um
+plywood 18 mm, 0.6 m wide, alone: EI 2931, sag with point load 5.2 mm, rule
+    6.9 Hz
+each end on 1 MN/m: sag 0.57 mm, f 21.2 Hz
+each end on 2 MN/m: sag 0.38 mm, f 26.3 Hz
+each end on 5 MN/m: sag 0.27 mm, f 31.9 Hz

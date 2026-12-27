@@ -1,0 +1,5 @@
+pixels called gel, slices 3 to 6 of one small gel
+true        17   51   51   17
+raw         14   51   52   13
+smooth       6   50   50    8
+trained     10   51   51   10

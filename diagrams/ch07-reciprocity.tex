@@ -1,0 +1,22 @@
+% The two exchanged experiments; the large loops are in series.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=70mm]
+  \foreach \x in {-13,13}{ \draw[c2, line width=1.5pt] (\x mm,0) ellipse (5mm and 18mm); \draw[-{Stealth[length=3mm]},c2,line width=1.5pt] (\x mm-5mm,-2mm) -- (\x mm-5mm,2.5mm); }
+  \draw[c2, line width=1.2pt] (-12.2mm,-17.8mm) -- (-12.2mm,-22mm) -- (12.2mm,-22mm) -- (12.2mm,-17.8mm);
+  \draw[c2, line width=1.2pt] (-13.8mm,-17.8mm) -- (-13.8mm,-30mm) -- (-4mm,-30mm) (4mm,-30mm) -- (13.8mm,-30mm) -- (13.8mm,-17.8mm);
+  \draw[c2, line width=1.2pt, fill=white] (0,-30mm) circle (4mm); \node at (0,-30mm) {$\sim$};
+  \draw[c4, line width=1.6pt] (0,0) ellipse (1.3mm and 3.2mm); \draw[c4, line width=1.1pt] (-0.4mm,-3.1mm) -- (-0.4mm,-10mm) (0.4mm,-3.1mm) -- (0.4mm,-10mm); \node at (0,-13mm) {$0.38\,\mathrm{mV}$};
+  \node[anchor=west] at (4.6mm,-33.5mm) {$10\,\mathrm{mA}$};
+  \node at (0,24mm) {آزمایش نخست}; \end{scope}
+  \begin{scope}
+  \foreach \x in {-13,13}{ \draw[c4, line width=1.5pt] (\x mm,0) ellipse (5mm and 18mm); \draw[-{Stealth[length=3mm]},c4,line width=1.5pt] (\x mm-5mm,-2mm) -- (\x mm-5mm,2.5mm); }
+  \draw[c4, line width=1.2pt] (-12.2mm,-17.8mm) -- (-12.2mm,-22mm) -- (12.2mm,-22mm) -- (12.2mm,-17.8mm);
+  \draw[c4, line width=1.2pt] (-13.8mm,-17.8mm) -- (-13.8mm,-30mm) -- (-4mm,-30mm) (4mm,-30mm) -- (13.8mm,-30mm) -- (13.8mm,-17.8mm);
+  \draw[c4, line width=1.2pt, fill=white] (0,-30mm) circle (4mm); \node at (0,-30mm) {$V$};
+  \draw[c2, line width=1.6pt] (0,0) ellipse (1.3mm and 3.2mm); \draw[c2, line width=1.1pt] (-0.4mm,-3.1mm) -- (-0.4mm,-10mm) (0.4mm,-3.1mm) -- (0.4mm,-10mm); \node at (0,-13mm) {$10\,\mathrm{mA}$};
+  \node[anchor=west] at (4.6mm,-33.5mm) {$0.38\,\mathrm{mV}$};
+  \node at (0,24mm) {آزمایش دوم}; \end{scope}
+\end{tikzpicture}}
+\end{document}

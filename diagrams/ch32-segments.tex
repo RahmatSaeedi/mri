@@ -1,0 +1,11 @@
+% Voltage of the conductor against its middle, along the loop, with one and with four capacitors.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=50mm, xmin=0, xmax=360, ymin=-34, ymax=34, xtick={0,90,180,270,360}, ytick={-28,-7,0,7,28}, xlabel={مکان روی محیط حلقه (درجه)}, ylabel={ولتاژ ($\mathrm V$)}]
+    \addplot[s2] coordinates {(0,-28.35) (360,28.35)};
+    \addplot[s1] coordinates {(0,-7.1) (90,7.1) (90,-7.1) (180,7.1) (180,-7.1) (270,7.1) (270,-7.1) (360,7.1)};
+    \node[anchor=east] at (axis cs:300,23) {یک خازن}; \node[anchor=south] at (axis cs:40,8) {چهار خازن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

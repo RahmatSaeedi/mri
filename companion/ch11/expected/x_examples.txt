@@ -1,0 +1,20 @@
+3 T, B1 = 5 uT: f1 = 212.9 Hz; 90 deg in 1.174 ms; turns 150000; B0/B1 =
+    600000
+  fat 434 Hz off: ratio 2.040, Mxy 0.777, Mz +0.630
+fluorine at 50 mT: 2.0031 MHz, 125.7 kHz below the proton; 90 deg with 20 uT:
+    312.0 us
+ball at 50 mT cooled to 274 K: signal x 1.069
+tube r = 5 mm: volume x 1/8, one turn x 0.25
+1: 0.1 T: 4.258 MHz
+3: P ratio 7 T / 64 mT = 109; P = 2.307e-05, 2.109e-07
+4: 1.5 T: hf = 4.232e-26 J = 2.641e-07 eV; kT/hf = 1.01e+05; wavelength 4.69 m
+5: B1 23.5 uT: f1 1001 Hz; 30, 90, 180 deg: 83.3 249.9 499.7 us
+6: f1 500, offset 1000: theta 26.57, f_eff 1118; Mz 0.614, Mxy 0.790; best
+    0.80
+7: tanh error x^2/3 with x = 9.887e-06: 3.3e-11
+8: opposed 1.5 T 2.30 ms, 3 T 1.15 ms
+9: nuclear susceptibility 3 T 310 K: 3.88e-09; 9.0e-6 / chi = 2320
+10: 1.5 T, 1 ms: B1 = 5.87 uT; 0.5 ms: power x 4, energy x 2
+11: 31P at 3 T: 51.71 MHz; 90 deg with 5 uT 2.90 ms
+12: 0.7 of 1000 Hz, exp term 0.01: rate 6.598e+06 rad/s^2; 10 kHz in 9.5 ms;
+    simulated Mz -0.999

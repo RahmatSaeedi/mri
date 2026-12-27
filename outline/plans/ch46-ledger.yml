@@ -1,0 +1,6 @@
+- {id: A-926, chapter: 46, date: "2026-12-24", text: "Simulated orange of Hadi: peel disc radius 42 mm (0.55), ten segments 4 to 36 mm (1), membranes 1.6 mm (0.55), spot 5 mm, 21 mm from the centre, segment 4 (0.87)."}
+- {id: A-927, chapter: 46, date: "2026-12-24", text: "24 of 101 full spokes, 127 samples each, 1 s per spoke, noise per sample as in chapter 44; no decay, no field or trajectory error."}
+- {id: A-928, chapter: 46, date: "2026-12-24", text: "Story file: of 40 noise draws the one nearest to the means of the spot depth in pictures A and B of 400 other draws (seed 26: 0.077 and 0.026); rule written before looking; stated in the data section."}
+- {id: A-923, chapter: 46, date: "2026-12-24", text: "Maryam's own orange in the lesson on the weight: same drawing, spot 0.20 deep in segment 9."}
+- {id: A-924, chapter: 46, date: "2026-12-24", text: "Detection limit: 95 % of the deepest places in 400 pictures of a spotless object; the object is picture B of the story file with the circle erased (mean of its surroundings)."}
+- {id: A-925, chapter: 46, date: "2026-12-24", text: "Series: 32 echo times 10 to 320 ms, 8 spokes each at the golden angle, T2 of the segments 80 to 125 ms, peel 40 ms."}

@@ -1,0 +1,7 @@
+gammabar 42.577 MHz/T
+1 mT/m at 20 mm: 851.5 Hz
+1 mT/m for 0.200 ms: k =   8.52 /m, turns at 20 mm 0.1703, sum +0.960
+1 mT/m for 0.294 ms: k =  12.52 /m, turns at 20 mm 0.2504, sum -0.004
+1 mT/m for 0.587 ms: k =  24.99 /m, turns at 20 mm 0.4999, sum -2.000
+1 mT/m for 1.174 ms: k =  49.99 /m, turns at 20 mm 0.9997, sum +2.000
+10 mT/m: speed 425.77 /m per ms, 10 us -> 4.258 /m

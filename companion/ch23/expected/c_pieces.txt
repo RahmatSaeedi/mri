@@ -1,0 +1,7 @@
+length of single coils (km): 3.46, 5.26, 15.54, 13.74
+longest piece (km)  pieces  joints  mean limit per joint (nOhm)
+  3.0   30   31  0.081
+  5.3   16   17  0.147
+  8.0   12   13  0.192
+ 16.0    8    9  0.278
+drift with 2.5 nOhm: 0.102 ppm/h

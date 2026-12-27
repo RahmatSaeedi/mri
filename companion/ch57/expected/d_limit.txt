@@ -1,0 +1,11 @@
+relative doubt of an s.d. from 400 pixels 3.54 %, from 100 images 7.11 %
+80 (1 + 2 x 0.035) = 85.66; for 100 images 91.37
+true SNR   accepted at 80 (%)   accepted at 86 (%)
+    70              0.0                0.0
+    76              6.9                0.0
+    80             50.0                1.7
+    84             91.1               25.1
+    86             97.6               50.0
+    90             99.9               89.5
+    95            100.0               99.6
+   100            100.0              100.0

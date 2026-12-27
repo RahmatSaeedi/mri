@@ -1,0 +1,29 @@
+ppm of the mean field, 20 cm sphere, polar axis x (bore); y up, z along B0
+
+field                         design         example  example_uncorr
+peak to peak                     282            3311            8897
+x                                  0             357             357
+y                                  0             107             107
+z                                  0            -292            -292
+x2-(y2+z2)/2                      -2             136             107
+z2-y2                             12             874            3971
+xy                                 0            -108            -108
+xz                                -0             662             662
+yz                                 0              -5              -5
+left after order 1               282            2922            8623
+left after order 2               277            1423            1412
+left after order 3               277            1199            1188
+left after order 4               282             803             793
+left after order 6               275             476             476
+left after order 8               272             340             341
+left after order 10              321             347             347
+
+linear terms as gradients (mT/m): x +0.178, y +0.054, z -0.146
+surface map continued to the 515 points inside, order <=  4: largest error 366
+    ppm
+surface map continued to the 515 points inside, order <=  8: largest error 175
+    ppm
+surface map continued to the 515 points inside, order <= 12: largest error 114
+    ppm
+peak to peak of the points inside radius 50 mm: 665 ppm
+peak to peak of the points inside radius 80 mm: 1522 ppm

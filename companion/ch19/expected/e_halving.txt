@@ -1,0 +1,20 @@
+RF step 20 us: C/W with 1 spin 0.78036, with 2 spins 0.10812
+RF step 10 us: C/W with 1 spin 0.78032, with 2 spins 0.10811
+RF step 5 us: C/W with 1 spin 0.78030, with 2 spins 0.10811
+shaped pulse,    8 steps of  235.0 us: largest error of Mxy 1.83e-01; change
+    by the last halving
+shaped pulse,   16 steps of  117.5 us: largest error of Mxy 1.48e-02; change
+    by the last halving 1.84e-01
+shaped pulse,   32 steps of   58.8 us: largest error of Mxy 3.80e-03; change
+    by the last halving 1.10e-02
+shaped pulse,   64 steps of   29.4 us: largest error of Mxy 9.87e-04; change
+    by the last halving 2.81e-03
+shaped pulse,  128 steps of   14.7 us: largest error of Mxy 2.67e-04; change
+    by the last halving 7.22e-04
+shaped pulse,  256 steps of    7.3 us: largest error of Mxy 7.68e-05; change
+    by the last halving 1.90e-04
+180 pulse, 500 Hz off, 1 steps: distance from the exact answer 2.49e-03
+180 pulse, 500 Hz off, 2 steps: distance from the exact answer 1.73e-03
+180 pulse, 500 Hz off, 4 steps: distance from the exact answer 8.02e-04
+180 pulse, 500 Hz off, 8 steps: distance from the exact answer 3.94e-04
+180 pulse, 500 Hz off, 60 steps: distance from the exact answer 5.19e-05

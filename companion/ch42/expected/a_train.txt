@@ -1,0 +1,96 @@
+centre of the 90 pulse 1280 us, echoes at [10000, 20000, 30000, 40000, 50000,
+    60000, 70000, 80000] us after it
+slice  0 mm, pulse e: offset     0.00 Hz, start to centre 940 us = 0.0000
+    turns; phase in the file    1.5708 rad, at the centre   90.00 degree
+slice  0 mm, pulse r: offset     0.00 Hz, start to centre 1500 us = 0.0000
+    turns; phase in the file    0.0000 rad, at the centre    0.00 degree
+   image, one echo for each excitation, center over file: inside 1.000,
+    outside 0.011
+   file                     size 0.78 0.87 0.80 0.77 0.73 0.69 0.67 0.63
+                            deg     0    0   -0   -0    2   -0   -9   -1
+   start                    size 0.78 0.87 0.80 0.77 0.73 0.69 0.67 0.63
+                            deg     0    0   -0   -0    2   -0   -9   -1
+   center                   size 0.78 0.87 0.80 0.77 0.73 0.69 0.67 0.63
+                            deg     0    0   -0   -0    2   -0   -9   -1
+   first echo only, file    size 0.78
+                            deg     0
+   first echo only, center  size 0.78
+                            deg     0
+   image file               brightness inside 1.00, outside 0.018
+   image center             brightness inside 1.00, outside 0.018
+slice  5 mm, pulse e: offset  2127.66 Hz, start to centre 940 us = 2.0000
+    turns; phase in the file  -10.9956 rad, at the centre   90.00 degree
+slice  5 mm, pulse r: offset   888.89 Hz, start to centre 1500 us = 1.3333
+    turns; phase in the file   -8.3776 rad, at the centre    0.00 degree
+   image, one echo for each excitation, center over file: inside 1.000,
+    outside 0.011
+   file                     size 0.78 0.87 0.80 0.77 0.72 0.69 0.67 0.63
+                            deg     0   -0    0   -0   -1    0    7    1
+   start                    size 0.78 0.87 0.80 0.77 0.72 0.69 0.67 0.63
+                            deg     0   -0    0   -0   -1    0    7    1
+   center                   size 0.78 0.54 0.43 0.40 0.38 0.35 0.32 0.31
+                            deg   120   23   84   42   77   48   56   50
+   first echo only, file    size 0.78
+                            deg     0
+   first echo only, center  size 0.78
+                            deg   120
+   image file               brightness inside 1.00, outside 0.018
+   image center             brightness inside 0.52, outside 0.056
+slice 10 mm, pulse e: offset  4255.32 Hz, start to centre 940 us = 4.0000
+    turns; phase in the file  -23.5619 rad, at the centre   90.00 degree
+slice 10 mm, pulse r: offset  1777.78 Hz, start to centre 1500 us = 2.6667
+    turns; phase in the file  -16.7552 rad, at the centre   -0.00 degree
+   image, one echo for each excitation, center over file: inside 1.000,
+    outside 0.011
+   file                     size 0.78 0.87 0.80 0.77 0.73 0.69 0.65 0.63
+                            deg     1   -0    0   -0    1   -0   -2   -0
+   start                    size 0.78 0.87 0.80 0.77 0.73 0.69 0.65 0.63
+                            deg     1   -0    0   -0    1   -0   -2   -0
+   center                   size 0.78 0.55 0.44 0.41 0.38 0.36 0.35 0.33
+                            deg  -119  -24  -83  -43  -75  -49  -65  -51
+   first echo only, file    size 0.78
+                            deg     1
+   first echo only, center  size 0.78
+                            deg  -119
+   image file               brightness inside 1.00, outside 0.017
+   image center             brightness inside 0.53, outside 0.053
+slice 15 mm, pulse e: offset  6382.98 Hz, start to centre 940 us = 6.0000
+    turns; phase in the file  -36.1283 rad, at the centre   90.00 degree
+slice 15 mm, pulse r: offset  2666.67 Hz, start to centre 1500 us = 4.0000
+    turns; phase in the file  -25.1327 rad, at the centre    0.00 degree
+   image, one echo for each excitation, center over file: inside 1.000,
+    outside 0.011
+   file                     size 0.78 0.87 0.80 0.77 0.72 0.69 0.67 0.63
+                            deg     1   -1    0   -0    1   -0   -3   -0
+   start                    size 0.78 0.87 0.80 0.77 0.72 0.69 0.67 0.63
+                            deg     1   -1    0   -0    1   -0   -3   -1
+   center                   size 0.78 0.87 0.80 0.77 0.72 0.69 0.67 0.63
+                            deg     1   -1    0   -0    1   -0   -3   -1
+   first echo only, file    size 0.78
+                            deg     1
+   first echo only, center  size 0.78
+                            deg     1
+   image file               brightness inside 1.00, outside 0.018
+   image center             brightness inside 1.00, outside 0.018
+slice 20 mm, pulse e: offset  8510.64 Hz, start to centre 940 us = 8.0000
+    turns; phase in the file  -48.6947 rad, at the centre   90.00 degree
+slice 20 mm, pulse r: offset  3555.56 Hz, start to centre 1500 us = 5.3333
+    turns; phase in the file  -33.5103 rad, at the centre    0.00 degree
+   image, one echo for each excitation, center over file: inside 1.000,
+    outside 0.011
+   file                     size 0.78 0.87 0.80 0.77 0.73 0.69 0.66 0.63
+                            deg     2   -1    1   -0   -1   -0    8    1
+   start                    size 0.78 0.87 0.80 0.77 0.73 0.69 0.66 0.63
+                            deg     2   -1    1   -0   -1   -0    8    1
+   center                   size 0.78 0.53 0.41 0.38 0.36 0.34 0.32 0.30
+                            deg   122   21   85   41   78   47   54   49
+   first echo only, file    size 0.78
+                            deg     2
+   first echo only, center  size 0.78
+                            deg   122
+   image file               brightness inside 1.00, outside 0.017
+   image center             brightness inside 0.49, outside 0.057
+10 mm, author's phase taken out, count from the start: size 0.78 0.54 0.42
+    0.39 0.36 0.34 0.34 0.31
+10 mm, author's phase taken out, count from the centre: size 0.78 0.87 0.80
+    0.77 0.73 0.69 0.65 0.63

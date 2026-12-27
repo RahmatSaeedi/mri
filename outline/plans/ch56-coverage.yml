@@ -1,0 +1,8 @@
+- {id: ch56-b1, kind: bullet, text: "Establish a QMS: design history/device master record and process validation.", sections: [sec-ch56-c-sheet, sec-ch56-d-proof, sec-ch56-j-standard]}
+- {id: ch56-b2, kind: bullet, text: "Set up supplier control and document control.", sections: [sec-ch56-c-sheet, sec-ch56-h-change]}
+- {id: ch56-x1, kind: audit, text: "Old chapter: sampling and rule of three", sections: [sec-ch56-e-zero]}
+- {id: ch56-x2, kind: audit, text: "Old chapter: process capability", sections: [sec-ch56-f-capability]}
+- {id: ch56-x3, kind: audit, text: "Old chapter: corrective action and root cause", sections: [sec-ch56-g-cause]}
+- {id: ch56-x4, kind: audit, text: "Old chapter: clauses of the standard, QMSR", sections: [sec-ch56-j-standard]}
+- {id: ch56-x5, kind: audit, text: "Traceability and field action", sections: [sec-ch56-b-chain, sec-ch56-i-answer]}
+- {id: ch56-x6, kind: audit, text: "Design studio of volume 7", sections: [sec-ch56-s-studio]}

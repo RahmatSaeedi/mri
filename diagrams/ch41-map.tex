@@ -1,0 +1,12 @@
+% Chapter 41: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {پیش از شروع\\{\footnotesize\color{cInkB}ساختن جدول، حدها،}\\{\footnotesize\color{cInkB}آزمون کامپایلر}};
+  \node[blkC, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {هنگام اسکن\\{\footnotesize\color{cInkB}مهلت و بافر،}\\{\footnotesize\color{cInkB}واکنش به حرکت}};
+  \node[blkWarn, minimum width=40mm, minimum height=20mm] (c) at (0,0) {وضع برنامه\\{\footnotesize\color{cInkB}عدد کالیبراسیون، ترتیب،}\\{\footnotesize\color{cInkB}حالت‌ها و رویدادها}};
+  \node[blk, minimum width=128mm] (d) at (44mm,-21mm) {چرا تصویر تیره شد و چرا خطایی گزارش نشد؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

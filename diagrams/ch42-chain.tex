@@ -1,0 +1,14 @@
+% Chapter 42: one gradient by hand
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\v/\l in {0/{$390\,625\ \mathrm{Hz/m}$}/{پرونده}, 1/{$9.1745\ \mathrm{mT/m}$}/{شدت گرادیان}, 2/{$7.5200\ \mathrm{A}$}/{جریان}, 3/{$16\,427$}/{عدد صحیح}}
+    {\node[blkC, minimum width=31mm, minimum height=15mm] (g\x) at ({(3-\x)*47mm},0) {{\footnotesize\color{cInkB}\l}\\\v};}
+  \foreach \a/\b in {0/1, 1/2, 2/3} \draw[flow] (g\a.west) -- (g\b.east);
+  \node[note] at (117.5mm,11.5mm) {$\bar\gamma=42.577$}; \node[note] at (70.5mm,11.5mm) {بازده سیم‌پیچ: $1.22$}; \node[note] at (23.5mm,11.5mm) {کنسول: ۱۵ آمپر};
+  \foreach \x/\v/\l in {0/{$10\,330\ \mathrm{\mu s}$}/{آغاز در پرونده}, 1/{$10\,310\ \mathrm{\mu s}$}/{آغاز فرمان}, 2/{$10\,330\ \mathrm{\mu s}$}/{از نخستین فرمان}, 3/{$1\,291\,250$}/{گام ساعت}}
+    {\node[blkA, minimum width=31mm, minimum height=15mm] (t\x) at ({(3-\x)*47mm},-32mm) {{\footnotesize\color{cInkB}\l}\\\v};}
+  \foreach \a/\b in {0/1, 1/2, 2/3} \draw[flow] (t\a.west) -- (t\b.east);
+  \node[note] at (117.5mm,-20.5mm) {تأخیر: $-20$}; \node[note] at (70.5mm,-20.5mm) {صفر جدول: $+20$}; \node[note] at (23.5mm,-20.5mm) {هر گام ۸ نانوثانیه};
+\end{tikzpicture}}
+\end{document}

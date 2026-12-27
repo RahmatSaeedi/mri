@@ -1,0 +1,47 @@
+block 5 starts at 10330 us; readout 390625 Hz/m = 9.1745 mT/m = 7.5200 A =
+    16427.28 -> 16427
+   ramp 310 us = 31 steps; first three numbers [265, 795, 1325], last 16162
+   slew 29.60 T/m/s; one unit of the converter 0.458 mA = 23.78 Hz/m
+   first command 10310.0 us on the clock of the file, first command of all
+    -20: tick 1291250
+   back: 390618.3 Hz/m, difference -6.7; k over the readout 499.991 1/m
+90 pulse: peak 525.241 Hz = 12.336 uT = number 12336; 180: 15.461 uT
+--- clock: 125 MHz and 122.88 MHz
+125.0 MHz: 10 us = 1250.00 ticks; instants: largest error 0.00 ns; waits:
+    after 100 steps 0.0 ns too late, after 80 ms 0.00 us, after 1 s 0.0 us
+122.88 MHz: 10 us = 1228.80 ticks; instants: largest error 3.26 ns; waits:
+    after 100 steps 162.8 ns too late, after 80 ms 13.02 us, after 1 s 162.8
+    us
+pulse steps of 1 us as 123 ticks: 3000 steps last 3002.930 us; gradient steps
+    1229 ticks: 300 steps last 3000.488 us
+half a gradient step 5 us at 10 kHz: 18 degree
+--- receiver
+dwell 50.0 us: reductions 625 and 5, one number each 25 us, filter delay
+    159.984 us, with the coil 167.0
+dwell 20.0 us: reductions 250 and 5, one number each 10 us, filter delay
+    63.984 us, with the coil 71.0
+dwell 10.0 us: reductions 125 and 5, one number each 5 us, filter delay 31.984
+    us, with the coil 39.0
+   sample 0: 10650 us, -630 us from the echo, k = -246.094 1/m
+   sample 31: 11270 us, -10 us from the echo, k = -3.906 1/m
+   sample 32: 11290 us, 10 us from the echo, k = 3.906 1/m
+   sample 63: 11910 us, 630 us from the echo, k = 246.094 1/m
+label with the delay of the slower filter: 96.0 us = 4.80 samples
+--- limits
+rows of one shot 7190 of 8192; with a pulse number each 1 us 27876
+repetition 1000 ms: effective current on the bore axis 2.04 A; none of these
+    limits broken
+repetition 500 ms: effective current on the bore axis 2.88 A; none of these
+    limits broken
+repetition 440 ms: effective current on the bore axis 3.08 A; none of these
+    limits broken
+repetition 430 ms: effective current on the bore axis 3.11 A; ['slice: heat of
+    the amplifier']
+repetition 300 ms: effective current on the bore axis 3.72 A; ['slice: heat of
+    the amplifier']
+shortest repetition for 3.1 A: 433 ms
+largest current 14.08 A
+--- calibration of object 1 with object 2 in the coil: 80 and 160 degree
+    instead of 90 and 180
+delay from one simulated record (true 20): 20.21 us; forty records: mean
+    20.04, usual scatter 0.27

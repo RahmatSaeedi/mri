@@ -1,0 +1,3 @@
+edges [50, 53, 200, 350, 700, 850]; starts [83, 233, 383, 733, 883]; edge to
+    start [33, 33, 33, 33, 33] ticks for delay 30
+lost flag from tick [653] to [703]

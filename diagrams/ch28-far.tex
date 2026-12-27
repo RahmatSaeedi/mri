@@ -1,0 +1,14 @@
+% Error made by the outer boundary, same cells in the middle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmode=log, ymode=log, xmin=1.4, xmax=12, ymin=0.0005, ymax=10000, xtick={1.5,2,3,5,7,10}, xticklabels={1.5,2,3,5,7,10}, xlabel={فاصله مرز از مرکز ($\mathrm m$)}, ylabel={خطای ناشی از مرز ($\mathrm{ppm}$)}]
+    \addplot[s1, mark=*, mark options={solid, scale=.8}, restrict x to domain=0.3:2.4] table[col sep=comma, x=far, y=mean] {data/ch28-far.csv};
+    \addplot[s3, mark=square*, mark options={solid, scale=.8}, restrict x to domain=0.3:2.4] table[col sep=comma, x=far, y=shape] {data/ch28-far.csv};
+    \addplot[s5, domain=1.4:12] {10};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:3.1,190) {میدان میانگین};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:3.8,0.4) {انحراف قله‌به‌قله};
+    \node[font=\footnotesize, anchor=north west] at (axis cs:1.42,9) {۱۰ ppm};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

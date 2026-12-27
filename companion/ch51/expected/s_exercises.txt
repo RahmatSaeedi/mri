@@ -1,0 +1,20 @@
+chain of four, limits [0.1, 0.15, 0.05, 0.2]: worst 0.50, r.s.s. 0.274 mm;
+    without the largest halved 0.212, smallest halved 0.270
+lever: errors 0.1 and 0.1 mm at bearings 100 mm apart, point 300 mm further:
+    0.50 mm random, 0.10 mm common, 0.70 mm opposite
+aluminium plate 400 mm, 15 K: 0.136 mm
+cutter diameter 4 mm: corner offset 0.59 mm
+printer 2: k 0.9970, c +0.150; pocket 20.00 becomes 19.79; file 20.21; outside
+    100: file 100.15
+example 1: 25 holders within 0.5 mm, spread 0.02 (two sigma): common part at
+    most 0.012 mm; mean of ten holders uncertain by 0.0126 mm (two sigma), of
+    twelve 0.0115; all 25 in three columns of at most 9 (longest 198 mm), 0.03
+    mm each: 0.09 mm, 0.0036 mm per holder
+height 22.10 with the factor of the plane: 22.02 mm; bent holder 22.00 thick,
+    0.3 out of flat: envelope 22.30 mm
+example 2: groove 2.40 in the file 2.49; diameter 230 in the file 230.76;
+    without it 229.24, gradient per ampere +0.66 %
+example 3: 3126 cubes, caliper 115 good ones rejected, 41 bad ones accepted;
+    micrometer 4 and 3
+exercise 1: cube at 200 mm: 46.4 uT, 0.1 mm: 0.07 uT, 1.4 ppm
+exercise 2: four holders: -0.4: 1, -0.2: 4, +0.0: 6, +0.2: 4, +0.4: 1

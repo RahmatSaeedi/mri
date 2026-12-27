@@ -1,0 +1,35 @@
+TR 2000 TE 110 averages 4: L 0.3787 G 0.2721 difference/noise 2.83, relative
+    28 %, 544 s, fails; formula L 0.3787 G 0.2721
+TR 300 TE 12 averages 31: L 0.3407 G 0.4234 difference/noise 6.11, relative 20
+    %, 600 s, passes; formula L 0.3417 G 0.4235
+TR 200 TE 12 averages 46: L 0.2408 G 0.3148 difference/noise 6.67, relative 24
+    %, 592 s, passes; formula L 0.2446 G 0.3160
+TR 200 TE 12 averages 28: L 0.2408 G 0.3148 difference/noise 5.20, relative 24
+    %, 362 s, passes; formula L 0.2446 G 0.3160
+TR 200 TE 12 averages 26: L 0.2408 G 0.3148 difference/noise 5.01, relative 24
+    %, 336 s, passes; formula L 0.2446 G 0.3160
+signal over noise of one average for a signal of 1: 13.28
+best of all TR and TE in 600 s, lesion darker: difference/noise 6.47 at TR
+    190, TE 12, averages 49, difference 0.0696
+best of all TR and TE in 600 s, lesion brighter: difference/noise 3.09 at TR
+    1500, TE 118, averages 6, difference 0.0949
+lesion tube with T1 400: difference/noise 2.1, relative 7 %
+lesion tube with T1 450: difference/noise 4.5, relative 16 %
+lesion tube with T1 550: difference/noise 8.1, relative 28 %
+lesion tube with T1 600: difference/noise 9.6, relative 34 %
+lesion tube with water 0.8, formula, 46 averages: difference/noise 7.7,
+    relative 27 %
+lesion tube with water 0.85, formula, 46 averages: difference/noise 6.4,
+    relative 23 %
+lesion tube with water 0.9, formula, 46 averages: difference/noise 5.1,
+    relative 18 %
+lesion tube with water 0.95, formula, 46 averages: difference/noise 3.8,
+    relative 13 %
+lesion tube with water 1.0, formula, 46 averages: difference/noise 2.5,
+    relative 9 %
+formula: difference/noise with 28 averages 5.02, with 46 6.43
+smallest noise constant for a ratio of 5: 28 averages 0.578, 46 averages 0.451
+L at TR 200, TE 12: 1 spins 0.2914, 2 spins 0.2107, 5 spins 0.2527, 7 spins
+    0.2527, 11 spins 0.2527; phase step 117, 11 spins 0.2408; 1 spin 0.2449
+G at TR 200, TE 12: 1 spins 0.3412, 2 spins 0.2943, 5 spins 0.3185, 7 spins
+    0.3185, 11 spins 0.3185; phase step 117, 11 spins 0.3148; 1 spin 0.3165

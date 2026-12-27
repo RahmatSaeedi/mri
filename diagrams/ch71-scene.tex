@@ -1,0 +1,16 @@
+% Chapter 71: one line of the log and what the second laboratory did
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[blk, fill=white, minimum width=128mm, minimum height=13mm, font=\normalsize] (l) at (-64,24) {«نوفه زیاد. پیش‌تقویت‌کننده تعویض شد. درست شد.»};
+  \node[note, anchor=south] at (-64,31.5) {همه آنچه در دفتر ما نوشته شده بود};
+  \tikzset{st/.style={blk, minimum width=27mm, minimum height=16mm, font=\footnotesize}}
+  \node[st, draw=c5, fill=c5!7] (a) at (-14,0) {نوفه زیاد\\در بعضی تصویرها};
+  \node[st] (b) at (-47,0) {انتظار برای\\پیش‌تقویت‌کننده\\۱۴۴ ساعت};
+  \node[st, draw=c3, fill=c3!10] (c) at (-80,0) {تعویض؛\\یک تصویر خوب};
+  \node[st, draw=c5, fill=c5!7] (d) at (-113,0) {سه هفته بعد:\\همان خرابی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flowinfo] (-47,17.5)--(b.north);
+  \node[note] at (-64,-13) {آنچه آزمایشگاه دوم انجام داد};
+\end{tikzpicture}}
+\end{document}

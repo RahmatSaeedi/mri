@@ -1,0 +1,15 @@
+% Chapter 64: emc
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=10, xmax=1e8, ymin=0.01, ymax=1e7, width=112mm, height=66mm,
+    xlabel={بسامد ($\mathrm{Hz}$)}, ylabel={اندازه امپدانس ($\Omega$)},
+    xtick={10,1000,100000,10000000}, xticklabels={$10$,$10^3$,$10^5$,$10^7$}, ytick={0.01,1,100,10000,1000000}, yticklabels={$0.01$,$1$,$100$,$10^4$,$10^6$}]
+    \addplot[s1] table[col sep=comma, x=f, y=wire] {data/ch64-emc.csv};
+    \addplot[s2] table[col sep=comma, x=f, y=cap] {data/ch64-emc.csv};
+    \draw[sLimit] (axis cs:50,0.01) -- (axis cs:50,1e7); \node[font=\footnotesize, anchor=west] at (axis cs:55,20) {برق شهر};
+    \node[font=\footnotesize, anchor=west, fill=white, inner sep=1pt] at (axis cs:3000,2e5) {خازن فیلتر ۴٫۷ نانوفاراد};
+    \node[font=\footnotesize, anchor=west, fill=white, inner sep=1pt] at (axis cs:20000,0.06) {سیم زمین ۳ متری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

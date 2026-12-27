@@ -1,0 +1,16 @@
+% Stream function of the ring example cut into steps of 1200 A; wires at the crossings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=58mm, xmin=0, xmax=72, ymin=-1600, ymax=12000, xtick={0,10,...,70}, ytick={0,2400,4800,7200,9600}, xlabel={فاصله از صفحه میانی، $z$ ($\mathrm{cm}$)}, ylabel={تابع جریان $\psi$ ($\mathrm{A}$)}]
+    \addplot[s1] coordinates {(5,10189) (10,10439) (15,10681) (20,10461) (25,9486) (30,7897) (35,6081) (40,4387) (45,2998) (50,1951) (55,1204) (60,685) (65,320) (70,0)};
+    \addplot[only marks, mark=*, mark size=1.9pt, c3] coordinates {(5.2,10200) (21.3,10200) (26.5,9000) (30.3,7800) (33.6,6600) (37.0,5400) (40.7,4200) (45,3000) (51,1800) (60.9,600)};
+    \pgfplotsinvokeforeach{5.2,21.3,26.5,30.3,33.6,37.0,40.7,45,51,60.9}{\draw[cRule, line width=0.4pt] (axis cs:#1,-600) -- (axis cs:#1,300); \draw[c3, fill=c3] (axis cs:#1,-900) circle (1.1mm);}
+    \node[note, anchor=east] at (axis cs:71,9000) {نقطه سبز: وسط هر نوار ۱۲۰۰ آمپری};
+    \draw[c5, fill=c5] (axis cs:5.2,-900) circle (1.1mm);
+    \node[note] at (axis cs:13.2,-900) {حلقه‌های سیم};
+    \node[note, anchor=west] at (axis cs:0.6,8900) {قرمز: جهت مخالف};
+    \draw[flowinfo] (axis cs:4,8200) -- (axis cs:5.1,-100);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

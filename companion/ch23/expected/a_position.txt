@@ -1,0 +1,11 @@
+one end coil (main 3) out of place: ppm on the 45 cm sphere
+case   peak-to-peak   orders 0..4   rest without 1; 1-2; 1-4
+0.5 mm along the axis: 403   -321 -211 -56 5 11   85; 28; 10
+radius +0.5 mm: 157   156 -19 -64 -34 -9   142; 68; 2
+95 turns 10 um too thick: 354   -262 -177 -54 -3 5   77; 10; 6
+48 layers 10 um too thick: 77   71 -13 -31 -16 -4   67; 31; 1
+last turn 1.5 mm further: 558   -414 -279 -86 -5 8   122; 15; 10
+gradient of order 1: 2.81 mT/m
+outer layer 0.5 mm along the axis: 7.2 ppm; one turn 0.5 mm: 0.13 ppm; one
+    turn 0.04 mm: 0.010 ppm
+random +-10 um on 95 turns: 97 um; systematic 950 um

@@ -1,0 +1,429 @@
+{
+  "g_64_lr2_centre": {
+    "value": 1.006,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR2 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr2_max": {
+    "value": 1.012,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR2 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr2_mean": {
+    "value": 1.003,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR2 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr3_centre": {
+    "value": 1.189,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR3 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr3_max": {
+    "value": 1.245,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR3 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr3_mean": {
+    "value": 1.059,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR3 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr4_centre": {
+    "value": 1.784,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR4 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr4_max": {
+    "value": 1.995,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR4 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_lr4_mean": {
+    "value": 1.287,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern LR4 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap3_centre": {
+    "value": 1.012,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP3 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap3_max": {
+    "value": 1.021,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP3 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap3_mean": {
+    "value": 1.004,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP3 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap4_centre": {
+    "value": 1.104,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP4 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap4_max": {
+    "value": 1.17,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP4 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_ap4_mean": {
+    "value": 1.035,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern AP4 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_2x2_centre": {
+    "value": 1.006,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 2x2 (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_2x2_max": {
+    "value": 1.012,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 2x2 (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_2x2_mean": {
+    "value": 1.003,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 2x2 (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_3x3_shifted_centre": {
+    "value": 1.171,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 3x3 shifted (LR left-right, AP front-back), centre of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_3x3_shifted_max": {
+    "value": 1.237,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 3x3 shifted (LR left-right, AP front-back), max of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_3x3_shifted_mean": {
+    "value": 1.047,
+    "unit": "",
+    "note": "geometry factor, 64 loops round the ball of chapter 34, head 15 x 18 x 18 cm, field of view 150 x 224 mm, pattern 3x3 shifted (LR left-right, AP front-back), mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_32_centre_distance_75mm": {
+    "value": 1.034,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 32 loops, folded points 75 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_32_centre_distance_50mm": {
+    "value": 1.257,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 32 loops, folded points 50 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_32_centre_distance_37_5mm": {
+    "value": 2.914,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 32 loops, folded points 37.5 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_centre_distance_75mm": {
+    "value": 1.017,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 64 loops, folded points 75 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_centre_distance_50mm": {
+    "value": 1.21,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 64 loops, folded points 50 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_64_centre_distance_37_5mm": {
+    "value": 2.19,
+    "unit": "",
+    "note": "centre of the ball of 9 cm at 3 T, 64 loops, folded points 37.5 mm apart in one direction",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_32_mb3_mean": {
+    "value": 1.302,
+    "unit": "",
+    "note": "three slices 40 mm apart, no shift, 32 loops, mean of the head",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "g_32_mb3_shifted_mean": {
+    "value": 1.003,
+    "unit": "",
+    "note": "the same with shifts of a third of the field of view",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_calibration_time": {
+    "value": 4.1,
+    "unit": "s",
+    "note": "32 x 32 lines, TR 4 ms, assumed",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_scan_time": {
+    "value": 96.6,
+    "unit": "s",
+    "note": "1 x 1 x 2 mm, field of view 168 mm left-right, 84 values of k, every second one, 42 inversions; without the first idle repetition",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_factor": {
+    "value": 2,
+    "unit": "",
+    "note": "left-right",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_partitions": {
+    "value": 84,
+    "unit": "",
+    "note": "values of k left-right of the full image, voxel 2 mm",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_voxel": {
+    "value": 2.0,
+    "unit": "mm^3",
+    "note": "1 x 1 x 2 mm, the long side left-right",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_inversions": {
+    "value": 42,
+    "unit": "",
+    "note": "with R = 2",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_field_of_view_lr": {
+    "value": 0.168,
+    "unit": "m",
+    "note": "left-right; front-back as in chapter 16",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_readout_total": {
+    "value": 37.63,
+    "unit": "s",
+    "note": "time during which data are read, whole image",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_wg_centre": {
+    "value": 6.8,
+    "unit": "",
+    "note": "white-grey difference over noise at the centre of the head, 64 loops, kappa 65",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_mprage_lw_centre": {
+    "value": 6.02,
+    "unit": "",
+    "note": "lesion-white difference over noise, same place and kappa",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_snr_unit_needed": {
+    "value": 47.8,
+    "unit": "",
+    "note": "smallest kappa at the centre with which white-grey reaches 5 in the fast MPRAGE",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_first_two_time": {
+    "value": 145.7,
+    "unit": "s",
+    "note": "calibration, MPRAGE and FLAIR without idle repetitions",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_first_two_time_idle": {
+    "value": 157.0,
+    "unit": "s",
+    "note": "the same with one idle repetition of each",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_calibration_lines": {
+    "value": [
+      32,
+      32
+    ],
+    "unit": "",
+    "note": "separate low-resolution scan",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "grappa_calibration_lines": {
+    "value": 24,
+    "unit": "",
+    "note": "fully recorded lines in the middle of k-space, examples of lesson f",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_flair_scan_time": {
+    "value": 45,
+    "unit": "s",
+    "note": "every third line front-back, 5 trains",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_flair_factor": {
+    "value": 3,
+    "unit": "",
+    "note": "front-back",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_t2_scan_time": {
+    "value": 20,
+    "unit": "s",
+    "note": "every third line front-back, 5 trains",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_gre_scan_time": {
+    "value": 45.0,
+    "unit": "s",
+    "note": "every third line front-back",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_fast_total_time": {
+    "value": 210.7,
+    "unit": "s",
+    "note": "all four with calibration",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinic_snr_unit_centre": {
+    "value": 65.0,
+    "unit": "",
+    "note": "signal over noise of pure water, 1 mm3, 1 s of reading, centre of the head, 64 loops; estimated, honest range 55 to 100",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "cs_spot_3mm_threshold": {
+    "value": 3,
+    "unit": "",
+    "note": "threshold over the standard deviation (per real part) of the noise of one data value; R 4, random pattern, Haar wavelet",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "cs_spot_3mm_returned": {
+    "value": 0.578,
+    "unit": "",
+    "note": "share of the contrast of the spot of 3 mm, 24.5 per cent below white matter, that is left at that threshold; a later method should do better",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  },
+  "cs_spot_3mm_error": {
+    "value": 4.41,
+    "unit": "%",
+    "note": "error of the whole image at that threshold; without the spot in the data the same within 0.1",
+    "tag": "computed",
+    "source": "companion/ch18/accel.py",
+    "retrieved": "2026-12-24"
+  }
+}

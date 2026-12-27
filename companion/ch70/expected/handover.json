@@ -1,0 +1,120 @@
+{
+  "two_files_first_up_to": {
+    "value": 3.6,
+    "unit": "min",
+    "note": "story: above this reading time the noise record with the amplifiers off is the better start",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "mean_minutes_with_exchange": {
+    "value": {
+      "best plan": 37.0,
+      "bits per minute": 37.1,
+      "most frequent first": 88.5,
+      "exact instrument first": 75.8,
+      "preamplifier first": 69.5
+    },
+    "unit": "min",
+    "note": "as mean_minutes, plus the exchange of a bad preamplifier (60) or cable (20)",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "way_to_connector": {
+    "value": {
+      "minutes": 19,
+      "tests": [
+        "two files",
+        "label",
+        "known signal"
+      ]
+    },
+    "unit": "min",
+    "note": "story: tests and minutes until one suspect is left; confirmation not included",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "mean_minutes": {
+    "value": {
+      "best plan": 14.9,
+      "bits per minute": 15.2,
+      "most frequent first": 88.5,
+      "exact instrument first": 53.8,
+      "preamplifier first": 65.5,
+      "repeat first": 22.9
+    },
+    "unit": "min",
+    "note": "ten suspects of the story, mean over the group's log of 20 faults; all minutes assumed",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "connector_after_known_signal": {
+    "value": {
+      "low": 0.986,
+      "normal": 0.296,
+      "low, with unknown cause": 0.954
+    },
+    "unit": "",
+    "note": "story; chances .9 and .05 assumed",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "preamp_after_helpful_exchange": {
+    "value": {
+      "once": 0.74,
+      "old part back, fault back": 0.94
+    },
+    "unit": "",
+    "note": "general example 7 : 3; unplugging heals the connector with chance .8 (assumed)",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "scanner_failures_published": {
+    "value": {
+      "coil": 29,
+      "software": 25,
+      "cooling water": 15,
+      "communication": 13,
+      "RF module": 10,
+      "people": 7
+    },
+    "unit": "",
+    "note": "one clinical scanner, 2016 to 2018, 99 failures by group",
+    "tag": "document",
+    "source": "refs.bib: chu2022mriram",
+    "retrieved": "2026-12-24"
+  },
+  "first_test_story": {
+    "value": "read signal and noise separately from the two files at hand",
+    "unit": "",
+    "note": "answer of the chapter; 3 min",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "cause_story_ch70": {
+    "value": "contact in the plug between T/R switch and preamplifier",
+    "unit": "",
+    "note": "answer of the chapter; the preamplifier was sound",
+    "tag": "assumed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  },
+  "signal_noise_of_bad_contact": {
+    "value": {
+      "resistance": 129,
+      "signal": 0.44,
+      "noise": 0.87
+    },
+    "unit": "ohm, 1, 1",
+    "note": "raw file relative to last week; preamplifier 1.3 dB",
+    "tag": "computed",
+    "source": "companion/ch70/suspects.py",
+    "retrieved": "2026-12-24"
+  }
+}

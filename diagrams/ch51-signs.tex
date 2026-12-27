@@ -1,0 +1,10 @@
+% Signed sensitivity of the field difference to the thickness of each holder.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=48mm, xmin=-12.8, xmax=12.8, ymin=-260, ymax=260, xtick={-12,-6,0,6,12}, xticklabels={$-12$,$-6$,$0$,$6$,$12$}, ytick={-200,0,200}, yticklabels={$-200$,$0$,$+200$}, xlabel={شماره نگه‌دارنده‌ای که ۰٫۱ میلی‌متر ضخیم‌تر است}, ylabel={تغییر $D$ ($\mathrm{ppm}$)}]
+    \addplot[ybar, bar width=2.8mm, fill=c4, draw=none] table[col sep=comma, x=k, y=s] {data/ch51-signs.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:-12.8,0) -- (axis cs:12.8,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+nothing (cost 0): out 72, lock 77, team 100, connected 122
+third (cost 2): out 52, lock 57, team 100, connected 70
+alarm (cost 1): out 55, lock 60, team 83, connected 105
+near (cost 1): out 55, lock 60, team 100, connected 105
+fixed (cost 1): out 72, lock 77, team 100, connected 95
+third+alarm (cost 3): out 52, lock 57, team 83, connected 67
+third+near (cost 3): out 50, lock 55, team 100, connected 70
+third+fixed (cost 3): out 52, lock 57, team 100, connected 67
+alarm+near (cost 2): out 50, lock 55, team 83, connected 100
+alarm+fixed (cost 2): out 55, lock 60, team 83, connected 78
+near+fixed (cost 2): out 55, lock 60, team 100, connected 78
+third: absent: out 72, team 100, connected 122
+third: defibrillator dead, other one 30 s: out 52, team 100, connected 100
+alarm+near: alarm dead: out 78, team 123, connected 128
+alarm+near: trolley away: out 55, team 83, connected 105
+alarm+fixed: alarm dead: out 95, team 123, connected 118
+alarm+fixed: defibrillator dead: out 55, team 83, connected 105
+near+fixed: trolley away: out 72, team 100, connected 95
+near+fixed: defibrillator dead: out 55, team 100, connected 105

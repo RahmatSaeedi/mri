@@ -1,0 +1,15 @@
+- {id: ch07-b1, kind: bullet, text: "Build E&M from Coulomb/Biot–Savart to the full Maxwell equations", sections: [sec-ch07-a-charge, sec-ch07-b-gauss, sec-ch07-d-loop, sec-ch07-f-ampere, sec-ch07-g-faraday, sec-ch07-j-displacement]}
+- {id: ch07-b2, kind: bullet, text: "Develop the field intuition underpinning magnets, gradients, and RF", sections: [sec-ch07-c-force, sec-ch07-e-pair, sec-ch07-h-inductance, sec-ch07-i-reciprocity, sec-ch07-k-wave]}
+- {id: ch07-x1, kind: audit, text: "Old chapter: Gauss's law by the solid angle", sections: [sec-ch07-b-gauss]}
+- {id: ch07-x2, kind: audit, text: "Old chapter: loop on the axis, dipole far away", sections: [sec-ch07-d-loop, sec-ch07-derivations]}
+- {id: ch07-x3, kind: audit, text: "Old chapter: Helmholtz pair and the coefficient 144/125", sections: [sec-ch07-e-pair, sec-ch07-derivations]}
+- {id: ch07-x4, kind: audit, text: "Old chapter: endless and finite solenoid", sections: [sec-ch07-f-ampere, sec-ch07-derivations]}
+- {id: ch07-x5, kind: audit, text: "Old chapter: vector potential, proof of Biot-Savart (gauge and Poisson equation: chapter 28)", sections: [sec-ch07-l-potential, sec-ch07-derivations]}
+- {id: ch07-x6, kind: audit, text: "Old chapter: transformer and motional EMF", sections: [sec-ch07-g-faraday, sec-ch07-exercises]}
+- {id: ch07-x7, kind: audit, text: "Old chapter: inductance, energy density, voltage of a gradient ramp", sections: [sec-ch07-h-inductance]}
+- {id: ch07-x8, kind: audit, text: "Old chapter: reciprocity and the MR signal", sections: [sec-ch07-i-reciprocity]}
+- {id: ch07-x9, kind: audit, text: "Old chapter: displacement current, continuity, tuning capacitor", sections: [sec-ch07-j-displacement]}
+- {id: ch07-x10, kind: audit, text: "Old chapter: wave equation, speed of light, wave impedance", sections: [sec-ch07-k-wave]}
+- {id: ch07-x11, kind: audit, text: "Old chapter: regimes of magnet, gradient and RF", sections: [sec-ch07-k-wave]}
+- {id: ch07-x12, kind: audit, text: "Old chapter: Poynting theorem and SAR", sections: [sec-ch07-m-power, sec-ch07-derivations]}
+- {id: ch07-x13, kind: audit, text: "Old chapter: force on a gradient conductor", sections: [sec-ch07-c-force]}

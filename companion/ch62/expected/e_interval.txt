@@ -1,0 +1,20 @@
+formula both found dead 0.00801, draws 0.00797; both dead share of time
+    4.003e-03, draws 4.011e-03
+unrelated channels with the same failures: found 1.20e-04, draws 1.19e-04;
+    share of time 4.00e-05, draws 4.11e-05
+in 500 days both dead 2.00 days; unrelated 29 minutes; product of the averages
+    22 minutes
+test every month, exact: 0.113 of the time, 56 days in 500
+test every month: both dead 1.22e-01 of the time, 1.47e+03 hours in 500 days;
+    unrelated part 2.4e-03
+test every week: both dead 2.81e-02 of the time, 338 hours in 500 days;
+    unrelated part 1.3e-04
+test every day: both dead 4.00e-03 of the time, 48 hours in 500 days;
+    unrelated part 2.7e-06
+test every half day: both dead 2.00e-03 of the time, 24 hours in 500 days;
+    unrelated part 6.7e-07
+test every hour: both dead 1.67e-04 of the time, 2 hours in 500 days;
+    unrelated part 4.6e-09
+test every minute: both dead 2.78e-06 of the time, 0.0333 hours in 500 days;
+    unrelated part 1.3e-12
+staggered, each once a day: 2.00e-03; together 4.00e-03

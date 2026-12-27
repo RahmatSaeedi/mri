@@ -1,0 +1,22 @@
+% Lesson j: the map uncovered: the ring region of the orange, C and D, same grey scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{pic/.style={width=32mm, height=32mm, scale only axis, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0.4, point meta max=1.15}, whole/.style={xmin=-0.5, xmax=47.5, ymin=-0.5, ymax=47.5}, cut/.style={xmin=31.5, xmax=41.5, ymin=23.5, ymax=33.5, width=32mm, height=32mm}}
+  \begin{axis}[pic, cut, at={(72mm,0mm)}]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-ref.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=13.6mm];
+  \end{axis}
+  \node[anchor=north] at (88mm,-1.5mm) {پرتقال};
+  \begin{axis}[pic, cut, at={(36mm,0mm)}]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-C.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=13.6mm];
+  \end{axis}
+  \node[anchor=north] at (52mm,-1.5mm) {تصویر $C$};
+  \begin{axis}[pic, cut, at={(0mm,0mm)}]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch47-story-D.csv};
+    \draw[c2, line width=1pt] (axis cs:36.38,28.30) circle [radius=13.6mm];
+  \end{axis}
+  \node[anchor=north] at (16mm,-1.5mm) {تصویر $D$};
+\end{tikzpicture}}
+\end{document}

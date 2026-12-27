@@ -1,0 +1,14 @@
+% One cube, the centre and the nearest edge of the sphere.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.7pt, fill=cFill] (0,0) circle (25mm);
+  \fill[cInk] (0,0) circle (0.8mm); \node[anchor=south, text=cInk] at (0,1mm) {مرکز};
+  \fill[cInk] (25mm,0) circle (0.8mm); \node[anchor=south west, text=cInk] at (25mm,2mm) {لبه کره};
+  \draw[draw=c1, fill=c1!25, line width=0.8pt] (39.2mm,-1.5mm) rectangle (42.2mm,1.5mm); \node[anchor=south west, text=cInk] at (42mm,2mm) {مکعب};
+  \draw[dimline] (0,-9mm) -- (40.7mm,-9mm); \node[fill=white, text=cInk, inner sep=1pt] at (12mm,-9mm) {۱۶۳ میلی‌متر};
+  \draw[dimline] (25mm,-15mm) -- (40.7mm,-15mm); \node[anchor=north, text=cInk] at (36mm,-16mm) {۶۳ میلی‌متر};
+  \draw[cInkB, line width=0.4pt, densely dotted] (0,0) -- (0,-9mm) (25mm,0) -- (25mm,-15mm) (40.7mm,-1.5mm) -- (40.7mm,-15mm);
+  \node[text=cInkB, font=\footnotesize] at (0,18mm) {کره ۲۰ سانتی‌متری};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Map of chapter 28: the order of the checks.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=34mm, minimum height=16mm] (a) at (104mm,0) {روش\\{\footnotesize\color{cInkB}مثلث، گره، کمینه کردن $W$}};
+  \node[blk, minimum width=54mm] (b1) at (50mm,24mm) {۱. جمع جریان‌ها};
+  \node[blk, minimum width=54mm] (b2) at (50mm,12mm) {۲. مسئله‌ای با پاسخ معلوم};
+  \node[blk, minimum width=54mm] (b3) at (50mm,0) {۳. شبکه ریزتر};
+  \node[blk, minimum width=54mm] (b4) at (50mm,-12mm) {۴. مرز دورتر};
+  \node[blk, minimum width=54mm] (b5) at (50mm,-24mm) {۵. راه دوم};
+  \node[blkD, minimum width=30mm, minimum height=16mm] (d) at (-4mm,0) {اثر ورق فولادی\\بر انحراف میدان};
+  \draw[flow] (a.west) -- (b3.east); \draw[flow] (b3.west) -- (d.east);
+  \node[note, anchor=north] at (50mm,-31mm) {وارسی ششم، تراز گرما، در درس تکمیلی گرماست};
+\end{tikzpicture}}
+\end{document}

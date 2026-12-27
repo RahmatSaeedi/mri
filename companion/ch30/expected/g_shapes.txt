@@ -1,0 +1,41 @@
+tube: 693 kg; slender-beam formula 1051 Hz
+E 8 GPa: n=0: 343, 510, 624, 632; n=1: 360, 404, 553, 600; n=2: 74, 83, 222,
+    394 Hz
+E 15 GPa: n=0: 469, 699, 854, 866; n=1: 493, 553, 757, 822; n=2: 102, 114,
+    303, 540 Hz
+E 20 GPa: n=0: 542, 807, 986, 1000; n=1: 570, 638, 874, 949; n=2: 117, 132,
+    350, 623 Hz
+E 30 GPa: n=0: 664, 988, 1207, 1224; n=1: 698, 782, 1071, 1163; n=2: 144, 162,
+    429, 763 Hz
+   n = 1, 493 Hz: push -1860; radial motion changes sign at z = -0.39, 0.36 m
+   n = 1, 553 Hz: push 0; radial motion changes sign at z = -0.02 m
+   n = 1, 757 Hz: push 0; radial motion changes sign at z = -0.51, -0.02, 0.48
+    m
+   n = 1, 822 Hz: push -2135; radial motion changes sign at z = -0.69, -0.32,
+    0.28, 0.67 m
+   n = 1, 886 Hz: push -1046; radial motion changes sign at z = -0.59, -0.17,
+    0.14, 0.57 m
+   n = 1, 1022 Hz: push -0; radial motion changes sign at z = -0.64, -0.36,
+    -0.02, 0.32, 0.61 m
+   n = 1, 1180 Hz: push 0; radial motion changes sign at z = -0.02 m
+   n = 1, 1231 Hz: push 4504; radial motion changes sign at z = -0.66, -0.42,
+    -0.14, 0.10, 0.39, 0.64 m
+   n = 1, 1275 Hz: push 1164; radial motion changes sign at z =  m
+   n = 1, 1468 Hz: push 1405; radial motion changes sign at z = -0.45, 0.42 m
+   n = 1, 1498 Hz: push 0; radial motion changes sign at z = -0.64, -0.51,
+    -0.25, -0.02, 0.21, 0.48, 0.61 m
+   n = 1, 1518 Hz: push -0; radial motion changes sign at z = -0.70, -0.45,
+    -0.25, -0.02, 0.21, 0.42, 0.69 m
+density x 1.3 (tray of iron, more copper): 485 Hz instead of 553
+test tube of Wang 2005, n = 1: ours 474 Hz, their formula 501, measured none;
+    ratio to formula 0.945
+test tube of Wang 2005, n = 2: ours 243 Hz, their formula 258, measured 240.1;
+    ratio to formula 0.942, to measurement 1.01
+test tube of Wang 2005, n = 3: ours 242 Hz, their formula 257, measured 257.4;
+    ratio to formula 0.941, to measurement 0.94
+test tube of Wang 2005, n = 4: ours 390 Hz, their formula 414, measured 422.1;
+    ratio to formula 0.944, to measurement 0.92
+test tube of Wang 2005, n = 5: ours 609 Hz, their formula 654, measured 658.4;
+    ratio to formula 0.932, to measurement 0.93
+test tube of Wang 2005, n = 6: ours 882 Hz, their formula 933, measured 942.9;
+    ratio to formula 0.945, to measurement 0.94

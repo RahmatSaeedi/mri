@@ -1,0 +1,25 @@
+% A turning transverse field drives E along the body: rectangle through the axis, and E against r.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(0,0)}]
+    \fill[cFill] (-14mm,-24mm) rectangle (14mm,24mm);
+    \draw[cInkB, line width=0.6pt] (-14mm,-24mm) -- (-14mm,24mm) (14mm,-24mm) -- (14mm,24mm);
+    \draw[cInkB, line width=0.6pt] (0,24mm) ellipse (14mm and 4mm);
+    \draw[sLimit] (0,-26mm) -- (0,20mm);
+    \draw[c2, line width=1.1pt, dash pattern=on 6pt off 2.5pt] (-11mm,-15mm) rectangle (11mm,15mm);
+    \draw[->, c2, line width=1.3pt] (11mm,-6mm) -- (11mm,8mm); \draw[->, c2, line width=1.3pt] (-11mm,6mm) -- (-11mm,-8mm);
+    \node[anchor=west] at (15mm,1mm) {$E$}; \node[anchor=east] at (-15mm,-1mm) {$E$};
+    \foreach \x in {-6,0,6} \foreach \y in {-9,0,9} {\draw[c1, line width=0.6pt] (\x mm,\y mm) circle (1.2mm); \fill[c1] (\x mm,\y mm) circle (0.35mm);}
+    \draw[dimline] (0,-20mm) -- (11mm,-20mm) node[midway, below] {$r$};
+    \draw[dimline] (-24mm,-15mm) -- (-24mm,15mm); \node[anchor=east] at (-25mm,8mm) {$\ell$};
+    \node at (0,-31mm) {میدان مغناطیسی از صفحه بیرون می‌آید};
+  \end{scope}
+  \begin{axis}[bookplot, at={(48mm,-22mm)}, width=68mm, height=52mm, xmin=0, xmax=15, ymin=0, ymax=16.5, xlabel={فاصله از محور (سانتی‌متر)}, ylabel={SAR (وات بر کیلوگرم)}, xtick={0,5,10,15}]
+    \addplot[s2, domain=0:15, samples=50] {15.83*(x/15)^2};
+    \addplot[only marks, mark=*, mark size=1.6pt, color=cInk] coordinates {(5,1.76) (10,7.04) (15,15.8)};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:9.7,7.2) {$7.0$}; \node[anchor=south east, font=\footnotesize] at (axis cs:5,2) {$1.8$};
+    \node[anchor=east, font=\footnotesize] at (axis cs:14.4,15.6) {$15.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

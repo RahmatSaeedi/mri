@@ -1,0 +1,7 @@
+sphere radius / loop radius = 0.409
+no pair, one loop: 356189 ppm
+1 pair(s): z/a = 0.5000; currents 1.000; terms cancelled 1; 40917.9 ppm
+2 pair(s): z/a = 0.2432, 0.9407; currents 1.000, 2.260; terms cancelled 3;
+    477.9 ppm
+3 pair(s): z/a = 0.1626, 0.5370, 1.1939; currents 1.000, 1.348, 3.455; terms
+    cancelled 5; 5.4 ppm

@@ -1,0 +1,11 @@
+% Chapter 4 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=122mm] (q) at (0,0) {خط دوم واقعاً در کدام بسامد است و چگونه از ثبت حذف می‌شود؟};
+  \node[blkD, minimum width=38mm, minimum height=23mm] (a) at (42mm,-23mm) {سیگنال چگونه به\\نوسان‌ها تجزیه می‌شود؟\\{\footnotesize\color{cInkB}سری، تبدیل، قاعده‌ها، کانولوشن}};
+  \node[blkD, minimum width=38mm, minimum height=23mm] (b) at (0,-23mm) {ثبت کوتاه چه\\تغییری در طیف می‌دهد؟\\{\footnotesize\color{cInkB}طول ثبت، نوسان گیبس}};
+  \node[blkD, minimum width=38mm, minimum height=23mm] (c) at (-42mm,-23mm) {از نمونه‌ها چه\\چیزی معلوم می‌شود؟\\{\footnotesize\color{cInkB}نمونه‌برداری، گام $k$، آلیاسینگ}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c.north) -- (c.north |- q.south);
+\end{tikzpicture}}
+\end{document}

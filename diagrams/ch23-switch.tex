@@ -1,0 +1,31 @@
+% Right: charging with the warm switch. Left: closed circuit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(76mm,0)}]
+    \draw[line width=1pt, cInk] (0,0) rectangle (44mm,26mm);
+    \filldraw[fill=c1!35, draw=c1] (17mm,22mm) rectangle (27mm,30mm);
+    \node[anchor=south] at (22mm,30.5mm) {سیم‌پیچ‌ها};
+    \filldraw[fill=c5!30, draw=c5, line width=1pt] (12mm,-2.5mm) rectangle (32mm,2.5mm);
+    \node at (22mm,0) {$20\ \Omega$};
+    \draw[line width=1pt, cInk] (44mm,0) -- (44mm,-20mm) -- (29mm,-20mm) (15mm,-20mm) -- (0,-20mm) -- (0,0);
+    \filldraw[fill=white, draw=cInk] (15mm,-24mm) rectangle (29mm,-16mm);
+    \node at (22mm,-20mm) {منبع};
+    \draw[flow, draw=c5] (12mm,-6mm) -- (32mm,-6mm);
+    \node at (22mm,-10.5mm) {$0.5\ \mathrm{A}$};
+    \draw[flow, draw=c1, line width=1.6pt] (-3mm,4mm) -- (-3mm,20mm);
+    \node[anchor=east] at (-4mm,12mm) [align=center] {جریان\\شارژ};
+    \node[note, anchor=north] at (22mm,-27mm) {هنگام شارژ: کلید گرم است};
+  \end{scope}
+  \begin{scope}[shift={(0mm,0)}]
+    \draw[line width=1pt, cInk] (0,0) rectangle (44mm,26mm);
+    \filldraw[fill=c1!35, draw=c1] (17mm,22mm) rectangle (27mm,30mm);
+    \node[anchor=south] at (22mm,30.5mm) {سیم‌پیچ‌ها};
+    \draw[c1, line width=2.4pt] (12mm,0) -- (32mm,0);
+    \node[anchor=north] at (22mm,-2mm) {کلید ابررسانا};
+    \draw[flow, draw=c1, line width=1.6pt] (10mm,5mm) arc (220:-40:15.7mm and 6.5mm);
+    \node at (22mm,10mm) {۵۰۰ آمپر};
+    \node[note, anchor=north] at (22mm,-9mm) {پس از شارژ: منبع جداست};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

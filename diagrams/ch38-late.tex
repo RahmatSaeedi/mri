@@ -1,0 +1,13 @@
+% Chapter 38: late
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=58mm, xmode=log, ymode=log, xmin=0.1, xmax=1e5, ymin=5e-4, ymax=1.5, xtick={0.1,1,10,100,1000,10000,100000}, xticklabels={$0.1\ \mathrm{\mu s}$,$1\ \mathrm{\mu s}$,$10\ \mathrm{\mu s}$,$0.1\ \mathrm{ms}$,$1\ \mathrm{ms}$,$10\ \mathrm{ms}$,$0.1\ \mathrm{s}$}, ytick={0.001,0.01,0.1,1}, yticklabels={$0.001$,$0.01$,$0.1$,$1$}, xlabel={دیرکرد}, ylabel={سهم شروع‌های دیرتر از آن}, clip=true]
+    \addplot[s4, solid] table[col sep=comma, x=late, y=share] {data/ch38-late-sleep.csv};
+    \addplot[s2] table[col sep=comma, x=late, y=share] {data/ch38-late-watch.csv};
+    \draw[sLimit] (axis cs:1.6,5e-4) -- (axis cs:1.6,1.4);
+    \node[anchor=south west, font=\footnotesize] at (axis cs:1.9,6e-4) {$1.6\ \mathrm{\mu s}$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:2.2,0.6) {بیدار شدن با سیستم‌عامل}; \node[anchor=west, font=\footnotesize] at (axis cs:6,0.15) {خواندن پیوسته ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

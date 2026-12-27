@@ -1,0 +1,31 @@
+seed 145 (nearest to the medians of 200 series)
+medians  two images 100.4  pixel 50.7  region 400 58.7  with tube 99.1
+spread   two images 3.4  pixel 3.6  region 400 4.7  with tube 6.8
+with tube at least 92 (demand 80 with two doubts of 7 %): 88 % of the series
+
+mean of 400 pixels: image 1 976.0, image 2 1003.7; s.d. of difference 13.97
+SNR two images (1, 2)      100.2
+SNR background, image 1    100.6
+SNR two images, 50 pairs   100.0, smallest 91.9, largest 111.1
+middle pixel: mean 998.8, s.d. 19.57, SNR 51.0
+without straight trend     51.1
+nine other pixels          42.4 to 55.0
+pixel / tube (69 pixels)   99.6
+empty background, 2126 pixels: correlation with the bottle 0.82; if only the
+    signal is multiplied 0.02
+range in 20 series: 0.76 to 0.90; signal only -0.27 to 0.24
+new series (seed 146, the next one), pixel / tube 102.3, pixel alone 58.3
+means above the average of the series: 53 of 100; from 0.964 to 1.042
+predicted for 400 pixels if shared: root of 1.96^2 - 1.00^2 = 1.69 %
+same series, common factor removed: pixel 99.9, region 0.052 %
+
+side  pixels  measured %  random only %  model %
+   1       1       1.959          1.959    1.998
+   2       4       1.785          0.980    1.801
+   3       9       1.758          0.653    1.762
+   4      16       1.728          0.490    1.748
+   5      25       1.749          0.392    1.742
+   7      49       1.713          0.280    1.736
+  10     100       1.712          0.196    1.733
+  14     196       1.703          0.140    1.731
+  20     400       1.701          0.098    1.731

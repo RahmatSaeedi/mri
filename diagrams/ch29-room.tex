@@ -1,0 +1,27 @@
+% Radial room between patient bore and cold shield, clinical scanner. 1 mm of the drawing = 1 mm of radius.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.98mm, y=1mm]
+    \fill[cFill] (450,0) rectangle (453,30);
+    \draw[cInkB, line width=0.6pt] (450,0) rectangle (453,30);
+    \fill[c1!30] (480,0) rectangle (483,30); \draw[c1, line width=0.6pt] (480,0) rectangle (483,30);
+    \draw[cInkB, line width=0.9pt] (350,0) -- (350,30);
+    \draw[c2, line width=1.2pt] (360,0) -- (360,30);
+    \draw[c2, line width=1.2pt, dashed] (380,0) -- (380,30);
+    \foreach \r in {387.5,393.5,399.5} { \fill[c3] (\r-2.5,0) rectangle (\r+2.5,30); }
+    \foreach \r in {432,437.5,443} { \fill[c3!55] (\r-2.5,0) rectangle (\r+2.5,30); }
+    \draw[cInkB, dashed, line width=0.5pt] (404,3) rectangle (427,27);
+    \node[note] at (415.5,15) {سردکن\\و شیم};
+    \node[note, anchor=south, rotate=60, anchor=west] at (350,31) {تونل بیمار، ۳۵۰};
+    \node[note, rotate=60, anchor=west] at (360,31) {سیم‌پیچ RF، ۳۶۰};
+    \node[note, rotate=60, anchor=west] at (380,31) {پوشش RF، ۳۸۰};
+    \node[note, rotate=60, anchor=west] at (393.5,31) {سه لایه اصلی};
+    \node[note, rotate=60, anchor=west] at (437.5,31) {سه لایه پوششی};
+    \node[note, rotate=60, anchor=west] at (452,31) {تونل گرم، ۴۵۰};
+    \node[note, rotate=60, anchor=west] at (482,31) {سپر گرمایی، ۴۸۰};
+    \foreach \r/\t in {387.5/x,393.5/y,399.5/z,432/z,437.5/x,443/y} { \node[anchor=north, text=cInkB] at (\r,-0.5) {$\t$}; }
+    \draw[dimline] (350,-8) -- (450,-8) node[midway, below, text=cInkB] {$100\ \mathrm{mm}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

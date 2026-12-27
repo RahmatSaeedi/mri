@@ -1,0 +1,10 @@
+cube 12.00 +- 0.05 mm, pocket 12.10 + 0.07/0 mm
+clearance 0.05 to 0.22 mm; a loose cube turns up to 1.05 degree
+cube pressed to two walls: centre moves by 0.025 mm for a side error of 0.05
+    mm
+residual 0.02 mm across the side: 0.10 degree
+H10 pocket without the 0.10 mm: clearance -0.05 to 0.12 mm
+cutter radius 0.5 mm: the corner of the cube stops 0.15 mm from both walls
+cutter radius 1.0 mm: the corner of the cube stops 0.29 mm from both walls
+cutter radius 1.5 mm: the corner of the cube stops 0.44 mm from both walls
+cutter radius 3.0 mm: the corner of the cube stops 0.88 mm from both walls

@@ -1,0 +1,14 @@
+passive, start in the end coil: largest I R of one coil 1507 V, between two
+    points of the winding 736 V
+closed loop, start in the end coil, t = 9.4 s: I 306 A, R 12.58 ohm, I R 3852
+    V, inside 2693 V; coil's share of the inductance 0.301: I R (1 - share) =
+    2691 V
+inductance: sum 88.42 H, energy 11.05 MJ; own values (H) 1.96 4.18 28.19 15.37
+charging at 10 V, voltage on each pair: 1.19 1.83 6.03 0.95
+force on the coils of the upper half at 500 A (MN): -0.086 -0.421 -3.904 1.080
+passive 2: largest force on end coil 3.90, main 2 0.42, shield 1.08 MN; sum
+    over all coils 0.000 MN
+split only: largest force on end coil 3.90, main 2 2.44, shield 1.10 MN; sum
+    over all coils 0.000 MN
+only the upper end coil at 400 A: net axial force on the main coils -0.180, on
+    the shield coils 0.180 MN

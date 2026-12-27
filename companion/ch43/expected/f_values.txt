@@ -1,0 +1,6 @@
+slice with the capsule: largest 1.932, slope 0.000482934; water 1.00 is stored
+    as 2071; rounding error at most 0.000241
+slice without it: largest 1.092, slope 0.000273031; water 1.00 is stored as
+    3663; rounding error at most 0.000137
+stored numbers of the same water differ by 77 %; a faulty pixel 100 times as
+    bright as water leaves water 40 steps

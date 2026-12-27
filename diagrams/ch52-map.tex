@@ -1,0 +1,10 @@
+% Chapter 52 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=56mm, minimum height=20mm] (a) at (32mm,0) {جریان کجا می‌رود؟\\{\footnotesize\color{cInkB}مسیر، صفحه زمین، شیار،}\\{\footnotesize\color{cInkB}خازن محلی تغذیه}};
+  \node[blkA, minimum width=56mm, minimum height=20mm] (b) at (-32mm,0) {کار و ساخت برد\\{\footnotesize\color{cInkB}گرادیان، پوشش، آهنربا،}\\{\footnotesize\color{cInkB}ایمنی، ساخت}};
+  \node[blk, minimum width=120mm] (c) at (0,-22mm) {چرا برد «ب» خط ناخواسته دارد و برد «الف» ندارد؟ برد نهایی و آزمون آن};
+  \draw[flow] (a.south) -- (32mm,-16.2mm); \draw[flow] (b.south) -- (-32mm,-16.2mm); \draw[flow] (a.west) -- (b.east);
+\end{tikzpicture}}
+\end{document}

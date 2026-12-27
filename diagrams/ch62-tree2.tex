@@ -1,0 +1,17 @@
+% Chapter 62: tree2
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{gt/.style={blk, circle, minimum width=8mm, minimum height=8mm, inner sep=0pt}}
+  \node[blkWarn, minimum width=38mm, minimum height=8mm] (t) at (70mm,0) {پالس گیرکرده قطع نمی‌شود};
+  \node[gt] (g) at (70mm,-12mm) {و}; \draw (t) -- (g);
+  \node[blkA, minimum width=20mm] (f) at (106mm,-24mm) {پالس گیر\\می‌کند}; \node[note] at (106mm,-32.5mm) {$0.004$ در روز};
+  \node[gt] (o) at (58mm,-24mm) {یا}; \draw (g) -- (f.north west); \draw (g) -- (o);
+  \node[blkWarn, densely dashed, minimum width=26mm] (l) at (84mm,-42mm) {خرابی خط توقف\\یا کلید بهره}; \node[note] at (84mm,-50.5mm) {نامعلوم};
+  \node[gt] (w) at (40mm,-38mm) {و}; \draw[densely dashed, c5] (o) -- (l.north); \draw (o) -- (w);
+  \node[gt] (p) at (56mm,-52mm) {یا}; \node[gt] (q) at (24mm,-52mm) {یا}; \draw (w) -- (p); \draw (w) -- (q);
+  \node[blkD, minimum width=22mm] (a) at (70mm,-71mm) {خرابی خاص\\کانال توان}; \node[blkWarn, minimum width=22mm, line width=1.2pt] (s) at (40mm,-71mm) {قطع منبع\\مشترک}; \node[blkD, minimum width=22mm] (b) at (10mm,-71mm) {خرابی خاص\\کانال زمان};
+  \draw (p) -- (a.north); \draw[c5, line width=1.2pt] (p) -- (s.north); \draw[c5, line width=1.2pt] (q) -- (s.north); \draw (q) -- (b.north);
+  \node[note] at (70mm,-79.5mm) {$0.001$}; \node[note] at (40mm,-79.5mm) {$0.004$}; \node[note] at (10mm,-79.5mm) {$0.002$};
+\end{tikzpicture}}
+\end{document}

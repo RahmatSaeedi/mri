@@ -1,0 +1,9 @@
+k = 0.99633, c = +0.0833 mm; pocket 12.20 predicted 12.072, measured 12.06
+file for an outside length of 200.00: 200.65; of 20.00: 19.99
+file for a pocket of 12.12: 12.25
+one factor from the pocket alone: 1.0116, 200 mm becomes 201.66 mm
+readings wrong by 0.03 and 0.02 mm: k wrong by 0.00020, 200 mm by 0.04 mm
+first layer 0.30, others 0.20 mm: 21.90 or 22.10 mm
+first layer 0.20, others 0.20 mm: 22.00 mm
+first layer 0.30, others 0.30 mm: 21.90 or 22.20 mm
+first layer 0.20, others 0.15 mm: 21.95 or 22.10 mm

@@ -1,0 +1,9 @@
+rise 225 us, area 55.125 mT/m ms = uT s/m, k = 2347 per m
+wire radius 1 mm, 5 A: surface 1.0000 mT, J = 1.5915 A/mm^2, half radius
+    0.5000 mT, curl 2.0000 T/m
+0.05 ppm of 7 T: 0.35 uT; 0.1 ppm of 3 T: 0.30 uT
+flux 2e-12 Wb at 63.87 and 127.7 MHz: 0.803, 1.605 mV
+cos error below 1e-3 up to 22.6 deg
+moving spin: G = 10 mT/m, x0 = 0, v = 0.5 m/s, t = 10 ms: turns 10.64 (old
+    formula 21.29)
+decay: S(20 ms) = 0.7, S(60 ms) = 0.3: tau = 47.2 ms

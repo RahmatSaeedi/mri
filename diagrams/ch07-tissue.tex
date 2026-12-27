@@ -1,0 +1,28 @@
+% Induced E in a cylinder of tissue, and E and heating against distance from the axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c5!42] (0,0) circle (22mm);\fill[c5!29] (0,0) circle (18mm);\fill[c5!18] (0,0) circle (14mm);\fill[c5!10] (0,0) circle (10mm);\fill[c5!4] (0,0) circle (6mm); \draw[cInkB,line width=1pt] (0,0) circle (22mm);
+  \draw[-{Stealth[length=1.6mm]},cInk,line width=1pt] (22:6mm) -- ++(-68:3.3mm);
+\draw[-{Stealth[length=1.6mm]},cInk,line width=1pt] (112:6mm) -- ++(22:3.3mm);
+\draw[-{Stealth[length=1.6mm]},cInk,line width=1pt] (202:6mm) -- ++(112:3.3mm);
+\draw[-{Stealth[length=1.6mm]},cInk,line width=1pt] (292:6mm) -- ++(202:3.3mm);
+\draw[-{Stealth[length=2.1mm]},cInk,line width=1pt] (34:12mm) -- ++(-56:6.6mm);
+\draw[-{Stealth[length=2.1mm]},cInk,line width=1pt] (124:12mm) -- ++(34:6.6mm);
+\draw[-{Stealth[length=2.1mm]},cInk,line width=1pt] (214:12mm) -- ++(124:6.6mm);
+\draw[-{Stealth[length=2.1mm]},cInk,line width=1pt] (304:12mm) -- ++(214:6.6mm);
+\draw[-{Stealth[length=2.5mm]},cInk,line width=1pt] (46:18mm) -- ++(-44:9.9mm);
+\draw[-{Stealth[length=2.5mm]},cInk,line width=1pt] (136:18mm) -- ++(46:9.9mm);
+\draw[-{Stealth[length=2.5mm]},cInk,line width=1pt] (226:18mm) -- ++(136:9.9mm);
+\draw[-{Stealth[length=2.5mm]},cInk,line width=1pt] (316:18mm) -- ++(226:9.9mm);
+
+  \fill[c2] (0,0) circle (0.8mm); \draw[c2,line width=1pt] (0,0) circle (1.8mm);
+  \node at (0,-27.5mm) {$\mathbf B$ رو به بیرون صفحه و رو به افزایش};
+
+  \begin{axis}[bookplot, at={(42mm,-20mm)}, width=74mm, height=58mm, xmin=0, xmax=10, ymin=0, ymax=1.1, xtick={0,5,10}, ytick={0,0.25,0.5,1}, xlabel={فاصله از محور ($\mathrm{cm}$)}, ylabel={مقدار تقسیم بر مقدار لبه}]
+    \addplot[s1,domain=0:10,samples=2] {x/10};
+    \addplot[s5,domain=0:10,samples=60] {(x/10)^2};
+    \node[anchor=east,text=cInk] at (axis cs:5.6,0.72) {$E$}; \node[anchor=west,text=cInk] at (axis cs:7.2,0.36) {SAR};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

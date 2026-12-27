@@ -1,0 +1,202 @@
+{
+  "clinical_current": {
+    "value": 500.0,
+    "unit": "A",
+    "note": "operating current of the 3 T design (A-001)",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_inductance": {
+    "value": 88.45,
+    "unit": "H",
+    "note": "all eight coils in series at 500 A; from the energy, 2W/I^2",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_energy": {
+    "value": 11060000.0,
+    "unit": "J",
+    "note": "stored energy at 3 T and 500 A",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_peak_field": {
+    "value": 5.119,
+    "unit": "T",
+    "note": "largest |B| on the conductor, inner surface of the end coils",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_peak_field_shield": {
+    "value": 2.755,
+    "unit": "T",
+    "note": "largest |B| on the conductor of the shielding coils",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_load_line": {
+    "value": 0.6717,
+    "unit": "",
+    "note": "I/I_ss along the load line at 4.2 K; assumed Jc(5 T, 4.2 K) = 3000 A/mm2",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_sharing_temperature": {
+    "value": 6.039,
+    "unit": "K",
+    "note": "temperature at which Ic = 500 A at the peak field",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_conductor_length": {
+    "value": 76000.0,
+    "unit": "m",
+    "note": "all eight coils",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_conductor_mass": {
+    "value": 3143.0,
+    "unit": "kg",
+    "note": "copper and NbTi, no insulation",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_cold_mass_estimate": {
+    "value": 4714.0,
+    "unit": "kg",
+    "note": "ESTIMATE: conductor plus 50 % (assumed) for formers, bands, helium vessel; no helium",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_conductor_metal_area": {
+    "value": 4.785e-06,
+    "unit": "m^2",
+    "note": "bare conductor, 2.90 mm x 1.65 mm",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_copper_ratio": {
+    "value": 8.0,
+    "unit": "",
+    "note": "copper to NbTi by area",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_winding_current_density": {
+    "value": 95240000.0,
+    "unit": "A/m^2",
+    "note": "500 A in an insulated cell of 3.00 mm x 1.75 mm",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_winding_inner_radius": {
+    "value": 0.5,
+    "unit": "m",
+    "note": "innermost turn",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_winding_outer_radius": {
+    "value": 0.95,
+    "unit": "m",
+    "note": "outermost turn, shielding coils",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_winding_length": {
+    "value": 1.6,
+    "unit": "m",
+    "note": "from end to end of the windings",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_warm_bore": {
+    "value": 0.9,
+    "unit": "m",
+    "note": "diameter of the warm bore of the cryostat, for a 70 cm patient bore",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_cryostat_length": {
+    "value": 1.8,
+    "unit": "m",
+    "note": "windings plus 20 cm, rule of the review Parizh 2017",
+    "tag": "assumed",
+    "source": "chosen for teaching, Ch 22",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_homogeneity_45cm": {
+    "value": 9.298,
+    "unit": "ppm",
+    "note": "peak-to-peak on a 45 cm sphere, ideal windings on paper, before building errors and any shim; needs dimensions to 0.001 mm; 9.8 ppm at 0.01 mm, 35 ppm at 0.1 mm",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_axial_05mT": {
+    "value": 4.71,
+    "unit": "m",
+    "note": "0.5 mT (5 G) line on the axis, from the centre",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_radial_05mT": {
+    "value": 2.742,
+    "unit": "m",
+    "note": "0.5 mT (5 G) line in the plane z = 0, from the centre",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_axial_09mT": {
+    "value": 4.161,
+    "unit": "m",
+    "note": "0.9 mT (9 G) line on the axis, from the centre",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_stray_radial_09mT": {
+    "value": 2.558,
+    "unit": "m",
+    "note": "0.9 mT (9 G) line in the plane z = 0, from the centre",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_hoop_stress_metal": {
+    "value": 79840000.0,
+    "unit": "Pa",
+    "note": "mean over the winding of the shielding coil, on the bare conductor",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_end_coil_force": {
+    "value": 3905000.0,
+    "unit": "N",
+    "note": "axial force on one end coil, towards the centre",
+    "tag": "computed",
+    "source": "companion/ch22/magnet.py",
+    "retrieved": "2026-12-24"
+  }
+}

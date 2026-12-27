@@ -50,6 +50,14 @@ MO_ONLY_ATTRS = {
     "largeop", "symmetric", "movablelimits",
 }
 
+# Latin spelling of the author, written as the EPUB "file-as" (sort name) of the
+# first <dc:creator>, so catalogues can list the book in Latin script too. The
+# displayed author stays the Persian name from _quarto.yml (book: author).
+# Set it per book, e.g. "Surname, Given name"; empty = add nothing. Do NOT add a
+# `creator:` entry to _quarto.yml for this: the author would be listed twice.
+AUTHOR_FILE_AS = ""
+CREATOR_RE = re.compile(r'<dc:creator id="([^"]+)">')
+
 OPEN_TOKEN_RE = re.compile(r"<(mi|mn)\b([^>]*)>")
 ATTR_NAME_RE = re.compile(r"([A-Za-z_:][-.\w:]*)\s*=")
 ITEM_RE = re.compile(r"<item\b[^>]*?/?>")
@@ -134,6 +142,18 @@ HTML_TAG_RE = re.compile(r"<html\b[^>]*>")
 LTR_ISLAND_RE = re.compile(r"<(code|kbd|samp|pre|math)\b([^>]*)>")
 DATA_URI_RE = re.compile(
     r"""url\(\s*(['"]?)(data:image/(?P<ext>[a-z]+)[^;]*;base64,(?P<b64>[A-Za-z0-9+/=\s]+?))\1\s*\)""")
+
+
+def add_author_file_as(opf_text: str) -> tuple[str, bool]:
+    """Refine the first <dc:creator> with the Latin sort name, once."""
+    if not AUTHOR_FILE_AS or 'property="file-as"' in opf_text:
+        return opf_text, False
+    m = CREATOR_RE.search(opf_text)
+    if not m:
+        return opf_text, False
+    end = opf_text.index("</dc:creator>", m.end()) + len("</dc:creator>")
+    meta = f'\n    <meta refines="#{m.group(1)}" property="file-as">{AUTHOR_FILE_AS}</meta>'
+    return opf_text[:end] + meta + opf_text[end:], True
 
 
 def externalize_data_uris(files: dict[str, bytes], base: str) -> list[str]:
@@ -231,6 +251,41 @@ def enforce_bidi_attributes(text: str) -> tuple[str, int]:
     return text, count
 
 
+HREF_RE = re.compile(r'(\bhref=")(https?://[^"]*)(")')
+
+
+def encode_link_brackets(text: str) -> tuple[str, int]:
+    """Old Wiley DOIs contain < and >, which a URL must carry percent-encoded (epubcheck RSC-020)."""
+    n = 0
+
+    def fix(m: re.Match) -> str:
+        nonlocal n
+        url = re.sub(r"&lt;|<", "%3C", re.sub(r"&gt;|>", "%3E", m.group(2)))
+        n += url != m.group(2)
+        return m.group(1) + url + m.group(3)
+
+    return HREF_RE.sub(fix, text), n
+
+
+def set_language(text: str, name: str) -> tuple[str, int]:
+    """The book is Persian, its source list English.
+
+    `lang: fa` in _quarto.yml would also make citeproc write «و» and «همکاران» between English names, so the
+    language is set here instead: fa on the book, en and dir="ltr" on every entry of the source list.
+    """
+    old = text
+    if name.endswith(".opf"):
+        text = re.sub(r"(<dc:language[^>]*>)[^<]*", r"\g<1>fa", text)
+        text = re.sub(r'(<package\b[^>]*\bxml:lang=")[^"]*', r"\g<1>fa", text, count=1)
+    else:
+        def tag(m: re.Match) -> str:
+            t = re.sub(r'\s(?:xml:)?lang="[^"]*"', "", m.group(0))
+            return t[:-1] + ' lang="fa" xml:lang="fa">'
+        text = re.sub(r"<html\b[^>]*>", tag, text, count=1)
+        text = re.sub(r'<div (id="ref-[^"]*" class="csl-entry")(?! dir)', r'<div \1 dir="ltr" lang="en" xml:lang="en"', text)
+    return text, int(text != old)
+
+
 def repack(path: str, infos: list[zipfile.ZipInfo], files: dict[str, bytes]) -> None:
     """Write `files` back to `path` as an OCF-conformant EPUB container.
 
@@ -280,6 +335,12 @@ def fix_epub(path: str, check_only: bool = False) -> bool:
         fixed, d = enforce_bidi_attributes(fixed)
         if d:
             notes.append(f"set dir on {d} element(s)")
+        fixed, g = set_language(fixed, name)
+        if g:
+            notes.append("set the language")
+        fixed, u = encode_link_brackets(fixed)
+        if u:
+            notes.append(f"percent-encoded < and > in {u} link(s)")
         if notes:
             files[name] = fixed.encode("utf-8")
             changed.append(f"{name}: " + "; ".join(notes))
@@ -291,8 +352,15 @@ def fix_epub(path: str, check_only: bool = False) -> bool:
         text = files[name].decode("utf-8")
         fixed, added = declare_used_properties(text, name, files)
         if added:
-            files[name] = fixed.encode("utf-8")
             changed += [f"{name}: declared {a}" for a in added]
+        fixed, sort_name = add_author_file_as(fixed)
+        fixed, lang_set = set_language(fixed, name)
+        if lang_set:
+            changed.append(f"{name}: language fa")
+        if sort_name:
+            changed.append(f"{name}: author sort name {AUTHOR_FILE_AS}")
+        if added or sort_name or lang_set:
+            files[name] = fixed.encode("utf-8")
 
     label = os.path.basename(path)
     if not changed:

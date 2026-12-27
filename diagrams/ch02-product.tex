@@ -1,0 +1,25 @@
+% The product zw is a times w plus b times the quarter-turned w.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=-52mm, x=20mm, y=20mm]
+    \draw[-{Stealth[length=2mm]}, cRule] (-0.2,0) -- (1.5,0); \draw[-{Stealth[length=2mm]}, cRule] (0,-0.2) -- (0,1.35);
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.1pt] (0,0) -- (0.8,0) node[midway, below, text=cInk] {$a$};
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.1pt, densely dashed] (0.8,0) -- (0.8,0.9) node[midway, right, text=cInk] {$ib$};
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (0.8,0.9) node[above right, text=cInk] {$z$};
+    \draw[cInkB] (0.35,0) arc (0:48.37:0.35); \node[text=cInk] at (0.47,0.21) {$\varphi$};
+    \draw[cInkB] (0.7,0) |- (0.8,0.1);
+  \end{scope}
+  \begin{scope}[x=12mm, y=12mm]
+    \draw[-{Stealth[length=2mm]}, cRule] (-1.4,0) -- (3.7,0); \draw[-{Stealth[length=2mm]}, cRule] (0,-0.3) -- (0,3.9);
+    \draw[-{Stealth[length=3mm]}, cInk, line width=1.5pt] (0,0) -- (3,1) node[right] {$w$};
+    \draw[-{Stealth[length=3mm]}, cInk, line width=1.1pt] (0,0) -- (-1,3) node[above, text=cInk] {$iw$};
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.1pt] (0,0) -- (2.4,0.8) node[pos=0.72, below, text=cInk] {$a\,w$};
+    \draw[-{Stealth[length=2.6mm]}, c4, line width=1.1pt, densely dashed] (2.4,0.8) -- (1.5,3.5) node[midway, right=1mm, text=cInk] {$b\,(iw)$};
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (1.5,3.5) node[above, text=cInk] {$zw$};
+    \draw[cInkB] (18.43:0.62) arc (18.43:66.8:0.62); \node[text=cInk] at (42:0.85) {$\varphi$};
+    \draw[cInkB] ($(2.4,0.8)+(198.43:0.2)$) -- ++(108.43:0.2) -- ++(18.43:0.2);
+    \draw[cInkB] (18.43:0.25) -- ($(18.43:0.25)+(108.43:0.25)$) -- (108.43:0.25);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

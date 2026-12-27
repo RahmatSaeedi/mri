@@ -1,0 +1,16 @@
+- {id: A-600, chapter: 35, date: "2026-12-24", text: "Input limit of the preamplifier: 19 dBm, absolute maximum of one 3 T product (macom_maal011228); others opened: 26 and 30 dBm."}
+- {id: A-601, chapter: 35, date: "2026-12-24", text: "Inductance of the PIN diode with its connection 1 nH; 3 nH is calculated too (26 dB per stage)."}
+- {id: A-602, chapter: 35, date: "2026-12-24", text: "The switch is calculated with 5970 W, the power at the amplifier; beside the coil it sees 1 dB less. Safe side."}
+- {id: A-603, chapter: 35, date: "2026-12-24", text: "PIN diode of the switch: maxima of the data sheet for resistance and capacitance, minimum lifetime 10 us for the charge, typical 14 us for the times."}
+- {id: A-604, chapter: 35, date: "2026-12-24", text: "Crossed diodes of the bench switch: sharp knee at 0.7 V."}
+- {id: A-605, chapter: 35, date: "2026-12-24", text: "Noise with the gain off and for comparison: requirements of a 1995 patent for 5 to 25 MHz (-154 and -80 dBm/Hz); accepted loss of SNR 1 percent. Noise with the gain on: A-613."}
+- {id: A-606, chapter: 35, date: "2026-12-24", text: "Gain, efficiency and thermal curves of one LDMOS transistor, read from its data sheet at 108 MHz, used at 127.7 MHz."}
+- {id: A-607, chapter: 35, date: "2026-12-24", text: "Power combiner loses 0.2 dB."}
+- {id: A-608, chapter: 35, date: "2026-12-24", text: "Case of the transistor at 60 degC."}
+- {id: A-609, chapter: 35, date: "2026-12-24", text: "Gain below 100 W is not in the data sheet: calculated once constant and once falling with the last slope."}
+- {id: A-610, chapter: 35, date: "2026-12-24", text: "Echo spacing 10 ms in the picture of the junction temperature; the mean does not depend on it."}
+- {id: A-611, chapter: 35, date: "2026-12-24", text: "Goal of the size: 15 uT for the smallest value of chapter 33, a muscle cylinder of 17 cm radius (0.110 uT per root watt), not the largest body; range 16 to 30 kW. 15 uT itself is A-280."}
+- {id: A-612, chapter: 35, date: "2026-12-24", text: "Trip at a reflection of 0.6, with 1 dB of cable and a coupler of 20 dB directivity; second limit 3 kW of reflected power per 12 kW port."}
+- {id: A-613, chapter: 35, date: "2026-12-24", text: "Noise figure 10 dB of the transmit chain and a drive of 0 dBm: -96 dBm/Hz for a port of 6 kW, -93 for 12 kW."}
+- {id: A-614, chapter: 35, date: "2026-12-24", text: "A pair of crossed diodes that is off has 5 pF (2 pF calculated too); bench amplifier 5 W, gain 37 dB."}
+- {id: A-615, chapter: 35, date: "2026-12-24", text: "Aim for the switch: 60 dB while sending, measured; 52 dB needed for 12 kW, 58 dB with total reflection."}

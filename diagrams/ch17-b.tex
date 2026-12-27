@@ -1,0 +1,17 @@
+% ln S against b.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=40mm, xmin=0, xmax=3000, ymin=-3.3, ymax=0.1, xtick={0,1000,2000,3000}, xlabel={$b\ (\mathrm{s/mm^2})$}, ylabel={$\ln(S/S_0)$}]
+    \addplot[s1] table[col sep=comma, x=b, y=lns] {data/ch17-b.csv};
+    \addplot[s2] table[col sep=comma, x=b, y=a] {data/ch17-b.csv};
+    \addplot[s3] table[col sep=comma, x=b, y=bb] {data/ch17-b.csv};
+    \addplot[s4] table[col sep=comma, x=b, y=ice] {data/ch17-b.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(1000,-0.7006) (2000,-1.1826)};
+    \node[anchor=south west, text=c1] at (axis cs:2350,-1.24) {ماده سفید};
+    \node[anchor=west, text=c3] at (axis cs:3030,-1.72) {ب: $0.59$};
+    \node[anchor=west, text=c2] at (axis cs:3030,-2.15) {الف: $0.70$};
+    \node[anchor=east, text=c4] at (axis cs:1900,-2.45) {آب صفر درجه: خط راست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

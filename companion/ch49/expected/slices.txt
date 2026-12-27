@@ -1,0 +1,11 @@
+100 scans of the large gel: pixels lost by the smoothing step, per slice
+(share of the loss of a whole scan); simple: threshold halfway, no noise
+slice                     per scan       network         simple
+holds an end of the gel      2.0       4.4 (30 %)       5.4 (22 %)
+next to it                   2.0       4.2 (29 %)       7.8 (32 %)
+central                      4.1       2.9 (41 %)       5.5 (46 %)
+all: network 29.1 pixels per scan, threshold 49.2
+end slices with a gel pixel: 52 % without, 44 % with smoothing
+
+pictures 1 % darker: volume +1.4 %
+pictures 2 % darker: volume +2.9 %

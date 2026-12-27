@@ -1,0 +1,8 @@
+kx = ky = 12.5 /m: 1 mT/m for 0.294 ms on both axes
+  A: thin tubes [-2.  0.  0.], factor of the tube 0.976
+  B: thin tubes [2. 0. 0.], factor of the tube 0.976
+phase pulses of 1 ms: step 0.1835 mT/m, largest 5.872 mT/m
+ky from -250.0 to 242.2 /m; time 64 s; receiver open 205 ms = 0.32 % of the
+    time
+both gradients on together, tube pair A read along the diagonal: +-28.3 mm;
+    pair B: 0

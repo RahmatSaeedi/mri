@@ -1,0 +1,8 @@
+400 random sets of counts and minutes (half to double): 'two files' first in
+    0.47; within 10 % of the best in 0.82; worst loss 0.32; mean loss 0.043;
+    first test is one that reads noise alone in 0.83
+preamplifier count 6: best first (14.95, 'two files')
+preamplifier count 12: best first (14.5, 'two files')
+preamplifier count 24: best first (13.894736842105264, '50 ohm for the coil')
+preamplifier count 60: best first (12.0, '50 ohm for the coil')
+preamplifier count 200: best first (10.69158878504673, '50 ohm for the coil')

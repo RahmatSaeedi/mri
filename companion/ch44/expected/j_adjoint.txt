@@ -1,0 +1,13 @@
+two pixels (3, 1), samples at k = 0 and 1/3: [4. +0.j    2.5-0.866j]
+  adjoint [3.25-0.433j 1.75+1.299j], |.| [3.279 2.179]; solved [3. 1.]
+  best pair of weights 0.44 0.25: still 35 % away
+a picture without the corners of k-space is 3.8 % away from the full one
+25 spokes: picture -> samples -> picture: adjoint alone (best scale) 52 %,
+    with weights 17.5 % away; samples of the new picture against the old 24.6
+    %
+101 spokes: picture -> samples -> picture: adjoint alone (best scale) 52 %,
+    with weights 3.8 % away; samples of the new picture against the old 0.9 %
+adjoint test: |<Ap,q> - <p,A*q>| / |<Ap,q>| = 1.4e-15
+   forward transform against the exact sum: 6.8e-06
+weights between the two transforms = one convolution on a doubled grid:
+    difference 4.7e-06

@@ -1,0 +1,30 @@
+design: 2.36 MVA, 1.00, closest pitch at 1200 A 10.4 mm, stray 4.40 cm, 1 ms
+    1.29 %
+error 3 %: 2.87 MVA, 1.22, closest pitch at 1200 A 9.4 mm, stray 4.40 cm, 1 ms
+    1.39 %
+error 7 %: 2.09 MVA, 0.89, closest pitch at 1200 A 10.9 mm, stray 4.40 cm, 1
+    ms 1.35 %
+sphere 35 cm: 2.01 MVA, 0.85, closest pitch at 1200 A 10.6 mm, stray 4.40 cm,
+    1 ms 1.73 %
+sphere 45 cm: 2.90 MVA, 1.23, closest pitch at 1200 A 9.8 mm, stray 4.40 cm, 1
+    ms 1.55 %
+no eddy limit: 2.02 MVA, 0.86, closest pitch at 1200 A 10.8 mm, stray 4.40 cm,
+    1 ms 8.61 %
+eddy 0.5 %: 2.58 MVA, 1.09, closest pitch at 1200 A 9.8 mm, stray 4.40 cm, 1
+    ms 0.17 %
+both halves 10 cm shorter: 3.21 MVA, 1.36, closest pitch at 1200 A 8.0 mm,
+    stray 4.40 cm, 1 ms 1.57 %
+gap 1 cm wider: 2.13 MVA, 0.90, closest pitch at 1200 A 11.5 mm, stray 4.40
+    cm, 1 ms 1.37 %
+gap 1 cm narrower: 2.71 MVA, 1.15, closest pitch at 1200 A 9.1 mm, stray 4.40
+    cm, 1 ms 1.30 %
+both layers 5 cm in: 1.15 MVA, 0.49, closest pitch at 1200 A 14.5 mm, stray
+    4.40 cm, 1 ms 1.65 %
+alone, no shield: 0.96 MVA, 0.41, closest pitch at 1200 A 22.0 mm, stray 38.54
+    cm, 1 ms 43.57 %
+best on paper (1 % in 45 cm, stray 1 cm, eddy 0.5 %): 14.4 MVA, pitch 2.27 mm,
+    density 530 kA/m, eye 44225 A
+design without any limit on the density: 2.356 MVA, 115 kA/m; with it 2.356,
+    115: the limit is not active
+the wishes of the best design on paper kept: least possible density 464 kA/m,
+    pitch 2.6 mm (linear program)

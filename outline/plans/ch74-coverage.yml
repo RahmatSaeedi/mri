@@ -1,0 +1,8 @@
+- {id: ch74-b1, kind: bullet, text: "Survey clinical protocols and basic image interpretation.", sections: [sec-ch74-a-question, sec-ch74-b-spots, sec-ch74-c-shine, sec-ch74-d-blood, sec-ch74-e-minutes, sec-ch74-g-chance, sec-ch74-i-answer, sec-ch74-j-organs]}
+- {id: ch74-b2, kind: bullet, text: "Understand what radiologists need from the system.", sections: [sec-ch74-a-question, sec-ch74-f-small, sec-ch74-h-machine]}
+- {id: ch74-x1, kind: audit, text: "Old chapter: recognizing the weighting, stroke, diffusion and its map", sections: [sec-ch74-b-spots, sec-ch74-c-shine]}
+- {id: ch74-x2, kind: audit, text: "Old chapter: haemorrhage", sections: [sec-ch74-d-blood]}
+- {id: ch74-x3, kind: audit, text: "Old chapter: scan time, order of the series", sections: [sec-ch74-e-minutes]}
+- {id: ch74-x4, kind: audit, text: "Old chapter: Rose criterion, sensitivity, specificity, predictive value", sections: [sec-ch74-f-small, sec-ch74-g-chance, sec-ch74-derivations]}
+- {id: ch74-x5, kind: audit, text: "Old chapter: geometry for radiotherapy, transfer between fields, report", sections: [sec-ch74-h-machine]}
+- {id: ch74-x6, kind: audit, text: "Old chapter: organs, prostate, breast, heart", sections: [sec-ch74-j-organs, sec-ch74-examples]}

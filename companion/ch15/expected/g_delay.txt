@@ -1,0 +1,12 @@
+delay 1 us at 18.6 mT/m: dk 0.794 /m = 0.178 steps; at 5 cm phase 14.3 deg,
+    ghost 0.247, image 0.969
+delay 2 us at 18.6 mT/m: dk 1.587 /m = 0.356 steps; at 5 cm phase 28.6 deg,
+    ghost 0.478, image 0.878
+delay 5 us at 18.6 mT/m: dk 3.968 /m = 0.889 steps; at 5 cm phase 71.4 deg,
+    ghost 0.948, image 0.318
+ghost below 5 % at 85 mm: delay known to 118.0 ns
+quiet readout 3.36 mT/m, 2 us: 0.0640 steps
+slope for 2 us: 19.95 rad/m = 0.199 rad/cm; measured 1.9996 us, spread 17.2
+    ns, noise 2 %
+eddy term 2 % with 100 us: long pulse 2 us, chosen train 1.56 us, first train
+    1.14 us

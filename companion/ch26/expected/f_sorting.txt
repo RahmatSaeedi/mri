@@ -1,0 +1,5 @@
+strength errors of 0.5 % only; cubes measured, then exchanged by a program
+reading error   before   after (ppm)
+   0.0 %          807      294
+   0.2 %          807      532
+  (the design without errors: 282)

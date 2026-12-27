@@ -1,0 +1,38 @@
+% Golay arrangement on the unrolled cylinder and the contribution of a ring of arcs against its place.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-66mm,24mm)}, x=0.155mm, y=0.0125mm]
+    \draw[cRule, line width=0.6pt] (-180,-2700) rectangle (180,2700);
+    \draw[cRule] (-180,0) -- (180,0);
+    \foreach \s in {1,-1} {
+      \draw[c3, line width=1.3pt] (-60,389*\s) -- (60,389*\s) -- (60,2570*\s) -- (-60,2570*\s) -- cycle;
+      \draw[c3, line width=1.3pt] (180,389*\s) -- (120,389*\s) -- (120,2570*\s) -- (180,2570*\s);
+      \draw[c3, line width=1.3pt] (-180,389*\s) -- (-120,389*\s) -- (-120,2570*\s) -- (-180,2570*\s);
+      \draw[c3, line width=1.3pt, ->] (-20,389*\s) -- (15,389*\s);
+      \draw[c3, line width=1.3pt, ->] (20,2570*\s) -- (-15,2570*\s);
+      \draw[c3, line width=1.3pt, ->] (175,389*\s) -- (145,389*\s);
+      \draw[c3, line width=1.3pt, ->] (-128,389*\s) -- (-155,389*\s);
+    }
+    \node[note] at (0,1450) {$120^\circ$};
+    \node[anchor=north, text=cMuted, font=\footnotesize] at (-180,-2750) {$-180^\circ$};
+    \node[anchor=north, text=cMuted, font=\footnotesize] at (0,-2750) {$0$};
+    \node[anchor=north, text=cMuted, font=\footnotesize] at (180,-2750) {$180^\circ$};
+    \node[anchor=north, text=cInkB] at (0,-3350) {زاویه $\phi$ دور لوله};
+    \node[anchor=east, text=cInkB, font=\footnotesize] at (-185,389) {$0.39\,a$};
+    \node[anchor=east, text=cInkB, font=\footnotesize] at (-185,2570) {$2.57\,a$};
+    \node[anchor=east, text=cInkB, font=\footnotesize] at (-185,0) {$z=0$};
+  \end{scope}
+  \begin{axis}[bookplot, width=82mm, height=66mm, xmin=0, xmax=3.2, ymin=-2, ymax=2.4, restrict y to domain=-8:3, xtick={0,1,2,3}, ytick={-2,-1,0,1,2}, yticklabels={$-2$,$-1$,$0$,$1$,$2$},
+      xlabel={فاصله کمان از صفحه میانی، $z_0/a$}, ylabel={$g(z_0)$ و $g''(z_0)$}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:3.2,0);
+    \addplot[s3, solid] table[col sep=comma, x=u, y=shape] {data/ch29-arc.csv};
+    \addplot[s5, restrict y to domain=-2:3] table[col sep=comma, x=u, y=third] {data/ch29-arc.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c5] coordinates {(0.389,0) (2.569,0)};
+    \node[anchor=west] at (axis cs:0.02,2.25) {$g$};
+    \node[anchor=west] at (axis cs:1.35,1.2) {$g''$};
+    \node[note, anchor=north] at (axis cs:2.569,-0.15) {$2.57$};
+    \node[note, anchor=north west] at (axis cs:0.42,-0.05) {$0.39$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,43 @@
+surface of the coils 20.0 m2; latent 2564 J/L; 1500 L take 3.85 MJ = 0.348 of
+    the energy
+  passive 2  heat transfer x 0.5: at most 128 kW, 6.2 kg/s, 50 L/s; 750 L
+    after 19 s, all after 43 s
+  passive 2  heat transfer x 1.0: at most 243 kW, 11.8 kg/s, 95 L/s; 750 L
+    after 11 s, all after 21 s
+  passive 2  heat transfer x 2.0: at most 443 kW, 21.6 kg/s, 173 L/s; 750 L
+    after 8 s, all after 12 s
+  passive 0  heat transfer x 0.5: at most 132 kW, 6.4 kg/s, 51 L/s; 750 L
+    after 19 s, all after 41 s
+  passive 0  heat transfer x 1.0: at most 251 kW, 12.2 kg/s, 98 L/s; 750 L
+    after 11 s, all after 20 s
+  passive 0  heat transfer x 2.0: at most 458 kW, 22.3 kg/s, 178 L/s; 750 L
+    after 8 s, all after 12 s
+  button     heat transfer x 0.5: at most 134 kW, 6.5 kg/s, 52 L/s; 750 L
+    after 17 s, all after 38 s
+  button     heat transfer x 1.0: at most 256 kW, 12.5 kg/s, 100 L/s; 750 L
+    after 9 s, all after 18 s
+  button     heat transfer x 2.0: at most 469 kW, 22.8 kg/s, 183 L/s; 750 L
+    after 6 s, all after 10 s
+  one dead 2 heat transfer x 0.5: at most 127 kW, 6.2 kg/s, 50 L/s; 750 L
+    after 20 s, all after 44 s
+  one dead 2 heat transfer x 1.0: at most 242 kW, 11.8 kg/s, 95 L/s; 750 L
+    after 12 s, all after 21 s
+  one dead 2 heat transfer x 2.0: at most 442 kW, 21.5 kg/s, 172 L/s; 750 L
+    after 8 s, all after 12 s
+  11.8 kg/s = 71 m3/s of gas at 20 C and 101 kPa; density at 4.2 K vapour 16.8
+    kg/m3
+  pipe 150 mm, 20 m, 4 bends, 11.8 kg/s: gas 10 K 247 kPa, 137 m/s; gas 20 K
+    494 kPa, 275 m/s; gas 50 K 1234 kPa, 687 m/s
+  pipe 200 mm, 20 m, 4 bends, 11.8 kg/s: gas 10 K 68 kPa, 77 m/s; gas 20 K 137
+    kPa, 154 m/s; gas 50 K 342 kPa, 386 m/s
+  pipe 250 mm, 20 m, 4 bends, 11.8 kg/s: gas 10 K 26 kPa, 49 m/s; gas 20 K 51
+    kPa, 99 m/s; gas 50 K 128 kPa, 247 m/s
+  cooling the cold mass from 51 K again, share of the gas heat used 0, 0.25,
+    0.5, 1: 2814, 886, 534, 300 L; with 1500 L to fill and 80 % arriving,
+    share 0.5: 2542 L
+  liquid whose gas (20 C) takes oxygen in a closed 100 m3 room from 20.9 to 18
+    %, mixed: 20 L; heated 100 m3, 1 m3 added warm: +1.0 kPa
+  door 2 m2, 0.2 kPa: 400 N in all, 200 N at the handle
+  vacuum loss 5.5 kg/s (chapter 25); both at once at most 17.3 kg/s
+  least sparking voltage of helium at 101 kPa: gap 0.05 mm at 293 K, by
+    density 17.1 um at 100 K, 3.4 um at 20 K

@@ -1,0 +1,13 @@
+from 20 C by 10 K: 1.7 s (steady current)
+from 20 C by 30 K: 5.0 s (steady current)
+from 20 C by 50 K: 8.0 s (steady current)
+from 20 C by 70 K: 10.9 s (steady current)
+primary: 33.7 A/mm2, 5.68 K/s at 20 C; 20 to 90 C 10.9 s; 80 to 90 C 1.4 s
+shield: 38.5 A/mm2, 7.42 K/s at 20 C; 20 to 90 C 8.3 s; 80 to 90 C 1.1 s
+33.7 A/mm2; first 5.68 K/s; time for heat to cross 2 mm (rc d L/k): glass-
+    epoxy 79 s, k 1.3 18 s
+heat at 45 mT/m, copper as built: [198, 216, 208] kW, all three 623 kW; vector
+    of 45 mT/m shared evenly 208 kW
+iron 8 kg, -95 ppm/K: 3.2 Hz per kelvin (chapter 27); 5 K 16 Hz; coil 1 mm off
+    centre at 45 mT/m: 1916 Hz while the gradient is on; eddy share 0.013 of
+    it: 25 Hz

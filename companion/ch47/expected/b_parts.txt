@@ -1,0 +1,11 @@
+spokes 12, samples 1524, pixels 2304, measured directions 663, missing 1641
+whole orange: share measured 98.4 %, missing 1.6 %, signal 2033.3 times the
+    noise
+disc 12 mm, 0.13: share measured 84.5 %, missing 15.5 %, signal 16.9 times the
+    noise
+spot 5 mm, 0.13: share measured 51.5 %, missing 48.5 %, signal 4.5 times the
+    noise
+pip 4 mm, 0.20: share measured 42.9 %, missing 57.1 %, signal 4.9 times the
+    noise
+one membrane: share measured 35 to 53 %
+missing part alone: largest change of a sample 0.016 noise units, rms 0.082

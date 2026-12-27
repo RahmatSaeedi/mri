@@ -1,0 +1,10 @@
+% Sixty daily readings and the acceptance limit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=140mm, height=72mm, xmin=0, xmax=61, ymin=84, ymax=108, xtick={1,10,20,30,40,50,60}, ytick={85,90,95,100,105}, xlabel={شماره روز}, ylabel={نسبت سیگنال به نوفه بطری}]
+    \draw[sLimit] (axis cs:0,86) -- (axis cs:61,86); \node[anchor=south west] at (axis cs:1,86.1) {حد پذیرش $86$};
+    \addplot[c1, only marks, mark=*, mark size=1.6pt] table[col sep=comma, x=day, y=x] {data/ch60-days60.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

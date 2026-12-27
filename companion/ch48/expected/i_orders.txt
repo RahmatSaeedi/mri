@@ -1,0 +1,32 @@
+r 1 linear   25 mm/s: after the middle  254 ms, tube at  0.00 mm =   -0 ms
+    earlier
+r 1 linear   50 mm/s: after the middle  254 ms, tube at  0.00 mm =   -0 ms
+    earlier
+r 1 linear  100 mm/s: after the middle  254 ms, tube at  0.53 mm =   -5 ms
+    earlier
+r 1 last     25 mm/s: after the middle    2 ms, tube at -1.33 mm =   53 ms
+    earlier
+r 1 last     50 mm/s: after the middle    2 ms, tube at -2.79 mm =   56 ms
+    earlier
+r 1 last    100 mm/s: after the middle    2 ms, tube at -4.93 mm =   49 ms
+    earlier
+r 4 linear   25 mm/s: after the middle   62 ms, tube at -0.01 mm =    1 ms
+    earlier
+r 4 linear   50 mm/s: after the middle   62 ms, tube at -0.01 mm =    0 ms
+    earlier
+r 4 linear  100 mm/s: after the middle   62 ms, tube at  0.01 mm =   -0 ms
+    earlier
+r 4 last     25 mm/s: after the middle    2 ms, tube at -0.65 mm =   26 ms
+    earlier
+r 4 last     50 mm/s: after the middle    2 ms, tube at -1.02 mm =   20 ms
+    earlier
+r 4 last    100 mm/s: after the middle    2 ms, tube at -1.24 mm =   12 ms
+    earlier
+r 4 last, tube along the phase-encoding direction: at -1.60 mm =   32 ms
+    earlier
+sliding window, image after line 96: 126 ms after the middle line, tube at
+    0.07 mm = age 125 ms; oldest with calculation zero 655 ms, without the
+    window 783
+r 1 linear, calculation zero: oldest 775 ms = 38.7 mm
+r 2 linear, calculation zero: oldest 391 ms = 19.5 mm
+r 4 linear, calculation zero: oldest 199 ms = 9.9 mm

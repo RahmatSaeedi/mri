@@ -1,0 +1,18 @@
+rise after 62 weeks with the old version: 22.6 K
+failure 1: week 9.2, life since version or exchange 9.2 weeks, room 19.0 C,
+    true rise 35.2
+failure 2: week 21.6, life since version or exchange 12.4 weeks, room 23.8 C,
+    true rise 36.6
+failure 3: week 33.6, life since version or exchange 12.0 weeks, room 28.0 C,
+    true rise 35.9
+from the limit to the failure: 3.5, 4.3, 3.9 weeks
+room one year before failure 3: 28.0 C; warmest 28.0
+scan 20 K, idle 14 K: swing old 6, new 20; mean old 17, new 10
+life of module 1: 71.2 weeks; from the new version to today 38.6 weeks; mean
+    between failures 11.2
+scan 10 min, pause 10 min: swing new 19.7, old 5.9, ratio 3.33
+scan 5 min, pause 2 min: swing new 12.0, old 3.6, ratio 3.33
+scan 3 min, pause 1 min: swing new 7.1, old 2.1, ratio 3.33
+ten minutes reach 0.993 of the steady rise, worn (0.88 K/W) 0.942
+power that gives 35 K with a sound layer: 70 W; ratio of the two paces 27,
+    power of the swing 2.7

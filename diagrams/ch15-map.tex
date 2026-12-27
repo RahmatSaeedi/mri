@@ -1,0 +1,12 @@
+% Chapter 15 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=46mm, minimum height=19mm] (a) at (52mm,0) {پالس و زمان‌بندی\\{\footnotesize\color{cInkB}دو حد، ترتیب پالس‌ها،}\\{\footnotesize\color{cInkB}حذف سیگنال ناخواسته}};
+  \node[blkD, minimum width=46mm, minimum height=19mm] (b) at (0,0) {یک سطر\\{\footnotesize\color{cInkB}پهنای باند،}\\{\footnotesize\color{cInkB}مسیر اکوپلنار}};
+  \node[blkWarn, minimum width=46mm, minimum height=19mm] (c) at (-52mm,0) {بیمار\\{\footnotesize\color{cInkB}تحریک عصب محیطی}};
+  \node[blkD, minimum width=46mm, minimum height=19mm] (d) at (-26mm,-28mm) {مسیر واقعی\\{\footnotesize\color{cInkB}تأخیر و شبح،}\\{\footnotesize\color{cInkB}مقایسه مسیرها}};
+  \node[blk, minimum width=46mm, minimum height=19mm] (e) at (26mm,-28mm) {مکان درست\\{\footnotesize\color{cInkB}ناخطی بودن، میدان همراه،}\\{\footnotesize\color{cInkB}پاسخ پرسش}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

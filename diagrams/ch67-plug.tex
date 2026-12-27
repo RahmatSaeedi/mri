@@ -1,0 +1,13 @@
+% Chapter 67: a phantom that hides a swapped plug and one that shows it
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \foreach \x/\mx/\my/\t in {96/5.5/2.5/{درست},52/2.5/5.5/{$x$ و $y$ جابه‌جا},8/-5.5/2.5/{قطب $x$ وارونه}} {
+    \draw[fill=cFill, draw=cInk, line width=0.9pt] (\x,34) circle (11);
+    \draw[fill=cFill, draw=cInk, line width=0.9pt] (\x,6) circle (11);
+    \fill[c5] (\x+1.2*\mx,6+1.2*\my) circle (1.6);
+    \draw[cRule] (\x-11,6) -- (\x+11,6) (\x,-5) -- (\x,17) (\x-11,34) -- (\x+11,34) (\x,23) -- (\x,45);
+    \node[anchor=south] at (\x,47) {\t}; }
+  \node[anchor=west, align=right] at (111,34) {فانتوم\\بی‌نشانه}; \node[anchor=west, align=right] at (111,6) {فانتوم\\نشانه‌دار};
+\end{tikzpicture}}
+\end{document}

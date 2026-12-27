@@ -1,0 +1,22 @@
+% Chapter 41: states
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=12mm] (i) at (100mm,0) {بی‌کار};
+  \node[blkA, minimum width=30mm, minimum height=12mm] (c) at (100mm,-32mm) {در حال کالیبراسیون};
+  \node[blkC, minimum width=30mm, minimum height=12mm] (r) at (34mm,-32mm) {آماده};
+  \node[blkB, minimum width=30mm, minimum height=12mm] (x) at (-14mm,-32mm) {در حال اسکن};
+  \node[blkD, minimum width=30mm, minimum height=12mm] (s) at (34mm,0) {در حال توقف};
+  \node[blkWarn, minimum width=30mm, minimum height=12mm] (f) at (-14mm,0) {خطا};
+  \draw[flow] ([xshift=6mm]i.south) -- node[note, right] {شروع} ([xshift=6mm]c.north);
+  \draw[flow] (c) -- node[note, below] {سری کامل و درست} (r);
+  \draw[flow] ([yshift=2.5mm]r.west) -- node[note, above] {شروع} ([yshift=2.5mm]x.east);
+  \draw[flow] ([yshift=-2.5mm]x.east) -- node[note, below] {پایان جدول} ([yshift=-2.5mm]r.west);
+  \draw[flow, draw=c5] ([xshift=-6mm]c.north) -- node[note, above right, pos=.3, align=right, xshift=-1mm] {توقف یا\\جسم تازه} ([xshift=8mm]s.south east |- s.south) -- ([xshift=0mm]s.south east);
+  \draw[flow, draw=c5] (x.north east) -- node[note, left, pos=.45, xshift=-2mm, align=right] {توقف یا\\جسم تازه} (s.south west);
+  \draw[flow] (s) -- node[note, above] {خروجی‌ها خاموش‌اند} (i);
+  \draw[flow] (r.north east) -- node[note, below right, pos=.22] {جسم تازه} (i.south west);
+  \draw[flow, draw=c5] ([yshift=2.5mm]s.west) -- node[note, above] {پیامی نیامد} ([yshift=2.5mm]f.east);
+  \draw[flow] ([yshift=-2.5mm]f.east) -- node[note, below] {علت برطرف شد} ([yshift=-2.5mm]s.west);
+\end{tikzpicture}}
+\end{document}

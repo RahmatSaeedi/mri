@@ -7,7 +7,8 @@ The primary `_book/*.epub` is an EPUB3 with MathML math and SVG figures: the
 right thing for Apple Books, Kobo and the web, which render both natively.
 Kindle is a different matter:
 
-  * MathML does not scale here. Amazon's converter was measured on this book:
+  * MathML does not scale here. Amazon's converter was measured on the
+    2,900-page book this workflow was developed for:
     Kindle Previewer chewed on the 39,843 MathML expressions for over two
     hours of CPU without producing a book, while a ten-chapter subset of the
     rasterised edition converted in minutes. KDP fails the same way, which is
@@ -18,7 +19,7 @@ Kindle is a different matter:
     language list omits Persian -- but do not trust that as the reason: a
     minimal Persian book reports ET "Supported", so the list is out of date.)
   * 11.4.11 -- "eBooks with more than 25 SVG images are not supported in
-    Enhanced Typesetting"; the book has 227, all using transforms beyond the
+    Enhanced Typesetting"; that book has 227, all using transforms beyond the
     permitted translate(0 0).
 
 So this script rewrites those two things and leaves everything else alone:
@@ -156,8 +157,13 @@ def run_lualatex(tex_path: str, workdir: str, expected_pages: int) -> str:
     pdf_path = os.path.splitext(tex_path)[0] + ".pdf"
     if os.path.exists(pdf_path):
         os.remove(pdf_path)
-    cmd = ["lualatex", "-interaction=nonstopmode", "-output-directory", workdir,
-           tex_path]
+    # TeX reads a backslash as a command, so a Windows path such as
+    # J:\Claude\... breaks the run: hand LuaLaTeX project-relative paths
+    # with forward slashes (the snippet file expects cwd = ROOT anyway).
+    def tex_safe(path: str) -> str:
+        return os.path.relpath(path, ROOT).replace(os.sep, "/")
+    cmd = ["lualatex", "-interaction=nonstopmode", "-output-directory",
+           tex_safe(workdir), tex_safe(tex_path)]
     log = os.path.join(workdir, "lualatex.log")
     # Vazirmatn must be in luaotfload's index or the embed step fails with
     # "cannot find file ''" (see docs/BUILD.md, OSFONTDIR)
@@ -320,7 +326,9 @@ def rewrite_math(text: str, plan: dict, images: dict, nav: bool) -> tuple[str, d
         unicode_text = None if display else mathml_to_unicode(fragment)
         if unicode_text is not None:
             stats["unicode"] += 1
-            return html.escape(unicode_text)
+            # Left-to-right island: bare text in a Persian paragraph is reordered by
+            # the bidi algorithm, and 1/(1-Y) is then displayed as (Y-1)/1.
+            return f'<span dir="ltr">{html.escape(unicode_text)}</span>'
         if nav:
             stats["flattened"] += 1
             return html.escape(flatten_math(fragment))
@@ -653,7 +661,8 @@ def default_output(src: str) -> str:
     ascii_stem = re.sub(r"-{2,}", "-", re.sub(r"[^A-Za-z0-9]+", "-", stem)).strip("-")
     if len(re.sub(r"[^A-Za-z0-9]", "", ascii_stem)) < 3:
         ascii_stem = "book"
-    return os.path.join(os.path.dirname(src), f"{ascii_stem}-kindle.epub")
+    # The first book has the same Latin letters in its title: keep the two apart.
+    return os.path.join(os.path.dirname(src), f"{ascii_stem}-companion-kindle.epub")
 
 
 def main() -> int:

@@ -1,0 +1,11 @@
+- {id: ch72-b1, kind: bullet, text: "Manage spare parts, logistics, obsolescence, and the field-service workflow.", sections: [sec-ch72-a-saving, sec-ch72-b-second, sec-ch72-c-shared, sec-ch72-e-shelf, sec-ch72-f-last, sec-ch72-g-visit, sec-ch72-k-moving]}
+- {id: ch72-b2, kind: bullet, text: "Plan safe decommissioning and disposal.", sections: [sec-ch72-h-worth, sec-ch72-i-end, sec-ch72-k-moving]}
+- {id: ch72-x1, kind: audit, text: "Old chapter: Poisson demand and stock for a service level", sections: [sec-ch72-b-second, sec-ch72-examples]}
+- {id: ch72-x2, kind: audit, text: "Old chapter: safety stock, reorder point (economic order quantity dropped in round two for length, by ruling)", sections: [sec-ch72-examples]}
+- {id: ch72-x3, kind: audit, text: "Old chapter: Palm's theorem, repairable parts, pooling", sections: [sec-ch72-c-shared, sec-ch72-derivations]}
+- {id: ch72-x4, kind: audit, text: "Old chapter: marginal value of one more spare part", sections: [sec-ch72-b-second, sec-ch72-j-answer]}
+- {id: ch72-x5, kind: audit, text: "Old chapter: obsolescence and last-time buy", sections: [sec-ch72-f-last]}
+- {id: ch72-x6, kind: audit, text: "Old chapter: field service, first-time fix", sections: [sec-ch72-g-visit]}
+- {id: ch72-x7, kind: audit, text: "Old chapter: transport, helium vessels, waste law", sections: [sec-ch72-k-moving]}
+- {id: ch72-x8, kind: audit, text: "Old chapter: decommissioning in stages", sections: [sec-ch72-i-end]}
+- {id: ch72-x9, kind: audit, text: "Design studio of volume 10", sections: [sec-ch72-s-studio]}

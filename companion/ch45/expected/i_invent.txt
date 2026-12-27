@@ -1,0 +1,9 @@
+data calculated from the corrected object and compared with the raw data: mean
+    square of the rest over the noise
+  right model: all samples 1.002, central 24 lines x 48 samples 1.00
+  vessel taken as steady: all samples 1.167, central 24 lines x 48 samples
+    5.44
+  dark ellipse filled: all samples 1.293, central 24 lines x 48 samples 11.12
+  usual scatter of these means: 0.0047 and 0.029
+  a spot of 0.02 (the noise of one pixel): adds 0.00053 to the first mean,
+    0.015 to the second

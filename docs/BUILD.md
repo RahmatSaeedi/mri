@@ -57,6 +57,41 @@ Amazon's converter. Apple gets the main EPUB.
 
 ---
 
+### Two books
+
+The repository holds two books. This guide applies to each of them, run from its own folder:
+
+- the **companion** (the rewrite): the root of the repository; its Kindle file is `MRI-companion-kindle.epub`;
+- the **first book**: `editions/first/`, a project of its own; its Kindle file is `MRI-kindle.epub` (`MRI-first-book-kindle.epub` in `_release/`).
+
+**Every published version of both books, with one command:**
+
+```powershell
+python tools\build_release.py              # everything -> _release\first\, _release\companion\ and _site\
+python tools\build_release.py companion    # one book; also --whole, --volumes, --reuse, --app
+```
+
+| In `_release\<book>\` | First book | Companion |
+|---|---|---|
+| whole book: `.pdf`, `.epub`, `-kindle.epub`, `-kindle-cover.jpg/.tif` | `MRI-first-book…` | `MRI-companion…` |
+| each of the eleven volumes, the same five files, in `volumes\` | `MRI-first-book-volume-NN…` | `MRI-companion-volume-NN…` |
+| Windows app (`--app`) | `MRIFirstBook_….msix` | `MRICompanion_….msix` |
+
+It renders in copies under `_render\`, checks every EPUB with epubcheck and every Kindle file with `kindle_audit.py`,
+and copies nothing to `_release\` when one of them fails. One volume alone: `python tools\build_volume.py 3 --book first`
+(results in `_volumes\`).
+
+**Volume numbers.** The number stands on the cover, in the title (title page, shop, reading program) and on the page that
+opens the volume. The cover of a volume is the approved cover of the book with number, title and chapters printed on it
+by `cover/volume.tex`. Every volume has its own fixed identifier (`tools/build_volume.py`, `ident`).
+
+`python tools/build_site.py` puts the web editions and files of both books behind the landing page
+`site/index.html` in `_site/`. GitHub Pages carries both websites and all files; GitLab Pages carries both websites and
+links to the files on GitHub Pages. Each book has its own cover and a fixed `identifier` in `_quarto.yml`: never change it,
+the stores recognise a book by it.
+
+---
+
 ## 3. The toolchain
 
 ### 3.1 Versions the book was validated with

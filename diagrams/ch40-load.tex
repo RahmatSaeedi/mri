@@ -1,0 +1,21 @@
+% Chapter 40: the same attenuator end with two loads
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\r/\v/\t in {0/{50\ \Omega}/{۵٫۷}/{اسیلوسکوپ، تنظیم ۵۰ اهم}, -39mm/{1\ \mathrm{M}\Omega}/{۱۱٫۵}/{اسیلوسکوپ، تنظیم ۱ مگااهم}} { \begin{scope}[yshift=\y]
+    \node[blk, minimum width=24mm, minimum height=24mm] at (-18mm,12mm) {کنسول};
+    \draw[line width=0.7pt] (-6mm,21mm) -- (16mm,21mm) (-6mm,3mm) -- (16mm,3mm);
+    \draw[cInkB, fill=cFill, rounded corners=2pt, line width=0.6pt] (16mm,-1mm) rectangle (68mm,27mm);
+    \node[note, anchor=north] at (42mm,-1.5mm) {تضعیف‌کننده ۲۰ دسی‌بل};
+    \draw[line width=0.7pt] (16mm,21mm) -- (22mm,21mm) (22mm,3mm) -- (16mm,3mm);
+    \draw[line width=0.7pt, densely dashed] (22mm,3mm) -- (22mm,21mm);
+    \node[note, align=center] at (5mm,12mm) {\textbf{۵۷}};
+    \draw[line width=0.7pt] (36mm,8mm) -- (36mm,3mm) -- (88mm,3mm) (36mm,16mm) -- (36mm,21mm) -- (46mm,21mm) (58mm,21mm) -- (88mm,21mm);
+    \draw[line width=0.7pt] (36mm,12mm) circle (4mm); \draw[line width=0.7pt] (34mm,12mm) sin (35mm,13.2mm) cos (36mm,12mm) sin (37mm,10.8mm) cos (38mm,12mm);
+    \draw[fill=white, line width=0.7pt] (46mm,18.5mm) rectangle (58mm,23.5mm); \node[anchor=north] at (52mm,18mm) {$50\ \Omega$};
+    \draw[line width=0.7pt] (88mm,21mm) -- (88mm,17mm) (88mm,7mm) -- (88mm,3mm); \draw[c2, fill=c2!12, line width=0.9pt] (85.5mm,7mm) rectangle (90.5mm,17mm);
+    \node[anchor=west] at (92mm,12mm) {$\r$}; \node[c2!60!black] at (77mm,12mm) {\textbf{\v}};
+    \node[note, anchor=north] at (90mm,-1.5mm) {\t};
+  \end{scope} }
+\end{tikzpicture}}
+\end{document}

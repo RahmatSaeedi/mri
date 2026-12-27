@@ -1,0 +1,14 @@
+% Chapter 71: four questions of a stranger and the eight lines that answer them
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{q/.style={blk, minimum width=36mm, minimum height=13mm, font=\footnotesize}, a/.style={blk, fill=white, minimum width=94mm, minimum height=13mm, font=\footnotesize}}
+  \foreach \t/\u/\c [count=\i] in {
+    {آیا مدخل را پیدا می‌کند؟}/{۱. نشانه با واژه و عدد \quad ۲. دستگاه، قطعه، نسخه‌ها}/c1,
+    {آیا به آن اعتماد می‌کند؟}/{۳. بخش‌های دست‌خورده و حالت امن \quad ۴. علت و مدرک آن}/c2,
+    {آیا کار را تکرار می‌کند؟}/{۵. آزمون‌ها با عدد پیش و پس \quad ۶. مبنای تازه}/c3,
+    {آیا هنوز درست است؟}/{۷. وضعیت و پیوندها \quad ۸. نام، تاریخ و آنچه بعد شد}/c4}{
+    \node[q, draw=\c, fill=\c!9] (q\i) at (-18,-17*\i) {\t}; \node[a, draw=\c] (a\i) at (-92,-17*\i) {\u}; \draw[flow] (q\i)--(a\i);}
+  \node[note] at (-18,-6) {کسی که ما را نمی‌شناسد}; \node[note] at (-92,-6) {آنچه باید نوشته باشیم};
+\end{tikzpicture}}
+\end{document}

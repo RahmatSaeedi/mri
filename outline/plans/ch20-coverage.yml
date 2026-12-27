@@ -1,0 +1,10 @@
+- {id: ch20-b1, kind: bullet, text: "Quantify field strength, homogeneity (ppm/DSV), temporal stability, fringe field", sections: [sec-ch20-a-snr, sec-ch20-b-field, sec-ch20-c-ppm, sec-ch20-e-drift, sec-ch20-f-disturb, sec-ch20-g-fringe]}
+- {id: ch20-b2, kind: bullet, text: "Translate imaging needs into magnet specs", sections: [sec-ch20-b-field, sec-ch20-d-image, sec-ch20-h-price, sec-ch20-summary]}
+- {id: ch20-x1, kind: audit, text: "Old chapter: SNR against field, coil and body noise, loss in the body from Maxwell", sections: [sec-ch20-a-snr, sec-ch20-derivations]}
+- {id: ch20-x2, kind: audit, text: "Old chapter: side effects of high field, SAR of a TSE sequence", sections: [sec-ch20-b-field, sec-ch20-examples]}
+- {id: ch20-x3, kind: audit, text: "Old chapter: ppm on the DSV, peak to peak against RMS, multipole growth, number of shim terms", sections: [sec-ch20-c-ppm, sec-ch20-exercises]}
+- {id: ch20-x4, kind: audit, text: "Old chapter: why ppm, spectroscopy line width, T2* loss in GRE", sections: [sec-ch20-d-image, sec-ch20-exercises]}
+- {id: ch20-x5, kind: audit, text: "Old chapter: drift of the persistent current, joint resistance, phase", sections: [sec-ch20-e-drift]}
+- {id: ch20-x6, kind: audit, text: "Old chapter: environment, vibration, cold head", sections: [sec-ch20-f-disturb]}
+- {id: ch20-x7, kind: audit, text: "Old chapter: 5 gauss line, dipole model, shielding", sections: [sec-ch20-g-fringe]}
+- {id: ch20-x8, kind: audit, text: "Old chapter: flow-down, specification sheet, tension matrix, short bore, energy", sections: [sec-ch20-h-price, sec-ch20-summary]}

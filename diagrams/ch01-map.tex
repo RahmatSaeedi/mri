@@ -1,0 +1,16 @@
+% Chapter 1 map: from readings on the axis to the field beside it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=34mm, minimum height=20mm] (a) at (58mm,0) {اندازه‌گیری روی محور\\$B_z(z)$\\{\footnotesize\color{cInkB}انتگرال، شار}};
+  \node[blkA, minimum width=34mm, minimum height=20mm] (b) at (12mm,0) {تغییر در راستای محور\\$B'_z,\;B''_z$\\{\footnotesize\color{cInkB}مشتق، بسط تیلور}};
+  \node[blkB, minimum width=40mm, minimum height=16mm] (c) at (-38mm,13mm) {مؤلفه شعاعی $B_\rho$\\{\footnotesize\color{cInkB}شار، دیورژانس}};
+  \node[blkD, minimum width=40mm, minimum height=16mm] (d) at (-38mm,-13mm) {مؤلفه محوری $B_z$\\{\footnotesize\color{cInkB}گردش، کرل}};
+  \node[blk, minimum width=30mm, minimum height=16mm] (e) at (-84mm,0) {میدان در محل\\ظرف آب};
+  \draw[flow] (a) -- (b);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (b.west) -- (d.east);
+  \draw[flow] (c.west) -- (e.east);
+  \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

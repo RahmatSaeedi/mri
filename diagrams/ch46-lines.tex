@@ -1,0 +1,18 @@
+% All pictures of two pixels that fit the one measurement, and the choice of three penalties; two runs of lesson b.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=40mm, height=64.6mm, scale only axis, xmin=0, xmax=2.6, ymin=0, ymax=4.2, xmajorgrids=true, xlabel={$x_1$}, ylabel={$x_2$}, xtick={0,1,2}, ytick={0,1,2,3,4}]
+    \addplot[sInk] coordinates {(0,4) (2,0)};
+    \addplot[sLimit] coordinates {(0,0) (2.1,2.1)};
+    \addplot[c1, line width=0.9pt, mark=*, mark size=1.6pt] coordinates {(0,0) (0.8,0.4) (1.2,0.6) (1.4,0.7) (1.5,0.75)};
+    \addplot[c4, line width=0.9pt, densely dashed, mark=*, mark size=1.6pt, mark options={solid}] coordinates {(0,3) (0.2,3.1) (0.3,3.15) (0.35,3.175)};
+    \addplot[only marks, mark=*, mark size=2.6pt, c2] coordinates {(1.6,0.8) (2,0) (1.3333,1.3333) (0.4,3.2)};
+    \node[anchor=west] at (axis cs:1.68,0.86) {کمترین جمع مربع‌ها};
+    \node[anchor=south west] at (axis cs:2.05,0.06) {کمترین جمع اندازه‌ها};
+    \node[anchor=west] at (axis cs:1.48,1.30) {کمترین اختلاف};
+    \node[anchor=west] at (axis cs:0.52,3.3) {شروع از $(0,\,3)$};
+    \node[anchor=north, text=cInkB] at (axis cs:2.3,2.5) {$x_1=x_2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

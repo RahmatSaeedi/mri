@@ -1,0 +1,5 @@
+40 columns, chance .3 each before a failure: 1.08 agree with all three; ten
+    failures 0.00024
+three failures in one given pair of hours of eight: 0.0156; any of four pairs
+    0.0625
+Arrhenius 0.7 eV, 47 to 40 C: life longer by 1.76

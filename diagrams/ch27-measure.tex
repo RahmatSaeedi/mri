@@ -1,0 +1,25 @@
+% Moving probe, reference probe and the drift that the reference takes away.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill, draw=cInkB, line width=0.6pt] (-30mm,17mm) rectangle (30mm,26mm);
+  \fill[cFill, draw=cInkB, line width=0.6pt] (-30mm,-26mm) rectangle (30mm,-17mm);
+  \node[font=\footnotesize] at (0,21.5mm) {حلقه‌های آهنربا};
+  \draw[cInkB, dash pattern=on 3pt off 2pt] (0,0) circle (11mm);
+  \draw[cInk, line width=1.4pt] (46mm,0) -- (45:11mm) ;
+  \draw[cInk, line width=1.4pt] (46mm,0) -- (46mm,-10mm);
+  \draw[fill=cFill, draw=cInkB] (40mm,-16mm) rectangle (52mm,-10mm);
+  \fill[c1] (45:11mm) circle (1.4mm);
+  \node[note, anchor=north] at (46mm,-17mm) {بازوی متحرک};
+  \draw[cInk, line width=1pt] (-42mm,-12mm) -- (-16mm,-12mm); \fill[c2] (-16mm,-12mm) circle (1.4mm);
+  \node[note, anchor=east] at (-32mm,-7.5mm) {پراب مرجع};
+  \node[note, anchor=south] at (4mm,10.5mm) {پراب متحرک};
+  \node[note] at (0,-32mm) {کره نقشه، قطر ۲۰ سانتی‌متر};
+  \begin{axis}[bookplot, at={(74mm,-24mm)}, width=72mm, height=62mm, xmin=0, xmax=1, ymin=-1.4, ymax=0.35, xtick={0,0.5,1}, xticklabels={آغاز,نیمه,پایان}, ytick={-1.2,-0.6,0}, yticklabels={$-1200$,$-600$,$0$}, xlabel={پیشرفت نقشه‌برداری}, ylabel={خطای رانش ($\mathrm{ppm}$)}]
+    \addplot[s1, domain=0:1, samples=2] {-1.2*x};
+    \addplot[s2, domain=0:1, samples=2] {-0.06*x};
+    \node[font=\footnotesize, anchor=west] at (axis cs:0.06,-0.92) {بدون پراب مرجع};
+    \node[font=\footnotesize, anchor=south] at (axis cs:0.55,0.02) {با پراب مرجع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

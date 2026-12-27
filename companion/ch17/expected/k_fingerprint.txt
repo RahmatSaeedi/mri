@@ -1,0 +1,8 @@
+dictionary 7790 entries, 240 readings, steps of 3 %
+case   T1   T2   largest product
+true angles               844     69   1.0000
+angle 0.90                820     80   0.9993
+angle 1.10                844     61   0.9994
+half white, half CSF     4165    219   0.9892
+noise 1/5 of the mean signal, 200 trials: T1 839 +- 16, T2 70.2 +- 3.0
+share of the energy in the first 5, 10 singular vectors: 0.99978, 0.999999

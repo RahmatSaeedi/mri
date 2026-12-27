@@ -1,0 +1,18 @@
+% Label in the tissue against time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=36mm, xmin=0, xmax=6, ymin=0, ymax=1.45, xlabel={زمان از آغاز نشان‌گذاری (ثانیه)}, ylabel={اختلاف سیگنال (درصد $M_0$)}]
+    \fill[c2!14] (axis cs:0,0) rectangle (axis cs:1.8,1.12);
+    \addplot[s1] table[col sep=comma, x=t, y=early] {data/ch17-label.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=late] {data/ch17-label.csv};
+    \draw[sLimit] (axis cs:3.6,0) -- (axis cs:3.6,1.12);
+    \node[anchor=south, text=cInk] at (axis cs:0.95,1.14) {نشان‌گذاری};
+    \draw[dimline] (axis cs:1.8,1.17) -- (axis cs:3.6,1.17); \node[anchor=south, text=cInk] at (axis cs:2.7,1.19) {تأخیر};
+    \node[anchor=south west, text=cInk] at (axis cs:3.65,1.1) {خواندن};
+    \node[anchor=west, text=c1] at (axis cs:4.0,0.86) {رسیدن پس از $1.2\ \mathrm{s}$};
+    \draw[c1, line width=0.4pt] (axis cs:3.98,0.83) -- (axis cs:3.45,0.77);
+    \node[anchor=west, text=c2] at (axis cs:4.75,0.60) {رسیدن پس از $2.5\ \mathrm{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

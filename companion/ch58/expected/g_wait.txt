@@ -1,0 +1,5 @@
+magnet, last change 0.05 K in 10 min: still 0.35 K; factor 7.0; amplifier 1.8
+0.2 K within 2 min: still up to 7.4 K
+heat exchange doubled: time constant 2235 s, factor 3.2
+to leave 0.05 K of 3 K: 5.1 h; remaining 0.1 K needs a last change in 10 min
+    of 0.014 K

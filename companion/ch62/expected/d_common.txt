@@ -1,0 +1,16 @@
+stuck pulse 0.0040 per day; A dead 0.0050, B dead 0.0060 of the time; product
+    3.00e-05; top 1.20e-07 per day = 1 in 22831 years
+with the supply as one event: S 0.0040, own A 0.0010, own B 0.0020; top
+    1.60e-05 per day = 1 in 171 years; ratio 133
+cut set ('F', 'S'): 1.60e-05
+cut set ('F', 'A', 'B'): 8.00e-09
+with stop line and gain switch L, no number: [('F', 'L'), ('F', 'S'), ('F',
+    'A', 'B')]
+sum of the cut sets 1.6008e-05, all states 1.6008e-05
+share of the common part in all failures of A 0.80, of B 0.67, mean 0.73
+channel dead 1 %, common share 0.00: both 1.00e-04 = 1 in 10000
+channel dead 1 %, common share 0.05: both 5.90e-04 = 1 in 1694
+channel dead 1 %, common share 0.10: both 1.08e-03 = 1 in 925
+channel dead 1 %, common share 0.50: both 5.02e-03 = 1 in 199
+channel dead 1 %, common share 1.00: both 1.00e-02 = 1 in 100
+channel dead 1 %, common share 0.01: both 1.98e-04 = 1 in 5050

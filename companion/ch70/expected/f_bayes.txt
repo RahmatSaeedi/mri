@@ -1,0 +1,16 @@
+dark picture, low answer: {'pulse': 0.1, 'cable': 0.9}
+dark picture, normal answer: {'pulse': 0.95, 'cable': 0.05}
+dark picture, low, with an unknown cause: {'pulse': 0.08, 'cable': 0.72,
+    'unknown': 0.2}
+low answer: {'pulse': 0.013698630136986302, 'connector': 0.9863013698630138}
+normal answer: {'pulse': 0.7037037037037036, 'connector': 0.2962962962962963}
+with an unknown cause, weight 1, chance .5 for each of three answers:
+    {'pulse': 0.013245033112582783, 'connector': 0.9536423841059604,
+    'unknown': 0.033112582781456956}
+after a helpful exchange: {'preamplifier': 0.7446808510638298, 'connector':
+    0.25531914893617025}
+old part back, fault back: {'preamplifier': 0.9358288770053477, 'connector':
+    0.06417112299465243}
+old part back, still good: {'preamplifier': 0.0, 'connector': 1.0}
+14 good pictures, repair works in half of the cases: 0.958; in one of five:
+    0.850; one good picture: 0.556

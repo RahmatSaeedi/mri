@@ -1,0 +1,24 @@
+% Chapter 65: room
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{16}
+  \foreach \z/\h/\o in {0/0.25/3, 0.25/0.4/4, 0.65/0.4/7, 1.05/0.4/13, 1.45/0.4/23, 1.85/0.4/35, 2.25/0.4/47, 2.65/0.25/52} \fill[c5!\o!white] (0,\z*\u mm) rectangle (7*\u mm,\z*\u mm+\h*\u mm);
+  \draw[c1, line width=0.9pt, fill=c1!15] (3.9*\u mm,1.1*\u mm) circle (0.93*\u mm); \draw[c1, line width=0.7pt, fill=white] (3.9*\u mm,1.1*\u mm) circle (0.33*\u mm);
+  \node at (3.9*\u mm,0.42*\u mm) {آهنربا};
+  \draw[cInkB, densely dashed, line width=0.8pt] (3.9*\u mm,2.03*\u mm) -- (3.9*\u mm,2.2*\u mm) -- (0.62*\u mm,2.2*\u mm);
+  \fill[white, opacity=0.85] (0.62*\u mm,2.56*\u mm) -- (7*\u mm,2.02*\u mm) -- (7*\u mm,2.88*\u mm) -- (3.6*\u mm,2.88*\u mm) -- (0.62*\u mm,2.64*\u mm) -- cycle;
+  \draw[c5, line width=1pt] (0.62*\u mm,2.56*\u mm) -- (7*\u mm,2.02*\u mm) (0.62*\u mm,2.64*\u mm) -- (3.6*\u mm,2.88*\u mm);
+  \draw[c5, line width=1.3pt, ->] (0.7*\u mm,2.6*\u mm) -- (1.25*\u mm,2.6*\u mm);
+  \foreach \x/\t in {1/8, 2/12, 3/14, 5/16} { \node[text=cInk] at (0.5*\u mm+\x*\u mm+2mm,2.6*\u mm) {$\t$}; }
+  \draw[cInk, line width=1.1pt, fill=cFill] (0.5*\u mm,2.6*\u mm) circle (0.125*\u mm);
+  \draw[cInk, line width=1.3pt] (0,0) rectangle (7*\u mm,2.9*\u mm);
+  \foreach \x/\t in {0.5/0, 1.5/1, 2.5/2, 3.5/3, 5.5/5} \draw[cInkB] (\x*\u mm,2.9*\u mm) -- (\x*\u mm,2.9*\u mm+1.5mm) node[above, text=cInk] {$\t$};
+  \node[anchor=west] at (6*\u mm,2.9*\u mm+4mm) {فاصله از روزنه ($\mathrm m$)};
+  \draw[cInkB, fill=c3!45] (7*\u mm-3mm,1.5*\u mm-2.5mm) rectangle (7*\u mm,1.5*\u mm+2.5mm); \node[anchor=east] at (7*\u mm-4mm,1.5*\u mm) {اکسیژن‌سنج};
+  \foreach \z/\t in {2.78/14.8, 2.42/15.4, 2.05/16.9, 1.65/18.4, 1.25/19.5, 0.85/20.2, 0.45/20.5} \node[anchor=east] at (-2mm,\z*\u mm) {$\t$};
+  \node[anchor=south east, align=right] at (6mm,2.9*\u mm+2mm) {اکسیژن لایه (\%)};
+  \draw[dimline] (7*\u mm+4mm,0) -- node[right] {$2.9\ \mathrm m$} (7*\u mm+4mm,2.9*\u mm);
+  \draw[dimline] (0,-3mm) -- node[below] {$7\ \mathrm m$} (7*\u mm,-3mm);
+\end{tikzpicture}}
+\end{document}

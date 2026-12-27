@@ -1,0 +1,13 @@
+% Chapter 75: two questions that do not replace each other
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{q/.style={blk, text width=56mm, minimum height=15mm}}
+  \node[q, blkA] (p) at (34,0) {\textbf{پرسش ۱: این وسیله چیست؟}\\ کاربرد موردنظر آن پزشکی است؟};
+  \node[q, blkD] (h) at (-34,0) {\textbf{پرسش ۲: انسان در کار است؟}\\ کسی در میدان آن قرار می‌گیرد؟};
+  \node[q] (p1) at (34,-26) {اگر بله: مقررات دستگاه پزشکی\\ (طبقه، پرونده، پایش)};
+  \node[q, blkWarn] (h1) at (-34,-30) {اگر بله: نباید آغاز شود، مگر پس از\\ مدیریت ریسک، تأیید کمیته اخلاق،\\ اجازه مرجع ملی هر جا لازم است،\\ و رضایت آگاهانه};
+  \draw[flow] (p) -- (p1); \draw[flow] (h) -- (h1);
+  \node[note] at (34,-46) {«نه» در پرسش ۱،\\ پرسش ۲ را حذف نمی‌کند.};
+\end{tikzpicture}}
+\end{document}

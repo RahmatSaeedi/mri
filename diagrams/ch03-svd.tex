@@ -1,0 +1,20 @@
+% A matrix sends the unit circle to an ellipse and two perpendicular directions to two perpendicular directions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=-34mm, x=20mm, y=20mm]
+    \draw[cRule, line width=0.9pt] (0,0) circle (1);
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (45:1) node[above right, text=cInk] {$\mathbf v_1$};
+    \draw[-{Stealth[length=3mm]}, c2, line width=1.7pt] (0,0) -- (-45:1) node[below right, text=cInk] {$\mathbf v_2$};
+    \draw[cInkB] (45:0.14) -- (0.198,0) -- (-45:0.14);
+    \node at (0,-1.9) {ورودی: دایره‌ای به شعاع ۱};
+  \end{scope}
+  \draw[flow] (-6mm,0) -- (8mm,0) node[midway, above] {$\mathbf A$};
+  \begin{scope}[xshift=32mm, x=5mm, y=5mm]
+    \draw[cRule, line width=0.9pt] plot file {data/ch03-svd.dat};
+    \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (0,0) -- (2.1213,6.3640) node[right=1mm, text=cInk] {$\sigma_1\mathbf u_1$،\ طول $6.71$};
+    \draw[-{Stealth[length=3mm]}, c2, line width=1.7pt] (0,0) -- (2.1213,-0.7071) node[right=1mm, text=cInk] {$\sigma_2\mathbf u_2$،\ طول $2.24$};
+    \node at (0,-7.6) {خروجی: بیضی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

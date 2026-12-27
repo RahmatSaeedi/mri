@@ -1,0 +1,58 @@
+seed 129; first image: mean of 100 pixels 12.20, std 6.22, largest 32.1 at (3,
+    9), second 24.5, water pixel 21.9; pixels above 20: 14
+mean of 16: water pixel 19.91, old bright pixel 2.05, next largest 6.29, mean
+    of the other 99 2.47
+second echo of the water pixel 15.21; T2 149 ms, bound of its relative error
+    0.45; largest other pixel 5.8
+pixels of the first image brighter than the water pixel: 6
+N, sigma of the mean, threshold: sensitivity, specificity, positive and
+    negative predictive value
+N  1 s 10.0 t 32 (3.2 s): sens 0.5353 spec 0.54914 ppv 0.0588 npv 0.95736
+    per 1000: 26.8 true, 428.31 false
+N  1 s  8.0 t 32 (4.0 s): sens 0.1197 spec 0.96700 ppv 0.1604 npv 0.95428
+    per 1000: 6.0 true, 31.35 false
+N  4 s  4.0 t 16 (4.0 s): sens 0.8714 spec 0.96700 ppv 0.5816 npv 0.99305
+    per 1000: 43.6 true, 31.35 false
+N  4 s  4.0 t 20 (5.0 s): sens 0.5403 spec 0.99963 ppv 0.9871 npv 0.97637
+    per 1000: 27.0 true, 0.35 false
+N 16 s  2.0 t  8 (4.0 s): sens 1.0000 spec 0.96700 ppv 0.6147 npv 1.00000
+    per 1000: 50.0 true, 31.35 false
+N 16 s  2.0 t 10 (5.0 s): sens 1.0000 spec 0.99963 ppv 0.9930 npv 1.00000
+    per 1000: 50.0 true, 0.35 false
+N 16 s  2.0 t 12 (6.0 s): sens 1.0000 spec 1.00000 ppv 1.0000 npv 1.00000
+    per 1000: 50.0 true, 0.00 false
+16 images, threshold 10, signal 5: found 0.009
+16 images, threshold 10, signal 7.5: found 0.128
+16 images, threshold 10, signal 10: found 0.540
+16 images, threshold 10, signal 12.5: found 0.910
+16 images, threshold 10, signal 15: found 0.995
+prior 0.02: ppv 0.9821; first image 0.0237
+prior 0.05: ppv 0.9930; first image 0.0588
+prior 0.1: ppv 0.9967; first image 0.1166
+simulated 40000 blocks, threshold 8: 3151 alarms, with water 0.614 +- 0.009
+largest pixel exactly 32: density ratio water : dry 0.969, chance of water
+    0.0485
+simulated 200000 blocks, largest pixel 32 or more: water in 0.0591 +- 0.0008
+simulated 200000 blocks, largest pixel 31 to 33: water in 0.0506 +- 0.0011
+second echo 15.21: expected for water 13.35, for resin 2.69; densities 0.138
+    and 1.5e-09; ratio 9.19e+07; with every first signal equally likely
+    6.43e+07
+the same ratio for a crack with exactly the expected echoes: 5.05e+05; one
+    sigma lower second echo 3.16e+03
+prior odds water : resin 10:1 -> water 0.999999998, resin 1.56e-09, dry
+    4.68e-28
+prior odds water : resin 3:1 -> water 0.999999995, resin 5.19e-09, dry
+    4.62e-28
+prior odds water : resin 1:1 -> water 0.999999984, resin 1.56e-08, dry
+    4.46e-28
+a liquid with T2 40 ms: density ratio water : liquid 1137.7; for a second echo
+    exactly as expected for water 72.0
+a liquid with T2 60 ms: density ratio water : liquid 12.7; for a second echo
+    exactly as expected for water 3.0
+a liquid with T2 80 ms: density ratio water : liquid 2.1; for a second echo
+    exactly as expected for water 1.2
+conditions of the search: first picture 0.0090 of 4000 runs, new images 0.460
+    +- 0.008
+crack shared by two pixels, 10 units each, threshold 10: found 0.788
+two steps: 4 images, threshold 14: sens 0.958, dry blocks passing 0.197
+volume 3.98 +- 0.4 microlitre

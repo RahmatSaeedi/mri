@@ -1,0 +1,22 @@
+% Field of a point charge at two distances; path along an arc and along a radius.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, densely dashed] (0,0) circle (12mm) circle (26mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (60:12mm)--(60:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (60:26mm)--(60:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (100:12mm)--(100:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (100:26mm)--(100:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (140:12mm)--(140:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (140:26mm)--(140:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (180:12mm)--(180:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (180:26mm)--(180:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (220:12mm)--(220:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (220:26mm)--(220:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (260:12mm)--(260:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (260:26mm)--(260:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (300:12mm)--(300:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (300:26mm)--(300:29mm);
+\draw[-{Stealth[length=2.2mm]},c1,line width=1.3pt] (340:12mm)--(340:24mm); \draw[-{Stealth[length=1.6mm]},c1,line width=0.9pt] (340:26mm)--(340:29mm);
+
+  \fill[c5!25,draw=c5] (0,0) circle (3mm); \node at (0,0) {$+$};
+  \draw[cInkB,line width=0.5pt] (0,0) -- (20:12mm); \node[text=cInk] at (38:7.5mm) {$r_1$};
+  \draw[c4,line width=1.8pt] (20:12mm) -- (20:26mm); \draw[-{Stealth[length=2.6mm]},c4,line width=1.8pt] (20:26mm) arc[start angle=20,end angle=48,radius=26mm];
+  \fill[c4] (20:12mm) circle (0.8mm); 
+  \draw[cInkB,line width=0.4pt] (20:20mm) -- (36mm,7mm); \node[anchor=west,align=right] at (36mm,7mm) {فاصله زیاد می‌شود:\\میدان کار انجام می‌دهد};
+  \draw[cInkB,line width=0.4pt] (36:26.5mm) -- (36mm,21mm); \node[anchor=west,align=right] at (36mm,21mm) {فاصله ثابت است:\\کار صفر است};
+\end{tikzpicture}}
+\end{document}

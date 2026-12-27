@@ -1,0 +1,23 @@
+% Chapter 64: scale
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+\draw[cGridline] (0.00,11) -- (0.00,-30); \node[font=\footnotesize, text=cInkB] at (0.00,-34) {$10\ \mathrm{\mu A}$};
+\draw[cGridline] (24.00,11) -- (24.00,-30); \node[font=\footnotesize, text=cInkB] at (24.00,-34) {$100\ \mathrm{\mu A}$};
+\draw[cGridline] (48.00,11) -- (48.00,-30); \node[font=\footnotesize, text=cInkB] at (48.00,-34) {$1\ \mathrm{mA}$};
+\draw[cGridline] (72.00,11) -- (72.00,-30); \node[font=\footnotesize, text=cInkB] at (72.00,-34) {$10\ \mathrm{mA}$};
+\draw[cGridline] (96.00,11) -- (96.00,-30); \node[font=\footnotesize, text=cInkB] at (96.00,-34) {$100\ \mathrm{mA}$};
+\draw[cGridline] (120.00,11) -- (120.00,-30); \node[font=\footnotesize, text=cInkB] at (120.00,-34) {$1\ \mathrm A$};
+\draw[cRule, line width=.8pt] (0,0) -- (120,0) (0,-20) -- (120,-20);
+\node[font=\footnotesize\bfseries, anchor=west] at (122,0) {درون قلب}; \node[font=\footnotesize\bfseries, anchor=west] at (122,-20) {از راه پوست};
+\fill[c4] (0.00,0) circle (1.2); \node[font=\footnotesize, anchor=south, align=center, fill=white, inner sep=.6pt] at (2.00,2) {حد نوع $\mathrm{CF}$};
+\fill[c5] (7.22,0) circle (1.2); \node[font=\footnotesize, anchor=north, align=center, fill=white, inner sep=.6pt] at (7.22,-2) {کمترین\\تحریک};
+\fill[c5] (16.56,0) circle (1.2); \node[font=\footnotesize, anchor=south, align=center, fill=white, inner sep=.6pt] at (17.56,2) {کمترین\\فیبریلاسیون};
+\fill[c3] (40.78,-20) circle (1.2); \node[font=\footnotesize, anchor=south, align=center, fill=white, inner sep=.6pt] at (40.78,-18) {};
+\node[font=\footnotesize, anchor=south west, align=left, inner sep=1pt] at (38.45,-18) {حس کردن:\\۱ نفر از ۱۰۰};
+\draw[c3, line width=2.4pt] (66.68,-20) -- (80.22,-20); \node[font=\footnotesize, anchor=south] at (73.46,-18) {جریان رهایی};
+\fill[c5] (88.78,-20) circle (1.2); \node[font=\footnotesize, anchor=north, align=center, fill=white, inner sep=.6pt] at (88.78,-22) {مرز $c_1$ در ۱ ثانیه};
+\fill[c5] (104.68,-20) circle (1.2); \node[font=\footnotesize, anchor=south, align=center, fill=white, inner sep=.6pt] at (104.68,-18) {۲۳۰ ولت\\روی ۱۰۰۰ اهم};
+\draw[cInk, line width=1.2pt, densely dashed] (36.76,13) -- (36.76,-28); \node[font=\footnotesize, anchor=south, fill=white, inner sep=1pt] at (36.76,13) {نشتی کابینت: $0.34\ \mathrm{mA}$};
+\end{tikzpicture}}
+\end{document}

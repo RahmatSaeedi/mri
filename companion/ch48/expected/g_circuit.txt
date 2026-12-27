@@ -1,0 +1,7 @@
+0.5*0.5 + (0.25+0.25i)*0.5i = (0.125+0.125j); circuit 0.125, 0.125; result 2
+    ticks after the last receiver
+32 receivers of 20000 with weight 1/8: exact 80000, circuit 32767, a sum of 32
+    bits -32768
+one image 524288 ticks = 4.19 ms at 125 MHz; eight side by side 0.52 ms
+memory between the two transforms: all lines 2097152 bytes, a quarter 524288
+    bytes, 16 + 16 bits each

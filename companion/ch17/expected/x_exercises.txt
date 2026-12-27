@@ -1,0 +1,24 @@
+example 1: grey matter 1330, true angles 4.2 and 21
+S 0.05402 0.03657; y 0.77437 0.10691; x 0.77248 0.10046; slope 0.99321; T1
+    1468; over 1.05^2 1332
+example 2: venc 100 cm/s: dM1 11.74; noise SNR 25 1.80 cm/s; shown -0.70 ->
+    true 1.30; 1.3 shown -0.70; venc 145: noise 2.61
+three echoes 80 40 25 at 20 60 100: 58, 85
+zero crossing over T1 at q=0.80: 0.588
+1330 x 1.05^2 = 1466, line 1468
+ADC at 1500: 0.646
+flow 0.25 %: 21.6
+choline over NAA: 0.56
+IVIM 5 % at 10: S(0,200,1000) 1.0000 0.8327 0.4718; ADC 0-200 0.916, 200-1000
+    0.710, 0-1000 0.751
+cosine gradient G 80 mT/m, 40 ms, 2 periods: b 93
+cosine gradient G 500 mT/m, 40 ms, 2 periods: b 3626
+root mean square displacement 0.70: 30 ms 6.5, 5 ms 2.6 um
+FA of 0.9 0.9 0.3: 0.46, MD 0.70; 1.7 .2 .2 0.87
+dR2* for S/S0 0.60 at TE 30: 17.0 /s; CBV 4 mL/100 g, MTT 4 s: 60; MTT 5: 48
+BOLD at 7 T 2.55 /s, TE 25: 6.4 %; Bonferroni 20000: 2.5e-06; 20000 x 0.005 =
+    100
+CEST white matter water 0.70: fraction 9.27e-04, k f T1 0.0234, share 0.0228
+RC: wsCV 2 % -> 5.5 %; mean of 4 readings: 2.8
+creatine at TE 144: ratio S_M/S_W 5.929e-04, factor 3.09
+bench tube: b 420, S ratio 0.45 -> D 1.90; gradient 2 % low 1.98

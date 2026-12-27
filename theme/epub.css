@@ -97,3 +97,17 @@ th, td { text-align: right; }
 div.callout, .callout {
   text-align: right;
 }
+
+/* Readers give <figure> a side margin of 40 px. Quarto also sets its width to 100 %, so every figure stuck out
+ * 40 px on the left and its caption was clipped. */
+figure, figure.quarto-float {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* source list: a long address must wrap, or it makes the whole page wider than the screen */
+.csl-entry, .csl-entry a {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+.csl-entry { text-align: left; margin-bottom: 0.6em; }

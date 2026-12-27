@@ -1,0 +1,15 @@
+140 W at the coil, share 0.6: 84 W, 75 kg: 1.12 W/kg
+  share 0.5, 75 kg: 0.93 W/kg
+  share 0.8, 75 kg: 1.49 W/kg
+  share 0.6, 60 kg: 1.40 W/kg
+  share 0.6, 90 kg: 0.93 W/kg
+  share 0.8, 60 kg: 1.87 W/kg
+watts for 2 W/kg and 75 kg: body 150, coil 250
+energy dose at 2 W/kg: 120 W min/kg after 60 min
+10 s mean: 4 W/kg for 10 s warms the mean of the body by 0.012 K, the contact
+    by 0.68 K
+the protocol in the model body: 1.98 W/kg, 134 W; over the phantom: watts x
+    1.59, mass x 1.11
+muscle cylinder of chapter 33: share 0.80, 218 W in the body
+24 kW without a pause: 153 W/kg, 10 s limit filled after 0.26 s, contact then
+    0.7 K

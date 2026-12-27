@@ -1,0 +1,16 @@
+% A field whose z part grows steadily must have a part perpendicular to the axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=9mm, y=9mm]
+    \foreach \z in {-3,-2,...,3} \foreach \r in {-2,-1,0,1,2} {
+      \pgfmathsetmacro{\len}{abs(\z)+abs(\r)}
+      \ifdim\len pt>0pt \draw[-{Stealth[length=1.8mm]}, c1, line width=1pt] (\z,\r) -- ++({0.24*\z},{-0.12*\r}); \fi }
+    \draw[cInkB, densely dashed, line width=0.5pt] (-4.4,0) -- (4.6,0) node[right, text=cInk] {$z$};
+    \draw[cInkB, densely dashed, line width=0.5pt] (0,-2.7) -- (0,2.7) node[above, text=cInk] {$\rho$};
+    \draw[c2, line width=1.3pt, dash pattern=on 6pt off 2.5pt] plot[domain=-2.7:2.7, samples=60, variable=\t] ({sqrt(2.2+0.5*\t*\t)},\t);
+    \draw[c2, line width=1.3pt, dash pattern=on 6pt off 2.5pt] plot[domain=-2.7:2.7, samples=60, variable=\t] ({-sqrt(2.2+0.5*\t*\t)},\t);
+    \node[anchor=west] at (2.55,2.62) {$\psi$ ثابت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

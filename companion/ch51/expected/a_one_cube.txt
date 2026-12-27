@@ -1,0 +1,8 @@
+one cube 163 mm from the centre: 85.7 uT; 63 mm from the edge of the sphere:
+    1485 uT
+                                      centre (ppm)   edge (ppm)
+moved 0.1 mm towards the centre             3.2          141
+side 0.05 mm larger                        21.4          371
+turned 0.1 degree on the z axis: 0.0026 ppm at the centre
+turned 0.1 degree at 45 degrees, half of the largest share times the angle:
+    1.50 ppm

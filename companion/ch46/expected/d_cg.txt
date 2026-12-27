@@ -1,0 +1,12 @@
+H = (2 1; 1 1), b = (4, 3), answer (1, 2)
+round 1: p (4.0000, 3.0000), Hp (11.0000, 7.0000), length 0.3846, x (1.5385,
+    1.1538), missing (-0.2308, 0.3077), share of the old direction 0.00592
+round 2: p (-0.2071, 0.3254), Hp (-0.0888, 0.1183), length 2.6000, x (1.0000,
+    2.0000), missing (0.0000, 0.0000), share of the old direction 0.00000
+plain gradient, best step length, round 1: (1.5385, 1.1538), distance 1.0030
+plain gradient, best step length, round 2: (0.9615, 1.9231), distance 0.0860
+plain gradient, best step length, round 3: (1.0207, 1.9675), distance 0.0386
+plain gradient, best step length, round 5: (1.0008, 1.9987), distance 0.0015
+plain gradient, best step length, round 10: (1.0000, 2.0000), distance 0.0000
+A written out, 256 x 256, 32 channels, R = 4: 524288 x 65536, 3.44e+10
+    numbers, 275 GB; data 4.2 MB

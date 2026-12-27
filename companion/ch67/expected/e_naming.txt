@@ -1,0 +1,7 @@
+six suspects: one by one 3.33, halving 2.67; at 1.2 h 4.0 h; at 0.2 h 0.53 h
+named rightly 1.00: +16.50 h per failure, 19 failures +314 h
+named rightly 0.90: +13.00 h per failure, 19 failures +247 h
+named rightly 0.75: +7.75 h per failure, 19 failures +147 h
+named rightly 0.50: -1.00 h per failure, 19 failures -19 h
+named rightly 0.25: -9.75 h per failure, 19 failures -185 h
+no gain at 0.529; wrong -18.50; factory part, right +16.5, wrong -132.5

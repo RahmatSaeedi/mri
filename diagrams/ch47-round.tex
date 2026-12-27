@@ -1,0 +1,17 @@
+% One round of the unrolled network: network step, data step, four times.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=26mm] (in) at (66mm,0) {تصویر $\mathbf x_{k-1}$};
+  \node[blkD, minimum width=36mm, minimum height=17mm] (net) at (26mm,0) {گام شبکه عصبی\\{\footnotesize\color{cInkB}افزودن تغییر $\mathcal N$}};
+  \node[blkA, minimum width=36mm, minimum height=17mm] (dat) at (-24mm,0) {گام داده\\{\footnotesize\color{cInkB}اصلاح بخش ثبت‌شده}};
+  \node[blk, minimum width=22mm] (out) at (-64mm,0) {تصویر $\mathbf x_k$};
+  \draw[flow] (in) -- (net); \draw[flow] (net) -- node[above, note] {$\mathbf z_k$} (dat); \draw[flow] (dat) -- (out);
+  \node[blkD, minimum width=36mm] (tr) at (26mm,25mm) {تصویرهای آموزش\\{\footnotesize\color{cInkB}پیش از اندازه‌گیری}};
+  \node[blkA, minimum width=36mm] (d) at (-24mm,25mm) {نمونه‌های این پرونده $\mathbf d$};
+  \draw[flowinfo] (tr) -- node[right, note] {وزن‌ها} (net);
+  \draw[flowinfo] (d) -- (dat);
+  \draw[flow] (out.south) -- ++(0,-12mm) -| (in.south);
+  \node[note] at (1mm,-16mm) {دور بعد؛ چهار دور};
+\end{tikzpicture}}
+\end{document}

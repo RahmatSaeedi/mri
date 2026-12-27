@@ -1,0 +1,24 @@
+breathing 0.25 Hz, line every 0.5 s: 0.125 turns per line, copies every 32 mm;
+    64 s
+  no movement: air above 0.014, liver spread 0.010, air below 0.014
+  free: air above 0.014, liver spread 0.014, air below 0.059
+  lines ordered: air above 0.050, liver spread 0.010, air below 0.027
+  front corrected: air above 0.054, liver spread 0.038, air below 0.018
+gate: wall within the lowest 0.1 of its way: 20.5 % of the time, scan 4.9
+    times longer
+gate: wall within the lowest 0.2 of its way: 29.5 % of the time, scan 3.4
+    times longer
+gate: wall within the lowest 0.4 of its way: 43.6 % of the time, scan 2.3
+    times longer
+front wall 5 mm to both sides, line k = 50: ghosts at 32, 64, 96 mm: 0.57,
+    0.25, 0.07
+stiff object, movement D cos: size of the first copies in line k is J1(2 pi k
+    D)
+  k = 0, D = 1 mm: beta 0.00, J0 +1.000, J1 +0.000
+  k = 0, D = 5 mm: beta 0.00, J0 +1.000, J1 +0.000
+  k = 10, D = 1 mm: beta 0.06, J0 +0.999, J1 +0.031
+  k = 10, D = 5 mm: beta 0.31, J0 +0.975, J1 +0.155
+  k = 50, D = 1 mm: beta 0.31, J0 +0.975, J1 +0.155
+  k = 50, D = 5 mm: beta 1.57, J0 +0.472, J1 +0.567
+  k = 250, D = 1 mm: beta 1.57, J0 +0.472, J1 +0.567
+  k = 250, D = 5 mm: beta 7.85, J0 +0.204, J1 +0.211

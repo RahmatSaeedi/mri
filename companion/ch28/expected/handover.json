@@ -1,0 +1,114 @@
+{
+  "clinical_plate_fe_wrong": {
+    "value": 822.5981919286359,
+    "unit": "ppm",
+    "note": "what the 4 cm mesh with a mirror shows, with plate",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_ppm": {
+    "value": 2.666907347587426,
+    "unit": "ppm",
+    "note": "steel plate 7.0 x 2.9 m, 10 mm, 3.5 m from the centre: its own field in the 45 cm sphere, peak to peak",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_added_deviation_ppm": {
+    "value": 2.3553382459221925,
+    "unit": "ppm",
+    "note": "rise of the deviation of the 45 cm sphere, from the design of chapter 22 to the design with the plate",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_gradient": {
+    "value": 1.75520877601722e-05,
+    "unit": "T/m",
+    "note": "slope of the plate's field along the axis",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_force": {
+    "value": 8.845978989518539,
+    "unit": "N",
+    "note": "axial pull between plate and magnet",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_total_ppm": {
+    "value": 11.65918998428476,
+    "unit": "ppm",
+    "note": "design of chapter 22 with that plate, before shimming, 45 cm",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_after_linear_ppm": {
+    "value": 9.504089339825347,
+    "unit": "ppm",
+    "note": "the same after the linear part is removed",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_shift_ppm": {
+    "value": 6.965850143765059,
+    "unit": "ppm",
+    "note": "rise of the mean field",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_corridor": {
+    "value": 0.0008494690513786833,
+    "unit": "T",
+    "note": "largest field 0.10 m behind the inner face of the plate, steel of TEAM 13",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_wall_plate_corridor_poor_steel": {
+    "value": 0.0011615153452219247,
+    "unit": "T",
+    "note": "the same, steel that needs twice the H",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "bench_top_bottom_ppm": {
+    "value": 1073.9626947304064,
+    "unit": "ppm",
+    "note": "field of the 20 cm sphere for that heat, every cube with its own temperature, peak to peak",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "bench_top_bottom_ppm_after_linear": {
+    "value": 323.85917750829356,
+    "unit": "ppm",
+    "note": "the same after the linear part is removed",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "bench_top_bottom_difference": {
+    "value": 1.8213773367976318,
+    "unit": "K",
+    "note": "3.6 W without pause, all of it entering the upper 120 degrees of the bore, plastic holder 0.5 W/(m K); assumed",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  },
+  "bench_top_bottom_difference_aluminium": {
+    "value": 0.43828236217634914,
+    "unit": "K",
+    "note": "the same with 3 mm of aluminium on the bore face",
+    "tag": "computed",
+    "source": "companion/ch28",
+    "retrieved": "2026-12-24"
+  }
+}

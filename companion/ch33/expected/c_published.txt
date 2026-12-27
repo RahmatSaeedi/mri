@@ -1,0 +1,5 @@
+Kemper 2022, 12 rungs, low-pass, 300 MHz: 2.33 to 2.15 pF; built with 2.35
+van Leeuwen 2021, simulated 29.9 pF: 36.3 pF
+Gurler 2013, strips 10 mm: LP  6.63 (10 pF), HP  20.0 (30 pF)
+Gurler 2013, strips 20 mm: LP  8.02 (10 pF), HP  24.1 (30 pF)
+Gurler 2013, strips 30 mm: LP  9.15 (10 pF), HP  27.7 (30 pF)

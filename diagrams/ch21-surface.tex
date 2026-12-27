@@ -1,0 +1,28 @@
+% Two views of the critical surface of NbTi. Right: field against temperature; left: current density against field.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=left, bookplot, clip=false, width=76mm, height=66mm, xmin=0, xmax=13, ymin=0, ymax=8000, xtick={0,3,6,9,12}, ytick={0,2000,4000,6000,8000},
+      xlabel={میدان ($\mathrm{T}$)}, ylabel={$J_c$ ($\mathrm{A/mm^2}$)}]
+    \addplot[s1, restrict y to domain=0:7900] table[col sep=comma, x=b, y=t2] {data/ch21-surface.csv};
+    \addplot[s5, solid, restrict y to domain=0:7900] table[col sep=comma, x=b, y=t4] {data/ch21-surface.csv};
+    \addplot[s4, restrict y to domain=0:7900] table[col sep=comma, x=b, y=t6] {data/ch21-surface.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(5.12,940)};
+    \node[anchor=south west, inner sep=1.5pt] at (axis cs:2.75,8050) {۲ کلوین};
+    \node[anchor=south east, inner sep=1.5pt] at (axis cs:2.3,8050) {۴٫۲ کلوین};
+    \node[anchor=east] at (axis cs:2.75,1900) {۶ کلوین};
+    \draw[flowinfo] (axis cs:9.0,2950) -- (axis cs:5.45,1030);
+    \node[anchor=west] at (axis cs:8.9,3150) {نقطه کار};
+  \end{axis}
+  \begin{axis}[at={(left.south east)}, anchor=south west, xshift=24mm, bookplot, width=66mm, height=66mm, xmin=0, xmax=10, ymin=0, ymax=15, xtick={0,2,4,6,8,10}, ytick={0,5,10,15},
+      xlabel={دما ($\mathrm{K}$)}, ylabel={میدان ($\mathrm{T}$)}]
+    \addplot[draw=none, fill=c1!10] table[col sep=comma, x=t, y=bc2] {data/ch21-tc.csv} \closedcycle;
+    \addplot[draw=none, fill=c1!10] coordinates {(0,0) (0,14.5) (9.2,0)} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=t, y=bc2] {data/ch21-tc.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(4.2,5.12)};
+    \node at (axis cs:2.6,2.4) {ابررسانا};
+    \node at (axis cs:7.7,11) {حالت عادی};
+    \node[anchor=south] at (axis cs:3.4,5.5) {نقطه کار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

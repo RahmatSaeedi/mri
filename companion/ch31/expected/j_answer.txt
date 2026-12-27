@@ -1,0 +1,67 @@
+x: 1968 + 204 + 59 + 7 + 24 + 39 = 2302 V; current 1216 A
+y: 2037 + 222 + 59 + 7 + 24 + 41 = 2391 V; current 1216 A
+z: 1916 + 218 + 58 + 7 + 16 + 38 = 2254 V; current 1196 A
+slew that 2250 V gives y with this list and a full bank: 187 T/m/s
+pair by simulation, hot copper with leads; bank mF, volts: lowest voltage at
+    the start of the second ramp, at its end, second pulse lag A, area mA s,
+    rows
+2250 V, 3.5 mF (8.9 kJ): 1441, 1415; first lag 15 A, second 412 A, 5333.81 mA
+    s, 1907.6 rows
+2600.0 V, 3.5 mF (11.8 kJ): 1940, 1904; first lag 4 A, second 147 A, -149.32
+    mA s, -53.4 rows
+2250 V, 12.0 mF (30.4 kJ): 2047, 2036; first lag 12 A, second 85 A, -0.16 mA
+    s, -0.1 rows
+2600.0 V, 8.0 mF (27.0 kJ): 2333, 2317; first lag 4 A, second 8 A, -0.05 mA s,
+    -0.0 rows
+2600.0 V, 12.0 mF (40.6 kJ): 2425, 2415; first lag 4 A, second 8 A, 0.01 mA s,
+    0.0 rows
+2500 V, 12.0 mF (37.5 kJ): 2318, 2307; first lag 4 A, second 8 A, 0.01 mA s,
+    0.0 rows
+energy drawn until the end of the second ramp, by hand: 5587 J = 2 x 283 + 274
+    kW x 20 ms ...; loss of the switches 18.1 kW
+bank for 2600 to 2391 V: 10.7 mF
+12 mF: at the end 2414 V by hand
+steady rms current that 20 kW feeds, switches included: 280 A (switches 5125
+    W)
+2600 V, 3.5 mF, 100 kW: end of the second ramp 2234 V, lag 14.2 A
+2600 V, 3.5 mF, 130 kW: end of the second ramp 2348 V, lag 8.0 A
+2600 V, 3.5 mF, 140 kW: end of the second ramp 2385 V, lag 8.0 A
+2600 V, 3.5 mF, 150 kW: end of the second ramp 2421 V, lag 8.0 A
+strip 4 mm thick, mean pitch 28.1 mm: extra 7 V at the end of the ramp (rough)
+strip 4 mm thick, closest pitch 9.9 mm: extra 56 V at the end of the ramp
+    (rough)
+factor 1.5 at 960 Hz: extra 49 V at the end of the ramp; need 2440 V; bank at
+    2600 V 14 mF, or supply with 3.5 mF 159 kW
+factor 2.3 at 960 Hz: extra 127 V at the end of the ramp; need 2518 V; bank at
+    2600 V 27 mF, or supply with 3.5 mF 182 kW
+factor 3.0 at 960 Hz: extra 195 V at the end of the ramp; need 2586 V; bank at
+    2600 V 159 mF, or supply with 3.5 mF 202 kW
+exercise 9: field 272 J, ramp heat 19 J, flat 252 kW, drawn 2626 J, bank 3.57
+    mF
+what 2500 V full would need: 21.0 mF; same coil with the first drawing (hot
+    0.139 ohm): need 2336 V
+sheet 3.38 MVA; coil 2.6 MVA; needs with leads 2.9 MVA; 70 cm machine 2.0 MVA
+energy of one pair 11.8 kJ: 588 ms at 20 kW; rms current that 20 kW feeds,
+    hot, with 10 % for the switches: 309 A
+flat top 10 ms: need 2391 V, energy 2866 J, bank 5.5 mF
+flat top 30 ms: need 2391 V, energy 8308 J, bank 15.9 mF
+supply 40 kW: need 2391 V, energy 4987 J, bank 9.6 mF
+supply 0: need 2391 V, energy 6187 J, bank 11.9 mF
+leads 20 uH: need 2444 V, energy 5594 J, bank 14.3 mF
+cold copper: need 2349 V, energy 4566 J, bank 7.4 mF
+0 to 45 mT/m on y at 80 % of the mean threshold of chapter 29: 59 T/m/s, ramp
+    0.76 ms, voltage 855 V; ratio at 200: 1.53
+at that slew with 2250 V and 3.5 mF: lowest bank 22 V, largest lag of the pair
+    0 A, area 5914.06 mA s
+slew 100 with 2250 V, 3.5 mF: need 1281 V, bank at the end of the second ramp
+    1372 V, lag 2 A, ramp 0.45 ms
+slew 110 with 2250 V, 3.5 mF: need 1386 V, bank at the end of the second ramp
+    1374 V, lag 4 A, ramp 0.41 ms
+slew 120 with 2250 V, 3.5 mF: need 1490 V, bank at the end of the second ramp
+    1377 V, lag 16 A, ramp 0.38 ms
+slew 140 with 2250 V, 3.5 mF: need 1699 V, bank at the end of the second ramp
+    1390 V, lag 119 A, ramp 0.32 ms
+supply for 3.5 mF at full bank: 145 kW
+supply for 6.0 mF at full bank: 102 kW
+supply for 8.0 mF at full bank: 67 kW
+supply for 12.0 mF at full bank: -2 kW

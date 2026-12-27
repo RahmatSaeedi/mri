@@ -1,0 +1,16 @@
+% Shorter windings: deviation and peak field, two stacked panels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=l, width=72mm, height=56mm, xmin=138, xmax=162, ymin=0, ymax=32, xtick={140,150,160}, ytick={0,10,20,30},
+      xlabel={طول از سر تا سر ($\mathrm{cm}$)}, ylabel={انحراف قله‌به‌قله ($\mathrm{ppm}$)}]
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=length, y=ppm] {data/ch22-length.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.south east)}, xshift=20mm, width=72mm, height=56mm, xmin=138, xmax=162, ymin=4.5, ymax=6.7, xtick={140,150,160}, ytick={5,5.5,6,6.5},
+      xlabel={طول از سر تا سر ($\mathrm{cm}$)}, ylabel={بیشینه میدان روی رسانا ($\mathrm{T}$)}]
+    \addplot[s5, mark=*, mark options={solid}] table[col sep=comma, x=length, y=peak] {data/ch22-length.csv};
+    \draw[sLimit] (axis cs:138,5.42) -- (axis cs:162,5.42);
+    \node[anchor=north west, text=cInk] at (axis cs:138.3,5.38) {حد ۷۰ درصد خط بار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

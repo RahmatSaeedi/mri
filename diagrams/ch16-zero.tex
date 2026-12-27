@@ -1,0 +1,16 @@
+% Plane of TR and TE with the line of no contrast.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=110mm, height=66mm, xmin=0, xmax=120, ymin=0, ymax=4400, xlabel={$T_E$ ($\mathrm{ms}$)}, ylabel={$T_R$ ($\mathrm{ms}$)}, ytick={0,1000,2000,3000,4000}]
+    \addplot[sInk] table[col sep=comma, x=te, y=tr] {data/ch16-zero.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(100,4000) (23,800) (15,400)};
+    \node[anchor=east, text=cInk] at (axis cs:97,4000) {الف};
+    \node[anchor=west, text=cInk] at (axis cs:27,860) {ب};
+    \node[anchor=west, text=cInk] at (axis cs:52,420) {\babelsublr{$T_R=400,\ T_E=15$}}; \draw[->, cInkB] (axis cs:51,420) -- (axis cs:17,405);
+    \node[anchor=west, text=cInk] at (axis cs:60,2300) {ضایعه روشن‌تر از ماده سفید};
+    \node[anchor=west, align=left, text=cInk] (d) at (axis cs:40,1500) {ضایعه تاریک‌تر};
+    \draw[->, cInkB] (d.west) to[bend right=20] (axis cs:10,900);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

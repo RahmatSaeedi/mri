@@ -1,0 +1,6 @@
+square +-0.10 mm: corner 0.141 mm from the wanted place
+circle through the corners: diameter 0.283 mm, area 1.571 times the square
+stack to ring 12 from the middle: 12 errors of 0.10 mm in a chain 0.35 mm,
+    from one face 0.10 mm
+rod hole 10.20 to 10.40 mm, position 0.10 mm at the smallest hole: gauge pin
+    10.10 mm; hole 10.40 may be off by 0.30 mm (diameter of the zone)

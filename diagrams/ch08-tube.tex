@@ -1,0 +1,16 @@
+% Rising field along a metal tube, induced current around it, and the field in the bore against time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {-23,23}{ \draw[-{Stealth[length=2.8mm]},c2,line width=1.4pt] (\x mm,-20mm) -- (\x mm,20mm); }
+  \node[align=center] at (0,28mm) {$B_{\mathrm{ext}}$ رو به افزایش};
+  \draw[cInkB,line width=1pt] (-14mm,-17mm) -- (-14mm,17mm) (14mm,-17mm) -- (14mm,17mm); \draw[cInkB,line width=1pt,fill=cFill] (0,17mm) ellipse (14mm and 4mm); \draw[cInkB,line width=1pt,fill=white] (0,17mm) ellipse (12.6mm and 3.2mm); \draw[cInkB,line width=1pt] (-14mm,-17mm) arc (180:360:14mm and 4mm);
+  \foreach \y in {8,-2,-12}{ \draw[c4,line width=1.7pt] (-14mm,\y mm) arc (180:360:14mm and 4mm); \draw[-{Stealth[length=3mm]},c4,line width=1.7pt] (2mm,\y mm-4mm) -- (-2mm,\y mm-4mm); }
+  \draw[cInkB,line width=0.4pt] (12mm,-14mm) -- (17mm,-24mm); \node[anchor=north] at (12mm,-24mm) {جریان گردابی};
+  \begin{axis}[bookplot, at={(48mm,-20mm)}, width=78mm, height=60mm, xmin=0, xmax=100, ymin=0, ymax=1.15, xtick={0,35.5,100}, ytick={0,0.63,1}, xlabel={زمان پس از پله ($\mathrm{ms}$)}, ylabel={میدان درون لوله تقسیم بر $B_{\mathrm{ext}}$}]
+    \addplot[s3] table[col sep=comma,x=t,y=steel] {data/ch08-tube.csv}; \addplot[s5] table[col sep=comma,x=t,y=aluminium] {data/ch08-tube.csv};
+    \draw[cInkB,densely dashed,line width=0.5pt] (axis cs:35.5,0) -- (axis cs:35.5,0.632);
+    \node[anchor=south west,text=cInk] at (axis cs:8,1.0) {فولاد، ۳ میلی‌متر}; \node[anchor=north west,text=cInk] at (axis cs:42,0.62) {آلومینیوم، ۵ میلی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

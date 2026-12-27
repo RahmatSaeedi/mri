@@ -1,0 +1,9 @@
+shift 3 T 434 Hz, 1.5 T 217, 50 mT 7.24 Hz
+opposed and in phase: 3 T 1.15 2.30 ms; 1.5 T 2.30 4.61; 50 mT 69 138 ms
+water pulse pair 3 T, gap 1.15 ms; 50 mT 69 ms
+allowed deviation of the bench magnet 1600 ppm = 3406 Hz = 471 shifts
+clinical 3.4 ppm in 40 cm: as large as the shift itself
+fat 3 T after a perfect saturation of the main peaks: 0.086 of its signal;
+    pulse 90 +- 10 % leaves cos 0.156
+lesion with contrast agent has the T1 of fat at 0.37 mM (3 T)
+pixel water 0.6, fat 0.3: in phase 0.9, opposed 0.3

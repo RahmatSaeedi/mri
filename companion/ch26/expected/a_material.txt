@@ -1,0 +1,19 @@
+grade   Br (T)  least HcJ   reverse field in the array (kA/m) and HcJ at
+                (kA/m)       20 C          60 C          80 C         100 C
+N48     1.40      955    514   955     489   668     477   525     464   382
+N45H    1.35     1353    495  1353     471  1026     460   862     448   698
+
+reverse field at the cube centre: 0.237 to 0.461 of Br/mu0 (single cube 0.333)
+N48: field reaches HcJ at 87 C, 0.8 HcJ at 69 C
+N45H: field reaches HcJ at 133 C, 0.8 HcJ at 119 C
+
+inside the worst cube, 24 x 24 x 24 points (reverse field over Br/mu0):
+  median 0.452, 10 % of the volume above 0.60, largest 0.67
+  N48: largest value reaches 0.8 HcJ at 25 C
+     20 C: largest 0.78 HcJ; volume above HcJ 0 %, above 0.9 HcJ 0 %
+     80 C: largest 1.31 HcJ; volume above HcJ 29 %, above 0.9 HcJ 47 %
+    110 C: largest 2.13 HcJ; volume above HcJ 100 %, above 0.9 HcJ 100 %
+  N45H: largest value reaches 0.8 HcJ at 85 C
+     20 C: largest 0.53 HcJ; volume above HcJ 0 %, above 0.9 HcJ 0 %
+     80 C: largest 0.77 HcJ; volume above HcJ 0 %, above 0.9 HcJ 0 %
+    110 C: largest 1.04 HcJ; volume above HcJ 4 %, above 0.9 HcJ 14 %

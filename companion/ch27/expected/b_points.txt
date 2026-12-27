@@ -1,0 +1,25 @@
+points  highest   (N+1)^2   largest error on the sphere (ppm), median of 20
+    maps
+        order N             noise 20 ppm   noise 200 ppm   noise 1000 ppm
+   16        2          9            878             847             1871
+   36        4         25            382             629             2306
+   64        5         36            323             518             2135
+  100        6         49            346             531             2097
+  200        9        100            272             523             2277
+  400       11        144            200             428             1990
+ 1000       12        169             85             299             1385
+
+peak to peak that the raw readings show (ppm), 400 points:
+  noise    0 ppm: 3311
+  noise   20 ppm: 3312
+  noise  200 ppm: 3640
+  noise 1000 ppm: 6942
+
+error of the map at its own points (ppm, standard deviation), 200 points, no
+    noise of the probe:
+  place 0.3 mm            7.3
+  place 1 mm             24.2
+  whole frame 0.5 mm     10.9
+  whole frame 2 mm       43.7
+  magnet warms by 1.0 K during the map: last reading 1200 ppm too low
+  magnet warms by 0.05 K during the map: last reading 60 ppm too low

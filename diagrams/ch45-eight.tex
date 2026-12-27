@@ -1,0 +1,15 @@
+% Eight rows with a factor of period four, and the eight pixels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(88mm,0)}, width=54mm, height=32mm, scale only axis, xmin=-4.6, xmax=3.6, ymin=0, ymax=1.6, xtick={-4,...,3}, axis lines=left, axis line style={draw=cInkB}, xlabel={شماره سطر $n$}, ylabel={ضریب سطر}, tick label style={font=\footnotesize}, clip=false]
+    \addplot[ycomb, c5, line width=1.6pt, mark=*, mark size=2pt] coordinates {(-4,1.4) (-3,1) (-2,0.6) (-1,1) (0,1.4) (1,1) (2,0.6) (3,1)};
+  \end{axis}
+  \begin{axis}[at={(0mm,0)}, width=54mm, height=32mm, scale only axis, xmin=-4.6, xmax=3.6, ymin=0, ymax=1.15, xtick={-4,...,3}, axis lines=left, axis line style={draw=cInkB}, xlabel={پیکسل $m$}, ylabel={روشنایی}, tick label style={font=\footnotesize}, clip=false]
+    \addplot[ycomb, c4, line width=1.6pt, mark=*, mark size=2pt] coordinates {(-4,0) (-3,0) (-2,0.2) (-1,0) (0,1) (1,0) (2,0.2) (3,0)};
+    \node[note, anchor=south] at (axis cs:-2,0.24) {شبح $0.2$};
+    \node[note, anchor=south] at (axis cs:2,0.24) {شبح $0.2$};
+  \end{axis}
+  \draw[flow] (73mm,16mm) -- (61mm,16mm);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% The same scatter of reading: scale left alone (right), adjusted after every reading (left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(82mm,0)}, width=74mm, height=58mm, xmin=0, xmax=61, ymin=-2.4, ymax=2.4, xtick={1,20,40,60}, ytick={-2,-1,0,1,2}, xlabel={شماره روز}, ylabel={خطای خوانده‌شده (میلی‌متر)}]
+    \addplot[c1, line width=0.5pt, mark=*, mark size=1.1pt, mark options={solid}] table[col sep=comma, x=day, y=left] {data/ch60-adjust.csv}; \node[anchor=south] at (axis cs:30,2.35) {بدون تنظیم: $0.5$};
+  \end{axis}
+  \begin{axis}[bookplot, tick label style={font=\small}, at={(0mm,0)}, width=74mm, height=58mm, xmin=0, xmax=61, ymin=-2.4, ymax=2.4, xtick={1,20,40,60}, ytick={-2,-1,0,1,2}, xlabel={شماره روز}, ylabel={}]
+    \addplot[c2, line width=0.5pt, mark=*, mark size=1.1pt, mark options={solid}] table[col sep=comma, x=day, y=adjusted] {data/ch60-adjust.csv}; \node[anchor=south] at (axis cs:30,2.35) {تنظیم هر روز: $0.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

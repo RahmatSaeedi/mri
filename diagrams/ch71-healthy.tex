@@ -1,0 +1,15 @@
+% Chapter 71: bad day, after the repair, sound days
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=112mm, height=48mm, scale only axis, xmin=40, xmax=108, ymin=0, ymax=.25, ytick=\empty, ymajorgrids=false,
+    xtick={40,50,60,70,80,90,100}, xlabel={نسبت سیگنال به نوفه، درصدی از مبنا}]
+    \addplot[s5] table[col sep=comma, x=x, y=before] {data/ch71-healthy.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=after] {data/ch71-healthy.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=sound] {data/ch71-healthy.csv};
+    \draw[sLimit] (axis cs:94,0)--(axis cs:94,.235);
+    \node[note] at (axis cs:48,.222) {پیش از تعمیر}; \node[note] at (axis cs:85.5,.215) {پس از تعمیر}; \node[note] at (axis cs:103,.222) {روزهای سالم};
+    \node[note] at (axis cs:94,.25) {حد هشدار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

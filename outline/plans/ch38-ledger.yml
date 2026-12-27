@@ -1,0 +1,6 @@
+- {id: A-780, chapter: 38, date: "2026-12-24", text: "Start delays measured on one busy Windows server with Python (64, 1500 and 1500 starts); not an upper limit, not the way to a cable."}
+- {id: A-781, chapter: 38, date: "2026-12-24", text: "Criterion of the group: usual random phase error from row to row 0.1 rad, on average at most 1 % of the image energy; a single image may have two or three times the average."}
+- {id: A-782, chapter: 38, date: "2026-12-24", text: "Bench console: tick 8 ns, gradient path 20 us (assumed until measured), pulse path 7 us (2Q/omega), gain on 20 us before the pulse, echo at 6 ms, row every 0.5 s."}
+- {id: A-783, chapter: 38, date: "2026-12-24", text: "Images of the opening are simulated: discs with exact k-space, T1 0.25 s, no noise, no inhomogeneity; only the start times are measured."}
+- {id: A-784, chapter: 38, date: "2026-12-24", text: "Limit of 10 ms for one pulse at 3 T: own choice; longest pulse of chapter 14 is 4 ms. Body of 75 kg absorbs 0.6 of the coil power; cable loss 1 dB."}
+- {id: A-785, chapter: 38, date: "2026-12-24", text: "Taken from chapter 35 (closed): order diodes, gain, pulse, gain off, diodes off, receive; diodes on 32 us, gain on 20 us before the pulse, ready 11 to 35 us after it, peak power 24 kW for both ports. The 100 us are the length of one transistor test, an upper bound."}

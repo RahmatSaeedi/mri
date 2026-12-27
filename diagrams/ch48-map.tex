@@ -1,0 +1,12 @@
+% Chapter 48: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (88mm,0) {زمان کجاست؟\\{\footnotesize\color{cInkB}نمودار زمانی یک تصویر،}\\{\footnotesize\color{cInkB}قانون امدال}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (b) at (44mm,0) {محاسبه\\{\footnotesize\color{cInkB}حافظه، آماده‌سازی، دقت،}\\{\footnotesize\color{cInkB}پردازنده، تراشه}};
+  \node[blkC, minimum width=40mm, minimum height=20mm] (c) at (0,0) {ثبت\\{\footnotesize\color{cInkB}تعداد سطرها و}\\{\footnotesize\color{cInkB}جای سطر میانی}};
+  \node[blk, minimum width=128mm] (d) at (44mm,-21mm) {چه باید عوض شود تا لوله کمتر از قطر خودش عقب بماند؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (a.south) -- (88mm,-15.3mm); \draw[flow] (b.south) -- (44mm,-15.3mm); \draw[flow] (c.south) -- (0,-15.3mm);
+\end{tikzpicture}}
+\end{document}

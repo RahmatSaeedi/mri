@@ -1,0 +1,43 @@
+largest pressure in the vessel 80 kPa at 5.5 s; largest flow 11.8 kg/s at 8.5
+    s, pressure then 55 kPa
+t s, flow kg/s, vessel kPa, gas at 3 m K, gas at outlet K, wall at 3 m K
+  2.0    1.0      2     31    139    289
+  3.0    6.7     55     23     95    262
+  4.0    8.6     73     20     79    226
+  5.5   10.4     80     17     58    169
+  7.0   11.5     72     15     42    117
+  8.7   11.8     52     13     27     65
+ 10.0   11.7     28     10     13     10
+ 12.0   11.1     21     10     10     10
+ 15.0   10.0     18     10     10     10
+ 20.0    8.4     13     10     10     10
+warm wall, 9 kg/s: gas after 1 m 14.4 K, 3 m 23 K, 10 m 56 K, 20 m 100 K; film
+    898 W/(m2 K)
+pipe 9.3 kg/m; heat of steel 293 to 10 K 92 kJ/kg, 20 m 17.2 MJ
+base                                 80 kPa at 5.5 s
+length 10 m, 2 bends                 41 kPa at 5.5 s
+length 40 m, 4 bends                148 kPa at 5.5 s
+8 bends                              91 kPa at 5.5 s
+bore 200 mm                         163 kPa at 4.5 s
+bore 300 mm                          42 kPa at 6.0 s
+wall 3 mm                           102 kPa at 6.5 s
+gas enters with 20 K                 93 kPa at 5.5 s
+half heat transfer to the gas        66 kPa at 7.0 s
+double                               96 kPa at 4.0 s
+outlet 70 % open                    129 kPa at 5.4 s
+outlet 50 % open                    228 kPa at 5.4 s
+half flow                            24 kPa at 10.0 s
+double flow                         230 kPa at 2.8 s
+heating of the gas: vessel kPa at s, outlet clear | 70 % open, kg into the
+    room
+  formula      80 at 5.5 | 129, 6.5
+  x 0.65       71 at 6.3 | 114, 6.8
+  ratio^-0.3   66 at 7.0 | 106, 7.1
+  ratio^-0.5   53 at 8.0 | 85, 7.4
+maker 0.0-6.1 m: 0.719 kPa/m, long bend 2.563 kPa; own, warm wall, density at
+    1 atm: 1.09 kPa/m
+maker 6.1-12.2 m: 1.401 kPa/m, long bend 4.345 kPa; own, warm wall, density at
+    1 atm: 2.34 kPa/m
+maker 12.2-18.3 m: 1.948 kPa/m, long bend 5.892 kPa; own, warm wall, density
+    at 1 atm: 3.59 kPa/m
+maker's table for 20 m of 250 mm with bends at 2.5, 7.5, 12, 17.5 m: 46 kPa

@@ -1,0 +1,20 @@
+% Field probes around the head, and the drift of the bench magnet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt, fill=cFill] (0,0) ellipse (15mm and 18mm);
+  \draw[cInkB, line width=0.5pt, densely dashed] (0,0) circle (24mm);
+  \fill[c2] (11:24mm) circle (1.5mm);
+  \fill[c2] (56:24mm) circle (1.5mm);
+  \fill[c2] (101:24mm) circle (1.5mm);
+  \fill[c2] (146:24mm) circle (1.5mm);
+  \fill[c2] (191:24mm) circle (1.5mm);
+  \fill[c2] (236:24mm) circle (1.5mm);
+  \fill[c2] (281:24mm) circle (1.5mm);
+  \fill[c2] (326:24mm) circle (1.5mm);
+  \node[font=\footnotesize] at (0,0) {سر}; \node[note] at (0,-31mm) {پراب‌ها دور سر، نه درون آن};
+  \begin{axis}[bookplot, at={(48mm,-27mm)}, width=90mm, height=64mm, xmin=0, xmax=60, ymin=-3, ymax=0.2, xtick={0,15,30,45,60}, ytick={-3,-2,-1,0}, yticklabels={$-3$,$-2$,$-1$,$0$}, xlabel={زمان پس از گرم شدن هوا (دقیقه)}, ylabel={رانش بسامد ($\mathrm{kHz}$)}]
+    \addplot[s1] table[col sep=comma, x=t, y=f] {data/ch27-drift.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

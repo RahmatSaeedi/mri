@@ -1,0 +1,11 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=46mm, minimum height=22mm] (a) at (50mm,0) {چقدر تضعیف لازم است؟\\{\footnotesize\color{cInkB}میدان بیرون،}\\{\footnotesize\color{cInkB}نوفه یک پیکسل}};
+  \node[blkB, minimum width=46mm, minimum height=22mm] (b) at (0,0) {میدان از کجا وارد می‌شود؟\\{\footnotesize\color{cInkB}ورق مس، درز و روزنه،}\\{\footnotesize\color{cInkB}در و پنجره، لوله}};
+  \node[blkD, minimum width=46mm, minimum height=22mm] (c) at (-50mm,0) {آزمون چه نشان می‌دهد؟\\{\footnotesize\color{cInkB}مرجع، بازتاب‌ها،}\\{\footnotesize\color{cInkB}تغییر با زمان}};
+  \node[blk, minimum width=146mm] (d) at (0,-24mm) {پاسخ: با یک سیم در لوله، از ۱۰۰ دسی‌بل چه می‌ماند؟};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \draw[flow] (a.south) -- (a.south|-d.north); \draw[flow] (b.south) -- (d.north); \draw[flow] (c.south) -- (c.south|-d.north);
+\end{tikzpicture}}
+\end{document}

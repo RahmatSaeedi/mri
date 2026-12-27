@@ -1,0 +1,17 @@
+% The exercise: three spots of equal brightness in a simulated slice.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[inner sep=0, anchor=south west] at (0mm,0mm) {\includegraphics[width=99mm, height=72mm]{data/ch45-scene.png}};
+  \begin{scope}[shift={(0mm,0mm)}, x=0.56250mm, y=0.56250mm]
+    \draw[->, white, line width=0.9pt] (41.0,66.0) -- (41.0,76.5);
+    \node[text=white, font=\small\bfseries, anchor=north, inner sep=1pt] at (41.0,66.0) {$A$};
+    \draw[->, white, line width=0.9pt] (89.5,62.9) -- (79.0,62.9);
+    \node[text=white, font=\small\bfseries, anchor=west, inner sep=1pt] at (89.5,62.9) {$B$};
+    \draw[->, white, line width=0.9pt] (72.0,91.0) -- (61.5,91.0);
+    \node[text=white, font=\small\bfseries, anchor=west, inner sep=1pt] at (72.0,91.0) {$C$};
+  \end{scope}
+  \draw[->, line width=0.8pt] (30mm,-4mm) -- (69mm,-4mm) node[midway, below] {$x$، راستای خوانش};
+  \draw[->, line width=0.8pt] (-4mm,20mm) -- (-4mm,52mm) node[midway, above, rotate=90] {$y$، راستای کدگذاری فازی};
+\end{tikzpicture}}
+\end{document}

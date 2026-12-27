@@ -1,0 +1,13 @@
+% White-grey difference and difference per root time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=110mm, height=62mm, xmin=0, xmax=3000, ymin=-7, ymax=8, xtick={0,500,1000,1500,2000,2500,3000}, xlabel={$T_R$ ($\mathrm{ms}$)}, ylabel={ماده سفید منهای خاکستری (درصد)}]
+    \addplot[s1] table[col sep=comma, x=tr, y=d] {data/ch16-time.csv};
+    \addplot[s2] table[col sep=comma, x=tr, y=c] {data/ch16-time.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:3000,0);
+    \node[anchor=west, text=cInk] at (axis cs:1130,4.5) {یک بار اندازه‌گیری};
+    \node[anchor=west, text=cInk] at (axis cs:560,6.7) {تقسیم بر $\sqrt{T_R}$، با $T_R$ به ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

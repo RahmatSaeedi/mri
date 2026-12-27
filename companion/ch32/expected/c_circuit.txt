@@ -1,0 +1,16 @@
+bench thin: rest 1.560 ohm; C_t 3.145e+04 pF, C_m 4.787e+04 pF; |S11| 2.8e-15;
+    the same capacitors, no load: 0.054
+bench thick: rest 0.831 ohm; C_t 4.673e+04 pF, C_m 8.99e+04 pF; |S11| 7.1e-17;
+    the same capacitors, no load: 0.221
+clinical thin: rest 22.231 ohm; C_t 5.822 pF, C_m 40.84 pF; |S11| 1.4e-16; the
+    same capacitors, no load: 0.916
+clinical thick: rest 22.054 ohm; C_t 10.06 pF, C_m 41.55 pF; |S11| 0.0e+00;
+    the same capacitors, no load: 0.962
+10 turns, same copper surface: R 1.38 ohm, X 243 ohm; C_t 318.2 pF, C_m 8866
+    pF
+current at the gap / middle of the conductor: n = 1: 0.9129, n = 2: 0.9780, n
+    = 4: 0.9945; bench n = 1: 0.999975
+bench thick, 1 W: 12.03 A, 29.2 V over one capacitor, 7.3 V over each of four;
+    C of each of four 1.23e+05 pF
+clinical thick, 1 W: 0.39 A, 56.7 V over one capacitor, 14.2 V over each of
+    four; C of each of four 34.17 pF

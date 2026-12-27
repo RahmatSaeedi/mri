@@ -1,0 +1,13 @@
+# =====================================================================
+#  LEDGER - assumptions (A-), decisions (D-) and open questions (U-).
+#  Checked by:  python tools/check_ledger.py   (--next prints the next free number)
+#
+#  An id never appears in a lesson: the reader meets it only in the chapter's data
+#  section. When several writers work at once, give each chapter a block of numbers:
+#  a free number is not an owned number.
+#  The author's own decisions are kept word for word in outline/decisions.md.
+# =====================================================================
+# Each chapter NN owns the numbers NN*20 to NN*20+19 (chapter 11: A-220 to A-239).
+
+entries:
+  - {id: A-001, chapter: 20, date: "2026-12-24", text: "Clinical machine of the running project: 3 T, 500 A, 70 cm warm bore. Chosen for teaching."}

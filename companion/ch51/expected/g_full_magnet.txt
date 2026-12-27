@@ -1,0 +1,6 @@
+all errors of chapter 26 except the place of the rings along the bore,
+ppm on the 20 cm sphere, 400 magnets               5 %  median    95 %
+holders perfect                                  2284    2918    3894
+holders of set A                                 2441    3321    4560
+holders of set B                                 2313    2954    3914
+A better than B: 28 % with the same other errors, 32 % of all random pairs

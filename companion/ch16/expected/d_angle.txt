@@ -1,0 +1,7 @@
+TR 10: Ernst white 8.8, grey 7.0; best contrast 16.6 (equal water 13.7); zero
+    at 5.7
+signals at 4 deg: 0.0406 0.0432; at 8.8: 0.0540 0.0490; at 16.6: 0.0446 0.0359
+contrast at Ernst / best: 0.576; at 30 deg / best 0.786
+small-angle rule: contrast 0 at half-angles tan2 -> formula 5.7
+50 mT, TR 20: best 12.9, white 0.1298  grey 0.1427
+approach to steady state: factor 0.9469 per pulse, 84 pulses to 1 %

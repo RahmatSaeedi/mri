@@ -1,0 +1,5 @@
+- {id: A-220, chapter: 11, date: "2026-12-24", text: "Bench transmitter: rotating amplitude B1 = 20 uT. Chosen for teaching."}
+- {id: A-221, chapter: 11, date: "2026-12-24", text: "Ball of water, radius 1 cm, one turn of wire around it. Chosen for teaching."}
+- {id: A-222, chapter: 11, date: "2026-12-24", text: "Bench field 0.1 % above the planned value (magnet 0.8 degrees colder). Chosen for teaching."}
+- {id: A-223, chapter: 11, date: "2026-12-24", text: "B1 = 5 uT in the 3 T example. Chosen for teaching."}
+- {id: A-224, chapter: 11, date: "2026-12-24", text: "Adiabatic sweep: 10 kHz in 10 ms, Rabi frequency 1000 Hz. Chosen for teaching."}

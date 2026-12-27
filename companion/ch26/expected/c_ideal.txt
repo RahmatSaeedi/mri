@@ -1,0 +1,29 @@
+solid infinite cylinder 156.9 to 188.6 mm: 248.4 mT
+cubes fill 48.5 % of the ring and 54.5 % of the length: 65.8 mT
+length factor 0.9666 (length 550 mm, radius 172.8 mm): 63.6 mT
+direct sum over 2900 cubes: 63.53 mT
+the same cubes, all pointing along z: 7.83 mT
+25 equal rings, 20 cm sphere: 45827 ppm, mean 63.08 mT
+
+N line dipoles, angle k times the position: weight of order n = 0..9
+k=0 N=54: 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+k=1 N=54: 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+k=2 N=54: 1.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+k=3 N=54: 0.00 1.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+k=4 N=54: 0.00 0.00 1.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+k=2 N= 8: 1.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 1.00 0.00
+
+relative size (n+1)(r/R)^n of the first unwanted order n = N, r/R = 100/163:
+N= 8: 1.8e-01
+N=16: 6.8e-03
+N=24: 2.0e-04
+N=54: 1.9e-10
+
+one ring, 54 cubes at 163 mm, 1.5 N Br a^3/(4 pi R^3): 3.47 mT
+one ring, 62 cubes at 182.5 mm: 2.84 mT
+
+two rings of radius R at +-s, 54 cubes, sphere of radius 0.3 R:
+s/R 0.300: sphere 154323 ppm, bore axis  95329 ppm
+s/R 0.408: sphere  36961 ppm, bore axis  20079 ppm
+s/R 0.500: sphere 119130 ppm, bore axis  44625 ppm
+s/R 0.600: sphere 230623 ppm, bore axis 109395 ppm

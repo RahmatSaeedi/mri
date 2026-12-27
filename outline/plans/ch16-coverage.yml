@@ -1,0 +1,15 @@
+- {id: ch16-b1, kind: bullet, text: "Build the standard sequence family and their contrast behavior.", sections: [sec-ch16-a-weight, sec-ch16-c-invert, sec-ch16-d-angle, sec-ch16-e-prepare, sec-ch16-g-train, sec-ch16-i-star, sec-ch16-k-balanced]}
+- {id: ch16-b2, kind: bullet, text: "Introduce contrast agents and weighting choices.", sections: [sec-ch16-a-weight, sec-ch16-b-time, sec-ch16-j-answer, sec-ch16-l-agent]}
+- {id: ch16-x1, kind: audit, text: "Old chapter: spin echo signal, simple and full, three weightings, best TR and TE", sections: [sec-ch16-a-weight, sec-ch16-b-time, sec-ch16-derivations]}
+- {id: ch16-x2, kind: audit, text: "Old chapter: contrast to noise per unit time, interleaved slices", sections: [sec-ch16-b-time]}
+- {id: ch16-x3, kind: audit, text: "Old chapter: inversion recovery, null with finite TR, incomplete inversion, FLAIR, STIR", sections: [sec-ch16-c-invert, sec-ch16-h-fat]}
+- {id: ch16-x4, kind: audit, text: "Old chapter: spoiled gradient echo, Ernst angle, approach to steady state", sections: [sec-ch16-d-angle]}
+- {id: ch16-x5, kind: audit, text: "Old chapter: MPRAGE, transient and order of lines", sections: [sec-ch16-e-prepare]}
+- {id: ch16-x6, kind: audit, text: "Old chapter: RF spoiling, increments 117 and 50", sections: [sec-ch16-f-spoil, sec-ch16-derivations]}
+- {id: ch16-x7, kind: audit, text: "Old chapter: turbo spin echo, effective echo time, blurring, lower angles", sections: [sec-ch16-g-train]}
+- {id: ch16-x8, kind: audit, text: "Old chapter: fat suppression, Dixon", sections: [sec-ch16-h-fat]}
+- {id: ch16-x9, kind: audit, text: "Old chapter: T2* contrast, contrast of echo-planar imaging", sections: [sec-ch16-i-star]}
+- {id: ch16-x10, kind: audit, text: "Old chapter: balanced sequence, best angle, bands, phase cycling", sections: [sec-ch16-k-balanced]}
+- {id: ch16-x11, kind: audit, text: "Old chapter: contrast agents, relaxivity, safety", sections: [sec-ch16-l-agent]}
+- {id: ch16-x12, kind: audit, text: "Old chapter: master table, relaxation table, decision steps", sections: [sec-ch16-j-answer]}
+- {id: ch16-x13, kind: audit, text: "New: stimulated echo and phase graph as pictures", sections: [sec-ch16-g-train]}

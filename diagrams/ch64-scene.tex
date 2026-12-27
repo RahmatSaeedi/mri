@@ -1,0 +1,16 @@
+% Chapter 64: scene
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[blk, minimum width=34mm, minimum height=30mm, line width=1pt] (cab) at (62,0) {\textbf{کابینت رومیزی}\\روشن، نمایشگر سالم\\بدنه فلزی};
+  \fill[cInkB] (47,-17.5) rectangle (52,-15) (72,-17.5) rectangle (77,-15); \node[font=\footnotesize] at (62,-21) {پایه‌های لاستیکی};
+  \draw[flowinfo, -] (cab.east) -- (88,0); \node[note, anchor=west] at (89,0) {فیبر نوری\\به رایانه};
+  \node[blk, minimum width=24mm, minimum height=16mm] (soc) at (8,6) {پریز و تابلو\\بی‌ایراد};
+  \draw[line width=1.2pt] (soc.east) -- (45,6); \node[font=\footnotesize, anchor=south] at (32,6) {کابل برق};
+  \draw[line width=.8pt] (8,-34) -- (8,-37) (5,-37) -- (11,-37) (6,-38) -- (10,-38) (7,-39) -- (9,-39); \draw[line width=.8pt] (8,-34) -- (110,-34); \node[font=\footnotesize, anchor=north] at (28,-35) {پایانه اصلی زمین ساختمان};
+  \draw[line width=.7pt, c5] (73,-15) -- (73,-20) -- (84,-20) (84,-32.6) -- (84,-34); \draw[line width=.7pt, c5] (84,-34) -- (84,-34); \draw[line width=.7pt, c5, densely dashed] (84,-20) -- (104,-20) -- (104,-21) (104,-32.6) -- (104,-34);
+  \draw[line width=.7pt,c5] (84,-20)--(84,-21); \fill[c5] (73,-15) circle (.8) (84,-34) circle (.8) (104,-34) circle (.8);
+  \node[draw=cInk, line width=.7pt, circle, minimum size=13mm, inner sep=0pt, fill=white, font=\small\bfseries] (m84) at (84,-26.5) {$115\ \mathrm V$}; \node[draw=cInk, line width=.7pt, circle, minimum size=13mm, inner sep=0pt, fill=white, font=\small\bfseries] (m104) at (104,-26.5) {$3.4\ \mathrm V$};
+  \node[font=\footnotesize, anchor=north, align=center] at (82,-36) {سنجه نخست\\$10\ \mathrm M\Omega$}; \node[font=\footnotesize, anchor=north, align=center] at (107,-36) {سنجه دوم\\$10\ \mathrm k\Omega$};
+\end{tikzpicture}}
+\end{document}

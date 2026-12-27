@@ -1,0 +1,16 @@
+% Least squares: the nearest point of the plane of the columns.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c4!8] (-42mm,-14mm) -- (22mm,-14mm) -- (48mm,12mm) -- (-16mm,12mm) -- cycle;
+  \draw[c4, line width=0.6pt] (-42mm,-14mm) -- (22mm,-14mm) -- (48mm,12mm) -- (-16mm,12mm) -- cycle;
+  \coordinate (o) at (-24mm,-8mm); \coordinate (p) at (20mm,2mm); \coordinate (b) at (20mm,30mm);
+  \draw[-{Stealth[length=2.4mm]}, cInkB, line width=1pt] (o) -- (4mm,-10mm) node[below, text=cInk] {$\mathbf a_1$};
+  \draw[-{Stealth[length=2.4mm]}, cInkB, line width=1pt] (o) -- (-12mm,8mm) node[left, text=cInk] {$\mathbf a_2$};
+  \draw[-{Stealth[length=3mm]}, c4, line width=1.7pt] (o) -- (p) node[below right, text=cInk] {$\mathbf A\hat{\mathbf x}$};
+  \draw[-{Stealth[length=3mm]}, cInk, line width=1.5pt] (o) -- (b) node[above] {خوانش‌ها: $\mathbf b$};
+  \draw[-{Stealth[length=3mm]}, c5, line width=1.5pt, densely dashed] (p) -- (b) node[midway, right, text=cInk] {باقی‌مانده $\mathbf r$، عمود بر صفحه};
+  \draw[cInkB] ($(p)+(0,3mm)$) -- ++(-3mm,-0.68mm) -- ++(0,-3mm);
+  \node[text=cInkB, anchor=west] at (31mm,-11mm) {فضای ستونی $\mathbf A$};
+\end{tikzpicture}}
+\end{document}

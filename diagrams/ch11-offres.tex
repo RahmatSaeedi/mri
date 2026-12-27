@@ -1,0 +1,12 @@
+% Transverse magnetization after a pulse that turns 90 degrees on resonance, against the offset.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=64mm, xmin=-6, xmax=6, ymin=0, ymax=1.12, xtick={-6,-4,-2,0,2,4,6}, ytick={0,0.5,1},
+      xlabel={اختلاف بسامد تقسیم بر بسامد رابی، $\Delta f/f_1$}, ylabel={$M_{xy}/M_0$}]
+    \addplot[s2, solid] table[col sep=comma, x=ratio, y=mxy] {data/ch11-offres.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(2.5,0.6026)};
+    \node[anchor=west, text=cInk, align=right] at (axis cs:2.7,0.64) {خطای ۰٫۱ درصد در\\دستگاه رومیزی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

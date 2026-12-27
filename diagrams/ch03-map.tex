@@ -1,0 +1,12 @@
+% Chapter 3 map: from a mixture to a decision.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=124mm] (q) at (0,0) {چرا ۰٫۱ میلی‌ولت تغییر در خوانش، پاسخ را ۱ میلی‌لیتر تغییر می‌دهد و چاره چیست؟};
+  \node[blkD, minimum width=38mm, minimum height=21mm] (a) at (43mm,-22mm) {خوانش‌ها چگونه از حجم‌ها\\به دست می‌آیند و برعکس؟\\{\footnotesize\color{cInkB}ماتریس، وارون، چرخش}};
+  \node[blkD, minimum width=38mm, minimum height=21mm] (b) at (0,-22mm) {کدام ترکیب حجم‌ها\\در خوانش‌ها ضعیف است؟\\{\footnotesize\color{cInkB}پایه، ویژه، منفرد}};
+  \node[blkD, minimum width=38mm, minimum height=21mm] (c) at (-43mm,-22mm) {کدام چاره\\خطا را کم می‌کند؟\\{\footnotesize\color{cInkB}عدد وضعیت، منظم‌سازی}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c.north) -- (c.north |- q.south);
+  \node[blk, minimum width=58mm] at (-31mm,-44mm) {\footnotesize تکمیلی: تقریب رتبه‌پایین};
+\end{tikzpicture}}
+\end{document}

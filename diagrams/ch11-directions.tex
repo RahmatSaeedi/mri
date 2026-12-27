@@ -1,0 +1,16 @@
+% Directions of the moments without and with a field (polarization exaggerated to 0.2).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+    \begin{axis}[hide axis, width=62mm, height=62mm, xmin=-1.25, xmax=1.25, ymin=-1.25, ymax=1.25, clip=false, ]
+      \draw[cRule, line width=0.6pt] (axis cs:0,0) circle [radius=1];
+      \addplot[cMuted, line width=0.4pt, -{Stealth[length=1.2mm]}, quiver={u=\thisrow{x}, v=\thisrow{z}}] table[col sep=comma, x expr=0, y expr=0] {data/ch11-directions-off.csv};
+      \fill[c2] (axis cs:0,0) circle [radius=0.035]; \node[align=center] at (axis cs:0,-1.36) {بدون میدان: میانگین صفر};
+    \end{axis}
+    \begin{axis}[hide axis, width=62mm, height=62mm, xmin=-1.25, xmax=1.25, ymin=-1.25, ymax=1.25, clip=false, xshift=62mm]
+      \draw[cRule, line width=0.6pt] (axis cs:0,0) circle [radius=1];
+      \addplot[cMuted, line width=0.4pt, -{Stealth[length=1.2mm]}, quiver={u=\thisrow{x}, v=\thisrow{z}}] table[col sep=comma, x expr=0, y expr=0] {data/ch11-directions-on.csv};
+      \draw[c1, line width=2.6pt, -{Stealth[length=3mm]}] (axis cs:0,0) -- (axis cs:0,0.2); \draw[c1, line width=1.4pt, -{Stealth[length=3mm]}] (axis cs:1.22,-0.5) -- (axis cs:1.22,0.6) node[above, text=cInk] {$B_0$}; \node[align=center] at (axis cs:0,-1.36) {در میدان: میانگین ۰٫۲ طول هر پیکان};
+    \end{axis}
+\end{tikzpicture}}
+\end{document}

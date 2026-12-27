@@ -1,0 +1,35 @@
+length 0.54 m, 3.6 W, loss 12.0 W/K, h = 15.4 W/(m2 K), Biot number h d/k =
+    2.46
+aluminium mm, where        top-bottom K   x 571 ppm/K   mean K   heat out W
+   0 bore         1.82     1040     0.69    3.600
+   1 bore         0.87      498     0.69    3.600
+   2 bore         0.58      331     0.69    3.600
+   3 bore         0.44      250     0.69    3.600
+   5 bore         0.30      171     0.69    3.600
+   0 outside      1.82     1040     0.69    3.600
+   1 outside      1.70      973     0.68    3.600
+   2 outside      1.62      926     0.68    3.600
+   3 outside      1.56      889     0.67    3.600
+   5 outside      1.47      838     0.66    3.600
+finer mesh 1.822 K
+whole power put into the half model: 3.643 K, heat out 7.20 W
+the same, finer mesh: 3.644 K, heat out 7.20 W
+direct, every cube of chapter 26 with its own temperature: top-bottom K, ppm,
+    ppm without the linear part, slope mT/m
+3.6 W, no metal                      1.82    1074    324   0.282
+1.1 W, no metal                      0.56     328     99   0.086
+3.6 W, 1 mm                          0.87     521    130   0.136
+3.6 W, 3 mm                          0.44     263    106   0.068
+8 W/(m2 K) on the outer face only    2.43    1494    404   0.390
+the same, 1 mm                       1.06     660    137   0.171
+other assumptions, no aluminium | 3 mm in the bore
+k 0.2       3.47   0.44   ring model   0.88
+k 1         1.24   0.43   ring model   0.80
+k 2         0.90   0.41   ring model   0.72
+entry 30    2.30   0.52   ring model   1.11
+entry 90    1.31   0.33   ring model   0.59
+ring model, one temperature through the thickness: 0.85 K
+plain: after 1, 2, 4, 8 h [0.92, 1.39, 1.72, 1.82] K; entered 103.68 kJ, left
+    79.69, stored 23.99; 1 h with steps of 600 s 0.886, of 60 s 0.919
+alu: after 1, 2, 4, 8 h [0.36, 0.42, 0.44, 0.44] K; entered 103.68 kJ, left
+    79.71, stored 23.97; 1 h with steps of 600 s 0.342, of 60 s 0.357

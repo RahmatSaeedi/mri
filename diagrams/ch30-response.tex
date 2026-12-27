@@ -1,0 +1,17 @@
+% Level of the wall motion for the same sinusoidal gradient, two stiffnesses; both echo spacings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=66mm, xmin=400, xmax=1300, ymin=95, ymax=135, xtick={400,600,800,1000,1200}, ytick={100,110,120,130},
+      xlabel={بسامد گرادیان ($\mathrm{Hz}$)}, ylabel={تراز صدای برآوردشده ($\mathrm{dB}$)}]
+    \draw[sLimit] (axis cs:833,95) -- (axis cs:833,135);
+    \draw[sLimit] (axis cs:962,95) -- (axis cs:962,135);
+    \addplot[s3, solid] table[col sep=comma, x=f, y=a, restrict x to domain=400:1300] {data/ch30-response.csv};
+    \addplot[s5] table[col sep=comma, x=f, y=b, restrict x to domain=400:1300] {data/ch30-response.csv};
+    \node[note, anchor=south] at (axis cs:833,135) {$0.60\ \mathrm{ms}$};
+    \node[note, anchor=south] at (axis cs:962,135) {$0.52\ \mathrm{ms}$};
+    \node[anchor=south, font=\footnotesize] at (axis cs:470,128) {$15\ \mathrm{GPa}$};
+    \node[anchor=south, font=\footnotesize] at (axis cs:640,124) {$20\ \mathrm{GPa}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Map of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=36mm, minimum height=30mm] (a) at (118mm,0) {روزهای سالم\\{\small\color{cInkB}پراکندگی معمول}\\{\small\color{cInkB}دو حد جدا}};
+  \node[blk, minimum width=36mm, minimum height=30mm] (b) at (77mm,0) {قاعده هشدار\\{\small\color{cInkB}یک خواندن}\\{\small\color{cInkB}جمع خواندن‌ها}\\{\small\color{cInkB}بهای هر کدام}};
+  \node[blk, minimum width=36mm, minimum height=30mm] (c) at (36mm,0) {دو کار گمراه‌کننده\\{\small\color{cInkB}دما و اصلاح آن}\\{\small\color{cInkB}تنظیم پی‌درپی}};
+  \node[blk, minimum width=33mm, minimum height=30mm] (d) at (-3.5mm,0) {کار روزانه\\{\small\color{cInkB}کدام کمیت، هر چند وقت؟}\\{\small\color{cInkB}روز هشدار}};
+  \node[blkD, minimum width=24mm, minimum height=30mm] (e) at (-37mm,0) {پاسخ\\{\small\color{cInkB}کدام روز؟}\\{\small\color{cInkB}علت چیست؟}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east); \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

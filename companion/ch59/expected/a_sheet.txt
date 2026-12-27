@@ -1,0 +1,5 @@
+package     two-image  edge   length  uniformity  ghost   weak disc
+              ratio     mm     mm        %         %     found, %
+A             24.5   1.69   0.68      83.5     1.63        98
+B            236.5   1.23   0.58      98.2     1.33        13
+map           24.1   1.72   0.11      96.8     1.51       100

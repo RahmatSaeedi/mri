@@ -1,0 +1,5 @@
+exchange holders between the rings k and -k (same pockets), 4096 possible
+    orders,
+chosen from readings with an error of 0.02 mm (standard deviation):
+40 sets A, median before 1728, after 1031 ppm
+set A of the story: before 1688, after 907 ppm

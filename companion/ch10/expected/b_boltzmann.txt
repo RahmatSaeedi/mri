@@ -1,0 +1,20 @@
+evaporation of nitrogen: 199.18 kJ/kg, energy per molecule / k = 671 K
+   70.00 K: exponent     0.91, pressure 4.072e+01 kPa
+   63.15 K: exponent     1.95, pressure 1.440e+01 kPa
+   50.00 K: exponent     4.75, pressure 8.800e-01 kPa
+   20.00 K: exponent    24.88, pressure 1.589e-09 kPa
+    4.20 K: exponent   151.10, pressure 2.412e-64 kPa
+two levels: gap/kT, ratio of populations, share in the upper level
+    0.1 9.0484e-01 4.7502e-01
+    1.0 3.6788e-01 2.6894e-01
+    2.0 1.3534e-01 1.1920e-01
+    5.0 6.7379e-03 6.6929e-03
+   10.0 4.5400e-05 4.5398e-05
+oscillator: x = hf/kT, mean energy/kT, heat capacity/k
+    0.1 0.9508 0.9992
+    0.5 0.7707 0.9794
+    1.0 0.5820 0.9207
+    2.0 0.3130 0.7241
+    5.0 0.0339 0.1707
+   10.0 0.0005 0.0045
+proton at 3 T, 310 K: hf/kT = 1.98e-05

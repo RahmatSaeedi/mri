@@ -1,0 +1,6 @@
+cylinder r = 10 cm, 1 uT at 127.7 MHz: E = 40.13 V/m
+muscle 0.719 S/m, 1090 kg/m^3: 578.9 W/m^3, SAR 0.531 W/kg at the edge, 0.266
+    mean
+at 50 mT: E = 0.669 V/m, SAR ratio 3600
+old example 80 V/m, 0.5 S/m: 1600 W/m^3
+plane wave 1 W/m^2: E = 27.45 V/m

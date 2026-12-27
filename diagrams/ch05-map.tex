@@ -1,0 +1,11 @@
+% Chapter map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=118mm] (q) at (0,0) {حسگر چند ثانیه پس از گرم شدن سیم‌پیچ، یک درجه افزایش نشان می‌دهد؟};
+  \foreach \x/\n/\t/\s in {45/a/حل معادله/{ثابت زمانی،\\میرایی، تشدید}, 15/b/گام‌به‌گام/{روش اویلر،\\مرتبه دقت}, -15/c/پایداری/{ضریب رشد،\\معادله سخت}, -45/d/ورق پلاستیکی/{معادله دیفیوژن،\\شبکه}}
+    \node[blkD, minimum width=25mm, minimum height=22mm] (\n) at (\x mm,-23mm) {\t\\[1mm]{\footnotesize\color{cInkB}\begin{tabular}{@{}c@{}}\s\end{tabular}}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d.north) -- (d.north |- q.south);
+  \node[blk, minimum width=118mm, minimum height=8mm] at (0,-42mm) {\footnotesize تکمیلی: روش ضمنی روی شبکه، معادله لاپلاس و اجزای محدود};
+\end{tikzpicture}}
+\end{document}

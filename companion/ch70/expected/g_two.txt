@@ -1,0 +1,10 @@
+fault in a share q of pictures, good pictures until (1-q)^n < 5 %: q=0.5: 5,
+    q=0.3: 9, q=0.2: 14, q=0.1: 29
+mean gap 3 days, 1 quiet days: 0.717
+mean gap 3 days, 3 quiet days: 0.368
+mean gap 3 days, 9 quiet days: 0.050
+connector and outside interference together: signal 0.44, noise 1.94, ratio
+    0.23; connector and one average of four: raw 0.44 and 0.87, image ratio
+    0.25
+weak pulse and noisy preamplifier: signal .5 noise 2 ratio .25; after a new
+    preamplifier .5

@@ -1,0 +1,47 @@
+pip in every segment: full picture depth 0.139 +- 0.020
+   A: error 13.6 +- 0.1 %, misfit 0.85, depth 0.057 +- 0.039, drawn 390 of
+    1000 pips
+   B: error 12.6 +- 0.2 %, misfit 1.00, depth 0.010 +- 0.016, drawn 7 of 1000
+    pips
+   C: error 5.8 +- 0.3 %, misfit 0.92, depth 0.120 +- 0.032, drawn 942 of 1000
+    pips
+   D: error 7.1 +- 0.4 %, misfit 0.94, depth 0.023 +- 0.038, drawn 129 of 1000
+    pips
+   M: error 6.1 +- 0.3 %, misfit 0.92, depth 0.073 +- 0.035, drawn 480 of 1000
+    pips
+   F: error 8.5 +- 0.7 %, misfit 0.92, depth 0.050 +- 0.036, drawn 267 of 1000
+    pips
+seedless: full picture depth -
+   A: error 13.4 +- 0.1 %, misfit 0.85; without a pip -0.000 +- 0.036, drawn
+    13 of 1000 segments, in 13 of 100 oranges
+   B: error 12.2 +- 0.2 %, misfit 1.00; without a pip -0.012 +- 0.016, drawn 0
+    of 1000 segments, in 0 of 100 oranges
+   C: error 6.4 +- 0.4 %, misfit 0.92; without a pip 0.053 +- 0.035, drawn 304
+    of 1000 segments, in 98 of 100 oranges
+   D: error 5.9 +- 0.3 %, misfit 0.91; without a pip -0.015 +- 0.017, drawn 0
+    of 1000 segments, in 0 of 100 oranges
+   M: error 5.7 +- 0.3 %, misfit 0.91; without a pip 0.011 +- 0.020, drawn 5
+    of 1000 segments, in 5 of 100 oranges
+   F: error 7.5 +- 0.7 %, misfit 0.90; without a pip -0.001 +- 0.023, drawn 4
+    of 1000 segments, in 4 of 100 oranges
+half of the segments with a pip: full picture depth 0.139 +- 0.020
+   A: error 13.5 +- 0.2 %, misfit 0.85, depth 0.055 +- 0.037, drawn 188 of 490
+    pips; without a pip 0.000 +- 0.036, drawn 7 of 510 segments, in 7 of 100
+    oranges
+   B: error 12.4 +- 0.3 %, misfit 0.99, depth 0.008 +- 0.015, drawn 1 of 490
+    pips; without a pip -0.012 +- 0.015, drawn 0 of 510 segments, in 0 of 100
+    oranges
+   C: error 6.1 +- 0.4 %, misfit 0.92, depth 0.120 +- 0.032, drawn 464 of 490
+    pips; without a pip 0.053 +- 0.034, drawn 154 of 510 segments, in 78 of
+    100 oranges
+   D: error 6.6 +- 0.4 %, misfit 0.93, depth 0.023 +- 0.035, drawn 57 of 490
+    pips; without a pip -0.017 +- 0.017, drawn 1 of 510 segments, in 1 of 100
+    oranges
+   M: error 5.8 +- 0.3 %, misfit 0.92, depth 0.072 +- 0.034, drawn 243 of 490
+    pips; without a pip 0.013 +- 0.021, drawn 6 of 510 segments, in 6 of 100
+    oranges
+   F: error 8.1 +- 0.7 %, misfit 0.91, depth 0.051 +- 0.035, drawn 126 of 490
+    pips; without a pip -0.001 +- 0.025, drawn 5 of 510 segments, in 5 of 100
+    oranges
+the eight training oranges of F with new noise: D error 6.0 %
+the eight training oranges of F with new noise: F error 6.2 %

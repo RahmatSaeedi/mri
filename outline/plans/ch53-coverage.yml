@@ -1,0 +1,11 @@
+- {id: ch53-b1, kind: bullet, text: "Design the bore, patient table, and vibration isolation under magnetic forces.", sections: [sec-ch53-a-load, sec-ch53-b-pull, sec-ch53-d-bend, sec-ch53-g-material, sec-ch53-i-isolate, sec-ch53-j-answer]}
+- {id: ch53-b2, kind: bullet, text: "Run structural simulations.", sections: [sec-ch53-h-elements, sec-ch53-j-answer, sec-ch53-tools]}
+- {id: ch53-x1, kind: audit, text: "Old chapter: coaxial shells, load path, floor load", sections: [sec-ch53-a-load]}
+- {id: ch53-x2, kind: audit, text: "Old chapter: force on ferromagnetic objects, saturation, torque", sections: [sec-ch53-b-pull]}
+- {id: ch53-x3, kind: audit, text: "Old chapter: stiffness against strength, beam formulas, sandwich, material table", sections: [sec-ch53-d-bend, sec-ch53-g-material]}
+- {id: ch53-x4, kind: audit, text: "Old chapter: natural frequency from sag", sections: [sec-ch53-e-sag]}
+- {id: ch53-x5, kind: audit, text: "Old chapter: vibration to phase and ghosts", sections: [sec-ch53-f-phase]}
+- {id: ch53-x6, kind: audit, text: "Old chapter: beam elements in Python, checks", sections: [sec-ch53-h-elements, sec-ch53-tools]}
+- {id: ch53-x7, kind: audit, text: "Old chapter: transmissibility, damping dilemma, generic vibration criteria", sections: [sec-ch53-i-isolate, sec-ch53-data]}
+- {id: ch53-x8, kind: audit, text: "Old chapter: moving table, pinch points, non-magnetic drive", sections: [sec-ch53-a-load]}
+- {id: ch53-x9, kind: audit, text: "Added: preloaded joint, acceptance of the bench stand", sections: [sec-ch53-c-bolt, sec-ch53-k-bench]}

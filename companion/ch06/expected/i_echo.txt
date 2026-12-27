@@ -1,0 +1,13 @@
+largest difference at 40.24 ms (closed form)
+spacing  10 ms: water 18.10, resin 12.13, difference  5.97 = 2.98 sigma; limit
+    15.11: water below it 0.0603, resin above it 0.0782
+spacing  20 ms: water 16.37, resin  7.36, difference  9.02 = 4.51 sigma; limit
+    11.87: water below it 0.0100, resin above it 0.0159
+spacing  40 ms: water 13.41, resin  2.71, difference 10.70 = 5.35 sigma; limit
+    8.06: water below it 0.0028, resin above it 0.0068
+spacing  60 ms: water 10.98, resin  1.00, difference  9.98 = 4.99 sigma; limit
+    5.99: water below it 0.0044, resin above it 0.0181
+spacing 110 ms: water  6.66, resin  0.08, difference  6.58 = 3.29 sigma; limit
+    3.37: water below it 0.0316, resin above it 0.2422
+spacing 200 ms: water  2.71, resin  0.00, difference  2.71 = 1.35 sigma; limit
+    1.35: water below it 0.0905, resin above it 0.7952

@@ -1,0 +1,24 @@
+% Force on a wire; torque on a loop seen edge-on (current into the page at the lower right).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+  \draw[-{Stealth[length=3mm]},c2,line width=2.2pt] (-20mm,0) -- (20mm,0) node[right,text=cInk] {$I$};
+  \draw[c1,fill=white,line width=0.9pt] (-16mm,-9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (-16.98mm,-9.98mm)--(-15.02mm,-8.02mm) (-16.98mm,-8.02mm)--(-15.02mm,-9.98mm); \draw[c1,fill=white,line width=0.9pt] (-16mm,9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (-16.98mm,8.02mm)--(-15.02mm,9.98mm) (-16.98mm,9.98mm)--(-15.02mm,8.02mm); \draw[c1,fill=white,line width=0.9pt] (0mm,-9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (-0.98mm,-9.98mm)--(0.98mm,-8.02mm) (-0.98mm,-8.02mm)--(0.98mm,-9.98mm); \draw[c1,fill=white,line width=0.9pt] (0mm,9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (-0.98mm,8.02mm)--(0.98mm,9.98mm) (-0.98mm,9.98mm)--(0.98mm,8.02mm); \draw[c1,fill=white,line width=0.9pt] (16mm,-9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (15.02mm,-9.98mm)--(16.98mm,-8.02mm) (15.02mm,-8.02mm)--(16.98mm,-9.98mm); \draw[c1,fill=white,line width=0.9pt] (16mm,9mm) circle (1.4mm); \draw[c1,line width=0.9pt] (15.02mm,8.02mm)--(16.98mm,9.98mm) (15.02mm,9.98mm)--(16.98mm,8.02mm);
+  \node[anchor=west] at (18.5mm,9mm) {$\mathbf B$};
+  \draw[-{Stealth[length=3mm]},c5,line width=2pt] (-8mm,0) -- (-8mm,20mm) node[above,text=cInk] {$\mathbf F$};
+  \node[align=center] at (0,-27mm) {نیروی وارد بر سیم};
+  \end{scope}
+  \begin{scope}[xshift=66mm]
+  \foreach \x in {-24,24}{ \draw[-{Stealth[length=2.4mm]},c1,line width=1.1pt] (\x mm,-17mm) -- (\x mm,17mm) node[above,text=cInk] {$\mathbf B$}; }
+
+  \draw[c2,line width=1.8pt] (-12.29mm,8.60mm) -- (12.29mm,-8.60mm);
+  \draw[-{Stealth[length=2.8mm]},cInk,line width=1.4pt] (0,0) -- (9.75mm,13.93mm) node[right] {$\mathbf m$};
+  \draw[cRule,densely dashed] (0,0) -- (0,17mm); \draw[cInkB] (0,9mm) arc[start angle=90,end angle=55,radius=9mm]; \node at (3.70mm,11.73mm) {$\theta$};
+  \draw[-{Stealth[length=2.6mm]},c5,line width=1.8pt] (14.29mm,-8.60mm) -- (21.29mm,-8.60mm); \node at (18.29mm,-12.60mm) {$\mathbf F$};
+  \draw[-{Stealth[length=2.6mm]},c5,line width=1.8pt] (-14.29mm,8.60mm) -- (-21.29mm,8.60mm); \node at (-18.29mm,12.60mm) {$\mathbf F$};
+  \draw[c2,fill=white,line width=0.9pt] (12.29mm,-8.6mm) circle (1.7mm); \draw[c2,line width=0.9pt] (11.1mm,-9.8mm)--(13.5mm,-7.4mm) (11.1mm,-7.4mm)--(13.5mm,-9.8mm); \draw[c2,fill=white,line width=0.9pt] (-12.29mm,8.6mm) circle (1.7mm); \fill[c2] (-12.29mm,8.6mm) circle (0.55mm);
+  \node[align=center] at (0,-27mm) {حلقه از پهلو};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

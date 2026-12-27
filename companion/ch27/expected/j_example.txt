@@ -1,0 +1,51 @@
+example magnet: 3311 ppm, after round one 682, after round two 587
+
+pocket content (+ along the magnet's own direction, - turned round):
+   -24.00 units:   0
+   -16.00 units:   0
+    -8.00 units:   0
+    -4.63 units:   7
+    -2.37 units:  25
+    -1.00 units:  48
+    +0.00 units:  50
+    +1.00 units:  58
+    +2.37 units:  46
+    +4.63 units:   5
+    +8.00 units:   1
+   +16.00 units:   0
+   +24.00 units:   0
+
+trays 1 to 16 (rows), pockets along the bore (columns), moment in units of a 6
+    mm cube:
+  -2   -2    0    0    0   -1    1    1   -1   -5   -2    0    1   -1   -1
+  -1   -1   -1    1    1    1    2    2    1   -2   -2   -1    0   -1   -1
+   8    0    5    2    1    0   -1    1   -1    1   -1   -1    0    1    0
+   2    1    0    2    1    1    1   -1    2    2    1    1    1    2    1
+   1   -1    0    1    1    1    1    1    1    2    2    1    0    1    0
+  -2   -1   -2    2    1   -1   -2   -1    2    2    1    0   -1   -1   -1
+   2    1    1    2    2   -2   -5   -1    5    2    0   -2   -2   -1    0
+   5    2    2    2    0   -2   -5   -1    5    2    0   -2   -2    0    2
+   2    0    0    0    2   -1   -5   -2    2    2    0    0   -1   -1    1
+  -2   -2    0    2    2    0   -2   -1    1    2    1   -2   -1   -2    1
+  -2   -5   -1    1    2    1    0   -2    0    1    1    1   -1    0   -1
+  -1    2    1    2    1    5    2    2    2    1    1    2    0   -1   -1
+   0    2    0    0    2    2    1    0   -1    0    0    0    1    1    0
+   0    0    1    0    1    2    1   -1   -1    0   -1    1    2    2    1
+  -2   -2   -1    1    1    2    2    2    0   -1   -1    0    1    0    0
+  -5   -5   -1   -1    0    0    0    1   -1   -2   -1    1    2   -1    0
+
+mean field after shimming 50.015 mT; RMS deviation 91 ppm on the sphere, 42
+    ppm at the 515 points inside
+linear terms after shimming (mT/m): x -0.0138, y -0.0090, z +0.0057
+
+order   before   after (ppm, all terms of one order)
+   1       942      70
+   2      2167      33
+   3       577      55
+   4       787     144
+   5       352     181
+   6       235     131
+   7       195     152
+   8        83      77
+   9        91      84
+  10       116     116

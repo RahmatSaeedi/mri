@@ -1,0 +1,14 @@
+% Chapter 72: yearly cost of a repair against a new machine
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, width=104mm, height=38mm, scale only axis, xmin=0, xmax=6, ymin=60, ymax=230, xtick={0,1,2,3,4,5,6}, ytick={60,100,130,180,220},
+    xlabel={سال‌هایی که پس از تعمیر کار می‌کند}, ylabel={هزینه سالانه، واحد}]
+    \addplot[s1] table[col sep=comma, x=t, y=repair] {data/ch72-repair.csv};
+    \draw[s2] (axis cs:0,130)--(axis cs:6,130);
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(1.714,130)};
+    \node[note, anchor=south west] at (axis cs:1.8,131) {۱٫۷ سال};
+    \node[note, anchor=south east] at (axis cs:6,131) {دستگاه تازه}; \node[note, anchor=south west] at (axis cs:3.2,99) {تعمیر دستگاه کنونی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 31 map: energy path and control path.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm, minimum height=15mm] (n) at (92mm,0) {منبع تغذیه\\{\footnotesize\color{cInkB}توان میانگین}};
+  \node[blkA, minimum width=30mm, minimum height=15mm] (c) at (46mm,0) {بانک خازن\\{\footnotesize\color{cInkB}انرژی، ولتاژ}};
+  \node[blkA, minimum width=30mm, minimum height=15mm] (b) at (0,0) {پل‌های کلیدزن\\{\footnotesize\color{cInkB}تموج، گرما}};
+  \node[blkC, minimum width=30mm, minimum height=15mm] (l) at (-46mm,0) {سیم‌پیچ گرادیان\\{\footnotesize\color{cInkB}انرژی میدان}};
+  \node[blkD, minimum width=34mm, minimum height=15mm] (k) at (0,-27mm) {کنترل جریان\\{\footnotesize\color{cInkB}پیش‌خور و بازخورد}};
+  \node[blk, minimum width=30mm, minimum height=15mm] (r) at (46mm,-27mm) {کنسول\\{\footnotesize\color{cInkB}جریان خواسته}};
+  \node[blkWarn, minimum width=30mm, minimum height=15mm] (p) at (0,24mm) {حفاظت\\{\footnotesize\color{cInkB}جدا از کنترل جریان}};
+  \draw[flow] (n) -- (c); \draw[flow, <->] (c) -- (b); \draw[flow, <->] (b) -- (l);
+  \draw[flowinfo] (r) -- (k); \draw[flowinfo] (k) -- (b); \draw[flowinfo] (l) |- node[note, pos=0.75, below] {جریان سنجیده} (k);
+  \draw[flowinfo] (p) -- (b);
+\end{tikzpicture}}
+\end{document}

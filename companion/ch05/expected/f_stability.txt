@@ -1,0 +1,18 @@
+stability limits |h lambda| on the negative real and on the imaginary axis
+  euler     2.0000  0.0000
+  midpoint  2.0000  0.0010
+  rk4       2.7853  2.8284
+decay, exact exp(-h/tau), Euler factor 1 - h/tau, after 10 steps
+   0.1 0.9048 +0.90 3.68e-01 3.487e-01
+   0.5 0.6065 +0.50 6.74e-03 9.766e-04
+   1.5 0.2231 -0.50 3.06e-07 9.766e-04
+   2.0 0.1353 -1.00 2.06e-09 1.000e+00
+   2.5 0.0821 -1.50 1.39e-11 5.767e+01
+precession 250 Hz, h 0.1 ms, T2 100 ms: |g| 1.01127, after 100 ms 7.393e+04,
+    exact 0.3679; angle per step -8.936 against -9.0
+  RK4 same step: 0.36785; implicit 1.92e-06; trapezoid 0.37014; limit of Euler
+    8.11 us
+  trapezoid angle error after 100 ms: 18.4 deg; RK4 0.05 deg
+12 steps a turn, one turn: 1.1288 per step, 4.279
+laboratory frame: RK4 limit 3.52 ns at 3 T, 7.05 ns at 1.5 T, 211 ns at 50 mT;
+    10 ms at 3 T: 2.838e+06 steps

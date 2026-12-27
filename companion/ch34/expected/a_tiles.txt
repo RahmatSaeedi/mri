@@ -1,0 +1,12 @@
+R of the 10 cm square / of a 5 cm square: 10.534; sum of the matrix of four /
+    large: 1.0000
+shared resistance of neighbours 0.596, across the corner 0.441
+deep: B large 1.306 uT/A, small 0.327 0.327 0.327 0.327, sum 1.306
+  SNR over the large one, load only: best single 0.811, equal weights 1.000,
+    optimum 1.000; wire only: equal 0.707, optimum 0.707
+middle: B large 4.619 uT/A, small 1.155 1.155 1.155 1.155, sum 4.619
+  SNR over the large one, load only: best single 0.811, equal weights 1.000,
+    optimum 1.000; wire only: equal 0.707, optimum 0.707
+near: B large 9.982 uT/A, small -0.517 -0.755 -0.755 12.009, sum 9.982
+  SNR over the large one, load only: best single 3.905, equal weights 1.000,
+    optimum 5.814; wire only: equal 0.707, optimum 1.710

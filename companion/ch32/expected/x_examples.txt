@@ -1,0 +1,17 @@
+example: a 4 cm, wire 2 mm, 3 T: L 189.4 nH, wL 152.019 ohm, C 8.196 pF
+  R coil 296.26 mohm, R load 6849.898 mohm, sum 7146.16; share of load 0.959
+  Q empty 513.1, Q loaded 21.27; B per ampere 4.304 uT; B1+ 1.139 uT per
+    sqrt(W)
+  emf 2.177e-06 V, noise 3.400e-10 V/sqrt(Hz), SNR (4 mm, 1 s) 6.4e+03
+1.5 T thick: L 181.8 nH, wL 72.939 ohm, C 34.17 pF
+  R coil 111.70 mohm, R load 3250.756 mohm, sum 3362.45; share of load 0.967
+  Q empty 653.0, Q loaded 21.69; B per ampere 4.467 uT; B1+ 1.723 uT per
+    sqrt(W)
+  emf 5.650e-07 V, noise 2.333e-10 V/sqrt(Hz), SNR (4 mm, 1 s) 2.42e+03
+exercise bench a 3 cm, wire 2 mm: L 131.2 nH, wL 1.755 ohm, C 4.259e+04 pF
+  R coil 13.43 mohm, R load 0.905 mohm, sum 14.34; share of load 0.063
+  Q empty 130.7, Q loaded 122.41; B per ampere 2.851 uT; B1+ 16.834 uT per
+    sqrt(W)
+  emf 4.006e-10 V, noise 1.523e-11 V/sqrt(Hz), SNR (4 mm, 1 s) 26.3
+match R 9, X 180 at 127.7: rest 19.21, C_t 7.75, C_m 53.2 pF
+match R 4, X 120 at 63.87: rest 13.56, C_t 23.41, C_m 169.0 pF

@@ -1,0 +1,19 @@
+% One row of arrows along the sample for two values of k; at the side their sum (tested by fan() in turning.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \row/\k/\step/\sum in {0/0/0/1, -26/5/20/0.640} {
+    \begin{scope}[yshift=\row mm]
+      \draw[cRule, line width=0.8pt] (-50mm,0) -- (50mm,0);
+      \foreach \m in {-4,...,4} {
+        \fill[cInkB] ({\m*11mm},0) circle (0.5mm);
+        \draw[-{Stealth[length=2.4mm]}, c2, line width=1.4pt] ({\m*11mm},0) -- ++({90-\m*\step}:9mm);}
+      \node[anchor=east] at (-56mm,3mm) {$k=\k\ \mathrm{m^{-1}}$};
+      \draw[cRule] (60mm,0) -- (72mm,0);
+      \draw[-{Stealth[length=2.8mm]}, c4, line width=2pt] (66mm,0) -- ++(90:{\sum*16mm});
+    \end{scope}}
+  \node[font=\footnotesize] at (66mm,21mm) {جمع (با مقیاس کوچک‌تر)};
+  \draw[-{Stealth[length=2mm]}, cInkB] (-50mm,-37mm) -- (52mm,-37mm) node[right] {$x$};
+  \node[below, font=\footnotesize] at (-50mm,-37.5mm) {$-5\ \mathrm{cm}$}; \node[below, font=\footnotesize] at (0,-37.5mm) {$0$}; \node[below, font=\footnotesize] at (49mm,-37.5mm) {$+5\ \mathrm{cm}$};
+\end{tikzpicture}}
+\end{document}

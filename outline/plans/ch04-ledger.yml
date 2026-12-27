@@ -1,0 +1,5 @@
+- {id: A-080, chapter: 4, date: "2026-12-24", text: "Receiver stream 5000 complex values a second, band +-2.5 kHz; files keep one of five or one of four; water 120 Hz above the reference; disturbance 2180 Hz below the reference, 4 % of the starting signal of the water, constant during 0.2 s; no noise. Chosen for teaching."}
+- {id: A-081, chapter: 4, date: "2026-12-24", text: "Switching supply at 101.265 kHz whose current is a square wave; its harmonic 21 is the disturbance. Chosen for teaching."}
+- {id: A-082, chapter: 4, date: "2026-12-24", text: "Low-pass filter of 81 values, cut-off 500 Hz, Hann window. Chosen for teaching."}
+- {id: A-083, chapter: 4, date: "2026-12-24", text: "Proton frequencies in different liquids differ by at most about 15 ppm. Assumption without a source; the argument needs only that it is far below 94 ppm."}
+- {id: A-084, chapter: 4, date: "2026-12-24", text: "Reference of the receiver set to 2128.754 kHz; records of 0.2 s, to be repeated thousands of times. Chosen for teaching."}

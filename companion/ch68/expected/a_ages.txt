@@ -1,0 +1,17 @@
+board: sum 240 months
+   age   0 to   12: 4 failures in  94 months, 0.043 per month
+   age  12 to   24: 2 failures in  57 months, 0.035 per month
+   age  24 to  end: 4 failures in  89 months, 0.045 per month
+pump: sum 240 months
+   age   0 to   12: 0 failures in 120 months, 0.000 per month
+   age  12 to   24: 5 failures in  93 months, 0.054 per month
+   age  24 to  end: 5 failures in  27 months, 0.185 per month
+P(sound at 12) board 0.6065, pump 0.9587
+no failure before 12 months among 3: board 0.2231, pump 0.881
+no failure before 12 months among 5: board 0.0821, pump 0.810
+no failure before 12 months among 10: board 0.0067, pump 0.656
+5 known lives show the rise: shape 1.5: 0.18, shape 2.0: 0.38, shape 4.0: 0.93
+10 known lives show the rise: shape 1.5: 0.36, shape 2.0: 0.77, shape 4.0:
+    1.00
+30 known lives show the rise: shape 1.5: 0.85, shape 2.0: 1.00, shape 4.0:
+    1.00

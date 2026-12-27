@@ -1,0 +1,25 @@
+dB/dt at 10 cm 3.0 T/s for 0.33 ms
+input loop 46 x 1.5 mm: 207 uV; pigtail loop 2 cm2: 600 uV; cable loop 0.3 m x
+    2 cm: 18 mV
+cable loop 30 mohm, 1 uH: L/R 33 us, current up to 0.60 A
+longest time constant of the plane 11.6 us
+closed box, radius 20 mm, copper 35 um: 50 Hz 0.00 (full 0.01) dB, 1000 Hz
+    0.05 (full 0.06) dB, 20000 Hz 7.46 (full 7.47) dB, 2128874 Hz 47.14 (full
+    47.22) dB
+closed box, radius 20 mm, copper 200 um: 50 Hz 0.00 (full 0.06) dB, 1000 Hz
+    1.38 (full 1.44) dB, 20000 Hz 21.77 (full 21.86) dB, 2128874 Hz 62.28
+    (full 78.73) dB
+ground loop, output connector at the right edge: board A, shared resistance
+    with the input 0.43 mohm, 0.6 A 0.26 mV
+ground loop, output connector at the upper left corner: board A, shared
+    resistance with the input -0.25 mohm, 0.6 A -0.15 mV
+ground loop, output connector at the right edge: board B, shared resistance
+    with the input 1.94 mohm, 0.6 A 1.17 mV
+ground loop, output connector at the upper left corner: board B, shared
+    resistance with the input -0.16 mohm, 0.6 A -0.10 mV
+plane across 60 T/s in 3 T: 1.37 W, torque 0.069 N m; bench 3 T/s: 3.4 mW,
+    5.7e-05 N m
+switching node: harmonic 2.16 V, 1.35 fF, emf 1945 nV peak, 75 times the noise
+    of a column
+pulse loop 4 x 1.5 mm on this board: 5.4 mA, M 3.7 pH, 10 times the noise of a
+    column

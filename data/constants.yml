@@ -1,0 +1,165 @@
+# Constants and project values: the only place they are typed. Programs read them with
+# companion/bookdata.py; the text never invents one. The fields are explained there.
+# Created with Chapter 11 (2026-12-24). Elementary constants: CODATA 2022.
+
+planck_reduced:
+  value: 1.054571817e-34
+  unit: "J s"
+  note: "reduced Planck constant h/(2 pi); exact in the SI, printed here to 10 digits"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+boltzmann:
+  value: 1.380649e-23
+  unit: "J/K"
+  note: "Boltzmann constant; exact in the SI"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+avogadro:
+  value: 6.02214076e+23
+  unit: "1/mol"
+  note: "Avogadro constant; exact in the SI"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+elementary_charge:
+  value: 1.602176634e-19
+  unit: "C"
+  note: "elementary charge; exact in the SI"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+speed_of_light:
+  value: 299792458.0
+  unit: "m/s"
+  note: "speed of light in vacuum; exact in the SI"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+vacuum_permeability:
+  value: 1.25663706127e-6
+  unit: "N/A^2"
+  note: "vacuum magnetic permeability mu_0; measured since 2019, uncertainty 0.00000000020e-6"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+electron_mass:
+  value: 9.1093837139e-31
+  unit: "kg"
+  note: "electron mass"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_mass:
+  value: 1.67262192595e-27
+  unit: "kg"
+  note: "proton mass"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+bohr_magneton:
+  value: 9.2740100657e-24
+  unit: "J/T"
+  note: "Bohr magneton e hbar / (2 m_e)"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+nuclear_magneton:
+  value: 5.0507837393e-27
+  unit: "J/T"
+  note: "nuclear magneton e hbar / (2 m_p)"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_g_factor:
+  value: 5.5856946893
+  unit: ""
+  note: "proton g factor (free proton)"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_magnetic_moment:
+  value: 1.41060679545e-26
+  unit: "J/T"
+  note: "largest z component of the magnetic moment of the FREE proton, gamma hbar / 2"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+electron_proton_moment_ratio:
+  value: 658.21068789
+  unit: ""
+  note: "magnitude of the electron-to-proton magnetic moment ratio; the listed value is negative because the electron moment is opposite to its spin"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_gyromagnetic_ratio:
+  value: 2.6752218708e+8
+  unit: "rad/s/T"
+  note: "FREE proton: a proton alone, no electrons around it. This is the gamma of the book (42.577 MHz/T). Protons in water precess 25.7 ppm more slowly in the same applied field: see proton_gyromagnetic_ratio_shielded_water"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_gyromagnetic_ratio_shielded_water:
+  value: 2.675153194e+8
+  unit: "rad/s/T"
+  note: "SHIELDED proton: protons of pure liquid water in a spherical sample at 25 deg C. The electrons of the molecule weaken the field at the nucleus, so gamma' = gamma (1 - sigma'), sigma' = 25.6715 ppm. Use it only when a field is measured with a water probe or a frequency is wanted to better than 0.01 %: 42.57638543 MHz/T instead of 42.577478461 MHz/T, a difference of 3.3 kHz at 3 T"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+proton_shielding_water:
+  value: 2.56715e-5
+  unit: ""
+  note: "magnetic shielding correction of the proton in H2O (sphere, 25 deg C), sigma'"
+  tag: data
+  source: "NIST, CODATA 2022 adjustment, physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  retrieved: "2026-12-24"
+water_density_293K:
+  value: 998.238
+  unit: "kg/m^3"
+  note: "pure liquid water at 293 K and 1 atm"
+  tag: data
+  source: "NIST Chemistry WebBook, thermophysical properties of fluid systems, water, 1.01325 bar"
+  retrieved: "2026-12-24"
+water_density_310K:
+  value: 993.384
+  unit: "kg/m^3"
+  note: "pure liquid water at 310 K and 1 atm"
+  tag: data
+  source: "NIST Chemistry WebBook, thermophysical properties of fluid systems, water, 1.01325 bar"
+  retrieved: "2026-12-24"
+water_molar_mass:
+  value: 0.018015
+  unit: "kg/mol"
+  note: "H2O; rounded to five digits"
+  tag: data
+  source: "NIST Chemistry WebBook, water"
+  retrieved: "2026-12-24"
+bench_field:
+  value: 0.05
+  unit: "T"
+  note: "bench scanner of the running project (outline/story.md)"
+  tag: assumed
+  source: "chosen for teaching"
+  retrieved: "2026-12-24"
+clinical_field:
+  value: 3.0
+  unit: "T"
+  note: "clinical scanner of the running project (outline/story.md)"
+  tag: assumed
+  source: "chosen for teaching"
+  retrieved: "2026-12-24"
+body_temperature:
+  value: 310.0
+  unit: "K"
+  note: "temperature of the body used in the whole book"
+  tag: assumed
+  source: "outline/story.md"
+  retrieved: "2026-12-24"
+room_temperature:
+  value: 293.0
+  unit: "K"
+  note: "room temperature used in the whole book unless said"
+  tag: assumed
+  source: "outline/story.md"
+  retrieved: "2026-12-24"

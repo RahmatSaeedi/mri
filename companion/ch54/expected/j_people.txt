@@ -1,0 +1,10 @@
+5 L of liquid helium in 142 m3: 20.4 % oxygen, fully mixed; in 100 m3 20.1 %
+10 L of liquid helium in 142 m3: 19.8 % oxygen, fully mixed; in 100 m3 19.4 %
+20 L of liquid helium in 142 m3: 18.8 % oxygen, fully mixed; in 100 m3 18.0 %
+50 L of liquid helium in 142 m3: 16.1 % oxygen, fully mixed; in 100 m3 14.4 %
+1 m3 of gas (1.3 L of liquid) into the closed room: 713 Pa
+19.5 % is reached with 13.1 L; gas flow of a quench 11.8 kg/s = 71 m3/s at 20
+    C; room full of it in 2.0 s
+50 Pa on a door of 2 m2: 100 N, 50 N at the handle
+100 Pa on a door of 2 m2: 200 N, 100 N at the handle
+200 Pa on a door of 2 m2: 400 N, 200 N at the handle

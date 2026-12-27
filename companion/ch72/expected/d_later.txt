@@ -1,0 +1,20 @@
+board on the shelf fails .05 a year, used .5 a year: bad when needed 9.1 %,
+    lost 31 h a year
+tested every 1 years: 2.5 %, lost 8 h
+tested every 0.5 years: 1.2 %, lost 4 h
+fits only 6 of 8 machines: gain 248 instead of 330 h
+six years, mean 3.0: enough with 95 %: 6; 3: 64.7 %, 4: 81.5 %, 5: 91.6 %, 6:
+    96.6 %, 7: 98.8 %, 8: 99.6 %
+rate uncertain (2 counted): mean 3.75, enough with 95 %: 10; 6 enough with 84
+    %
+stored boards fail .05 a year: 6 enough with 91 % (rate known), 77 % (unsure),
+    10 with 93 %; for 95 %: 7 and 11
+seven machines, mean 2.62: 95 % with 6 (5: 94.9 %), unsure 9
+three or more boards in two years at .5 a year: 8 %
+boards 6 x 8 = 48, 10 x 8 = 80; adapter 60 + 6 x 5 = 90
+repair 120 that lasts 1 years: 180 a year against 130
+repair 120 that lasts 2 years: 120 a year against 130
+repair 120 that lasts 3 years: 100 a year against 130
+repair 120 that lasts 5 years: 84 a year against 130
+repair pays from 1.71 years
+real interest 10 %: new 193 a year, repair for one year 192

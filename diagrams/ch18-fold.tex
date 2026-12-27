@@ -1,0 +1,16 @@
+% Two points that fold together and two coils that see them with different weights.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=.8pt] (0,0) -- (100mm,0);
+  \fill[c4] (25mm,0) circle (1.7mm) node[below=2.5mm, text=cInk] {نقطه $x_1=\,?$};
+  \fill[c4] (75mm,0) circle (1.7mm) node[below=2.5mm, text=cInk] {نقطه $x_2=\,?$};
+  \draw[<->, cInkB] (25mm,-11mm) -- node[fill=white, text=cInk] {نصف میدان دید} (75mm,-11mm);
+  \node[blk, minimum width=30mm] (p) at (20mm,26mm) {سیم‌پیچ ۱: $1\cdot x_1+0.5\cdot x_2=5$};
+  \node[blk, minimum width=30mm] (q) at (80mm,26mm) {سیم‌پیچ ۲: $0.5\cdot x_1+1\cdot x_2=4$};
+  \draw[->, c4, line width=1.4pt] (24mm,3mm) -- node[left, text=cInk] {$1$} (22mm,21mm);
+  \draw[->, c4, line width=.6pt] (28mm,3mm) -- node[pos=.22, below right=-1mm, text=cInk] {$0.5$} (69mm,21mm);
+  \draw[->, c4, line width=.6pt] (72mm,3mm) -- node[pos=.22, below left=-1mm, text=cInk] {$0.5$} (31mm,21mm);
+  \draw[->, c4, line width=1.4pt] (76mm,3mm) -- node[right, text=cInk] {$1$} (78mm,21mm);
+\end{tikzpicture}}
+\end{document}

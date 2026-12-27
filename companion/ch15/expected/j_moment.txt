@@ -1,0 +1,4 @@
+pair 5 mT ms/m, centres 2 ms apart: M1 10.0 mT ms^2/m; 0.5 m/s: 0.2129 turns =
+    76.6 deg
+half a turn at 1 m/s: M1 = 11.74 mT ms^2/m, area for 2 ms 5.87 mT ms/m
+areas 1,-1: (0, -1, -1); 1,-2,1: (0, 0, 2)

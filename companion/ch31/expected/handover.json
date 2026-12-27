@@ -1,0 +1,212 @@
+{
+  "clinical_amplifier_voltage": {
+    "value": 2600.0,
+    "unit": "V",
+    "note": "bus of one axis, two bridges of 1300 V in series, full bank; paper design",
+    "tag": "assumed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_current": {
+    "value": 1300.0,
+    "unit": "A",
+    "note": "peak of one axis; paper design",
+    "tag": "assumed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_voltage_needed": {
+    "value": {
+      "x": 2300.0,
+      "y": 2390.0,
+      "z": 2250.0
+    },
+    "unit": "V",
+    "note": "end of a ramp to 45 mT/m at 200 T/m/s: hot copper as built, leads 10 uH and 5 mohm, switches, pre-emphasis, 2 % for the loop",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_bank": {
+    "value": 0.012,
+    "unit": "F",
+    "note": "seen at 2600 V; 24 mF at each bridge; for the pair 2 x 20 ms at 45 mT/m on y",
+    "tag": "assumed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_bank_energy": {
+    "value": 40560.0,
+    "unit": "J",
+    "note": "one axis, full; stays after switching off",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_supply": {
+    "value": 20000.0,
+    "unit": "W",
+    "note": "mean power into the bank of one axis",
+    "tag": "assumed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_pair_draw": {
+    "value": 5587,
+    "unit": "J",
+    "note": "net energy taken from the 12 mF bank of the y axis, from the start of the pair (2 x 45 mT/m, 200 T/m/s, 20 ms flat, 10 ms apart) to the END OF THE SECOND RAMP; coil as built, 80 C, leads, switches; 20 kW of supply already subtracted; not the total energy in the bank",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_bank_usable": {
+    "value": 6290.0,
+    "unit": "J",
+    "note": "usable part of the full 12 mF bank: from 2600 V down to the voltage needed on y; total energy is clinical_amplifier_bank_energy",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_pair_heat": {
+    "value": 11800.0,
+    "unit": "J",
+    "note": "total heat of the same whole pair (four ramps, two flat tops) in coil, leads and switches on y; the supply must give it back on average",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_rms_current": {
+    "value": 280.0,
+    "unit": "A",
+    "note": "steady current that 20 kW feeds on y: hot copper as built, leads, losses of the switches",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_hard_stop": {
+    "value": [
+      264,
+      0.000171
+    ],
+    "unit": "T/m/s, s",
+    "note": "all switches off at 45 mT/m on y, 2600 V bank, copper as built: mean rate and time to zero; 1.7 times the mean nerve threshold of the model of chapter 29; cardiac limit not calculated",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_soft_stop": {
+    "value": [
+      18.4,
+      0.00245
+    ],
+    "unit": "T/m/s, s",
+    "note": "zero voltage across the coil at 45 mT/m on y: first rate and time constant",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_supply_small_bank": {
+    "value": [
+      0.0035,
+      145000.0
+    ],
+    "unit": "F, W",
+    "note": "other choice: small bank and the power its supply must give during the 30 ms of the pair",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_control_step": {
+    "value": 8e-06,
+    "unit": "s",
+    "note": "one step of the current control; output of the bridges 125 kHz, locked to the clock of the console",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_amplifier_rms_limit": {
+    "value": 3.1,
+    "unit": "A",
+    "note": "bore axis, from the mean power that the magnet allows",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_loss_full_current": {
+    "value": 18100.0,
+    "unit": "W",
+    "note": "one axis, three SiC modules of 380 A in parallel per position, 31.25 kHz, data-sheet values",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_ripple": {
+    "value": 6.8,
+    "unit": "A",
+    "note": "largest, peak to peak, y coil, no filter, 125 kHz",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_amplifier_delay": {
+    "value": 1.6e-05,
+    "unit": "s",
+    "note": "model: two steps of 8 us between command and current; constant",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_current_area_limit": {
+    "value": 5.87e-05,
+    "unit": "A s",
+    "note": "area error of alternating rows that makes a 5 % ghost at 85 mm, y coil",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_preemphasis_extra": {
+    "value": {
+      "x": [
+        24,
+        17
+      ],
+      "y": [
+        24,
+        15
+      ],
+      "z": [
+        16,
+        18
+      ]
+    },
+    "unit": "V, A",
+    "note": "extra at the worst moment, eddy terms of chapter 29",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_amplifier_heat_peak": {
+    "value": 350.0,
+    "unit": "W",
+    "note": "in the transistor of a linear stage at 30 V, bore axis, 10 mT/m, while the pulse is on",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_amplifier_heat_stir": {
+    "value": 6.1,
+    "unit": "W",
+    "note": "mean, readouts of the STIR sequence of chapter 16, bore axis",
+    "tag": "computed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_amplifier_supply": {
+    "value": 30.0,
+    "unit": "V",
+    "note": "each polarity, linear stage",
+    "tag": "assumed",
+    "source": "chapter 31, companion/ch31/amplifier.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "package_a_ratio": {
+    "value": 24.5153,
+    "unit": "",
+    "note": "two-image ratio, simulated package A",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_b_ratio": {
+    "value": 236.5317,
+    "unit": "",
+    "note": "two-image ratio, simulated package B (averages similar neighbours)",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_a_found": {
+    "value": 0.9767,
+    "unit": "",
+    "note": "share of discs 6 mm, 12 % weaker, found; 5 % of empty pictures give an alarm",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_b_found": {
+    "value": 0.13,
+    "unit": "",
+    "note": "the same for package B",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_map_found": {
+    "value": 0.9967,
+    "unit": "",
+    "note": "the same for package A with a brightness map measured beforehand",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_map_uniformity": {
+    "value": 96.7548,
+    "unit": "%",
+    "note": "uniformity of package A with the measured map",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_map_new_found": {
+    "value": 0.97,
+    "unit": "",
+    "note": "new sheet: discs found of 100 new pictures, place drawn by lot from three, package A with map",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "package_b_new_found": {
+    "value": 0.08,
+    "unit": "",
+    "note": "the same for package B",
+    "tag": "computed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "disc_contrast": {
+    "value": 0.12,
+    "unit": "",
+    "note": "demand of the group: contrast of the weak disc",
+    "tag": "assumed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "disc_diameter": {
+    "value": 6.0,
+    "unit": "mm",
+    "note": "demand of the group: diameter of the weak disc",
+    "tag": "assumed",
+    "source": "companion/ch59/machine.py",
+    "retrieved": "2026-12-24"
+  }
+}

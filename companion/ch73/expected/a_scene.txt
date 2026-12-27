@@ -1,0 +1,23 @@
+The opening scene (tendon piece, units of its signal at zero echo time)
+magic angle 54.7 deg; angle of the piece 18.2 -> 54.7 deg
+Du: T2* 2.55 -> 15.25 ms; signal at 10 ms 0.020 -> 0.519, ratio 26.4
+Wu: T2* 3.87 -> 35.80 ms; signal at 10 ms 0.075 -> 0.756, ratio 10.0
+rate change needed 327 1/s; fluid needed 0.55 of tendon signal; coil gain
+    needed 26
+foot part of the tendon: 25 -> 75 deg, T2* 3.3 -> 7.3 ms, signal 0.047 -> 0.25
+living people, two waters, 10 ms: healthy 0.134, tendinopathy 0.160; ratio to
+    the bright state 3.9 (Du), 5.6 (Wu)
+echo 0.1 ms, after/before: angle 1.03, fluid 1.57, coil 26
+echo 40 ms: angle Du 0.07 Wu 0.33, fluid 0.37
+oxygen: blood only, saturation 1.0 -> 0.6, 4 times the 1.5 T constant: 26 1/s
+oxygen, gradient echo: veins of random direction filling everything, static
+    limit: 158 1/s
+breath at the foot: 0.044 Hz, phase in 10 ms 0.16 deg
+picture first: piece 0.016
+picture second: piece 0.302
+picture short1: piece 0.578
+picture short: piece 0.588
+picture back: piece 0.019
+picture again: piece 0.302
+in the pictures, with noise: second/first 18; short after/before 1.02, without
+    noise 1.03

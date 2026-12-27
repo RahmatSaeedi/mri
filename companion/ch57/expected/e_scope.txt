@@ -1,0 +1,12 @@
+bandwidth   2.129 MHz   127.7 MHz (part of the amplitude)   rise (ns)
+     20 MHz    0.9944       0.155                    17.50
+    100 MHz    0.9998       0.616                     3.50
+    200 MHz    0.9999       0.843                     1.75
+    500 MHz    1.0000       0.969                     0.70
+   1000 MHz    1.0000       0.992                     0.35
+edge 20 ns seen with 3.5 ns: 20.30 ns; edge 2 ns: 4.03 ns
+bandwidth for 1 % and 3 % error at 127.7 MHz: 896, 510 MHz
+memory 1e+05 in 75.16 ms: 1.330 MS/s, wave seen at 0.532 MHz
+memory 1e+06 in 75.16 ms: 13.305 MS/s, wave seen at 2.129 MHz
+memory 1e+07 in 75.16 ms: 133.049 MS/s, wave seen at 2.129 MHz
+8 bits over 10 V: step 39 mV; 12 bits 2.4 mV

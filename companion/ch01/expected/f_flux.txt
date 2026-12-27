@@ -1,0 +1,4 @@
+loop 1 cm, 50 mT: 15.708 uWb; at 60 deg 7.854
+wire 5.0 A: B(1 cm) = 100.0 uT, B(5 cm) = 20.0 uT, B(3 cm) = 33.33 uT
+flux through 4 cm x 10 cm: 160.94 nWb; strips (200): 160.94; field in the
+    middle x area 133.33

@@ -1,0 +1,2 @@
+word 73147554: 2128874.010 Hz; 4000 ticks equal to exact integers: True
+first output after 1 tick; phase counter equal to 4000 x word mod 2^32: True

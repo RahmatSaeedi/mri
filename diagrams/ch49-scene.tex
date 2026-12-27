@@ -1,0 +1,21 @@
+% Chapter 49: the two dates, middle slice
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(64mm,0mm)}, width=56mm, height=56mm, scale only axis, xmin=-15, xmax=15, ymin=-15, ymax=15, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0.3, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch49-first.csv};
+    \addplot[c1!55, line width=2.8pt, no markers, quiver={u=\thisrow{u}, v=\thisrow{w}}, -] table[col sep=comma, x=x, y=y] {data/ch49-first-hand.csv};
+    \addplot[c2, line width=.9pt, no markers, quiver={u=\thisrow{u}, v=\thisrow{w}}, -] table[col sep=comma, x=x, y=y] {data/ch49-first-program.csv};
+  \end{axis}
+  \node[align=center, anchor=north] at (92.0mm,-1.5mm) {نوبت نخست\\$22.62\ \mathrm{mL}$};
+  \begin{axis}[at={(0mm,0mm)}, width=56mm, height=56mm, scale only axis, xmin=-15, xmax=15, ymin=-15, ymax=15, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0.3, point meta max=1.15]
+    \addplot[matrix plot*, mesh/cols=48, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch49-second.csv};
+    \addplot[c1!55, line width=2.8pt, no markers, quiver={u=\thisrow{u}, v=\thisrow{w}}, -] table[col sep=comma, x=x, y=y] {data/ch49-second-hand.csv};
+    \addplot[c2, line width=.9pt, no markers, quiver={u=\thisrow{u}, v=\thisrow{w}}, -] table[col sep=comma, x=x, y=y] {data/ch49-second-program.csv};
+  \end{axis}
+  \node[align=center, anchor=north] at (28.0mm,-1.5mm) {یک سال بعد\\$21.78\ \mathrm{mL}$};
+  \draw[c2, line width=.9pt] (76mm,-17mm) -- +(8mm,0); \node[anchor=west, font=\footnotesize] at (85mm,-17mm) {مرز برنامه};
+  \draw[c1!55, line width=2.8pt] (26mm,-17mm) -- +(8mm,0); \node[anchor=west, font=\footnotesize] at (35mm,-17mm) {مرز دستی نیلوفر};
+
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+- {id: ch25-b1, kind: bullet, text: "Design the vacuum vessel, thermal shields, and helium bath.", sections: [sec-ch25-a-layers, sec-ch25-b-vessel, sec-ch25-c-supports, sec-ch25-d-blanket, sec-ch25-h-sealed]}
+- {id: ch25-b2, kind: bullet, text: "Cover conduction-cooled / helium-free magnets, cryocoolers, and quench venting.", sections: [sec-ch25-e-vacuum, sec-ch25-g-cooler, sec-ch25-h-sealed, sec-ch25-j-hold]}
+- {id: ch25-x1, kind: audit, text: "Old chapter: layers, materials, contraction, welds", sections: [sec-ch25-a-layers, sec-ch25-b-vessel]}
+- {id: ch25-x2, kind: audit, text: "Old chapter: radiation, floating layers, layer density", sections: [sec-ch25-d-blanket]}
+- {id: ch25-x3, kind: audit, text: "Old chapter: conduction, heat intercept", sections: [sec-ch25-c-supports]}
+- {id: ch25-x4, kind: audit, text: "Old chapter: gas conduction, cryopumping, getter, leaks, loss of vacuum", sections: [sec-ch25-e-vacuum]}
+- {id: ch25-x5, kind: audit, text: "Old chapter: buckling of the outer vessel", sections: [sec-ch25-b-vessel, sec-ch25-derivations]}
+- {id: ch25-x6, kind: audit, text: "Old chapter: current leads, vapour cooling", sections: [sec-ch25-f-leads, sec-ch25-derivations]}
+- {id: ch25-x7, kind: audit, text: "Old chapter: heat budget, load map, choice of the cooler", sections: [sec-ch25-g-cooler, sec-ch25-tools]}
+- {id: ch25-x8, kind: audit, text: "Old chapter: recondensation, sealed and dry magnets, thermal links, cool-down", sections: [sec-ch25-h-sealed]}
+- {id: ch25-x9, kind: audit, text: "Old chapter: hold time in two phases, usable volume", sections: [sec-ch25-j-hold]}
+- {id: ch25-x10, kind: audit, text: "Old chapter: vibration and gradient heating", sections: [sec-ch25-i-gradient]}

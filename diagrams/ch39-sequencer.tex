@@ -1,0 +1,16 @@
+% Chapter 39: sequencer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=27mm, minimum height=16mm] (pc) at (112mm,0) {نرم‌افزار\\{\footnotesize\color{cInkB}ردیف‌ها را می‌نویسد}};
+  \node[blk, minimum width=30mm, minimum height=16mm] (mem) at (74mm,0) {حافظه جدول\\{\footnotesize\color{cInkB}هر ردیف $128$ بیت}};
+  \node[blkD, minimum width=26mm, minimum height=16mm] (q) at (36mm,0) {ردیف خوانده‌شده\\{\footnotesize\color{cInkB}انتظار و خروجی}};
+  \node[blkB, minimum width=26mm, minimum height=16mm] (o) at (-4mm,0) {ثبّات خروجی\\{\footnotesize\color{cInkB}پالس، گرادیان،}\\{\footnotesize\color{cInkB}کلیدها}};
+  \node[blk, minimum width=26mm, minimum height=14mm] (c) at (36mm,-26mm) {مقایسه\\{\footnotesize\color{cInkB}شمارنده به انتظار رسید؟}};
+  \node[blkD, minimum width=26mm, minimum height=14mm] (age) at (70mm,-26mm) {شمارنده انتظار\\{\footnotesize\color{cInkB}گام از رویداد پیش}};
+  \node[blkWarn, minimum width=26mm, minimum height=14mm] (s) at (-4mm,-26mm) {حالت امن\\{\footnotesize\color{cInkB}پایان، توقف،}\\{\footnotesize\color{cInkB}ردیف نرسیده}};
+  \draw[flow] (pc) -- (mem); \draw[flow] (mem) -- (q); \draw[flow] (q) -- (o); \draw[flow] (q) -- (c); \draw[flow] (age) -- (c); \draw[flow] (s) -- (o);
+  \draw[flowinfo] (c.west) -| node[note, pos=0.98, left, yshift=-5mm, fill=white, inner sep=1pt] {} ($(q.west)!0.5!(o.east)+(0,-1mm)$); \node[note] at (16mm,-37mm) {};
+  \draw[flowinfo] (c.south) -- ++(0,-6mm) -| node[note, pos=0.2, below] {نشانی ردیف بعد} ($(mem.south east)+(-1mm,0)$);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+% Chapter 24 map: spread, temperature, protection, helium.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=33mm, minimum height=27mm] (a) at (104mm,0) {یک تکه سیم\\{\footnotesize\color{cInkB}انرژی و جرم}\\{\footnotesize\color{cInkB}رشد ناحیه عادی}\\{\footnotesize\color{cInkB}داغ‌ترین نقطه}};
+  \node[blk, minimum width=33mm, minimum height=27mm] (b) at (65mm,0) {هشت سیم‌پیچ\\{\footnotesize\color{cInkB}مقاومت بیرونی}\\{\footnotesize\color{cInkB}جریان و دما}\\{\footnotesize\color{cInkB}ولتاژ درونی}};
+  \node[blkC, minimum width=33mm, minimum height=27mm] (c) at (26mm,0) {حفاظت\\{\footnotesize\color{cInkB}گرم‌کن و دیود}\\{\footnotesize\color{cInkB}آشکارسازی}\\{\footnotesize\color{cInkB}هلیوم و اتاق}};
+  \node[blkWarn, minimum width=28mm, minimum height=27mm] (d) at (-10mm,0) {سیم چرا\\نسوخت؟};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

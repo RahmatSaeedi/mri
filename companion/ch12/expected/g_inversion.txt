@@ -1,0 +1,12 @@
+water: null 2079 ms
+CSF: null 2981 ms
+fat 0.55 T: null 132 ms
+fat 1.5 T: null 201 ms
+fat 3 T: null 263 ms
+white 3 T: null 582 ms
+grey 3 T: null 922 ms
+at the CSF null: white 0.942, grey 0.787
+CSF with TR 9 s: null 2481 ms
+inversion only to -0.9: factor ln(1.9) = 0.642
+TI 600 ms, 3 T: white +0.021, grey -0.274, fat +0.588
+|M| pair: white at 500 -0.103; same size at 673 ms

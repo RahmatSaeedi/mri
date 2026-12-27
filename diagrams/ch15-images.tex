@@ -1,0 +1,11 @@
+% Four paths, three conditions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \cx/\p/\nm in {99/cart/{سطر به سطر}, 66/epi/{اکوپلنار}, 33/radial/{شعاعی}, 0/spiral/{مارپیچی}}{
+    \foreach \cy/\f in {66/good, 33/off, 0/late}{
+    \node[inner sep=0, anchor=south west, draw=cInkB] at (\cx mm,\cy mm) {\includegraphics[width=31mm]{data/ch15-im-\p-\f.png}};}
+    \node at ({\cx*1mm+15.5mm},-4.5mm) {\nm};}
+  \foreach \cy/\nm in {66/{بدون خطا}, 33/{خطای بسامد\\$50\ \mathrm{Hz}$}, 0/{تأخیر\\$2\ \mathrm{\mu s}$}} \node[anchor=west, align=center] at (132mm,{\cy*1mm+15.5mm}) {\nm};
+\end{tikzpicture}}
+\end{document}

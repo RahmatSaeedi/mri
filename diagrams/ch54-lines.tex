@@ -1,0 +1,32 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=80mm, axis equal image, xmin=-7.6, xmax=7.6, ymin=-4.3, ymax=4.3, ymajorgrids=false, xtick={-6,-4,-2,0,2,4,6}, ytick={-4,-2,0,2,4}, xlabel={فاصله از مرکز در راستای محور ($\mathrm m$)}, ylabel={فاصله افقی از محور ($\mathrm m$)}]
+    \addplot[color=c5, line width=1.5pt] table[col sep=comma, x expr=1*\thisrow{z9}, y expr=1*\thisrow{x9}] {data/ch54-lines.csv};
+    \addplot[color=c5, line width=1.5pt] table[col sep=comma, x expr=1*\thisrow{z9}, y expr=-1*\thisrow{x9}] {data/ch54-lines.csv};
+    \addplot[color=c5, line width=1.5pt] table[col sep=comma, x expr=-1*\thisrow{z9}, y expr=1*\thisrow{x9}] {data/ch54-lines.csv};
+    \addplot[color=c5, line width=1.5pt] table[col sep=comma, x expr=-1*\thisrow{z9}, y expr=-1*\thisrow{x9}] {data/ch54-lines.csv};
+    \addplot[color=c2, line width=1.1pt] table[col sep=comma, x expr=1*\thisrow{z5}, y expr=1*\thisrow{x5}] {data/ch54-lines.csv};
+    \addplot[color=c2, line width=1.1pt] table[col sep=comma, x expr=1*\thisrow{z5}, y expr=-1*\thisrow{x5}] {data/ch54-lines.csv};
+    \addplot[color=c2, line width=1.1pt] table[col sep=comma, x expr=-1*\thisrow{z5}, y expr=1*\thisrow{x5}] {data/ch54-lines.csv};
+    \addplot[color=c2, line width=1.1pt] table[col sep=comma, x expr=-1*\thisrow{z5}, y expr=-1*\thisrow{x5}] {data/ch54-lines.csv};
+    \addplot[color=c1, line width=.9pt] table[col sep=comma, x expr=1*\thisrow{z3}, y expr=1*\thisrow{x3}] {data/ch54-lines.csv};
+    \addplot[color=c1, line width=.9pt] table[col sep=comma, x expr=1*\thisrow{z3}, y expr=-1*\thisrow{x3}] {data/ch54-lines.csv};
+    \addplot[color=c1, line width=.9pt] table[col sep=comma, x expr=-1*\thisrow{z3}, y expr=1*\thisrow{x3}] {data/ch54-lines.csv};
+    \addplot[color=c1, line width=.9pt] table[col sep=comma, x expr=-1*\thisrow{z3}, y expr=-1*\thisrow{x3}] {data/ch54-lines.csv};
+    \addplot[color=c4, line width=.9pt] table[col sep=comma, x expr=1*\thisrow{z1}, y expr=1*\thisrow{x1}] {data/ch54-lines.csv};
+    \addplot[color=c4, line width=.9pt] table[col sep=comma, x expr=1*\thisrow{z1}, y expr=-1*\thisrow{x1}] {data/ch54-lines.csv};
+    \addplot[color=c4, line width=.9pt] table[col sep=comma, x expr=-1*\thisrow{z1}, y expr=1*\thisrow{x1}] {data/ch54-lines.csv};
+    \addplot[color=c4, line width=.9pt] table[col sep=comma, x expr=-1*\thisrow{z1}, y expr=-1*\thisrow{x1}] {data/ch54-lines.csv};
+    \draw[cInkB, line width=1.6pt] (axis cs:-3.5,-3.5) rectangle (axis cs:3.5,3.5);
+    \fill[cInkB!35, draw=cInkB] (axis cs:-.9,-.95) rectangle (axis cs:.9,.95); \node at (axis cs:0,0) {آهنربا};
+    \node[anchor=north west] at (axis cs:-3.45,3.48) {دیوار اتاق};
+    \draw[cInkB, dashed] (axis cs:5.5,-3.5) -- (axis cs:5.5,3.5) (axis cs:3.5,3.5) -- (axis cs:5.5,3.5) (axis cs:3.5,-3.5) -- (axis cs:5.5,-3.5); \node at (axis cs:4.5,2.9) {راهرو};
+    \node at (axis cs:0,-3.95) {عدد روی هر خط: $\mathrm{mT}$};
+    \node[fill=white, inner sep=.8pt] at (axis cs:4.16,0) {$0.9$};
+    \node[fill=white, inner sep=.8pt] at (axis cs:4.6,-0.95) {$0.5$};
+    \node[fill=white, inner sep=.8pt] at (axis cs:5.28,0) {$0.3$};
+    \node[fill=white, inner sep=.8pt] at (axis cs:6.87,0) {$0.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

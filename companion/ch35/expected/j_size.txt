@@ -1,0 +1,24 @@
+twelve modules: 24.0 kW, 12.0 kW for each port
+coil factor 1.20 (0.185 uT/sqrt W): slice 5.4 kW, 15 uT 8.3 kW, 24 kW gives
+    25.5 uT
+coil factor 1.00 (0.154 uT/sqrt W): slice 7.7 kW, 15 uT 11.9 kW, 24 kW gives
+    21.2 uT
+coil factor 0.90 (0.139 uT/sqrt W): slice 9.5 kW, 15 uT 14.7 kW, 24 kW gives
+    19.1 uT
+coil factor 0.80 (0.123 uT/sqrt W): slice 12.1 kW, 15 uT 18.7 kW, 24 kW gives
+    17.0 uT
+coil factor 0.71 (0.110 uT/sqrt W): slice 15.2 kW, 15 uT 23.4 kW, 24 kW gives
+    15.2 uT
+coil factor 0.60 (0.092 uT/sqrt W): slice 21.5 kW, 15 uT 33.2 kW, 24 kW gives
+    12.7 uT
+cable 2 dB instead of 1 dB: 15 uT 15.0 kW, with the poor coil 29.5 kW
+24 uT: 30.6 kW
+the other side: 23.4 kW over 1.45 = 16.1 kW; 2 dB of cable 29.5 kW; reflection
+    0.43 28.7 kW
+12 kW port, 1 dB, empty coil: back 1397 W, shown 653 to 2503 W
+12 kW port, 1 dB, broken: back 7556 W, shown 4955 to 11303 W
+12 kW port, 2 dB, empty coil: back 882 W, shown 333 to 1744 W
+12 kW port, 2 dB, broken: back 4768 W, shown 2987 to 7289 W
+mean 176 W = 0.73% of the peak
+the slice pulse uses 32% of it, 15 uT 50%
+slice pulse 1.5 times longer with the poor coil: 6.7 kW

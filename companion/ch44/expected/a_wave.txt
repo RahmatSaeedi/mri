@@ -1,0 +1,13 @@
+one number s = 1 at (1, 0), 4 x 4: row of the picture [-1.-0.j  0.-1.j  1.+0.j
+    0.+1.j]
+with its mirror number: [-2.  0.  2.  0.]
+square of 1 x 1 numbers: difference from the full picture 59 %
+square of 5 x 5 numbers: difference from the full picture 31 %
+square of 17 x 17 numbers: difference from the full picture 18 %
+square of 63 x 63 numbers: difference from the full picture 1 %
+quarter kx > 0, ky > 0 deleted: difference in the four quarters of the picture
+    (NE NW SW SE) 25.3 9.0 20.9 10.6 %
+  mean magnitude there 1.018 0.987 1.006 0.990
+one number (9, 6) raised by a quarter of s(0): wave of amplitude 0.122, period
+    11.8 mm
+s(0) = 0.007973 m^2, times DK^2 = 0.487, mean of the picture 0.487

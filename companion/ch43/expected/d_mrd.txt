@@ -1,0 +1,4 @@
+complete: noise readouts 1, missing numbers [], difference from the direct
+    image 0.0000 %, marker x 30.0 y -12.0 mm, file 75428 B
+readout 28 not stored: noise readouts 1, missing numbers [28], difference from
+    the direct image 6.3270 %, marker x 30.0 y -12.0 mm, file 70864 B

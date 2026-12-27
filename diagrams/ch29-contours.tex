@@ -1,0 +1,10 @@
+% Contours of the stream function are the wires: inner layer of the x coil on the unrolled cylinder, one line in two.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=110mm, height=62mm, xmin=-180, xmax=180, ymin=-72, ymax=72, xtick={-180,-90,0,90,180}, xticklabels={$-180$,$-90$,$0$,$90$,$180$}, ytick={-60,-30,0,30,60}, yticklabels={$-60$,$-30$,$0$,$30$,$60$}, ymajorgrids=false,
+     xlabel={زاویه دور لوله، $\phi$ (درجه)}, ylabel={$z$ ($\mathrm{cm}$)}, unbounded coords=jump]
+    \addplot[c3, line width=0.7pt] table[col sep=comma, x=phi, y=z] {data/ch29-eyes-inner.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 75: steps of European classification for three things
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{c/.style={blk, text width=33mm, minimum height=13mm}, h/.style={font=\small\bfseries, align=center}}
+  \node[h] at (80,12) {خود دستگاه، برای تشخیص}; \node[h] at (40,12) {نرم‌افزار جدا}; \node[h] at (0,12) {همان دستگاه، برای\\ آموزش با فانتوم};
+  \node[c] (a1) at (80,0) {کاربرد پزشکی: بله}; \node[c] (b1) at (40,0) {کاربرد پزشکی: بله}; \node[c] (c1) at (0,0) {کاربرد پزشکی: نه};
+  \node[c] (a2) at (80,-20) {انرژی را به بدن می‌دهد\\ که جذب می‌شود}; \node[c] (b2) at (40,-20) {به تصمیم تشخیصی\\ اطلاعات می‌دهد};
+  \node[c, blkA] (a3) at (80,-40) {قاعده ۱۰:\\ طبقه \textbf{IIa}}; \node[c, blkD] (b3) at (40,-40) {قاعده ۱۱: \textbf{IIa}،\\ یا \textbf{IIb} یا \textbf{III}};
+  \node[c, blkC] (c3) at (0,-20) {دستگاه پزشکی نیست؛\\ طبقه ندارد};
+  \foreach \x/\y in {a1/a2,a2/a3,b1/b2,b2/b3,c1/c3} {\draw[flow] (\x) -- (\y);}
+  \node[note, text width=33mm] at (0,-40) {هیچ گامی شدت میدان\\ را نمی‌پرسد.};
+\end{tikzpicture}}
+\end{document}

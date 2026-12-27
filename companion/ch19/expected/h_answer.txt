@@ -1,0 +1,20 @@
+one      W 0.4080  G 0.4432  L 0.3725  C 0.3184  F 0.7220  C/W 0.780
+two      W 0.3934  G 0.4253  L 0.3271  C 0.0425  F 0.7167  C/W 0.108
+seven    W 0.4005  G 0.4341  L 0.3501  C 0.1926  F 0.7192  C/W 0.481
+eleven   W 0.4005  G 0.4341  L 0.3501  C 0.1926  F 0.7192  C/W 0.481
+phase    W 0.4002  G 0.4336  L 0.3471  C 0.0707  F 0.7191  C/W 0.177
+phase11  W 0.4002  G 0.4336  L 0.3471  C 0.0707  F 0.7191  C/W 0.177
+wiped    W 0.4003  G 0.4338  L 0.3481  C 0.0749  F 0.7191  C/W 0.187
+formula  W 0.4004  G 0.4339  L 0.3483  C 0.0749  F 0.7189  C/W 0.187
+other relaxation of the liquid, file 1, file 2 (last 64 pulses), formula:
+  T1 3700 T2 1600: 0.193  0.071  0.075
+  T1 3700 T2 800: 0.128  0.067  0.074
+  T1 3700 T2 400: 0.092  0.068  0.074
+  T1 3000 T2 1600: 0.226  0.086  0.092
+  T1 3700 T2 2400: 0.245  0.074  0.075
+  phase step 0: 0.1925, from 0.1925 to 0.1925
+  phase step 90: 0.0638, from 0.0638 to 0.0638
+  phase step 117: 0.0708, from 0.0708 to 0.0708
+  phase step 120: 0.0779, from 0.0779 to 0.0779
+  phase step 180: 0.1157, from 0.1157 to 0.1157
+signal over noise for a signal of 1: 66.4; white 26.6, liquid 4.7

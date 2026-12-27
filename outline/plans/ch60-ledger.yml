@@ -1,0 +1,7 @@
+- {id: A-1200, chapter: 60, date: "2026-12-24", text: "Daily image SNR of the bottle, bench machine: mean 100; scatter from 1600 pixels 1.77 %, place of the bottle 0.8 %, temperature 0.4 K; simulated."}
+- {id: A-1201, chapter: 60, date: "2026-12-24", text: "From day 36 the ratio is 2.5 % lower: a contact in the cable of the receive coil that absorbs 4.9 % of the power."}
+- {id: A-1202, chapter: 60, date: "2026-12-24", text: "The series shown is number 372 590 of the program, the first that meets the conditions printed in the data section; counted separately, about one in 100 000 does."}
+- {id: A-1203, chapter: 60, date: "2026-12-24", text: "Rules of the group: single reading outside three standard deviations, running sum with allowance 0.5 and limit 5 standard deviations; baseline 20 days, fixed, completed once after 40 sound days; seven quantities a day."}
+- {id: A-1204, chapter: 60, date: "2026-12-24", text: "Frequency lesson: separate data of 80 days, magnet warms by about 2.5 K, lasting change of -600 Hz from day 55, thermometer scatter 0.05 K."}
+- {id: A-1205, chapter: 60, date: "2026-12-24", text: "Length of the bottle is read with a scatter of 0.5 mm; daily random walk of the scale 0 to 1 mm."}
+- {id: A-1206, chapter: 60, date: "2026-12-24", text: "Frequency, magnet temperature, voltage, length and ghost gave no alarm in the sixty days: part of the story, not simulated."}

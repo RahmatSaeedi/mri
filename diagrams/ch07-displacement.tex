@@ -1,0 +1,16 @@
+% One ring, two surfaces: the flat one is cut by the wire, the bag passes between the plates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[c2,line width=1.8pt] (-45mm,0) -- (6mm,0); \draw[c2,line width=1.8pt] (18mm,0) -- (45mm,0);
+  \draw[-{Stealth[length=3mm]},c2,line width=1.8pt] (-42mm,0) -- (-34mm,0) node[above,text=cInk] {$I$}; \draw[-{Stealth[length=3mm]},c2,line width=1.8pt] (30mm,0) -- (39mm,0) node[above,text=cInk] {$I$};
+  \fill[c5!30,draw=c5] (5mm,-15mm) rectangle (7mm,15mm); \fill[c4!25,draw=c4] (17mm,-15mm) rectangle (19mm,15mm);
+  \foreach \y in {-12,-6,0,6,12}{ \draw[-{Stealth[length=1.8mm]},c1,line width=0.9pt] (7mm,\y mm) -- (17mm,\y mm); }
+  \draw[cInkB,line width=1pt,densely dashed] (-20mm,12mm) .. controls (-8mm,22mm) and (12mm,28mm) .. (12mm,0) .. controls (12mm,-28mm) and (-8mm,-22mm) .. (-20mm,-12mm);
+  \draw[fill=c3!18,draw=cInk,line width=1.3pt,fill opacity=0.75] (-20mm,0) ellipse (4mm and 12mm);
+  \draw[c2,line width=1.8pt] (-20mm,0) -- (6mm,0); \fill[c2] (-20mm,0) circle (0.9mm);
+  \node at (-26mm,-24mm) {رویه تخت}; \draw[cInkB,line width=0.4pt] (-25mm,-21mm) -- (-21.5mm,-8mm);
+  \node[anchor=west] at (13mm,-25mm) {رویه کیسه‌ای}; \draw[cInkB,line width=0.4pt] (14mm,-23mm) -- (10.4mm,-16.8mm);
+  \node at (-20mm,17mm) {حلقه}; \node[anchor=west] at (21mm,14mm) {$\mathbf E$ میان دو صفحه}; \draw[cInkB,line width=0.4pt] (21mm,13mm) -- (15.5mm,12.4mm);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+- {id: ch24-b1, kind: bullet, text: "Explain quench propagation; design detection, dump resistors, and quench heaters.", sections: [sec-ch24-b-front, sec-ch24-d-dump, sec-ch24-g-protection, sec-ch24-h-detection]}
+- {id: ch24-b2, kind: bullet, text: "Analyze quench hazards and protection requirements.", sections: [sec-ch24-c-hotspot, sec-ch24-f-voltage, sec-ch24-i-helium, sec-ch24-j-button]}
+- {id: ch24-x1, kind: audit, text: "Minimum propagating zone, estimate and exact cosine solution", sections: [sec-ch24-b-front, sec-ch24-derivations]}
+- {id: ch24-x2, kind: audit, text: "Longitudinal velocity from the travelling wave; transverse ratio; ellipsoid volume", sections: [sec-ch24-b-front, sec-ch24-derivations]}
+- {id: ch24-x3, kind: audit, text: "Hot-spot integral (MIITs) and what it neglects", sections: [sec-ch24-c-hotspot]}
+- {id: ch24-x4, kind: audit, text: "Dump resistor: time constant, voltage, delay budget", sections: [sec-ch24-d-dump, sec-ch24-examples]}
+- {id: ch24-x5, kind: audit, text: "Quench simulator with coupled coils", sections: [sec-ch24-e-coils, sec-ch24-tools]}
+- {id: ch24-x6, kind: audit, text: "Inner voltage and insulation", sections: [sec-ch24-f-voltage]}
+- {id: ch24-x7, kind: audit, text: "Subdivision with diodes, forces, stray field, persistent switch", sections: [sec-ch24-g-protection, sec-ch24-g2-resistance, sec-ch24-g3-faults]}
+- {id: ch24-x8, kind: audit, text: "Balanced bridge, threshold, false triggers; HTS outlook", sections: [sec-ch24-h-detection]}
+- {id: ch24-x9, kind: audit, text: "Helium, pressure, oxygen, field decay, emergency run-down, recovery", sections: [sec-ch24-i-helium, sec-ch24-j-button]}

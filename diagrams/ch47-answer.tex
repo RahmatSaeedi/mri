@@ -1,0 +1,20 @@
+% Lesson j: 400 files each without and with a pip: depth in C, and residual of D compared with the signal of a pip.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0mm,56mm)}, width=118mm, height=32mm, scale only axis, xmin=0, xmax=0.22, ymin=0, ymax=40, xtick={0,0.05,0.1,0.15,0.2}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}, scaled x ticks=false, xlabel={عمق در $C$}, ylabel={درصد پرونده‌ها}]
+    \addplot[s2, const plot] table[col sep=comma, x=x, y=a] {data/ch47-answer-depth.csv};
+    \addplot[s1, const plot] table[col sep=comma, x=x, y=b] {data/ch47-answer-depth.csv};
+    \draw[c5, line width=1pt, dashed] (axis cs:0.124,0) -- (axis cs:0.124,33.6);
+    \node[anchor=south] at (axis cs:0.124,33.6) {پرونده نیلوفر: $0.124$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0mm,0mm)}, width=118mm, height=32mm, scale only axis, xmin=-4, xmax=4.5, ymin=0, ymax=25, xtick={-4,-2,0,2,4}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}, scaled x ticks=false, xlabel={شباهت باقی‌مانده $D$ با دانه (واحد: نوفه)}, ylabel={درصد پرونده‌ها}]
+    \addplot[s2, const plot] table[col sep=comma, x=x, y=a] {data/ch47-answer-residual.csv};
+    \addplot[s1, const plot] table[col sep=comma, x=x, y=b] {data/ch47-answer-residual.csv};
+    \draw[c5, line width=1pt, dashed] (axis cs:-0.16,0) -- (axis cs:-0.16,21.0);
+    \node[anchor=south] at (axis cs:-0.16,21.0) {پرونده نیلوفر: $-0.16$};
+  \end{axis}
+  \draw[s2] (64mm,-18mm) -- (74mm,-18mm); \node[anchor=west] at (75mm,-18mm) {جسم بی‌دانه};
+  \draw[s1] (16mm,-18mm) -- (26mm,-18mm); \node[anchor=west] at (27mm,-18mm) {جسم با دانه};
+\end{tikzpicture}}
+\end{document}

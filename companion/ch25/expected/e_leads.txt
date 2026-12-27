@@ -1,0 +1,4 @@
+minimum 293-4.2 K 45.8 mW/A, 50-4.2 K 7.78, 293-50 K 45.1
+copper RRR 100, 500 A: least 21.2 W at length/area 11832 1/m
+no current, same lead: 16.2 W
+pair gas-cooled 1.1 W/kA each: 1.1 W, 1.54 L/h

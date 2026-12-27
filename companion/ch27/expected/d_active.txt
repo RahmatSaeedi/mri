@@ -1,0 +1,5 @@
+needed Z2: 19.43 uT at 0.2 m = 486 uT/m2; at 0.1 m 207 Hz
+loops of radius 0.38 m at +-0.106 m and +-0.467 m, ratio of currents -3.56
+one turn: -42.644 uT/m2 per A;  z^4 term at 0.1 m -0.3 % of z^2
+20 and 71 turns per loop: 0.57 A, wire 435 m of 4 mm2, 1.87 ohm, 0.61 W
+twice the field: 2.43 W

@@ -1,0 +1,9 @@
+length of M in white matter: smallest 0.201 at 156 ms
+free, 20 Hz, 100 ms: formula +0.23965 +0.00000 0.11223
+                   stepped +0.23965 +0.00000 0.11223
+2 ms pulse, nominal 90 deg, white matter: My 0.9862, Mz +0.0098; stepped My
+    0.9862, Mz +0.0098
+  exp(-tp/T2) = 0.9718; exp(-tp/2 (1/T1+1/T2)) = 0.9846
+  steady state under the pulse 0.0000 0.0015 0.000028; eigenvalues
+    -7.74+785.37j, -7.74-785.37j, -14.29+0.00j
+T2 = 0.45 ms (compact bone), same pulse: My 0.250

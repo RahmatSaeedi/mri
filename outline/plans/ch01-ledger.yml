@@ -1,0 +1,4 @@
+- {id: A-020, chapter: 1, date: "2026-12-24", text: "Test coil: radius 10 cm, 100 turns in a negligible cross-section, 5 A. Chosen for teaching."}
+- {id: A-021, chapter: 1, date: "2026-12-24", text: "Sample 10 cm from the centre along the axis and 3 cm beside it. Chosen for teaching."}
+- {id: A-022, chapter: 1, date: "2026-12-24", text: "Search coil: 1000 turns, radius 5 mm, pulled from 10 cm to 1 m at constant speed. Chosen for teaching."}
+- {id: A-023, chapter: 1, date: "2026-12-24", text: "Feed cable as a long straight wire with 5 A, its return wire far away. Chosen for teaching."}

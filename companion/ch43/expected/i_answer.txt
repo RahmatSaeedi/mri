@@ -1,0 +1,26 @@
+drawing (30.0, -12.0, 20.0)
+no error: (30.0, -12.0, 20.0) pass
+readouts numbered from the other end: (-30.0, -12.0, 20.0) FAIL
+wrong sign in the exponent: (-30.0, 12.0, 20.0) FAIL
+first pixel at the centre: (94.0, 52.0, 20.0) FAIL
+first pixel at the corner of the frame: (29.0, -13.0, 20.0) FAIL
+x and y with the other sign (NIfTI numbers copied): (-30.0, 12.0, 20.0) FAIL
+row and column direction exchanged: (-12.0, 30.0, 20.0) FAIL
+lies face down, sheet says face up: (-30.0, 12.0, 20.0) FAIL
+lies feet first, sheet says head first: (-30.0, -12.0, -20.0) FAIL
+story: marker at column 17.00, row 26.00
+story, sheet corrected to feet first: (30.0, -12.0, 20.0) pass; first pixel
+    and directions ([64.0, -64.0, 20.0], [-1.0, 0.0, 0.0, 0.0, 1.0, 0.0])
+story, pixels turned left to right instead: (28.0, -12.0, -20.0)
+story, pixels, first pixel (-62.0, -64.0, 20.0) and row direction turned
+    together: (30.0, -12.0, 20.0)
+true position against written position, marker read at:
+  HFP against HFS: (-30.0, 12.0, 20.0)
+  HFDR against HFS: (-12.0, -30.0, 20.0)
+  HFDL against HFS: (12.0, 30.0, 20.0)
+  FFS against HFS: (-30.0, -12.0, -20.0)
+  FFP against HFS: (30.0, 12.0, -20.0)
+  FFDR against HFS: (12.0, -30.0, -20.0)
+  FFDL against HFS: (-12.0, 30.0, -20.0)
+axes exchanged or turned round in all ways: 48 different positions of the
+    marker

@@ -1,0 +1,10 @@
+- {id: ch37-b1, kind: bullet, text: "Compute SAR and simulate coil B1/E fields (FDTD/MoM, e.g. openEMS).", sections: [sec-ch37-a-field, sec-ch37-b-averages, sec-ch37-d-steps, sec-ch37-e-body]}
+- {id: ch37-b2, kind: bullet, text: "Tie RF design to patient-safety limits.", sections: [sec-ch37-b-averages, sec-ch37-g-console, sec-ch37-h-ports, sec-ch37-j-answer, sec-ch37-s-studio]}
+- {id: ch37-x1, kind: audit, text: "Old chapter: E from Faraday, SAR of the cylinder", sections: [sec-ch37-a-field, sec-ch37-derivations]}
+- {id: ch37-x2, kind: audit, text: "Old chapter: averages and limits", sections: [sec-ch37-b-averages]}
+- {id: ch37-x3, kind: audit, text: "Old chapter: Pennes, thermal length", sections: [sec-ch37-f-degrees, sec-ch37-derivations]}
+- {id: ch37-x4, kind: audit, text: "Old chapter: matrices, eigenvalue, virtual observation points", sections: [sec-ch37-h-ports, sec-ch37-derivations]}
+- {id: ch37-x5, kind: audit, text: "Old chapter: finite differences in time, step, validation", sections: [sec-ch37-d-steps, sec-ch37-derivations]}
+- {id: ch37-x6, kind: audit, text: "Old chapter: supervision of power", sections: [sec-ch37-g-console, sec-ch37-h-ports]}
+- {id: ch37-x7, kind: audit, text: "Old chapter: resonant wire, burns", sections: [sec-ch37-i-wires, sec-ch37-c-contact]}
+- {id: ch37-x8, kind: audit, text: "Old chapter: low field", sections: [sec-ch37-k-bench]}

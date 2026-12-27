@@ -1,0 +1,13 @@
+1 % gradient: 1.60 mm; 100 ppm between the places: 0.50 mm; clock 50 ppm:
+    0.008 mm
+1.5 mm is 15 uT or 300 ppm; 0.1 K everywhere 0.60 mm for both tubes
+budget: sum 4.00 mm, root of squares 2.28 mm; limits may be 1.75 times wider:
+    2.63, 2.80, 0.88, 0.70, sum 7.00
+without the smallest: root of squares 2.25; gradient halved 1.82; reading
+    halved 2.26
+share beyond 4 mm: narrow 0.0000, wide 0.084, wide and one cause for two parts
+    0.263
+wide limits, other spreads: mostly near zero 0.011, all at the limit 0.375
+shape: 0.3 % at 80 mm 0.24 mm for one tube, 0.48 mm for the distance; share
+    0.5 mm over scatter 0.20 mm 2.5
+sampling step 9.17 us for 128 points over 256 mm

@@ -1,0 +1,22 @@
+8 lines n = [-4 -3 -2 -1  0  1  2  3]
+factor [1.4 1.  0.6 1.  1.4 1.  0.6 1. ]
+picture at pixels [-4 -3 -2 -1  0  1  2  3]: [0.  0.  0.2 0.  1.  0.  0.2 0. ]
+twice the error: [0.  0.  0.4 0.  1.  0.  0.4 0. ]
+period 8: [0.  0.  0.  0.2 1.  0.2 0.  0. ]
+vessel ghosts, 60 beats per minute:
+  scene: 0.120 turns per line, shift +30.7 mm
+  TR 150: 0.150 turns per line, shift +38.4 mm
+  phase x: 0.120 turns per line, shift +42.2 mm
+  TR 700: 0.700 turns per line, shift -76.8 mm
+  TR 1000: 1.000 turns per line, shift +0.0 mm
+  TR 450: distance +115.2 mm, places +81.2 -> +81.2, -149.2 -> +106.8
+  TR 800: distance -51.2 mm, places -85.2 -> -85.2, +17.2 -> +17.2
+  second harmonic of 0.25: copies at 0, d, 2d: 0.992, 0.257, 0.127; 2d stands
+    at y = +27.4 mm
+reference lines 0.52 ms apart, no odd-even error, field error df: false alpha
+    (deg), ghost made by the correction
+  50 Hz: turn between two lines 9.4; two lines 4.7, 0.082; three lines 0.0
+  100 Hz: turn between two lines 18.7; two lines 9.4, 0.163; three lines 0.0
+  3D 128 x 32, 10 ms, slabs inside: ghost 41 pixels along y, 0 along z
+  3D 128 x 32, 10 ms, lines inside: ghost 1 pixels along y, 9 along z
+  strength of one ghost: 0.275 of the vessel's signal 0.9 = 0.248

@@ -1,0 +1,18 @@
+% Pulses and slices for three sincs.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, name=l, width=74mm, height=62mm, xmin=-2, xmax=2, ymin=-4, ymax=16, xlabel={زمان ($\mathrm{ms}$)}, ylabel={$B_1$ ($\mathrm{\mu T}$)}, legend to name=lg14, legend style={draw=none, fill=none, legend columns=3, font=\footnotesize, /tikz/every even column/.append style={column sep=4mm}}]
+    \addplot[s4] table[col sep=comma, x=t, y=b1] {data/ch14-b1-2h.csv}; \addlegendentry{$\mathrm{TBW}=2$، هَن}
+    \addplot[s2] table[col sep=comma, x=t, y=b1] {data/ch14-b1-4c.csv}; \addlegendentry{$\mathrm{TBW}=4$، بدون پنجره}
+    \addplot[s1] table[col sep=comma, x=t, y=b1] {data/ch14-b1-4h.csv}; \addlegendentry{$\mathrm{TBW}=4$، هَن}
+  \end{axis}
+  \begin{axis}[bookplot, at={(82mm,0)}, width=74mm, height=62mm, xmin=-9, xmax=9, ymin=0, ymax=1.1, xlabel={$z$ ($\mathrm{mm}$)}, ylabel={$\lvert M_{xy}\rvert/M_0$}]
+    \addplot[s4, restrict x to domain=-9:9] table[col sep=comma, x=z, y=mxy] {data/ch14-slice-2h.csv};
+    \addplot[s2, restrict x to domain=-9:9] table[col sep=comma, x=z, y=mxy] {data/ch14-slice-4c.csv};
+    \addplot[s1, restrict x to domain=-9:9] table[col sep=comma, x=z, y=mxy] {data/ch14-slice-4h.csv};
+  \end{axis}
+  \node at (70mm,-17mm) {\pgfplotslegendfromname{lg14}};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+factor (4/5)^1.5 = 0.715542; centre of the test pair 89.92 nT
+gap/R    max deviation within z = 0.1 R, 0.2 R, 0.5 R   (ppm)
+ 0.00          14815         57134        284458
+ 0.70           6111         24864        161852
+ 0.90           2068          9375         91890
+ 1.00            114          1763         54176
+ 1.10           1734          5512         15726
+ 1.30           4994         18551         60123
+one loop, z = 0.1 R: 14815 ppm
+fourth order at 0.1 R: 115.2 ppm; exact 113.9
+off axis, rho = 0.1 R in the mid plane: -43.6 ppm

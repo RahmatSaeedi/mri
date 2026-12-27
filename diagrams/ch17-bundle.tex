@@ -1,0 +1,25 @@
+% Fibres at 30 degrees, then the head turned by 60 degrees.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(56mm,0)}]
+    \draw[->, cInkB] (-17mm,0) -- (19mm,0) node[below, font=\footnotesize] {$x$};
+    \begin{scope}[rotate=30]
+      \foreach \d in {-6,-3,0,3,6} \draw[c1!55, line width=1.1pt] (-13mm,\d mm) -- (13mm,\d mm);
+      \draw[c2, line width=1.1pt, fill=c2!18, fill opacity=0.75] (0,0) ellipse [x radius=11mm, y radius=6.5mm];
+    \end{scope}
+    \draw[->, line width=1.3pt, cInk] (-24mm,-9mm) -- (-14mm,-9mm); \node[anchor=north, font=\footnotesize] at (-19mm,-10mm) {گرادیان};
+    \node[align=center, anchor=north] at (0,-14mm) {رشته‌ها با زاویه $30$ درجه\\ضریب در راستای $x$: $1.09$};
+  \end{scope}
+  \draw[flow] (33mm,0) -- node[above, font=\footnotesize] {چرخش سر} (23mm,0);
+  \begin{scope}[shift={(0mm,0)}]
+    \draw[->, cInkB] (-17mm,0) -- (19mm,0) node[below, font=\footnotesize] {$x$};
+    \begin{scope}[rotate=90]
+      \foreach \d in {-6,-3,0,3,6} \draw[c1!55, line width=1.1pt] (-13mm,\d mm) -- (13mm,\d mm);
+      \draw[c2, line width=1.1pt, fill=c2!18, fill opacity=0.75] (0,0) ellipse [x radius=11mm, y radius=6.5mm];
+    \end{scope}
+    \draw[->, line width=1.3pt, cInk] (-24mm,-9mm) -- (-14mm,-9mm); \node[anchor=north, font=\footnotesize] at (-19mm,-10mm) {گرادیان};
+    \node[align=center, anchor=north] at (0,-14mm) {رشته‌ها عمود بر $x$\\ضریب در راستای $x$: $0.45$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

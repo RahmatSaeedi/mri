@@ -1,0 +1,9 @@
+- {id: ch19-b1, kind: bullet, text: "Design, simulate, and inspect real sequences in PyPulseq and a Bloch simulator.", sections: [sec-ch19-a-step, sec-ch19-b-file, sec-ch19-c-write, sec-ch19-d-tests, sec-ch19-e-halving]}
+- {id: ch19-b2, kind: bullet, text: "Capstone: predict contrast and artifacts for a designed sequence.", sections: [sec-ch19-h-formula, sec-ch19-i-answer, sec-ch19-s-studio]}
+- {id: ch19-x1, kind: audit, text: "Old chapter: time step operator, splitting, Rodrigues rotation", sections: [sec-ch19-a-step, sec-ch19-e-halving, sec-ch19-derivations]}
+- {id: ch19-x2, kind: audit, text: "Old chapter: tests against FID, spin echo and Ernst", sections: [sec-ch19-d-tests]}
+- {id: ch19-x3, kind: audit, text: "Old chapter: distribution of isochromats, number of samples, EPG or isochromats", sections: [sec-ch19-f-voxel, sec-ch19-g-number]}
+- {id: ch19-x4, kind: audit, text: "Old chapter: PyPulseq events, limits, units, gradient area, k-space check", sections: [sec-ch19-b-file, sec-ch19-c-write]}
+- {id: ch19-x5, kind: audit, text: "Old chapter: pipeline from sequence to image, digital phantom, noise and CNR", sections: [sec-ch19-i-answer, sec-ch19-s-studio, sec-ch19-tools]}
+- {id: ch19-x6, kind: audit, text: "Old chapter: RF spoiling and prediction of contrast", sections: [sec-ch19-h-formula]}
+- {id: ch19-x7, kind: audit, text: "Old chapter: state of the art simulators", sections: [sec-ch19-j-public]}

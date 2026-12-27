@@ -1,0 +1,11 @@
+% Port 1 sends its field through the loop of the arm, port 2 along it.
+\input{_preamble}
+\begin{document}
+\newcommand{\person}{\path[fill=cFill, draw=cInkB] (0,0) ellipse (17mm and 11mm); \path[fill=cFill, draw=cInkB] (25mm,0) circle (4mm); \path[fill=cFill, draw=cInkB] (-25mm,0) circle (4mm);}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(72mm,0)}] \person \foreach \x in {-20,-10,0,10,20} \draw[c1, ->, line width=0.9pt] (\x mm,-14mm) -- (\x mm,14mm);
+    \node at (0,-20mm) {درگاه ۱: میدان از میان حلقه بدن}; \node at (0,-27mm) {بیشترین SAR ده‌گرمی با تماس: $164$}; \end{scope}
+  \begin{scope}[shift={(0,0)}] \person \foreach \y in {-8,0,8} \draw[c1, ->, line width=0.9pt] (-30mm,\y mm) -- (30mm,\y mm);
+    \node at (0,-20mm) {درگاه ۲: میدان در صفحه حلقه بدن}; \node at (0,-27mm) {بیشترین SAR ده‌گرمی با تماس: $15.5$}; \end{scope}
+\end{tikzpicture}}
+\end{document}

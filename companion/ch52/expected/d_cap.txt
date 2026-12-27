@@ -1,0 +1,12 @@
+harmonic 5: 2126.4 kHz, offset -2.47 kHz, column -7.9
+current of the harmonic in the coil of the converter 1.16 mA, voltage on its
+    capacitor 36.0 uV
+capacitor: 1/wC 9.4, wL 40.1, |Z| 31.1 mohm; ideal 10 uF 7.5
+self resonance 10 uF part 1.03 MHz, 100 nF 9.19 MHz
+cable 9.4 ohm; with choke 38.7 ohm
+current in the supply trace 3.84 uA; with choke 0.93 uA; loop of 10 nH at the
+    converter 15.3 uA
+|Z| of the same capacitor with 5 nH 58 mohm, with 10 nH 124
+left on the capacitor of the board 0.12 uV
+both in parallel: peak 589 mohm at 6.5 MHz, big one alone there 120; at f5
+    32.5 mohm

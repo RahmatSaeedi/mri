@@ -1,0 +1,23 @@
+ring capacitor 42.2 pF, ring current 1.54 A per ampere of the rung
+mode same        156.8 MHz
+mode opposite    156.9 MHz
+mode 1           127.7 MHz
+mode 2            99.5 MHz
+mode 3            81.0 MHz
+mode 4            69.1 MHz
+mode 5            61.5 MHz
+mode 6            56.8 MHz
+mode 7            54.2 MHz
+mode 8            53.4 MHz
+effective inductances from modes 1 and 2: ring 28.4, rung 110 nH; they give
+    mode 3 79, mode 0 145 MHz
+of 1 A in the middle of a rung, 0.60 A passes the ring capacitors
+share of the electric energy in the capacitors 0.83, so d ln f = -0.413 d ln C
+  23.0 pF: frequency +25.2 %
+  33.7 pF: frequency +9.3 %
+  40.1 pF: frequency +2.1 %
+  44.3 pF: frequency -2.0 %
+  50.6 pF: frequency -7.4 %
+low-pass version: 3.7 pF per rung without charge on the conductors
+  with charge: no capacitor brings it to this frequency
+without charge on the conductors: 48.7 pF

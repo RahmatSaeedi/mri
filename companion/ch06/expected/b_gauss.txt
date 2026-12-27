@@ -1,0 +1,10 @@
+outside 1 sigma: 0.317;  above +1 sigma: 0.159
+outside 2 sigma: 0.0455;  above +2 sigma: 0.0228
+outside 3 sigma: 0.0027;  above +3 sigma: 0.00135
+outside 4 sigma: 6.33e-05;  above +4 sigma: 3.17e-05
+outside 5 sigma: 5.73e-07;  above +5 sigma: 2.87e-07
+at least one of 100 outside 3 sigma: 0.237
+sum of 12 uniform numbers (10^6 trials): beyond 2 sigma 0.0442 +- 0.0002;
+    beyond 4 sigma 1.40e-05 +- 3.7e-06 (Gauss 6.33e-05)
+exact beyond 4 sigma: 1.705e-05, 0.27 of the Gaussian value
+rounding step 1: standard deviation 0.289

@@ -1,0 +1,17 @@
+% Heat made in one metre of wire and the least heat removed by boiling helium.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=116mm, height=60mm, xmin=4, xmax=8.5, ymin=0, ymax=25, xtick={4,5,6,7,8}, ytick={0,5,10,15,20,25},
+      xlabel={دمای سیم ($\mathrm{K}$)}, ylabel={گرما در هر متر ($\mathrm{W/m}$)}]
+    \addplot[s5, solid, restrict x to domain=4:8.45] table[col sep=comma, x=t, y=heat] {data/ch21-sharing.csv};
+    \addplot[s1, dash pattern=on 6pt off 2.5pt] table[col sep=comma, x=t, y=cool, restrict x to domain=4:8.4] {data/ch21-sharing.csv};
+    \draw[sLimit] (axis cs:6.04,0) -- (axis cs:6.04,15);
+    \draw[sLimit] (axis cs:7.12,0) -- (axis cs:7.12,20);
+    \node[anchor=south, align=center] at (axis cs:5.72,15) {دمای اشتراک جریان};
+    \node[anchor=south, align=center] at (axis cs:7.12,21) {دمای بحرانی در ۵٫۱ تسلا};
+    \node[anchor=west] at (axis cs:7.6,18.0) {گرمای مس};
+    \node[anchor=west] at (axis cs:4.75,1.7) {کمترین خنک‌سازی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

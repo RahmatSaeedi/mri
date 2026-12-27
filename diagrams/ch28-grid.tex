@@ -1,0 +1,20 @@
+% One coil on a mesh whose lines pass through its edges, and on an even 4 cm mesh.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=3.1mm, y=3.1mm]
+  \begin{scope}
+    \fill[c2!35] (0,4) rectangle (16,8);
+    \foreach \x in {0,4,8,12,16,20} \draw[cInkB, line width=0.4pt] (\x,-2) -- (\x,12);
+    \foreach \y in {0,4,8,12} \draw[cInkB, line width=0.4pt] (0,\y) -- (20,\y);
+    \draw[c1, line width=1.3pt] (1.71,2.08) rectangle (14.91,6.28);
+    \node[note, anchor=north] at (10,-3) {خط‌های شبکه هر ۴ سانتی‌متر\\سطح نارنجی 64، سیم‌پیچ 55 $\mathrm{cm^2}$};
+  \end{scope}
+  \begin{scope}[shift={(25,0)}]
+    \fill[c2!35] (1.71,2.08) rectangle (14.91,6.28);
+    \foreach \x in {0,1.71,5.01,8.31,11.61,14.91,18} \draw[cInkB, line width=0.4pt] (\x,-2) -- (\x,12);
+    \foreach \y in {0,2.08,6.28,10} \draw[cInkB, line width=0.4pt] (0,\y) -- (18,\y);
+    \draw[c1, line width=1.3pt] (1.71,2.08) rectangle (14.91,6.28);
+    \node[note, anchor=north] at (9,-3) {خط‌های شبکه بر لبه‌های سیم‌پیچ\\هر دو سطح 55 $\mathrm{cm^2}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

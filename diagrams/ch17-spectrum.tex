@@ -1,0 +1,13 @@
+% Spectrum at echo time 144 ms, 3 T.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=35mm, xmin=0.8, xmax=4.2, x dir=reverse, ymin=-6.5, ymax=33, ytick={0}, yticklabels={0}, xtick={1,2,3,4}, xlabel={جابه‌جایی شیمیایی ($\mathrm{ppm}$)}, ylabel={سیگنال}]
+    \addplot[s1] table[col sep=comma, x=ppm, y=y] {data/ch17-spectrum.csv};
+    \node[anchor=south, text=cInk] at (axis cs:2.02,25.5) {NAA};
+    \node[anchor=west, text=cInk] at (axis cs:2.97,10) {کراتین};
+    \node[anchor=south, text=cInk] at (axis cs:3.24,12.5) {کولین};
+    \node[anchor=south, text=c5] at (axis cs:1.33,1) {لاکتات، وارونه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

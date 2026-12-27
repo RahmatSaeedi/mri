@@ -1,0 +1,9 @@
+exm walker: 80 kg in the middle, bending only 3.43 mm, stress 5.91 MPa
+bar 20 mm square and tube of 52 mm, wall 2 mm, equal area: I 13333 and 166933
+    mm4, ratio 13
+fan 29 Hz, feet that sink 3 mm: f 9.10 Hz, passes 0.115; starting up it
+    crosses 9.1 Hz, gain 10.0
+feet that sink 1 mm: f 15.76 Hz, passes 0.425
+end load 2 x 135 kg, 0.6 m out, core 44 mm: 26.6 MPa, 9.5 mm
+end load 2 x 135 kg, 0.6 m out, core 94 mm: 12.5 MPa, 2.9 mm
+80 mT/m and 12 ms: 0.257 rad/um, 0.1 rad at 0.39 um, 1/delta 83 Hz

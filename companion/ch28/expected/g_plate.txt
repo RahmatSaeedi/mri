@@ -1,0 +1,38 @@
+mirror  cell  without  with   difference pp  mean   true + difference   orders
+    1..4
+True      4    823.1    822.6    0.485    13.19     9.67   -0.000  0.318
+    -0.000  0.000  corridor 1.890 0.706
+True      2    279.6    279.1    0.475    13.11     9.67    0.000  0.313
+    0.000 -0.000  corridor 1.878 0.703
+True      1     94.9     94.4    0.472    13.09     9.66   -0.000  0.312
+    0.000 -0.001  corridor 1.862 0.699
+False     4    587.3    588.5    2.667     6.59    11.69    1.318  0.159
+    0.015  0.000  corridor 1.891 0.705
+False     2    177.2    178.3    2.645     6.55    11.67    1.308  0.157
+    0.014 -0.000  corridor 1.878 0.702
+coils alone 9.30 ppm, 40 cm 3.30, corridor 1.857 mT
+second route:            plate pp  mean  total  without slope | 40 cm total,
+    without slope | slope uT/m | corridor mT at x, y
+disc 10 mm               2.521    6.24   11.47    9.50 |   5.22   3.46 |
+    16.6 |  0.741  0.00 -0.00 | force   -9.2 N
+wall 10 mm               2.667    6.97   11.66    9.50 |   5.39   3.47 |
+    17.6 |  0.849  0.00 -1.00 | force   -8.8 N
+wall 5 mm                2.351    6.07   11.37    9.48 |   5.13   3.45 |
+    15.5 |  0.967  0.00 -1.00 | force   -8.0 N
+wall 20 mm               2.922    7.75   11.89    9.52 |   5.60   3.48 |
+    19.3 |  0.775  0.00 -1.00 | force   -9.4 N
+wall 10, poor steel      1.583    4.05   10.66    9.42 |   4.49   3.40 |
+    10.4 |  1.162  0.00 -1.00 | force   -5.6 N
+wall 20, poor steel      2.087    5.44   11.12    9.46 |   4.91   3.43 |
+    13.8 |  1.038  0.00 -1.00 | force   -7.0 N
+wall 10, better steel    3.536    9.39   12.47    9.57 |   6.11   3.52 |
+    23.4 |  0.766 -3.45 -0.90 | force  -11.2 N
+wall 10, 10 mm off       2.585    6.77   11.58    9.50 |   5.32   3.46 |
+    17.1 |  0.868  0.00 -1.00 | force   -8.5 N
+wall 10 at 4.7 m         0.209    0.69    9.45    9.32 |   3.44   3.31 |
+    1.4 |  1.907  0.00 -0.00 | force   -0.4 N
+0.2 m above floor        2.606    6.79   11.62    9.50 |   5.35   3.46 |
+    17.2 |  0.951  0.00 -0.90 | force   -8.7 N
+open door 1.0 x 2.1      2.135    5.75   11.15    9.46 |   4.93   3.43 |
+    14.1 |  1.764  0.00 -0.00 | force   -6.2 N
+moving the plate by 10 mm: 0.082 ppm peak to peak, mean -0.19 ppm

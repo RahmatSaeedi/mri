@@ -1,0 +1,14 @@
+abbreviated breast MRI: 1444 women, 23 with cancer, 22 found, 189 false
+    positives; positive value 10.4 %
+prior 1.6 %: after positive 10 %, after negative 0.08 %
+prior 5.0 %: after positive 27 %, after negative 0.26 %
+prior 20.0 %: after positive 64 %, after negative 1.24 %
+prior 50.0 %: after positive 88 %, after negative 4.78 %
+1 independent chances of 5 % for a false finding: 5.0 %
+2 independent chances of 5 % for a false finding: 9.8 %
+4 independent chances of 5 % for a false finding: 18.5 %
+prior 30 %, sensitivity 0.84, specificity 0.95: after positive 88 %, after
+    negative 6.7 %
+   sensitivity 0.76: after negative 9.8 %
+   sensitivity 0.9: after negative 4.3 %
+0 of 4240: upper 95 % limit 0.07 %

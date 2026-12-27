@@ -1,0 +1,13 @@
+water band 2076.9 to 2180.9 kHz
+converter 425.28 kHz +-0 %: harmonics in the band [5]
+converter 425.28 kHz +-2 %: harmonics in the band [5]
+converter 500 kHz +-10 %: harmonics in the band [4]
+converter 600 kHz +-5 %: harmonics in the band []
+  600 kHz: 3rd 1710 to 1890, 4th 2280 to 2520 kHz
+holders of the second printer: mean +0.08, s 0.03: Cpk 1.89, at least 1.13;
+    stack 552.0 of 551 mm
+  stack, 95 % bound from the mean of 10: 551.57 mm at least
+stand: 37 Hz at 75 kg becomes 32.9 Hz at 95 kg
+no fault in 5 joints: up to 45 %
+5 joints, mean 8.4, s 0.8: index 1.83, at least 0.74 (approx. 0.74)
+10 joints, mean 8.6, s 0.7: index 2.19, at least 1.31 (approx. 1.32)

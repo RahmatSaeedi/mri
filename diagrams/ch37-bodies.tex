@@ -1,0 +1,13 @@
+% Hottest ten grams seen from the front, both at 2 W/kg.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\f/\t in {62/apart/{بدون تماس}, 0/touch/{با تماس}} {
+    \node[inner sep=0] at (\x mm,0) {\includegraphics[height=78mm]{data/ch37-body-\f.png}}; \node at (\x mm,-43mm) {\t};}
+  \draw[cInk, line width=0.8pt] (9.3mm,-12.5mm) circle (4mm); \draw[cInk] (13mm,-14mm) -- (22mm,-20mm) node[anchor=west] {$116$};
+  \draw[cInk, line width=0.8pt] (71mm,8.6mm) circle (4mm); \draw[cInk] (74mm,11mm) -- (84mm,17mm) node[anchor=west] {$23$};
+  \node[inner sep=0] at (102mm,0) {\includegraphics[width=4mm, height=60mm]{data/ch37-bar.png}};
+  \foreach \v/\y in {0.3/-30, 1/-17.94, 3/-6.94, 10/5.12, 30/16.12, 120/30} \node[anchor=west, font=\footnotesize] at (105mm,\y mm) {$\v$};
+  \node[text width=34mm, align=center] at (104mm,-38mm) {SAR ده‌گرمی (وات بر کیلوگرم)};
+\end{tikzpicture}}
+\end{document}

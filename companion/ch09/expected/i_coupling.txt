@@ -1,0 +1,14 @@
+TE   10.0 ms: coupled +0.9759 cos +0.9759; partner not turned +1.0000
+TE   30.0 ms: coupled +0.7902 cos +0.7902; partner not turned +1.0000
+TE   50.0 ms: coupled +0.4540 cos +0.4540; partner not turned +1.0000
+TE   71.4 ms: coupled +0.0000 cos +0.0000; partner not turned +1.0000
+TE  100.0 ms: coupled -0.5878 cos -0.5878; partner not turned +1.0000
+TE  142.9 ms: coupled -1.0000 cos -1.0000; partner not turned +1.0000
+TE  144.0 ms: coupled -0.9997 cos -0.9997; partner not turned +1.0000
+TE  288.0 ms: coupled +0.9987 cos +0.9987; partner not turned +1.0000
+TE  285.7 ms: coupled +1.0000 cos +1.0000; partner not turned +1.0000
+full four-proton calculation, B0 =  0.05 T, difference    6.0 Hz: +0.705
+full four-proton calculation, B0 =  0.55 T, difference   65.6 Hz: -0.945
+full four-proton calculation, B0 =  1.50 T, difference  178.8 Hz: -0.992
+full four-proton calculation, B0 =  3.00 T, difference  357.7 Hz: -0.998
+1/J = 142.9 ms, 1/2J = 71.4 ms

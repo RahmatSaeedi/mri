@@ -1,0 +1,13 @@
+% Chapter 26 map: material, field, work with the magnet, answer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=31mm, minimum height=28mm] (a) at (100mm,0) {یک مکعب\\{\footnotesize\color{cInkB}چرا آهنرباست}\\{\footnotesize\color{cInkB}کدام رده}\\{\footnotesize\color{cInkB}چه میدانی دارد}};
+  \node[blkA, minimum width=33mm, minimum height=28mm] (b) at (60mm,0) {میدان روی کاغذ\\{\footnotesize\color{cInkB}جهت مغناطش}\\{\footnotesize\color{cInkB}استوانه، حلقه‌ها}\\{\footnotesize\color{cInkB}شعاع هر حلقه}};
+  \node[blkWarn, minimum width=33mm, minimum height=28mm] (c) at (19mm,0) {آهنربای واقعی\\{\footnotesize\color{cInkB}نیرو و گشتاور نیرو}\\{\footnotesize\color{cInkB}دما}\\{\footnotesize\color{cInkB}خطای ساخت}};
+  \node[blkD, minimum width=30mm, minimum height=28mm] (d) at (-20mm,0) {انحراف میدان\\پیش از شیم};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.west) -- (d.east);
+\end{tikzpicture}}
+\end{document}

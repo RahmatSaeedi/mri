@@ -1,0 +1,23 @@
+% Three small arrows added at three places.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (100.00mm,0.00mm) -- (100.00mm,11.00mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (100.00mm,11.00mm) -- (100.00mm,22.00mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (100.00mm,22.00mm) -- (100.00mm,33.00mm);
+  \draw[-{Stealth[length=2.2mm]}, cInk, line width=0.9pt, densely dashed] (98.50mm,0.00mm) -- (98.50mm,33.00mm);
+  \node at (104mm,-17mm) {$z=0$};
+  \node at (104mm,-23mm) {جمع: سه پیکان};
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (52.00mm,0.00mm) -- (61.53mm,-5.50mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (61.53mm,-5.50mm) -- (71.05mm,0.00mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (71.05mm,0.00mm) -- (71.05mm,11.00mm);
+  \draw[-{Stealth[length=2.2mm]}, cInk, line width=0.9pt, densely dashed] (50.50mm,0.00mm) -- (69.55mm,11.00mm);
+  \node at (56mm,-17mm) {$z=3.9\ \mathrm{mm}$};
+  \node at (56mm,-23mm) {جمع: دو پیکان};
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (0.00mm,0.00mm) -- (-9.53mm,-5.50mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (-9.53mm,-5.50mm) -- (0.00mm,-11.00mm);
+  \draw[-{Stealth[length=2.2mm]}, c2, line width=1.3pt] (0.00mm,-11.00mm) -- (0.00mm,0.00mm);
+  \node at (4mm,-17mm) {$z=7.8\ \mathrm{mm}$};
+  \node at (4mm,-23mm) {جمع: صفر پیکان};
+\end{tikzpicture}}
+\end{document}

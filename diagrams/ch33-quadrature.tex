@@ -1,0 +1,17 @@
+% Two ports with 90 degrees, and the two senses of rotation in the abdomen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[c2, line width=1.2pt] (0,0) circle (16mm);
+    \foreach \k in {0,...,15} \fill[c2] (22.5*\k:16mm) circle (0.9mm);
+    \draw[->, cInk, line width=1pt] (60:7mm) arc (60:-200:7mm); \node at (0,0) {$B_1^+$};
+    \node[blk, minimum width=17mm, minimum height=8mm] (p1) at (-33mm,0) {درگاه ۱}; \node[blk, minimum width=17mm, minimum height=8mm] (p2) at (0,-27mm) {درگاه ۲};
+    \draw[flow] (p1.east) -- (-16.8mm,0); \draw[flow] (p2.north) -- (0,-16.8mm);
+    \node[blkD, minimum width=24mm] (h) at (-33mm,-27mm) {تقسیم‌کننده\\$90^\circ$};
+    \draw[flow] (h.north) -- (p1.south) node[midway, left] {$P/2$}; \draw[flow] (h.east) -- (p2.west) node[midway, below] {$P/2$};
+  \end{scope}
+  \node[inner sep=0] at (105mm,-3mm) {\includegraphics[width=42mm]{data/ch33-map-cp.png}}; \node at (105mm,-21mm) {جهت درست};
+  \node[inner sep=0] at (54mm,-3mm) {\includegraphics[width=42mm]{data/ch33-map-wrong.png}}; \node at (54mm,-21mm) {جهت وارونه};
+\end{tikzpicture}}
+\end{document}

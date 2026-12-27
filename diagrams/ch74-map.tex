@@ -1,0 +1,17 @@
+% Chapter 74 map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm, minimum height=17mm] (a) at (120mm,0) {پرسش پزشک\\{\footnotesize\color{cInkB}علت‌های رقیب، اندازه، جا}};
+  \node[blkC, minimum width=30mm, minimum height=17mm] (b) at (78mm,0) {کنتراست\\{\footnotesize\color{cInkB}کدام تصویر کدام دو علت را}\\{\footnotesize\color{cInkB}جدا می‌کند؟}};
+  \node[blkB, minimum width=30mm, minimum height=17mm] (c) at (34mm,0) {زمان و اندازه\\{\footnotesize\color{cInkB}زمان بیشتر چه چیزی را}\\{\footnotesize\color{cInkB}بهتر می‌کند؟}};
+  \node[blkD, minimum width=34mm, minimum height=15mm] (d) at (34mm,-27mm) {پروتکل\\{\footnotesize\color{cInkB}فهرست و ترتیب سری‌ها}};
+  \node[blk, minimum width=34mm, minimum height=15mm] (e) at (78mm,-27mm) {خواسته از دستگاه\\{\footnotesize\color{cInkB}هندسه، پایداری، زمان}};
+  \node[blkWarn, minimum width=30mm, minimum height=15mm] (f) at (120mm,-27mm) {گزارش رادیولوژیست\\{\footnotesize\color{cInkB}احتمال، نه قطعیت}};
+  \draw[flow] (a.west) -- (b.east);
+  \draw[flow] (b.west) -- (c.east);
+  \draw[flow] (c.south) -- (d.north);
+  \draw[flow] (d.east) -- (e.west);
+  \draw[flow] (e.east) -- (f.west);
+\end{tikzpicture}}
+\end{document}

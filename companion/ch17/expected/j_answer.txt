@@ -1,0 +1,4 @@
+hospital A, B: T1 840, 709 (-16 %); ADC 0.70, 0.59 (-16 %); CBF 60, 48 (-20 %)
+bench: b with 10 mT/m, 40, 50 ms = 420; water 20 C 2.02: 0.428; T2 100: 0.905
+D error from 1 % gradient error: 2 %; water D changes 2.8 % per degree near 20
+    C

@@ -1,0 +1,14 @@
+% Chapter 38: stop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=26mm] (pc) at (112mm,0) {رایانه}; \node[blkD, minimum width=32mm] (c) at (70mm,0) {شمارنده و جدول}; \node[blkB, minimum width=34mm, minimum height=12mm] (a) at (12mm,0) {تقویت‌کننده\\پالس و گرادیان};
+  \draw[flow] (pc) -- (c); \draw[flow] (c) -- (a);
+  \node[blkWarn, minimum width=32mm] (w) at (112mm,-29mm) {زمان‌سنج نگهبان}; \node[blkWarn, minimum width=34mm] (p) at (12mm,-46mm) {پایش توان}; \node[blkWarn, minimum width=34mm] (l) at (62mm,-29mm) {خط توقف سیمی}; \node[blkWarn, minimum width=30mm] (b) at (62mm,-46mm) {دکمه توقف};
+  \draw[flowinfo] (c.south) |- ([yshift=8mm]w.north) -- (w.north);
+  \draw[flowinfo] (a.west) -- ++(-7mm,0) |- (p.west);
+  \draw[flow, draw=c5] (w) -- (l); \draw[flow, draw=c5] (b) -- (l); \draw[flow, draw=c5] (p.north) |- ([yshift=-3mm]l.west);
+  \draw[flow, draw=c5] ([yshift=2mm]l.west) -| (a.south);
+  \node[font=\footnotesize, anchor=west, align=right] at (14mm,-15mm) {قطع بهره؛\\گرادیان با شیب به صفر};
+\end{tikzpicture}}
+\end{document}

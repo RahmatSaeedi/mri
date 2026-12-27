@@ -1,0 +1,18 @@
+new  oven off  slope  1.13 K a week
+old  oven on   slope -0.24 K a week
+old  oven off  slope -0.20 K a week
+new  oven on   slope  1.39 K a week
+error of one slope 0.29, of an effect 0.29; software 1.48, oven 0.11; 5.0
+    errors
+sum of squares of one period 2.91 week^2
+correlation 0 of successive mornings: error of an effect 0.30, bands that hold
+    the date 0.96
+correlation 0.5 of successive mornings: error of an effect 0.42, bands that
+    hold the date 0.78
+rise at the end 24.8 K
+2000 repeats: software 1.12 +- 0.29, oven 0.04 +- 0.30
+new version, only the setting changed back: -0.05 +- 0.29
+after the correction, four weeks: 0.08 +- 0.10
+upper end of this slope, oven on: 0.28; from 25 K to the limit 18.1 weeks
+slope 1.17 +- .07 before: fall 1.09 +- 0.12, 9.0 errors
+slow drift of slope 0, .1, .2, .3 gives false effects -0.00 and 0.10

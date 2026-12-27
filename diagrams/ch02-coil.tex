@@ -1,0 +1,18 @@
+% Current in the tuned coil and its impedance at three frequencies.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=58mm, xmin=-40, xmax=40, ymin=0, ymax=1.1, xtick={-40,-20,-8,0,8,20,40}, ytick={0,0.5,0.71,1}, yticklabels={$0$,$0.5$,$0.71$,$1$},
+      xlabel={اختلاف با بسامد تشدید ($\mathrm{kHz}$)}, ylabel={دامنه جریان، نسبت به بیشینه}]
+    \addplot[s4, solid] table[col sep=comma, x=d, y=current] {data/ch02-coil.csv};
+    \draw[cInkB, densely dashed] (axis cs:-7.96,0) -- (axis cs:-7.96,0.707) -- (axis cs:7.96,0.707) -- (axis cs:7.96,0);
+    \coordinate (a) at (axis cs:-20,1.1); \coordinate (b) at (axis cs:0,1.1); \coordinate (c) at (axis cs:20,1.1);
+  \end{axis}
+  \foreach \p/\y/\n in {a/-9/$f_0-8\ \mathrm{kHz}$, b/0/$f_0$, c/9/$f_0+8\ \mathrm{kHz}$} {
+    \begin{scope}[shift={(\p)}, xshift=-5mm, yshift=16mm]
+      \draw[-{Stealth[length=1.6mm]}, cRule] (-2mm,0) -- (14mm,0); \draw[-{Stealth[length=1.6mm]}, cRule] (0,-10mm) -- (0,11mm);
+      \draw[-{Stealth[length=2.6mm]}, c4, line width=1.6pt] (0,0) -- (9mm,\y mm);
+      \node at (5mm,15mm) {\n};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

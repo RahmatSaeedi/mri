@@ -1,0 +1,12 @@
+seven steps, none missed: memory 0.160, list 0.648; missed on average 1.6 and
+    0.4
+1 drills, no failure: below 95.0 %, three over n 300 %
+3 drills, no failure: below 63.2 %, three over n 100 %
+14 drills, no failure: below 19.3 %, three over n 21 %
+30 drills, no failure: below 9.5 %, three over n 10 %
+59 drills, no failure: below 5.0 %, three over n 5 %
+14 drills, one failure: below 30 %
+hidden fault 0.2 per year, look every 1 months: 0.8 % (exact 0.8 %)
+hidden fault 0.2 per year, look every 3 months: 2.5 % (exact 2.5 %)
+hidden fault 0.2 per year, look every 12 months: 10.0 % (exact 9.4 %)
+hidden fault 0.2 per year, look every 36 months: 30.0 % (exact 24.8 %)

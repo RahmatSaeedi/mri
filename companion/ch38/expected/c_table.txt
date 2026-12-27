@@ -1,0 +1,28 @@
+slice gradient starts to rise    body   -1272.8  command   -1292.8  from start
+    0.0 us = 0 ticks, wait 0
+gain on                          body         -  command    -966.5  from start
+    326.3 us = 40788 ticks, wait 40788
+pulse starts                     body    -939.5  command    -946.5  from start
+    346.3 us = 43288 ticks, wait 2500
+pulse ends, gain off             body     939.5  command     932.4  from start
+    2225.2 us = 278154 ticks, wait 234866
+receiver on                      body         -  command    4247.0  from start
+    5539.8 us = 692480 ticks, wait 414326
+readout gradient starts to rise  body    4278.0  command    4258.0  from start
+    5550.8 us = 693850 ticks, wait 1370
+first sample leaves the filters  body    4400.0  command    4567.0  from start
+    5859.8 us = 732476 ticks, wait 38626
+echo leaves the filters          body    6000.0  command    6167.0  from start
+    7459.8 us = 932476 ticks, wait 200000
+1000 waits of 333.333 us = 41666.667 ticks: rounded waits end 2.67 us late;
+    rounded times at most 0.004 us
+1 us of pulse per entry: 1879 entries, 16 bytes: 30.1 kB; counter of 32 bits
+    at 125 MHz: 34.4 s
+left uncorrected: gradient 13.0 us behind the pulse, slice at 20 mm gets 40
+    degree, the same in all rows; echo 0.40 image samples late from the
+    gradient, 3.34 from filters and coil
+3 T, order of chapter 35: diodes on, diode current checked, gain on, pulse,
+    gain off, diodes off, receive
+   zero = start of the pulse: diodes -52 us, gain -20 us; after the pulse:
+    gain off up to 25 us, diodes off up to 9.7 us, analogue circuit ready
+    after 11 to 35 us, first clean sample 27 to 51 us

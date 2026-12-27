@@ -1,0 +1,16 @@
+% Explicit step slightly too long; implicit step a hundred times longer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,0)}, width=71mm, height=62mm, xmin=0, xmax=65, ymin=-12, ymax=22, xtick={0,20,40,60}, ytick={-10,0,10,20}, xlabel={زمان ($\mathrm{s}$)}, ylabel={افزایش دمای حسگر ($\mathrm{K}$)}]
+    \addplot[s5, solid, mark=*, mark size=0.8pt] table[col sep=comma, x=t, y=u] {data/ch05-stiff-explicit.csv};
+    \addplot[sInk, restrict x to domain=0:62] table[col sep=comma, x=t, y=u] {data/ch05-stiff-exact.csv};
+    \node[anchor=west] at (axis cs:3,17) {روش صریح، $h=1.05\ \mathrm{s}$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(-78mm,0)}, width=69mm, height=62mm, xmin=0, xmax=1600, ymin=0, ymax=44, xtick={0,400,800,1200,1600}, ytick={0,20,40}, xlabel={زمان ($\mathrm{s}$)}, ylabel={افزایش دمای حسگر ($\mathrm{K}$)}]
+    \addplot[sInk] table[col sep=comma, x=t, y=u] {data/ch05-stiff-exact.csv};
+    \addplot[s4, only marks, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=t, y=u] {data/ch05-stiff-implicit.csv};
+    \node[anchor=west] at (axis cs:500,18) {روش ضمنی، $h=100\ \mathrm{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

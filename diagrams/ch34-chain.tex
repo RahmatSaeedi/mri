@@ -1,0 +1,13 @@
+% The same three parts in two orders.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{part/.style={blk, minimum width=27mm, minimum height=13mm}}
+  \foreach \y/\a/\sa/\b/\sb/\nf in {0/{پیش‌تقویت‌کننده}/{۰٫۵ دسی‌بل، بهره ۲۸ دسی‌بل}/{کابل}/{اتلاف ۳ دسی‌بل}/{۰٫۵۷}, -24/{کابل}/{اتلاف ۳ دسی‌بل}/{پیش‌تقویت‌کننده}/{۰٫۵ دسی‌بل، بهره ۲۸ دسی‌بل}/{۳٫۵}} {
+    \node[blkB, minimum width=16mm, minimum height=13mm] (s) at (52mm,\y mm) {حلقه};
+    \node[part, minimum width=34mm] (p) at (22mm,\y mm) {\a\\{\footnotesize\color{cInkB}\sa}}; \node[part, minimum width=34mm] (q) at (-16mm,\y mm) {\b\\{\footnotesize\color{cInkB}\sb}};
+    \node[part] (r) at (-51mm,\y mm) {گیرنده\\{\footnotesize\color{cInkB}۸ دسی‌بل}};
+    \draw[flow] (s) -- (p); \draw[flow] (p) -- (q); \draw[flow] (q) -- (r);
+    \node[anchor=east, align=center] at (-68mm,\y mm) {عدد نوفه کل\\{\bfseries\nf} دسی‌بل};}
+\end{tikzpicture}}
+\end{document}

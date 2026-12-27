@@ -1,0 +1,11 @@
+- {id: ch44-b1, kind: bullet, text: "Reconstruct 2D/3D Cartesian data and grid non-Cartesian trajectories (Python lab).", sections: [sec-ch44-a-wave, sec-ch44-b-order, sec-ch44-c-place, sec-ch44-e-direct, sec-ch44-f-density, sec-ch44-g-kernel, sec-ch44-j-answer, sec-ch44-k-volume, sec-ch44-tools]}
+- {id: ch44-b2, kind: bullet, text: "Relate sampling to resolution and FOV.", sections: [sec-ch44-c-place, sec-ch44-d-zeros, sec-ch44-h-spokes]}
+- {id: ch44-x1, kind: audit, text: "Old chapter: order of the FFT, shifts, scaling, phase and magnitude", sections: [sec-ch44-b-order, sec-ch44-d-zeros]}
+- {id: ch44-x2, kind: audit, text: "Old chapter: field of view, resolution, zero filling, windows", sections: [sec-ch44-c-place, sec-ch44-d-zeros]}
+- {id: ch44-x3, kind: audit, text: "Old chapter: direct sum, filtered back projection, gridding", sections: [sec-ch44-e-direct, sec-ch44-f-density, sec-ch44-g-kernel]}
+- {id: ch44-x4, kind: audit, text: "Old chapter: density compensation, ramp, Voronoi, iteration, spiral", sections: [sec-ch44-f-density, sec-ch44-derivations]}
+- {id: ch44-x5, kind: audit, text: "Old chapter: Kaiser-Bessel kernel, shape parameter, error table", sections: [sec-ch44-g-kernel, sec-ch44-derivations]}
+- {id: ch44-x6, kind: audit, text: "Old chapter: number of spokes", sections: [sec-ch44-h-spokes, sec-ch44-derivations]}
+- {id: ch44-x7, kind: audit, text: "Old chapter: forward operator, adjoint, adjoint test, Toeplitz", sections: [sec-ch44-i-adjoint, sec-ch44-derivations]}
+- {id: ch44-x8, kind: audit, text: "Old chapter: 3D transform, memory, libraries", sections: [sec-ch44-k-volume]}
+- {id: ch44-x9, kind: audit, text: "Old chapter and promise of chapter 13: partial Fourier, homodyne", sections: [sec-ch44-d-zeros]}

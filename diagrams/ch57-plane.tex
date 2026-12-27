@@ -1,0 +1,13 @@
+% Planes at which the same coil has two reflections.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=28mm, minimum height=16mm] (v) at (0,0) {تحلیلگر شبکه};
+  \node[blkB, minimum width=24mm, minimum height=16mm] (c) at (92mm,0) {سیم‌پیچ};
+  \draw[cInkB, line width=2pt] (v.east) -- (c.west);
+  \node[anchor=south] at (48mm,7mm) {کابل با اتلاف $3\ \mathrm{dB}$ در هر عبور};
+  \draw[flow] (20mm,3.5mm) -- (76mm,3.5mm); \draw[flowinfo] (76mm,-3.5mm) -- (20mm,-3.5mm);
+  \draw[c5, densely dashed, line width=0.9pt] (17mm,-14mm) -- (17mm,14mm); \draw[c5, densely dashed, line width=0.9pt] (78mm,-14mm) -- (78mm,14mm);
+  \node[anchor=north, align=center] at (17mm,-15mm) {صفحه مرجع نزدیک\\$\lvert\Gamma\rvert=0.25$}; \node[anchor=north, align=center] at (78mm,-15mm) {صفحه مرجع سیم‌پیچ\\$\lvert\Gamma\rvert=0.50$};
+\end{tikzpicture}}
+\end{document}

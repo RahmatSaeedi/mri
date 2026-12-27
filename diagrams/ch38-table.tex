@@ -1,0 +1,14 @@
+% Chapter 38: table
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm, minimum height=20mm] (pc) at (104mm,0) {رایانه\\{\footnotesize\color{cInkB}حساب می‌کند؛}\\{\footnotesize\color{cInkB}دیر رسیدن مجاز}};
+  \node[blk, minimum width=26mm, minimum height=20mm] (mem) at (67mm,0) {حافظه جدول\\{\footnotesize\color{cInkB}انتظار، خروجی،}\\{\footnotesize\color{cInkB}مقدار}};
+  \node[blkD, minimum width=26mm, minimum height=20mm] (cnt) at (31mm,0) {شمارنده\\{\footnotesize\color{cInkB}هر گام}\\{\footnotesize\color{cInkB}۸ نانوثانیه}};
+  \draw[flow] (pc) -- (mem); \draw[flow] (mem) -- (cnt);
+  \node[blkB, minimum width=27mm, minimum height=8mm] (tx) at (-9mm,15mm) {پالس}; \node[blkC, minimum width=27mm, minimum height=8mm] (g) at (-9mm,5mm) {سه گرادیان}; \node[blk, minimum width=27mm, minimum height=8mm] (s) at (-9mm,-5mm) {کلیدها}; \node[blkD, minimum width=27mm, minimum height=8mm] (rx) at (-9mm,-15mm) {آغاز و پایان دریافت};
+  \foreach \n in {tx,g,s,rx} \draw[flow] (cnt.west) -- (\n.east);
+  \node[blk, minimum width=26mm, minimum height=9mm] (buf) at (67mm,-24mm) {حافظه داده}; \draw[flow] (rx.south) |- (buf.west); \draw[flow] (buf.east) -| (pc.south);
+  \draw[boundary] (85.5mm,-31mm) -- (85.5mm,17mm); \node[note] at (104mm,16mm) {بخش آهسته}; \node[note] at (49mm,16mm) {بخش دقیق};
+\end{tikzpicture}}
+\end{document}

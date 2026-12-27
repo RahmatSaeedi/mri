@@ -1,0 +1,5 @@
+water at 3 T: M = -21.61 A/m; mu0 M = -27.15 uT
+nuclear part at 310 K: 9.263 mA/m, ratio 2332
+aluminium rod at 3 T: M = 49.42 A/m, extra field 62.1 uT; H0 at 3 T =
+    2.3873e+06 A/m
+aluminium rod at 50 mT: 0.824 A/m, 1.035 uT

@@ -1,0 +1,19 @@
+% Chapter 42: two rules of counting, and the echoes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=ang, at={(82mm,0)}, width=74mm, height=62mm, xmin=0, xmax=3, ymin=-6, ymax=4.2, xtick={0,1.5,3}, ytick={-5.33,-2.67,0,2.67}, yticklabels={$-5.33$,$-2.67$,$0$,$2.67$},
+      xlabel={زمان از آغاز پالس ($\mathrm{ms}$)}, ylabel={فاز (دور)}]
+    \addplot[s1] coordinates {(0,-2.667) (3,2.667)};
+    \addplot[s5] coordinates {(0,-5.333) (3,0)};
+    \draw[cInkB, densely dotted] (axis cs:1.5,-6) -- (axis cs:1.5,3.4); \node[font=\footnotesize, anchor=south] at (axis cs:1.5,3.35) {مرکز پالس};
+    \draw[dimline] (axis cs:2.2,1.17) -- (axis cs:2.2,-1.35);
+    \node[anchor=south east] at (axis cs:1.42,0.2) {پرونده}; \node[anchor=north west] at (axis cs:1.55,-3.2) {مفسّر هادی};
+  \end{axis}
+  \begin{axis}[bookplot, width=66mm, height=62mm, xmin=0.5, xmax=8.5, ymin=0, ymax=1, xtick={1,...,8}, ytick={0,0.5,1}, xlabel={شماره اکو}, ylabel={اندازه اکو}]
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=n, y=file] {data/ch42-echoes.csv};
+    \addplot[s5, mark=square*, mark options={solid}] table[col sep=comma, x=n, y=center] {data/ch42-echoes.csv};
+    \node[anchor=south] at (axis cs:5.8,0.76) {پرونده}; \node[anchor=north] at (axis cs:4.6,0.33) {مفسّر هادی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

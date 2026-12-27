@@ -1,0 +1,14 @@
+shell of radius 1.05 m, length 1.80 m, steel 200 GPa
+wall mm   long tube kPa   closed ends kPa   factor over 101 kPa
+    3            1.3               48            0.5
+    4            3.0               98            1.0
+    5            5.9              172            1.7
+    6           10.3              272            2.7
+    8           24.3              561            5.5
+   10           47.5              984            9.7
+end plate: 2.83 m2, force 286 kN
+bore tube 3 mm: hoop tension 15.2 MPa; axial 33.8 MPa if it carried the whole
+    end force
+classical axial limit 807 MPa
+end plate, strip 0.6 m: 11.0 mm clamped, 13.5 mm hinged
+bore tube pressed inwards: collapse 169 kPa, a third is 56 kPa

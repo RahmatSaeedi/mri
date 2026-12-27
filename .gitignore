@@ -31,6 +31,16 @@ CLAUDE.local.md
 !_extensions/**/*.html
 # theme/*.html are source includes (e.g. mathjax-config.html), not rendered output:
 !theme/*.html
+!editions/*/theme/*.html
+# the landing page of the two books (tools/build_site.py copies it to _site/):
+!site/index.html
+!site/privacy.html
+# build outputs of the earlier edition
+/editions/*/_book/
+/editions/*/.quarto/
+/editions/*/.kindle-build/
+/editions/*/.tools/
+/editions/*/index.tex
 
 # Smoke-test render artifacts (the source smoke-test.qmd is tracked)
 /smoke-test.pdf
@@ -64,6 +74,8 @@ diagrams/**/*.pdf
 diagrams/**/*.svg
 diagrams/**/*.aux
 diagrams/**/*.log
+/editions/*/diagrams/*.pdf
+/editions/*/diagrams/*.svg
 # Per-figure build logs from tools/build_diagrams.ps1 (cleaned on success,
 # but ignore them so an interrupted build never leaves them tracked).
 *.buildlog
@@ -86,3 +98,21 @@ desktop.ini
 .idea/
 
 **/*.quarto_ipynb
+
+# Working files of the rewrite
+/_first_draft/
+/_draft/
+/_drafts/
+/_volumes/
+/.render.lock
+/_quarto-draft.yml
+/_quarto-vol.yml
+/_render/
+
+# finished store files of both books
+/_release/
+
+# the Windows apps (tools/build_app.py) and their compiler output
+/_app/
+/app/shell/bin/
+/app/shell/obj/

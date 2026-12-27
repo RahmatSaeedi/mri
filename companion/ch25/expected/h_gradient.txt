@@ -1,0 +1,6 @@
+skin depth 1.01 mm; sheet current 563 A/m rms; 1.26 W/m2; steel 3 mm at 50 K,
+    1.7e6 S/m 62 W/m2
+3 W for 15 min: 2.7 kJ = 1.05 L
+margin 0.39 W; one cycle adds 1.99 kJ, so 9.0 cycles = 4.5 h use up 7 L; trace
+    passes the store at 4.216666666666667 h
+highest mean gradient heat without loss 0.39 W, that is 13 percent duty at 3 W

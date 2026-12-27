@@ -1,0 +1,9 @@
+% Chapter 63: two ways to the inner ear
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, minimum width=24mm] (s) at (108mm,0) {صدای تونل\\$115$}; \node[blkA, minimum width=24mm] (m) at (76mm,10mm) {روگوشی\\$-20$}; \node[blkA, minimum width=24mm] (p) at (46mm,10mm) {گوش‌گیر\\$-25$}; \node[blkB, minimum width=40mm] (b) at (61mm,-10mm) {استخوان سر\\$-40$}; \node[blkD, minimum width=24mm] (e) at (8mm,0) {گوش درونی\\$76$};
+  \draw[flow] (s) |- (m); \draw[flow] (m) -- (p); \draw[flow] (p) -| (e.north); \draw[flow] (s) |- (b); \draw[flow] (b) -| (e.south);
+  \node[text=cInkB, anchor=south] at (24mm,11mm) {$70$}; \node[text=cInkB, anchor=north] at (24mm,-11mm) {$75$};
+\end{tikzpicture}}
+\end{document}

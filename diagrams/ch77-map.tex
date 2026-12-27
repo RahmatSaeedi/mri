@@ -1,0 +1,14 @@
+% Chapter 77: way through the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, text width=36mm, minimum height=16mm}}
+  \node[st, blkA] (a) at (94,0) {\textbf{چهار پرسش}\\ آهنربای «بدون هلیوم»};
+  \node[st, blkB] (b) at (47,0) {\textbf{میدان و گرادیان}\\ ۱۱٫۷ تسلا، سیم‌پیچ سر};
+  \node[st, blkC] (c) at (0,0) {\textbf{میدان ضعیف}\\ مطالعه‌ها، حذف نوفه};
+  \node[st, blkD] (d) at (94,-26) {\textbf{یک مدل، چند کار}\\ داده آموزش و آزمون};
+  \node[st, blk] (e) at (47,-26) {\textbf{تا کار روزانه}\\ گام‌ها، تعداد افراد};
+  \node[st, blk] (f) at (0,-26) {\textbf{پاسخ}\\ مدرک‌ها و پول گروه};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c.south) -- ++(0,-5) -| (d.north); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

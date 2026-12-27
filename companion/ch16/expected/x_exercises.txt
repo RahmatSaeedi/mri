@@ -1,0 +1,16 @@
+SE 600/15 at 3 T: white 0.283  grey 0.247  CSF 0.126  fat 0.567  lesion 0.262
+best TE T2 60 and 100: 76.6
+CSF null TR 6000: 2029; approximated 2029
+fat null 1.5 T: 201; 7 T 402
+CSF at TI 2380 in TR 9000 when the null is for TR infinite 2981: 0.123
+Ernst TR 5 T1 840: 6.2; TR 600: 60.7
+MPRAGE lesson: SNR unit 842
+bench: 3 averages, white-grey 4.0; volume x1.25: 5.0
+bench STIR TI 200: white 0.016  grey 0.035  CSF 0.138  fat 0.460  lesion 0.170
+new pair 600/50 and 900/70: TE 58.9, TI 416, Ernst TR 10 10.4 8.5, TR once
+    730, TR per root time 360, angle 16.3
+two lesions SE 4000/100, T2 120 and 105: 0.339 0.308
+TSE TR 2000: CSF 0.286 white 0.156 lesion 0.259
+TSE TR 4000: CSF 0.486 white 0.174 lesion 0.325
+B1 x0.9: FLAIR lesion/white 1.47; bench fat with inversion 0.9: 0.019
+B1 x0.8: FLAIR lesion/white 1.42; bench fat with inversion 0.8: 0.077

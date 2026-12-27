@@ -1,0 +1,12 @@
+% Chapter 61: trace
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t/\n in {0/{جرم حداکثر $20\,\mathrm{kg}$}/a, -14/{روی میز نمی‌لغزد}/b, -28/{درپوش با یک دست باز می‌شود}/c}
+    \node[blkA, minimum width=48mm, minimum height=9mm] (\n) at (92mm,\y mm) {\t};
+  \foreach \y/\t/\n in {0/{وزن کردن}/p, -14/{کشیدن افقی با نیروسنج}/q, -28/{اندازه‌گیری ضخامت رنگ}/s}
+    \node[blkC, minimum width=48mm, minimum height=9mm] (\n) at (14mm,\y mm) {\t};
+  \draw[flow] (a.west) -- (p.east); \draw[flow] (b.west) -- (q.east);
+  \node[anchor=south, text=cInkB] at (92mm,8mm) {خواسته‌ها}; \node[anchor=south, text=cInkB] at (14mm,8mm) {آزمون‌ها};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+two files                  3 min 1.544 bit 0.5146 bit/min  groups [1, 2, 6,
+    11]
+label                      1 min 0.286 bit 0.2864 bit/min  groups [1, 19]
+noise, amplifiers off      4 min 1.369 bit 0.3422 bit/min  groups [2, 9, 9]
+noise, gradient on         4 min 1.361 bit 0.3402 bit/min  groups [2, 8, 10]
+noise, transmitter on      4 min 1.361 bit 0.3402 bit/min  groups [2, 8, 10]
+old data, new program      5 min 0.286 bit 0.0573 bit/min  groups [1, 19]
+50 ohm for the coil       10 min 1.141 bit 0.1141 bit/min  groups [1, 6, 13]
+known signal              15 min 0.881 bit 0.0588 bit/min  groups [6, 14]
+pickup loop               15 min 0.469 bit 0.0313 bit/min  groups [2, 18]
+exchange cable            20 min 0.722 bit 0.0361 bit/min  groups [4, 16]
+network analyser          40 min 0.286 bit 0.0072 bit/min  groups [1, 19]
+exchange preamplifier     60 min 1.000 bit 0.0167 bit/min  groups [10, 10]
+log                        3 min 0.000 bit 0.0000 bit/min  groups [20]
+repeat                     8 min 0.000 bit 0.0000 bit/min  groups [20]
+after 'two files', signal fallen: 1, 2, 4
+   label                    0.650 bit 0.6500 bit/min
+   known signal             0.918 bit 0.0612 bit/min
+   pickup loop              0.650 bit 0.0433 bit/min
+   exchange cable           0.918 bit 0.0459 bit/min
+   exchange preamplifier    0.918 bit 0.0153 bit/min
+left 1 and 4: known signal 0.0481, pickup loop 0.0481, exchange cable 0.0361,
+    exchange preamplifier 0.0120

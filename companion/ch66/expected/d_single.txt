@@ -1,0 +1,9 @@
+table 15 -> 5: old 157, new 52
+trolley 25 -> 5: old 137, new 50
+travel 75 -> 45: old 127, new 52
+phone 20 -> 3: old 140, new 52
+check 8 -> 3: old 157, new 52
+transfer 12 -> 7: old 152, new 47
+trolley 8 in the new plan: 50
+team 200 s: old 282, new 52
+sum of all durations old 225

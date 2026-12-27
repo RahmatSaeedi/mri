@@ -1,0 +1,15 @@
+% Heat of one copper lead against its length over area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=0.3, xmax=1.4, ymin=0, ymax=60, xtick={0.4,0.6,0.8,1.0,1.2}, ytick={0,10,20,30,40,50,60}, xlabel={نسبت طول به سطح مقطع، تقسیم بر بهترین مقدار آن}, ylabel={گرما در انتهای سرد ($\mathrm{W}$)}]
+    \addplot[s2] table[col sep=comma, x=x, y=on] {data/ch25-lead.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=off] {data/ch25-lead.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1,21.16)};
+    \node[anchor=south west] at (axis cs:0.52,34) {با جریان ۵۰۰ آمپر};
+    \node[anchor=north east] at (axis cs:0.93,16) {بدون جریان};
+    \node[note] at (axis cs:0.42,16) {سیم کلفت:\\رسانش};
+    \node[note] at (axis cs:1.32,42) {سیم نازک:\\دمای بالا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

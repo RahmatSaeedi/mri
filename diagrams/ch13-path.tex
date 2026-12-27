@@ -1,0 +1,27 @@
+% Gradient, k and phase of a field error against time, without and with a 180 degree pulse.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \cx/\s/\nm in {0/-1/{بدون پالس ۱۸۰ درجه}, 72/1/{با پالس ۱۸۰ درجه}}{
+    \begin{scope}[xshift=\cx mm, x=9mm, y=0.78mm]
+      \node[font=\small\bfseries] at (3.2,46) {\nm};
+      \draw[cRule] (0,18) -- (6.4,18); \node[left] at (0,18) {$G_x$};
+      \draw[c3, line width=1.4pt, fill=c3!18] (0.3,18) -- (0.3,{18+\s*8}) -- (1.3,{18+\s*8}) -- (1.3,18);
+      \draw[c3, line width=1.4pt, fill=c3!18] (2.7,18) -- (2.7,23) -- (5.9,23) -- (5.9,18);
+      \draw[cRule] (0,-12) -- (6.4,-12); \node[left] at (0,-12) {$k_x$};
+      \draw[cRule] (0,-44) -- (6.4,-44); \node[left, align=center] at (0,-44) {فاز\\خطای میدان};
+      \draw[-{Stealth[length=1.8mm]}, cInkB] (0,-62) -- (6.5,-62) node[below, text=cInkB] {$t$};
+      \draw[densely dashed, cInkB] (4.3,-62) -- (4.3,30);
+      \node[below] at (4.3,-62) {اکو};
+    \end{scope}}
+  \begin{scope}[x=9mm, y=0.78mm]
+    \draw[c4, line width=1.6pt] (0,-12) -- (0.3,-12) -- (1.3,-26) -- (2.7,-26) -- (5.9,2);
+    \draw[c1, line width=1.6pt] (0,-44) -- (5.9,-59);
+  \end{scope}
+  \begin{scope}[xshift=72mm, x=9mm, y=0.78mm]
+    \draw[c4, line width=1.6pt] (0,-12) -- (0.3,-12) -- (1.3,2) -- (2.15,2); \draw[c4, line width=1.1pt, densely dotted] (2.15,2) -- (2.15,-26); \draw[c4, line width=1.6pt] (2.15,-26) -- (2.7,-26) -- (5.9,2);
+    \draw[c1, line width=1.6pt] (0,-44) -- (2.15,-49.4); \draw[c1, line width=1.1pt, densely dotted] (2.15,-49.4) -- (2.15,-38.6); \draw[c1, line width=1.6pt] (2.15,-38.6) -- (5.9,-48.05);
+    \draw[c2, line width=2.4pt] (2.15,13) -- (2.15,31) node[above, text=cInk] {$180^\circ$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

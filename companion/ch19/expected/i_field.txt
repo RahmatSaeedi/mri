@@ -1,0 +1,13 @@
+1600 ppm over the 20 cm sphere: 3406 Hz; tube centres at 39.4 and 26.2 mm
+  W: 530 Hz at its centre, shift 0.68 pixel = 1.4 mm
+  G: 136 Hz at its centre, shift 0.17 pixel = 0.3 mm
+  L: 530 Hz at its centre, shift 0.68 pixel = 1.4 mm
+  C: 235 Hz at its centre, shift 0.30 pixel = 0.6 mm
+  F: 235 Hz at its centre, shift 0.30 pixel = 0.6 mm
+reference 265 Hz higher, 23 spins: W 0.3446  G 0.4238  L 0.3338  C 0.0692  F
+    0.7366  C/W 0.201
+   moved along x (mm): W 0.3, G -0.3, L 0.9, C 0.2, F -0.0
+pulses for a spin 0 Hz off, without relaxation: echo 1.000
+pulses for a spin 265 Hz off, without relaxation: echo 0.903
+pulses for a spin 530 Hz off, without relaxation: echo 0.651
+pulses for a spin 800 Hz off, without relaxation: echo 0.345

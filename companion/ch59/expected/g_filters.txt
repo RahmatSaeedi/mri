@@ -1,0 +1,5 @@
+program           ratio  edge mm  uniformity  found %
+B, step 0.10         87    1.56      97.5       92
+B, step 0.25        224    1.21      98.1        8
+variation 0.04      290    1.77      98.0       99
+variation 0.12     1038    1.73      98.7       34

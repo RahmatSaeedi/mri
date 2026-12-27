@@ -1,0 +1,33 @@
+% Four stages of a soldered superconducting joint, read from the right.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(114mm,0)}]
+    \fill[c3!55, draw=cInk] (0,0) rectangle (9mm,30mm);
+    \foreach \x in {2,4.5,7} \draw[c1, line width=1.3pt] (\x mm,0) -- (\x mm,30mm);
+    \node[note, anchor=north] at (4.5mm,-3mm) {سیم: رشته‌ها\\در مس};
+  \end{scope}
+  \begin{scope}[shift={(76mm,0)}]
+    \fill[c3!55, draw=cInk] (0,16mm) rectangle (9mm,30mm);
+    \foreach \x in {2,4.5,7} \draw[c1, line width=1.3pt] (\x mm,-1mm) -- (\x mm,30mm);
+    \draw[cInk, line width=1pt] (-6mm,9mm) -- (-6mm,-3mm) -- (15mm,-3mm) -- (15mm,9mm);
+    \fill[cInkB, fill opacity=0.25] (-6mm,6mm) rectangle (15mm,-3mm);
+    \node[note, anchor=north] at (4.5mm,-5mm) {قلع مذاب مس را\\حل می‌کند};
+  \end{scope}
+  \begin{scope}[shift={(38mm,0)}]
+    \fill[c3!55, draw=cInk] (-3mm,16mm) rectangle (4mm,30mm);
+    \fill[c3!55, draw=cInk] (6mm,16mm) rectangle (13mm,30mm);
+    \foreach \x in {-1.5,0.5,2.5} \draw[c1, line width=1.3pt] (\x mm,30mm) -- (\x mm,16mm) .. controls (\x mm,9mm) and (5mm,12mm) .. (4mm+0.4*\x mm,-1mm);
+    \foreach \x in {7.5,9.5,11.5} \draw[c2, line width=1.3pt] (\x mm,30mm) -- (\x mm,16mm) .. controls (\x mm,9mm) and (5mm,12mm) .. (2mm+0.4*\x mm,-1mm);
+    \node[note, anchor=north] at (5mm,-5mm) {رشته‌های دو سیم\\کنار هم};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \fill[c3!55, draw=cInk] (-3mm,16mm) rectangle (4mm,30mm);
+    \fill[c3!55, draw=cInk] (6mm,16mm) rectangle (13mm,30mm);
+    \fill[c5!30, draw=cInk, line width=1pt] (-6mm,-3mm) rectangle (16mm,10mm);
+    \foreach \x in {-1.5,0.5,2.5} \draw[c1, line width=1.3pt] (\x mm,30mm) -- (\x mm,16mm) .. controls (\x mm,9mm) and (5mm,12mm) .. (4mm+0.4*\x mm,-1mm);
+    \foreach \x in {7.5,9.5,11.5} \draw[c2, line width=1.3pt] (\x mm,30mm) -- (\x mm,16mm) .. controls (\x mm,9mm) and (5mm,12mm) .. (2mm+0.4*\x mm,-1mm);
+    \node[note, anchor=north] at (5mm,-5mm) {ظرف پر از لحیم\\سرب–بیسموت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

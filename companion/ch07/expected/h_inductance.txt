@@ -1,0 +1,7 @@
+one test loop 0.6738 uH (mu0 R (ln(8R/r) - 2) = 0.6758)
+mutual of the two loops 0.0494 uH; pair in series 1.4464 uH
+voltage of the pair at 10 mA: 0.1935 V; energy at the peak 7.23e-11 J
+energy density: 3 T 3.5810e+06, 50 mT 994.7 J/m^3; 1.5 T 8.9525e+05
+gradient coil: L/R = 3.0 ms; 450 V + 60 V; energy 27 J
+exercise: 666.7 V + 62.5 V; 182 kW; half the time 1395.8 V
+solenoid 10 cm, 100 turns, R = 1 cm: ideal 39.48 uH

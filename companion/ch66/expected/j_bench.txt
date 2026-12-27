@@ -1,0 +1,5 @@
+finished magnet, worst cut: 614 N REPULSION = weight of 63 kg; ring at -154 mm
+    in place: 87 N attraction = 9 kg
+screw 1.25 mm, efficiency 0.2: 0.087 N m against 87 N, 0.61 N m against 614 N;
+    1 mm pitch: 0.069
+efficiency 0.1: 0.17 and 1.22 N m

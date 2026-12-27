@@ -1,0 +1,13 @@
+diffusion EPI: 25.8 Hz/pixel, 150 Hz -> 5.8 pixels, 11.6 mm; 1 ppm at 3 T 9.9
+    mm; 1 mm needs 13 Hz = 0.10 ppm
+spin-warp readout 1 mm, 250 Hz/pixel: 150 Hz -> 0.6 mm; fat 1.7 mm; 1 mm needs
+    2.0 ppm
+blood, TE 20: T2* 10 ms at 3 T, 17.8 ms at 1.5 T; blood/white 0.21 at 3 T,
+    0.43 at 1.5 T
+blood, TE 40: T2* 10 ms at 3 T, 17.8 ms at 1.5 T; blood/white 0.04 at 3 T,
+    0.19 at 1.5 T
+fat null time 263 ms at 3 T, 201 ms at 1.5 T; 3 T value used at 1.5 T leaves
+    19 %
+grey/white, TR 500, TE 10: 0.81 at 1.5 T, 0.84 at 3 T
+SNR unit at 1.5 T about 32; the same SNR needs 4 times the time
+gradient 1 % too strong: b 2.0 %; 4 %: 8.2 %

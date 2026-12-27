@@ -1,0 +1,7 @@
+two crystals, 1 ppm apart: after one row 0.50 us, after 64 rows 32 us, after 5
+    minutes 300 us = 6 samples of 50 us
+   steady drift: at the edge of the image 0.0050 turn per row = 0.32 pixel of
+    shift, opposite at the other edge
+100 MHz made from 400 MHz: 4 possible starts, 115 degree each at 3 T (less
+    whole turns 115); one 8 ns tick on the bench 6.1 degree
+cable, 2/3 of c: 5.00 ns per m; at 3 T 230 degree per m, bench 3.8

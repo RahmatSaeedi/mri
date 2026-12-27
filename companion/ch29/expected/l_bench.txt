@@ -1,0 +1,34 @@
+bore: a 0.1385, 24 turns per eye, eta 0.710 mT/m/A, I 14.1 A, R 0.364 ohm, L
+    441 uH, V 18.7 + 5.1 = 23.8 V, P 72 W at 10 mT/m, pitch 2.78 mm, error 5.0
+    %, length 66 m
+b0: a 0.1425, 20 turns per eye, eta 1.222 mT/m/A, I 8.2 A, R 0.353 ohm, L 460
+    uH, V 11.3 + 2.9 = 14.2 V, P 24 W at 10 mT/m, pitch 3.56 mm, error 5.0 %,
+    length 64 m
+up: a 0.1465, 20 turns per eye, eta 1.156 mT/m/A, I 8.7 A, R 0.358 ohm, L 466
+    uH, V 12.1 + 3.1 = 15.2 V, P 27 W at 10 mT/m, pitch 3.66 mm, error 5.0 %,
+    length 65 m
+de Vos, along the bore: our model 0.55 mT/m/A, 0.37 ohm, 164 uH; built and
+    measured (another pattern): 0.59, 0.37, 180
+de Vos, across: our model 0.76 mT/m/A, 0.35 ohm, 157 uH; built and measured
+    (another pattern): 1.02, 0.40, 224
+uneven heating: 571 ppm/K between top and bottom; 0.1 K gives 57 ppm across
+    the sphere
+10 mT/m all the time: 72.3 W -> steady 6.03 K = 7232 ppm; first minute 97.1
+    ppm = 207 Hz
+3.67 mT/m all the time: 9.4 W -> steady 0.78 K = 937 ppm; first minute 12.6
+    ppm = 27 Hz
+STIR of chapter 16, readout along the bore only: 1.12 W -> steady 0.093 K =
+    112 ppm; after 576 s 14 ppm = 29 Hz; one pixel 1064 Hz
+chapter 20 allows 0.3 K = 360 ppm between two frequency updates: mean power
+    3.6 W without any update
+Maxwell pair at 0.1425 m, one ampere-turn: along the bore 39.7 uT/m, field
+    along B0 -19.8 uT/m per m of b; with the wire of the b0 coil (64 m) 36
+    turns, 0.71 mT/m/A, 14.0 A, 69 W against 24 W; largest error in the 20 cm
+    sphere 12 %
+closed copper tube 50 um, radius 0.124 m, field of order 1: 226 us; ramp 0 to
+    10 mT/m at 30: 333 us
+closed copper tube 50 um, radius 0.124 m, field of order 2: 113 us; ramp 0 to
+    10 mT/m at 30: 333 us
+inner surface of the coils 136 mm; tube 4, gap 12, RF coil and former 5: free
+    115 mm (5+15+5: 111; 3+10+5: 118)
+nerve comparison, dB/dt at 10 cm: 3.0 T/s

@@ -1,0 +1,52 @@
+critical distance / diameter: air 0.7632, 3 T beside the tank 0.7252; bench
+    0.7629
+  loop of 3.3 cm in air 0.7665; wires 1 mm apart 0.7596
+L 277.9 nH; loop 3 T: Rc 0.514, Rb 12.968, wL 223.0
+128 MHz d 6.00 cm: M 15.80 nH, wM/R 0.941, shared R / R body 0.445, noise
+    correlation 0.428, S21 -8.3 dB
+128 MHz d 7.00 cm: M 3.02 nH, wM/R 0.180, shared R / R body 0.319, noise
+    correlation 0.307, S21 -21.0 dB
+128 MHz d 6.95 cm: M 3.59 nH, wM/R 0.214, shared R / R body 0.325, noise
+    correlation 0.313, S21 -19.5 dB
+128 MHz d 7.15 cm: M 1.19 nH, wM/R 0.071, shared R / R body 0.301, noise
+    correlation 0.289, S21 -29.1 dB
+128 MHz d 7.25 cm: M -0.00 nH, wM/R -0.000, shared R / R body 0.289, noise
+    correlation 0.278, S21 -180.0 dB
+128 MHz d 7.35 cm: M -1.17 nH, wM/R -0.070, shared R / R body 0.277, noise
+    correlation 0.267, S21 -29.2 dB
+128 MHz d 7.55 cm: M -3.48 nH, wM/R -0.207, shared R / R body 0.254, noise
+    correlation 0.245, S21 -19.8 dB
+128 MHz d 8.00 cm: M -8.45 nH, wM/R -0.503, shared R / R body 0.205, noise
+    correlation 0.198, S21 -12.5 dB
+128 MHz d 9.00 cm: M -18.34 nH, wM/R -1.091, shared R / R body 0.109, noise
+    correlation 0.105, S21 -7.5 dB
+128 MHz d 11.00 cm: M -12.88 nH, wM/R -0.767, shared R / R body -0.023, noise
+    correlation -0.022, S21 -9.5 dB
+128 MHz d 15.00 cm: M -3.51 nH, wM/R -0.209, shared R / R body -0.105, noise
+    correlation -0.101, S21 -19.7 dB
+128 MHz d 20.00 cm: M -0.62 nH, wM/R -0.037, shared R / R body -0.070, noise
+    correlation -0.068, S21 -34.6 dB
+2 MHz d 6.00 cm: M 20.27 nH, wM/R 19.608, shared R / R body 0.665, noise
+    correlation 0.241, S21 -19.9 dB
+2 MHz d 7.00 cm: M 7.45 nH, wM/R 7.210, shared R / R body 0.586, noise
+    correlation 0.212, S21 -11.8 dB
+2 MHz d 6.95 cm: M 8.04 nH, wM/R 7.774, shared R / R body 0.589, noise
+    correlation 0.213, S21 -12.3 dB
+2 MHz d 7.15 cm: M 5.61 nH, wM/R 5.424, shared R / R body 0.574, noise
+    correlation 0.208, S21 -9.8 dB
+2 MHz d 7.25 cm: M 4.41 nH, wM/R 4.265, shared R / R body 0.566, noise
+    correlation 0.205, S21 -8.3 dB
+2 MHz d 7.35 cm: M 3.22 nH, wM/R 3.118, shared R / R body 0.559, noise
+    correlation 0.202, S21 -6.9 dB
+2 MHz d 7.55 cm: M 0.89 nH, wM/R 0.858, shared R / R body 0.544, noise
+    correlation 0.197, S21 -8.8 dB
+2 MHz d 8.00 cm: M -4.17 nH, wM/R -4.034, shared R / R body 0.511, noise
+    correlation 0.185, S21 -8.0 dB
+2 MHz d 9.00 cm: M -14.35 nH, wM/R -13.886, shared R / R body 0.444, noise
+    correlation 0.161, S21 -17.0 dB
+2 MHz d 11.00 cm: M -9.82 nH, wM/R -9.500, shared R / R body 0.339, noise
+    correlation 0.123, S21 -13.9 dB
+2 MHz d 15.00 cm: M -2.50 nH, wM/R -2.420, shared R / R body 0.214, noise
+    correlation 0.077, S21 -6.2 dB
+2 MHz d 20.00 cm: M -0.93 nH, wM/R -0.896, shared R / R body 0.132, noise
+    correlation 0.048, S21 -8.6 dB

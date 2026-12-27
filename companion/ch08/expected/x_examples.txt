@@ -1,0 +1,14 @@
+tube of water, 50 mT: along -6.68 Hz, across 3.34 Hz
+copper tube, radius 0.30 m, 1 mm, 20 C: 10.93 ms; crossing 7.38 us; 2 mm 21.87
+    ms
+  1 ms after a step of a uniform field: 0.087
+steel tube radius 0.45, 6 mm: 2.37 ms
+bench: aluminium tube radius 0.15 m, 2 mm: 4.71 ms
+copper foil 35 um, tube radius 0.37: 0.472 ms; delta at 127.7 MHz 5.85 um ->
+    6.0 delta, exp(-) = 0.0025
+foil at 2.129 MHz: 0.77 delta
+steel skin depth at 1 kHz 13.5 mm
+white matter 127.7 MHz (0.342, 52.6): ratio 0.91, wavelength 29.8 cm, depth
+    12.2 cm
+air ball radius 1 cm, 3 T: 1 ppm at r = 1.84 cm on the axis
+Lorentz: sphere of water in air -0.000 ppm

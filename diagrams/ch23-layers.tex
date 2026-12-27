@@ -1,0 +1,13 @@
+% Tension left in the layers of the end coil after winding.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=62mm, xmin=0, xmax=49, ymin=-20, ymax=70, xtick={1,12,24,36,48}, ytick={0,20,40,60},
+      xlabel={شماره لایه از قالب به بیرون}, ylabel={تنش باقی‌مانده ($\mathrm{MPa}$)}]
+    \addplot[s1] table[col sep=comma, x=k, y=steel] {data/ch23-layers.csv};
+    \draw[sLimit] (axis cs:0,60) -- (axis cs:49,60);
+    \draw[cInkB] (axis cs:0,0) -- (axis cs:49,0);
+    \node[anchor=north west] at (axis cs:1,59) {کشش هنگام پیچیدن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

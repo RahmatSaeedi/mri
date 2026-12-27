@@ -1,0 +1,5 @@
+50 ohm on h = 1.5 mm: width 2.89 mm, eps_eff 3.33, v 1.64e+08 m/s, L' 304 nH/m
+50 ohm on h = 0.2 mm: width 0.38 mm, eps_eff 3.33, v 1.64e+08 m/s, L' 304 nH/m
+1 mm trace: Z0 85 ohm, L' formula 500, program 523 nH/m
+wavelength on the board at 2.129 MHz 80 m, phase over 46 mm 0.21 degrees; edge
+    5 ns 43 cm, 1 ns 8.5 cm

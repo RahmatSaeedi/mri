@@ -1,0 +1,6 @@
+screw above the magnet cube, missing grams
+gap 20 mm: head down 2.360, thread down 0.3440, annealed 17.0 mg, 1.015 63.5
+    mg
+gap 25 mm: head down 0.611, thread down 0.0981, annealed 4.5 mg, 1.015 16.8 mg
+gap 30 mm: head down 0.196, thread down 0.0350, annealed 1.5 mg, 1.015 5.5 mg
+gap 40 mm: head down 0.031, thread down 0.0069, annealed 0.2 mg, 1.015 0.9 mg

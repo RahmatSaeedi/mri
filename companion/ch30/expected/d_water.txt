@@ -1,0 +1,10 @@
+resistance x 1.33; x coil alone 20.1 kW cold and direct; design 31.9 kW; with
+    20 % for the other axes 38.3 kW
+total flow for 38 kW: [(5, 109.3), (10, 54.7), (20, 27.3)] (K, L/min)
+20 circuits of 15 m, bore 6 mm: 2.73 L/min, 1.61 m/s, Re 10739, f 0.0310, 100
+    kPa, h 7955 W/m2/K, wall above water 0.8 K
+40 circuits of 15 m, bore 6 mm: 1.37 L/min, 0.81 m/s, Re 5369, f 0.0369, 30
+    kPa, h 4569 W/m2/K, wall above water 0.7 K
+60 circuits of 15 m, bore 6 mm: 0.91 L/min, 0.54 m/s, Re 3580, f 0.0409, 15
+    kPa, h 3303 W/m2/K, wall above water 0.7 K
+hollow z bar, bore 6.8 x 4.5 mm, 20 circuits of 15 m: 1.49 m/s, 99 kPa

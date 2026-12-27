@@ -1,0 +1,21 @@
+sharing 6.04 K, critical 7.12 K, k 460 W/mK, rho 3.50e-10 ohm m
+turn at 4.2 K and 6.58 K: 10.8 and 25.7 mJ/(m K)
+speed along, formula 7.81 m/s; heat equation 5.69 m/s, ratio 1.37
+  250 A, 5.12 T: formula 3.63, heat equation 2.54 m/s
+  500 A, 3.0 T: formula 6.15, heat equation 4.03 m/s
+  500 A, 1.0 T: formula 5.13, heat equation 3.06 m/s
+  field 0.50 T: sharing 8.21 K, along 4.90 m/s, radial 93 mm/s, axial 118 mm/s
+  field 1.00 T: sharing 7.91 K, along 5.13 m/s, radial 97 mm/s, axial 123 mm/s
+  field 2.00 T: sharing 7.44 K, along 5.60 m/s, radial 106 mm/s, axial 134
+    mm/s
+  field 3.00 T: sharing 7.00 K, along 6.15 m/s, radial 117 mm/s, axial 147
+    mm/s
+  field 4.00 T: sharing 6.55 K, along 6.81 m/s, radial 129 mm/s, axial 164
+    mm/s
+  field 5.12 T: sharing 6.04 K, along 7.81 m/s, radial 148 mm/s, axial 187
+    mm/s
+without resin: 9.87 m/s
+across, formula sqrt(k_r/k): resin 0.072 W/mK at 4-10 K gives k_r 1.26, ratio
+    0.052; measured windings 0.019 radial, 0.024 axial
+end coil: turn 3.41 m closed after 0.22 s; layer of 1.75 mm after 12 ms;
+    through 84 mm after 0.57 s

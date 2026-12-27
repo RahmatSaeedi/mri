@@ -1,0 +1,19 @@
+% Main coils and shielding coils; a displaced shield is pushed further away.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[dash pattern=on 8pt off 2pt on 1pt off 2pt, cInkB] (-52mm,0) -- (56mm,0) node[right, cInkB] {محور};
+  \foreach \s in {1,-1} {
+    \foreach \a/\b in {1.7/14.9,20.3/36.2,50.9/79.4} {
+      \fill[c1!55, draw=c1] (0.5*\a mm,\s*16mm) rectangle (0.5*\b mm,\s*20mm);
+      \fill[c1!55, draw=c1] (-0.5*\a mm,\s*16mm) rectangle (-0.5*\b mm,\s*20mm);}
+    \draw[c5, dash pattern=on 3pt off 2pt] (20.5mm,\s*30mm) rectangle (40mm,\s*32.5mm);
+    \draw[c5, dash pattern=on 3pt off 2pt] (-20.5mm,\s*30mm) rectangle (-40mm,\s*32.5mm);
+    \fill[c5!45, draw=c5] (25.5mm,\s*30mm) rectangle (45mm,\s*32.5mm);
+    \fill[c5!45, draw=c5] (-15.5mm,\s*30mm) rectangle (-35mm,\s*32.5mm);}
+  \draw[flow, line width=1.6pt] (47mm,31mm) -- (60mm,31mm);
+  \node[note, anchor=south] at (57mm,34mm) {نیرو در همان جهت};
+  \node[anchor=south] at (5mm,34mm) {سیم‌پیچ‌های پوششی، جابه‌جا شده};
+  \node at (0,8mm) {سیم‌پیچ‌های اصلی};
+\end{tikzpicture}}
+\end{document}

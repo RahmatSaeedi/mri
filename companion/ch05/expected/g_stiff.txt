@@ -1,0 +1,7 @@
+rates 1/s: 2.0 and 0.0025, ratio 800; Euler limit 1.0 s; 2000 s take 2000
+    steps
+h = 1.05: factor -1.10; sensor after 40, 60, 100 steps: 6.2, 21.0, 699.1; coil
+    9.25, exact 9.20
+implicit h = 100: 400 s coil 23.616 sensor 23.595; exact 25.285 25.266
+implicit h = 50: 400 s coil 24.410 sensor 24.391; exact 25.285 25.266
+implicit h = 25: 400 s coil 24.837 sensor 24.818; exact 25.285 25.266

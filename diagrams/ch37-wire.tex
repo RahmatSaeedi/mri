@@ -1,0 +1,12 @@
+% Standing wave of current on a wire half a wave long; the tip in contact with skin.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=1.6pt] (0,0) -- (90mm,0);
+  \draw[s1] plot[domain=0:90, samples=60] (\x mm,{16*sin(2*\x)*1mm}); \draw[s5] plot[domain=0:90, samples=60] (\x mm,{16*abs(cos(2*\x))*1mm});
+  \node at (45mm,21mm) {جریان}; \node[anchor=west] at (93mm,14mm) {میدان الکتریکی}; 
+  \fill[cFill, draw=cInkB] (90.8mm,-14mm) rectangle (97mm,6mm); \node[anchor=west] at (99mm,-6mm) {پوست};
+  \fill[c5] (90.8mm,0) circle (1.6mm); 
+  \draw[dimline] (0,-7mm) -- (90mm,-7mm); \node at (45mm,-12mm) {نیم طول موج: در هوا ۱۱۷ سانتی‌متر در ۳ تسلا};
+\end{tikzpicture}}
+\end{document}

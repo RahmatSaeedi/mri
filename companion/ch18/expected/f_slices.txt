@@ -1,0 +1,47 @@
+32 loops, 2 slices 60 mm apart, shift 0.00 FOV, in-plane 1: mean 1.017, max
+    1.07, centre 1.05
+32 loops, 2 slices 60 mm apart, shift 0.50 FOV, in-plane 1: mean 1.000, max
+    1.00, centre 1.00
+32 loops, 3 slices 40 mm apart, shift 0.00 FOV, in-plane 1: mean 1.302, max
+    2.58, centre 1.64
+32 loops, 3 slices 40 mm apart, shift 0.33 FOV, in-plane 1: mean 1.003, max
+    1.02, centre 1.01
+32 loops, 4 slices 30 mm apart, shift 0.00 FOV, in-plane 1: mean 2.957, max
+    8.89, centre 3.74
+32 loops, 4 slices 30 mm apart, shift 0.33 FOV, in-plane 1: mean 1.007, max
+    1.04, centre 1.01
+32 loops, 3 slices 40 mm apart, shift 0.00 FOV, in-plane 2: mean 1.302, max
+    2.58, centre 1.64
+32 loops, 3 slices 40 mm apart, shift 0.33 FOV, in-plane 2: mean 1.068, max
+    1.31, centre 1.19
+32 loops, 3 slices 40 mm apart, shift 0.25 FOV, in-plane 2: mean 1.034, max
+    1.15, centre 1.11
+64 loops, 2 slices 60 mm apart, shift 0.00 FOV, in-plane 1: mean 1.009, max
+    1.06, centre 1.04
+64 loops, 2 slices 60 mm apart, shift 0.50 FOV, in-plane 1: mean 1.000, max
+    1.00, centre 1.00
+64 loops, 3 slices 40 mm apart, shift 0.00 FOV, in-plane 1: mean 1.138, max
+    1.63, centre 1.54
+64 loops, 3 slices 40 mm apart, shift 0.33 FOV, in-plane 1: mean 1.001, max
+    1.01, centre 1.00
+64 loops, 4 slices 30 mm apart, shift 0.00 FOV, in-plane 1: mean 1.699, max
+    3.39, centre 3.09
+64 loops, 4 slices 30 mm apart, shift 0.33 FOV, in-plane 1: mean 1.002, max
+    1.01, centre 1.01
+64 loops, 3 slices 40 mm apart, shift 0.00 FOV, in-plane 2: mean 1.138, max
+    1.63, centre 1.54
+64 loops, 3 slices 40 mm apart, shift 0.33 FOV, in-plane 2: mean 1.033, max
+    1.19, centre 1.13
+64 loops, 3 slices 40 mm apart, shift 0.25 FOV, in-plane 2: mean 1.015, max
+    1.08, centre 1.06
+60 slices, 1 together: TR 3.60 s, best angle 86, signal 0.935, per root time
+    0.493
+60 slices, 2 together: TR 1.80 s, best angle 75, signal 0.768, per root time
+    0.572
+60 slices, 3 together: TR 1.20 s, best angle 66, signal 0.650, per root time
+    0.594
+60 slices, 4 together: TR 0.90 s, best angle 59, signal 0.571, per root time
+    0.602
+T2 train: B1rms 1.82 uT with 20 slices in 4 s; 40 slices in pairs 2.58; peak
+    of the excitation in pairs 24.1 uT; criterion 2.0
+FLAIR: B1rms 1.40 uT; 40 slices in pairs 1.97

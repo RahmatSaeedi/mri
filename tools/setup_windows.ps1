@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Prepare a Windows computer to build the MRI book and commit to it.
+  Prepare a Windows computer to build the book and commit to it.
 
 .DESCRIPTION
   Installs whatever is missing and leaves everything already present alone, so

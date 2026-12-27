@@ -1,0 +1,4 @@
+   2.13 MHz, layer 30 cm, centre/edge 1.014; at 5 cm from centre 1.012
+  63.87 MHz, layer 30 cm, centre/edge 0.385; at 5 cm from centre 0.350
+ 127.73 MHz, layer 30 cm, centre/edge 0.238; at 5 cm from centre 0.196
+ 298.04 MHz, layer 30 cm, centre/edge 0.139; at 5 cm from centre 0.182

@@ -1,0 +1,19 @@
+share of the processor in use: 0.75
+fill the buffer    longest response with priorities 2 ms, allowed 10
+fetch data         longest response with priorities 7 ms, allowed 20
+draw the picture   longest response with priorities 57 ms, allowed 100
+   third job, step by step: 30, 46, 55, 57, 57, 57, 57
+played, all asked at 0: longest [2, 7, 57]
+   AABBBBBCCCAACCCCCCCCAABBBBBCCCAACCCCCCCCAABBBBBCCCAACCCCC---AABBBBB---AA
+    --------AABBBBB---AA--------
+first come, first served, 200 start positions: longest [37, 36, 36]; by hand
+    for the first job up to 30 + 5 + 2 = 37
+lock, inheritance False: LLMMMMMMMMMMMMMMMMMMMMLH   response {'M': 20, 'L':
+    23, 'H': 23}
+lock, inheritance True: LLLHMMMMMMMMMMMMMMMMMMMM   response {'L': 3, 'H': 3,
+    'M': 22}
+   middle job of 5 ms: high job waits 8 ms without, 3 ms with inheritance
+   middle job of 20 ms: high job waits 23 ms without, 3 ms with inheritance
+   middle job of 200 ms: high job waits 203 ms without, 3 ms with inheritance
+buffer: largest lateness seen 43.8 ms; a row of the bench has 2193 lines in
+    9.0 ms, 8192 lines hold 3.74 rows = 1.5 s at a row every 0.5 s

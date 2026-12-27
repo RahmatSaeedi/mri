@@ -1,0 +1,15 @@
+% Chapter 49: volume error of two gels against the noise that is left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=0, xmax=0.066, ymin=-22, ymax=2, xlabel={نوفه باقی‌مانده (نسبت به سیگنال آب)}, ylabel={میانگین خطای حجم (درصد)}, xtick={0,.02,.04,.06}, xticklabels={$0$,$0.02$,$0.04$,$0.06$}, scaled x ticks=false]
+    \addplot[s1, mark=*, mark size=1.8pt] table[col sep=comma, x=noise, y=big, skip coords between index={4}{5}] {data/ch49-steps.csv};
+    \addplot[s2, mark=square*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=noise, y=small, skip coords between index={4}{5}] {data/ch49-steps.csv};
+    \addplot[c1, only marks, mark=o, mark size=2.6pt, line width=1pt] table[col sep=comma, x=noise, y=big, skip coords between index={0}{4}] {data/ch49-steps.csv};
+    \addplot[c2, only marks, mark=square, mark size=2.6pt, line width=1pt] table[col sep=comma, x=noise, y=small, skip coords between index={0}{4}] {data/ch49-steps.csv};
+    \node[font=\footnotesize, anchor=north east] at (axis cs:.062,-1.6) {ژل $22.6\ \mathrm{mL}$};
+    \node[font=\footnotesize, anchor=north west] at (axis cs:.036,-11) {ژل $2.8\ \mathrm{mL}$};
+    \node[font=\footnotesize, anchor=north west, align=right] at (axis cs:.03,-16.5) {توپر: میانگین وزن‌دار\\توخالی: شبکه عصبی حذف‌گر نوفه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

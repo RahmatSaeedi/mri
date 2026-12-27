@@ -1,0 +1,17 @@
+line width 285.7 /m, area 6.710 mT ms/m; blip 0.1049 mT ms/m
+flat-top sampling of chapter 13: 0.5237 ms, 64 lines 33.5 ms
+flat-top at 45 mT/m: 0.599 ms, 64 lines 38.3 ms
+ramp sampling, up to 45: T 0.3663 ms, peak 36.63 mT/m, ramp 0.1832, flat
+    0.0000; 64 lines 23.45 ms; dt <= 2.862 us, BW 349 kHz
+ramp sampling, up to 30: T 0.3737 ms, peak 30.00 mT/m, ramp 0.1500, flat
+    0.0737; 64 lines 23.92 ms; dt <= 3.495 us, BW 286 kHz
+ramp sampling, up to 20: T 0.4355 ms, peak 20.00 mT/m, ramp 0.1000, flat
+    0.2355; 64 lines 27.87 ms; dt <= 5.243 us, BW 191 kHz
+samples per line 106.9
+shortest blip: T 0.0458 ms, peak 4.58 mT/m, ramp 0.0229, flat 0.0000
+offset 25 Hz: 0.598 px = 2.09 mm (new), 0.84 px (old)
+offset 50 Hz: 1.196 px = 4.19 mm (new), 1.68 px (old)
+offset 434 Hz: 10.386 px = 36.35 mm (new), 14.56 px (old)
+Hz per pixel along y 41.8; signal left 0.595
+rms gradient 20.45 mT/m; noise factor of uneven speed 1.139; noise against 64
+    readouts of 2 ms: 2.31, with the factor 2.63

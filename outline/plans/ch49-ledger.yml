@@ -1,0 +1,8 @@
+- {id: A-2600, chapter: 49, date: "2026-12-24", text: "Gel object: ellipsoid with half axes 20, 15, 18 mm, brightness 0.55 of water, in a bottle of radius 50 mm; bench machine 64 x 64 pixels of 2 mm, 10 slices of 5 mm, noise 0.06 of water per part of a pixel. Simulated."}
+- {id: A-2601, chapter: 49, date: "2026-12-24", text: "Hidden truth of the opening: volume after one year 0.99 of the volume before."}
+- {id: A-2602, chapter: 49, date: "2026-12-24", text: "Noise-reducing step: weighted mean, Gaussian weights with standard deviation 1.3 pixels in the slice."}
+- {id: A-2603, chapter: 49, date: "2026-12-24", text: "Position of the gel between two scans: uniform within 1 mm in the slice and 2.5 mm along the slices."}
+- {id: A-2604, chapter: 49, date: "2026-12-24", text: "Outline by hand simulated: true edge plus smooth random error of about 0.75 pixel standard deviation."}
+- {id: A-2605, chapter: 49, date: "2026-12-24", text: "Outlining network: 49 brightness values, 16 inner numbers, one probability; 60 training scans; 3000 training steps."}
+- {id: A-2606, chapter: 49, date: "2026-12-24", text: "Layers of lesson e: ideal slice edges, 5 mm slices, layers of 1 mm, noise 0.01."}
+- {id: A-2607, chapter: 49, date: "2026-12-24", text: "Studio: times, storage, edge shifts and scatter of the options are assumed for the exercise."}

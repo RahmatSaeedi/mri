@@ -1,0 +1,11 @@
+% Loop with an active trap (PIN diode) and a passive trap (crossed diodes).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw (0,0) to[L, l={$L$}, color=cInk] (0,34mm) -- (6mm,34mm) to[C, l={$C_1$}, color=cInk] (30mm,34mm) -- (44mm,34mm) to[C, l={$C_2$}, color=cInk] (68mm,34mm) -- (80mm,34mm) to[R, l={$R$}, color=cInk] (80mm,0) -- (0,0);
+  \draw (6mm,34mm) -- (6mm,18mm) to[L, l_={$L_1$}, color=cInk] (18mm,18mm) to[D, color=c5] (30mm,18mm) -- (30mm,34mm);
+  \draw (44mm,34mm) -- (44mm,18mm) to[L, l_={$L_2$}, color=cInk] (56mm,18mm) -- (56mm,23mm) to[D, color=c5] (68mm,23mm) -- (68mm,34mm);
+  \draw (56mm,18mm) -- (56mm,14.5mm); \draw (68mm,14.5mm) to[D, color=c5] (56mm,14.5mm); \draw (68mm,14.5mm) -- (68mm,23mm);
+  \node[align=center] at (20mm,7mm) {تله فعال: دیود پین،\\جریان مستقیم از دستگاه}; \node[align=center] at (59mm,5mm) {تله غیرفعال:\\دو دیود وارونه};
+\end{tikzpicture}}
+\end{document}

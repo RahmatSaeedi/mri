@@ -1,0 +1,8 @@
+- {id: ch58-b1, kind: bullet, text: "Define magnet/gradient/RF/console subsystem tests and acceptance criteria.", sections: [sec-ch58-b-budget, sec-ch58-c-groups, sec-ch58-d-magnet, sec-ch58-e-level, sec-ch58-f-rows, sec-ch58-i-answer, sec-ch58-j-table]}
+- {id: ch58-b2, kind: bullet, text: "Write repeatable test procedures.", sections: [sec-ch58-g-wait, sec-ch58-i-answer, sec-ch58-k-sheet]}
+- {id: ch58-x1, kind: audit, text: "Old chapter: from a system demand to limits of subsystems, error budget", sections: [sec-ch58-a-demand, sec-ch58-b-budget]}
+- {id: ch58-x2, kind: audit, text: "Old chapter: magnet tests (field, homogeneity, drift, stray field)", sections: [sec-ch58-d-magnet, sec-ch58-j-table]}
+- {id: ch58-x3, kind: audit, text: "Old chapter: gradient tests (linearity, calibration, eddy currents, slew)", sections: [sec-ch58-c-groups, sec-ch58-i-answer, sec-ch58-j-table]}
+- {id: ch58-x4, kind: audit, text: "Old chapter: RF tests (matching, transmit field, compression, noise figure, isolation)", sections: [sec-ch58-e-level, sec-ch58-j-table]}
+- {id: ch58-x5, kind: audit, text: "Old chapter: console tests (clock, timing, receiver)", sections: [sec-ch58-f-rows, sec-ch58-j-table]}
+- {id: ch58-x6, kind: audit, text: "Old chapter: test sheet, record, decision rule", sections: [sec-ch58-k-sheet]}

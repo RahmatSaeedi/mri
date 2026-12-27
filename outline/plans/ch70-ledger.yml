@@ -1,0 +1,9 @@
+- {id: A-1410, chapter: 70, date: "2026-12-24", text: "Story: the drop to one half, the log of twenty earlier faults and its counts, the ten suspects and the true cause are invented."}
+- {id: A-1411, chapter: 70, date: "2026-12-24", text: "Minutes of all tests are assumed (two files 3 min, software back 30 min); order of the answer checked with 400 random sets of counts and minutes."}
+- {id: A-1412, chapter: 70, date: "2026-12-24", text: "Each of the ten suspects is set so that it alone gives half the ratio; the preamplifier's own noise, 1.3 dB, is constant in the contact and coil cases. Suspect 10 leaves the raw file unchanged."}
+- {id: A-1413, chapter: 70, date: "2026-12-24", text: "Bottle without salt: T1 2.9 s, repetition time 2 s; assumptions of the story."}
+- {id: A-1414, chapter: 70, date: "2026-12-24", text: "Chances 0.9 and 0.05 of a low known signal, 0.5 per answer for an unlisted cause of weight 1; assumed."}
+- {id: A-1415, chapter: 70, date: "2026-12-24", text: "Unplugging and plugging heals the contact with chance 0.8; assumed. In the table of predictions it is taken as certain."}
+- {id: A-1416, chapter: 70, date: "2026-12-24", text: "Dark-picture case: four suspects with weights 4, 2, 1, 1 and their minutes are invented."}
+- {id: A-1417, chapter: 70, date: "2026-12-24", text: "Written limits of the first test: below 0.75 low, 0.75 to 1.3 normal, above 1.3 high; chosen for the story."}
+- {id: A-1418, chapter: 70, date: "2026-12-24", text: "General example of an exchange: weights 7 (module) and 3 (connection); invented."}

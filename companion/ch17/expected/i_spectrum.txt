@@ -1,0 +1,19 @@
+NAA signal over water of the same tissue: 3.85e-04 = 1/2595; NAA-Cr 129 Hz at
+    3 T, 2.15 Hz at 50 mT; Cho-Cr 22 Hz, 1.5 T 11
+128 readings, line 6 Hz: effective reading 3.40 s; NAA SNR in 8 mL 150, in 8
+    mm3 0.15; lactate 1 mmol/kg in 8 mL 10
+quantification: ratio 2.24e-4 at TE 144 -> without decay 8.3; water T2 70: exp
+    0.1278; NAA T2 264: 0.5796
+measured ratio NAA/water at TE 144: 1.748e-03; naive 64.7 mmol/kg; corrected
+    14.26
+at TE 30: ratio 5.281e-04, naive 19.5
+cos(pi J TE), 7 Hz, 144 ms: -0.9997; 4 % per ppm: lactate-NAA 2.8 % of the
+    voxel side
+CEST: 72 mM x 1 H, 110 M water protons, k 30 /s, T1w 1.33 s: k f T1 = 0.0324,
+    share 0.0313
+water of the same tissue as a Lorentz line, no suppression, no decay: tail in
+    1e-4 of the water peak
+width (Hz)   at NAA   NAA peak   at creatine   creatine peak
+    6         0.77     3.85        1.98        1.92
+   10         2.13     3.85        5.49        1.92
+   20         8.53     3.85       21.93        1.92

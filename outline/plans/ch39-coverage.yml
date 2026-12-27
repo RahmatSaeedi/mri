@@ -1,0 +1,9 @@
+- {id: ch39-b1, kind: bullet, text: "Implement deterministic real-time sequencing, DDS, and gating in HDL.", sections: [sec-ch39-b-counter, sec-ch39-c-memory, sec-ch39-d-sequencer, sec-ch39-e-tests, sec-ch39-h-outside, sec-ch39-j-more]}
+- {id: ch39-b2, kind: bullet, text: "Meet timing constraints for gradient/RF/ADC events.", sections: [sec-ch39-f-tick, sec-ch39-g-path, sec-ch39-i-answer]}
+- {id: ch39-x1, kind: audit, text: "Old chapter: sequencer in Verilog and VHDL, event memory", sections: [sec-ch39-c-memory, sec-ch39-d-sequencer]}
+- {id: ch39-x2, kind: audit, text: "Old chapter: gradient player with slope limit", sections: [sec-ch39-e-tests]}
+- {id: ch39-x3, kind: audit, text: "Old chapter: oscillator from a phase accumulator", sections: [sec-ch39-j-more]}
+- {id: ch39-x4, kind: audit, text: "Old chapter: gating, input circuit, debounce", sections: [sec-ch39-h-outside]}
+- {id: ch39-x5, kind: audit, text: "Old chapter: static timing, constraints, setup and hold", sections: [sec-ch39-g-path, sec-ch39-derivations]}
+- {id: ch39-x6, kind: audit, text: "Old chapter: metastability, MTBF, crossing between clocks", sections: [sec-ch39-i-answer, sec-ch39-derivations]}
+- {id: ch39-x7, kind: audit, text: "Old chapter: verification, testbench, state of the art", sections: [sec-ch39-e-tests, sec-ch39-j-more, sec-ch39-tools]}

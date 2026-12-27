@@ -1,0 +1,13 @@
+trays outside: radius 260 mm, 16 trays x 15 pockets = 240 pockets, 36 mm
+    apart, length 504 mm
+6 mm cube on the axis of B0, moment along B0, peak to peak on the sphere
+    (20000 points):
+    260 mm from the centre: 207 ppm
+    143 mm from the centre: 11564 ppm
+    140 mm from the centre: 14371 ppm
+12 mm cube outside: force up to 0.76 N, torque up to 0.015 N m, field of the
+    magnet up to 9.3 mT; equal cube in the next pocket 0.62 N
+stack of three: force up to 2.3 N, equal stack in the next pocket 5.5 N
+    (dipoles)
+mean field of the example magnet 49.980 mT (design), 49.951 mT (example)
+answer of the main cubes to the shims: 0.2 % of the field of the shims

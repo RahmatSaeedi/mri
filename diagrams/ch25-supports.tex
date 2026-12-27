@@ -1,0 +1,27 @@
+% Eight radial straps, and one strap with its intercept.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-34mm,0)}]
+    \draw[cInkB, line width=1.6pt] (0,0) circle (30mm);
+    \fill[c1!20] (0,0) circle (21mm); \draw[c1, line width=1.2pt] (0,0) circle (21mm); \draw[c1, line width=1.2pt, fill=white] (0,0) circle (10mm);
+    \draw[c3, line width=1pt] (0,0) circle (25mm);
+    \foreach \sx in {-1,1} {
+      \draw[c5, line width=2pt] (\sx*10mm,12.5mm) -- (\sx*20mm,22.4mm); 
+      \draw[c5, line width=2pt, opacity=.35] (\sx*10mm,-12.5mm) -- (\sx*20mm,-22.4mm);}
+    \draw[flow, draw=cInk, line width=1.6pt] (0,-3mm) -- (0,-15.5mm); \node[anchor=west] at (0.6mm,-6.5mm) {نیرو};
+    \node[note] at (0,-37mm) {یک سر آهنربا: چهار تسمه شعاعی};
+  \end{scope}
+  \begin{scope}[shift={(8mm,-4mm)}]
+    \draw[c5, line width=5pt] (0,0) -- (60mm,0);
+    \fill[c1!45] (-5mm,-5mm) rectangle (0,5mm); \fill[cInkB] (60mm,-5mm) rectangle (65mm,5mm);
+    \fill[c3] (34mm,-3mm) rectangle (36mm,3mm); \draw[c3, line width=1.6pt] (35mm,3mm) .. controls (35mm,10mm) and (30mm,8mm) .. (30mm,15mm);
+    \draw[c3, line width=2.2pt] (16mm,15mm) -- (48mm,15mm); \node[anchor=south] at (32mm,16mm) {سپر گرمایی};
+    \draw[dimline] (0,-9mm) -- node[below] {$0.35\ \mathrm{m}$} (35mm,-9mm); \draw[dimline] (35mm,-9mm) -- node[below] {$0.25\ \mathrm{m}$} (60mm,-9mm);
+    \node[anchor=south] at (-1mm,6mm) {$4.2\ \mathrm{K}$}; \node[anchor=south] at (62mm,6mm) {$293\ \mathrm{K}$};
+    \node[anchor=south] at (17mm,1.6mm) {$0.09\ \mathrm{W}$}; \node[anchor=south] at (48mm,1.6mm) {$2.2\ \mathrm{W}$};
+    \draw[flow] (58mm,-3.6mm) -- (38mm,-3.6mm); \draw[flow, line width=.4pt] (32mm,-3.6mm) -- (12mm,-3.6mm);
+    \node[note] at (30mm,-24mm) {یک تسمه و اتصال گرمایی میانی آن\\(عددها: جمع ۱۲ تسمه)};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

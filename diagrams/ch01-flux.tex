@@ -1,0 +1,18 @@
+% Flux through a loop at three angles.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t/\lab in {52/0/{$\Phi=BA$}, 0/60/{$\Phi=\tfrac12BA$}, -52/90/{$\Phi=0$}} {
+    \begin{scope}[xshift=\x mm]
+      \foreach \y in {-15,-10,...,15} \draw[-{Stealth[length=2mm]}, c1, line width=0.8pt] (-19mm,\y mm) -- (19mm,\y mm);
+      \draw[cInk, line width=2.4pt, rotate=-\t] (0,-11mm) -- (0,11mm);
+      \draw[-{Stealth[length=2.8mm]}, c4, line width=1.6pt] (0,0) -- (-\t:12mm);
+      \node[anchor=north] at (0,-19mm) {\lab};
+      \node[anchor=south] at (0,17mm) {$\theta=\t^\circ$};
+    \end{scope}
+  }
+  \node[text=cInk, fill=white, inner sep=1pt] at (60mm,-3.6mm) {$\hat{\mathbf n}$};
+  \node[text=cInk, fill=white, inner sep=1pt] at (9.5mm,-7.6mm) {$\hat{\mathbf n}$};
+  \node[text=cInk, fill=white, inner sep=1pt] at (-48.5mm,-7.6mm) {$\hat{\mathbf n}$};
+\end{tikzpicture}}
+\end{document}

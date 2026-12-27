@@ -1,0 +1,18 @@
+R 13.48: x 25.96 ohm, C_m 48.0 pF, L_d 32.4 nH, C_t 6.32 pF; source
+    50.000+0.000j; mesh 462.89-0.00j, over R 34.33 = 30.7 dB; against 50 ohm
+    24.7 dB
+  R_in 1: factor 51.0, 34.2 dB; against 50 ohm 28.1
+  R_in 1.5: factor 34.3, 30.7 dB; against 50 ohm 24.7
+  R_in 3: factor 17.7, 24.9 dB; against 50 ohm 18.9
+  R_in 5: factor 11.0, 20.8 dB; against 50 ohm 14.8
+  R_in 50: factor 2.0, 6.0 dB; against 50 ohm 0.0
+  inductor Q 100: adds 0.260 ohm to 50.26; SNR times 0.9974; mesh factor 29.4
+  inductor Q 200: adds 0.130 ohm to 50.13; SNR times 0.9987; mesh factor 31.7
+18 dB against 50 ohm means R_in + losses = 3.36 ohm
+d 10 cm: |wM| 17.46, current of neighbour 1.295, blocked 0.0377; no blocking:
+    resistance seen 36.1, source 18.7 ohm, noise figure 0.89 dB
+d 11 cm: |wM| 10.34, current of neighbour 0.767, blocked 0.0223; no blocking:
+    resistance seen 21.4, source 31.5 ohm, noise figure 0.58 dB
+wavelength in the salt water at 3 T 23.3 cm, depth of 1/e 7.7 cm
+bench: R 13.83 mohm, x 0.832, C_m 89.9 nF, mesh 0.475 ohm; d 11 cm wM -0.1314,
+    over R -9.50, over mesh 0.277

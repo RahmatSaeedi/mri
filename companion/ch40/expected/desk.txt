@@ -1,0 +1,103 @@
+LEVELS
+power for 20 uT 0.66 W = 28.20 dBm; console gives -8.80 dBm = 114.8 mV peak in
+    50 ohm
+  output resistance 0 ohm: open / 50 ohm directly 1.00, behind 20 dB 1.980;
+    right console with open attenuator: connector 114.8 mV, shown 227.2 mV;
+    halved: 50 ohm 57.4 mV, attenuator in 50 ohm 5.74, in 1 Mohm 11.36 mV;
+    adjusted to read exactly 114.8: amplifier gets 58.0 mV
+  output resistance 13 ohm: open / 50 ohm directly 1.26, behind 20 dB 1.988;
+    right console with open attenuator: connector 115.2 mV, shown 228.2 mV;
+    halved: 50 ohm 57.4 mV, attenuator in 50 ohm 5.74, in 1 Mohm 11.41 mV;
+    adjusted to read exactly 114.8: amplifier gets 57.7 mV
+  output resistance 13j ohm: open / 50 ohm directly 1.03, behind 20 dB 1.983;
+    right console with open attenuator: connector 114.9 mV, shown 227.5 mV;
+    halved: 50 ohm 57.4 mV, attenuator in 50 ohm 5.74, in 1 Mohm 11.38 mV;
+    adjusted to read exactly 114.8: amplifier gets 57.9 mV
+  output resistance 50 ohm: open / 50 ohm directly 2.00, behind 20 dB 2.000;
+    right console with open attenuator: connector 115.9 mV, shown 229.5 mV;
+    halved: 50 ohm 57.4 mV, attenuator in 50 ohm 5.74, in 1 Mohm 11.47 mV;
+    adjusted to read exactly 114.8: amplifier gets 57.4 mV
+  set for 50 ohm, load 100 ohm: factor 1.33 with 50 ohm inside, 1.12 with 13
+    ohm
+  power 0.165 W, field 19.96 -> 9.98 uT, angle 90 -> 45, sin 45 = 0.707
+  dummy load peak 8.12 V -> 4.06 V
+  wrong the other way: field 40 uT, power 2.64 W, angle 180
+  full scale: +10 dBm 1.000 V, -2 dBm 0.251 V, 0 dBm 0.316 V
+  largest echo at the converter -1.4 dBm = 269 mV
+RECEIVER
+  14 bit: noise in band -87.9 dBm, gain 51.4 to 68.4 dB, room 17.0; at 60 dB
+    kept 0.9926, signal over full scale -11.4 dB
+  16 bit: noise in band -113.7 dBm, gain 25.7 to 56.4 dB, room 30.7; at 60 dB
+    kept 1.0000, signal over full scale +0.6 dB
+  16 bit, board 10 dB worse than its chip: 35.7 to 56.4
+  16 bit, board 20 dB worse than its chip: 45.7 to 56.4
+  16 bit at 50 dB: kept 0.9998; 14 bit at 50 dB: 0.9326
+  noise test, 50 dB gain: chain noise at converter -79.7 dBm in 20 kHz
+  without the 50-ohm terminator at the 14-bit input: largest echo 538 mV,
+    highest gain 62.4 dB
+  known generator -20 dBm = 31.6 mV peak in 50 ohm, 63.2 mV at an open input
+GRADIENT
+  outermost line 250 1/m, plateau 0.587 ms at 10 mT/m; current 14.1 A
+  8 bit: step 117.188 mA, 83.203 uT/m, edge phase 0.41822 rad
+  10 bit: step 29.297 mA, 20.801 uT/m, edge phase 0.10456 rad
+  12 bit: step 7.324 mA, 5.200 uT/m, edge phase 0.02614 rad
+  14 bit: step 1.831 mA, 1.300 uT/m, edge phase 0.00653 rad
+  16 bit: step 0.458 mA, 0.325 uT/m, edge phase 0.00163 rad
+  18 bit: step 0.114 mA, 0.081 uT/m, edge phase 0.00041 rad
+  offset 1 mV: 1.5 mA, 1.06 uT/m, in 6 ms 0.035 lines, phase at edge 0.109 rad
+  offset 5 mV: 7.5 mA, 5.33 uT/m, in 6 ms 0.174 lines, phase at edge 0.547 rad
+  -10 V at switch-on: 15 A, 10.65 mT/m, heat 82 W in the coil
+  largest current of a 10 A stage: 7.1 mT/m on the bore axis, 12.2 on the B0
+    axis, 11.6 on the third
+LONG TEST
+  asked 2128874.0000 Hz, 32 bits 2128874.009941, 48 bits 2128874.000000,
+    difference 9.941 mHz
+  largest possible difference 14.55 mHz
+  per row 0.0312 rad, over 63 rows 1.968 rad, over 64 rows 1.999 rad = 0.318
+    turn
+  row amplitude phase: 1: 0.995 0deg; 2: 0.997 -1deg; 3: 0.996 -4deg; 4: 0.998
+    -5deg; 16: 1.000 -26deg; 32: 0.997 -55deg; 48: 1.005 -84deg; 64: 0.997
+    -112deg; 65: 0.995 -114deg; 128: 1.002 133deg
+  slope of the log -0.03123 rad per row; scatter about it 0.0034 rad
+  two averages of whole scans: kept 0.541; every row twice in succession:
+    0.99988
+  shift of the image 0.318 pixel = 0.64 mm
+  asked 2.128 MHz: difference -7.19 mHz, -1.45 rad in a scan
+  asked 2.1285 MHz: difference -3.38 mHz, -0.68 rad in a scan
+  asked 2.129 MHz: difference 0.42 mHz, 0.09 rad in a scan
+  asked 2.13 MHz: difference 8.04 mHz, 1.62 rad in a scan
+  asked 2.0 MHz: difference 7.68 mHz, 1.54 rad in a scan
+  both 32 bits: 0.0
+CLOCKS
+  5 ppm: 10.6 Hz at the bench frequency; 0.07 rad in 1 ms between two boards;
+    one turn in 93.9 ms
+  25 ppm: 53.2 Hz at the bench frequency; 0.33 rad in 1 ms between two boards;
+    one turn in 18.8 ms
+OFFSET LOOP
+  offset 8515.5 Hz, turns per row 4257.75, if the angle is counted from the
+    wrong place in row r: 270 deg per row
+TESTS AGAINST FAULTS
+  level   loop:- long:- scope:X source:X quiet:- after:- slow:- power:-
+  receive loop:X long:X scope:- source:X quiet:- after:- slow:- power:-
+  signs   loop:- long:- scope:X source:X quiet:- after:- slow:- power:-
+  clock   loop:- long:- scope:X source:X quiet:- after:- slow:- power:-
+  beat    loop:- long:X scope:- source:- quiet:- after:- slow:- power:-
+  noise   loop:- long:- scope:- source:- quiet:X after:- slow:- power:-
+  start   loop:- long:- scope:- source:- quiet:- after:- slow:- power:X
+  stop    loop:- long:- scope:- source:- quiet:- after:- slow:- power:X
+  slow    loop:- long:- scope:- source:- quiet:- after:X slow:- power:-
+  axes    loop:- long:- scope:- source:- quiet:- after:- slow:X power:-
+  gscale  loop:- long:- scope:- source:- quiet:- after:- slow:X power:-
+  gtime   loop:- long:- scope:- source:- quiet:- after:- slow:X power:-
+  offset  loop:- long:- scope:- source:- quiet:- after:- slow:X power:-
+  gate    loop:- long:- scope:- source:- quiet:- after:- slow:X power:-
+  limits: first sample after a strong pulse 160 us + one sample 50 us = 210
+    us; gradient step 1.6 us; offset 0.91 mV
+FLATTENED OUTPUT
+  0.2: 0.20; 0.4: 0.40; 0.6: 0.60; 0.7: 0.69; 0.8: 0.76; 0.9: 0.79; 1.0: 0.80
+OVERFLOW
+  0.2: +0.200; 0.4: +0.400; 0.6: +0.600; 0.8: +0.800; 1.0: +1.000; 1.1:
+    -0.900; 1.2: -0.800; 1.4: -0.600
+ATTENUATION
+  5 W = 37.0 dBm = 22.4 V peak; 0.66 W = 8.12 V
+  full output +10 dBm through 20 dB: 0.100 V

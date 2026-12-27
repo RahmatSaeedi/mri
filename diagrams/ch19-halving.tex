@@ -1,0 +1,10 @@
+% Error of the shaped pulse against the step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{loglogaxis}[bookplot, width=88mm, height=58mm, xmin=5, xmax=300, ymin=3e-5, ymax=0.4, xtick={10,30,100}, xticklabels={$10$,$30$,$100$},
+      ytick={1e-4,1e-3,1e-2,1e-1}, yticklabels={$0.0001$,$0.001$,$0.01$,$0.1$}, minor tick num=0, xlabel={گام ($\mathrm{\mu s}$)}, ylabel={بزرگ‌ترین خطای $M_+$}]
+    \addplot[s2, solid, mark=*] table[col sep=comma, x=h, y=e] {data/ch19-halving.csv};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

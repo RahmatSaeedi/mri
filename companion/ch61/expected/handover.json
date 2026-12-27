@@ -1,0 +1,80 @@
+{
+  "length_with_factor": {
+    "value": 159.1,
+    "unit": "mm",
+    "note": "simulated image of 160 mm, calibration factor of the bore gradient in the settings, after four scans",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "length_without_factor": {
+    "value": 155.1,
+    "unit": "mm",
+    "note": "the same data, factor 1 after a new installation of the reconstruction",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "length_accepted_error": {
+    "value": 3.2,
+    "unit": "mm",
+    "note": "demand 4.0 mm less two standard uncertainties of 0.4 mm of one reading",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "bore_gradient_below_design": {
+    "value": 2.5,
+    "unit": "%",
+    "note": "current, so gradient, per command below design before calibration: conversion of the command, not a faulty coil; story of chapter 61",
+    "tag": "assumed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "units_95_95": {
+    "value": [
+      59,
+      93,
+      124,
+      153,
+      181
+    ],
+    "unit": "tests",
+    "note": "independent tests needed for a share of at least 95 % with 95 % confidence, with 0, 1, 2, 3, 4 misses",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_plan": {
+    "value": "reference bottle in every image, bottle weighed",
+    "unit": "",
+    "note": "measuring task of the studio: volume of an orange week by week, decline of 5 %; paper design, no person",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_change_u_needed": {
+    "value": 1.5,
+    "unit": "%",
+    "note": "largest standard uncertainty of the change for which a true decline of 5 % is reported with at least 90 %; demand of the studio",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_uncertainty_alone": {
+    "value": 2.9,
+    "unit": "%",
+    "note": "standard uncertainty of the change of volume between two weeks, machine alone",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  },
+  "studio_uncertainty_bottle": {
+    "value": 1.2,
+    "unit": "%",
+    "note": "the same with a reference bottle in each image",
+    "tag": "computed",
+    "source": "companion/ch61/record.py",
+    "retrieved": "2026-12-24"
+  }
+}

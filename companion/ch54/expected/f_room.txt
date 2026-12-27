@@ -1,0 +1,9 @@
+room 7.0 x 7.0 x 2.9 m, 142 m3: lowest mode 30.3 MHz; modes below 127.7 MHz:
+    88; between 122.7 and 132.7: 18
+box of 1 m: lowest mode 212 MHz
+many echoes: 5 % of places below -12.9 dB, 5 % above +4.8 dB of the mean power
+two half-wave dipoles 2 m apart, free: -16.3 dB
+sender 10 dBm: reference -6.3 dBm, behind 100 dB -106.3 dBm; noise of the
+    analyser in 1 kHz -129 dBm; largest measurable 117 dB with 6 dB distance
+sender 10 dBm: reference -6.3 dBm, behind 100 dB -106.3 dBm; noise of the
+    analyser in 100 kHz -109 dBm; largest measurable 97 dB with 6 dB distance

@@ -1,0 +1,74 @@
+{
+  "head_epi_line_time": {
+    "value": 0.00052,
+    "unit": "s",
+    "note": "224 mm, 64 lines, ramp 0.16 ms, flat 0.20 ms, ramps sampled, normal mode left-right",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_readout_time": {
+    "value": 0.03328,
+    "unit": "s",
+    "note": "64 lines, one excitation",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_peak_gradient": {
+    "value": 0.01864,
+    "unit": "T/m",
+    "note": "readout axis",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_slew": {
+    "value": 116.5,
+    "unit": "T/m/s",
+    "note": "readout axis",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_shortest_readout": {
+    "value": 0.031713,
+    "unit": "s",
+    "note": "nerve limit, normal mode, left-right, effective radius 0.34 m, no raster",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "effective_radius": {
+    "value": 0.34,
+    "unit": "m",
+    "note": "A-300; one older whole-body coil; the maker declares the real value",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_rms_gradient": {
+    "value": 0.014315,
+    "unit": "T/m",
+    "note": "readout axis, during the train",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_nerve_load": {
+    "value": 0.932,
+    "unit": "",
+    "note": "output over the normal-mode limit, readout left-right, effective radius 0.34 m",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_spiral_time": {
+    "value": 0.025772,
+    "unit": "s",
+    "note": "one arm, 224 mm, 3.5 mm, slew 91 T/m/s by the nerve limit at each instant, effective radius 0.34 m",
+    "tag": "computed",
+    "source": "companion/ch15/gradients.py",
+    "retrieved": "2026-12-24"
+  }
+}

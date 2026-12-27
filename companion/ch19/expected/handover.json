@@ -1,0 +1,266 @@
+{
+  "bench_se_te": {
+    "value": 0.01,
+    "unit": "s",
+    "note": "spin echo of the bench machine, bench_se_phase.seq",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_tr": {
+    "value": 0.3,
+    "unit": "s",
+    "note": "the same",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_scan_time": {
+    "value": 24.0,
+    "unit": "s",
+    "note": "64 lines and 16 idle repetitions",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_field_of_view": {
+    "value": 0.128,
+    "unit": "m",
+    "note": "64 x 64, pixel 2 mm, no slice selection",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_dwell": {
+    "value": 2e-05,
+    "unit": "s",
+    "note": "64 samples in 1.28 ms at 9.17 mT/m",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_phase_increment": {
+    "value": 117,
+    "unit": "degree",
+    "note": "phase of excitation, refocusing pulse (+90) and receiver: n(n+1)/2 times this",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_file": {
+    "value": "companion/ch19/expected/bench_se.seq",
+    "unit": "",
+    "note": "Pulseq 1.5.0, constant phase",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_file_phase": {
+    "value": "companion/ch19/expected/bench_se_phase.seq",
+    "unit": "",
+    "note": "Pulseq 1.5.0, phase step 117 degrees: the file to use",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_blocks": {
+    "value": 560,
+    "unit": "",
+    "note": "blocks in each file, 7 for each repetition",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_block_raster": {
+    "value": 1e-05,
+    "unit": "s",
+    "note": "every block is a multiple of it",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_pulse_90": {
+    "value": 0.0003,
+    "unit": "s",
+    "note": "rectangular",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_pulse_180": {
+    "value": 0.0006,
+    "unit": "s",
+    "note": "rectangular, phase of the 90 pulse plus 90 degrees",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_b1": {
+    "value": 19.57,
+    "unit": "uT",
+    "note": "both pulses, 833.3 Hz",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_dead_time": {
+    "value": 0.0001,
+    "unit": "s",
+    "note": "before and after each pulse; chapter 35 finds a longer ringing without damping",
+    "tag": "assumed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_dummies": {
+    "value": 16,
+    "unit": "",
+    "note": "repetitions without recorded data, first in the file",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_first_line": {
+    "value": -250.0,
+    "unit": "1/m",
+    "note": "ky of the first recorded line, then steps of 7.8125 upwards",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_peak_gradient": {
+    "value": 9.17,
+    "unit": "mT/m",
+    "note": "readout",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_peak_slew": {
+    "value": 29.6,
+    "unit": "T/m/s",
+    "note": "largest of all trapezoids",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_signal_white": {
+    "value": 0.4002,
+    "unit": "",
+    "note": "simulated, share of pure water after 90 degrees, field without error",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_signal_grey": {
+    "value": 0.4336,
+    "unit": "",
+    "note": "simulated, share of pure water after 90 degrees, field without error",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_signal_lesion": {
+    "value": 0.3471,
+    "unit": "",
+    "note": "simulated, share of pure water after 90 degrees, field without error",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_signal_csf": {
+    "value": 0.0707,
+    "unit": "",
+    "note": "simulated, share of pure water after 90 degrees, field without error",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_signal_fat": {
+    "value": 0.7191,
+    "unit": "",
+    "note": "simulated, share of pure water after 90 degrees, field without error",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white": {
+    "value": 0.177,
+    "unit": "",
+    "note": "with the phase step of 117 degrees; uniform field, no diffusion",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white_no_phase": {
+    "value": 0.481,
+    "unit": "",
+    "note": "constant phase; uniform field, no diffusion; NOT an acceptance number, not a prediction for the machine: see the keys with _field",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white_half_field": {
+    "value": 0.16,
+    "unit": "",
+    "note": "phase step 117 degrees; random walk with diffusion of water at 20 C, 800 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white_no_phase_half_field": {
+    "value": 0.35,
+    "unit": "",
+    "note": "constant phase; random walk with diffusion of water at 20 C, 800 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white_field": {
+    "value": 0.18,
+    "unit": "",
+    "note": "phase step 117 degrees; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_ratio_csf_white_no_phase_field": {
+    "value": 0.28,
+    "unit": "",
+    "note": "constant phase; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_no_phase_field_signal_csf": {
+    "value": 0.101,
+    "unit": "",
+    "note": "constant phase; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_no_phase_field_signal_white": {
+    "value": 0.363,
+    "unit": "",
+    "note": "constant phase; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_field_signal_csf": {
+    "value": 0.067,
+    "unit": "",
+    "note": "phase step 117; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_se_field_signal_white": {
+    "value": 0.363,
+    "unit": "",
+    "note": "phase step 117; random walk with diffusion of water at 20 C, 1600 ppm over the 20 cm sphere growing with r^2, constant along the tube",
+    "tag": "computed",
+    "source": "companion/ch19/lab.py",
+    "retrieved": "2026-12-24"
+  }
+}

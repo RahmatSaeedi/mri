@@ -1,0 +1,20 @@
+20 same-day pairs, no change of the gel
+step   within-subject s.d. %   repeat limit % (95 % interval)
+old           0.83                   2.29   (1.75 to 3.31)
+new           1.25                   3.46   (2.65 to 5.00)
+
+first pair one year apart, mL
+old step 22.62 -> 22.44, new step 21.56 -> 21.78
+overlap with the outline by hand: 0.937 (first), 0.939 (second)
+volume by hand, mL: 21.68 -> 22.34
+overlap with the true outline: 0.988, 0.981
+
+true change -1.0 %
+steps            first pair   mean of 200   s.d.  beyond the coefficient
+old, then new       -3.71        -3.57     1.14         87 %
+old, old            -0.80        -0.95     1.04          7 %
+new, new            +1.02        -0.99     1.31          2 %
+
+limits from the scatter of these 200 pairs: 2.0 % (old), 2.6 % (new)
+6 scans per date: limit 0.94 %; a change of 1 % exceeds it: 55 %
+11 scans per date: limit 0.69 %; a change of 1 % exceeds it: 81 %

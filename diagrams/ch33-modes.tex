@@ -1,0 +1,18 @@
+% Resonances of the 16-rung body coil, and the rung currents of three modes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=74mm, height=58mm, xmin=0.4, xmax=8.6, ymin=40, ymax=170, xtick={1,...,8}, ytick={50,100,150}, xlabel={شماره مد، $m$}, ylabel={بسامد تشدید ($\mathrm{MHz}$)}]
+    \addplot[only marks, mark=*, mark size=1.8pt, c2] table[col sep=comma,x=m,y=f] {data/ch33-modes.csv};
+    \draw[sLimit] (axis cs:0.4,156.9) -- (axis cs:8.6,156.9); \node[anchor=north east] at (axis cs:8.6,155) {دو مد حلقه‌های انتهایی: $157$};
+    \node[anchor=west] at (axis cs:1.2,128) {$127.7$: مد کار};
+  \end{axis}
+  \foreach \m/\y in {1/38,2/20,3/2} {
+    \begin{scope}[shift={(84mm,\y mm)}]
+      \draw[cRule] (0,0) -- (48mm,0);
+      \foreach \k in {0,...,15} \draw[c2, line width=1.8pt] ({3*\k*1mm+1.5mm},0) -- ({3*\k*1mm+1.5mm},{6.5mm*cos(360*\m*\k/16)});
+      \node[anchor=west] at (50mm,0) {$m=\m$};
+    \end{scope}}
+  \node at (108mm,-10mm) {جریان میله‌های ۱ تا ۱۶};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+- {id: A-440, chapter: 22, date: "2026-12-24", text: "Space for the windings of the clinical magnet: inner radius 0.50 m, outer radius 0.95 m, length 1.60 m (warm bore 0.90 m, cryostat 1.80 m long, from the ranges of Parizh 2017). Chosen for teaching."}
+- {id: A-441, chapter: 22, date: "2026-12-24", text: "Insulated conductor 3.00 mm x 1.75 mm, insulation 0.05 mm on each side, copper to NbTi 8:1. Chosen for teaching."}
+- {id: A-442, chapter: 22, date: "2026-12-24", text: "Jc(5 T, 4.2 K) = 3000 A/mm2 for NbTi with the LHC set of Bottura's fit. Assumed strand value."}
+- {id: A-443, chapter: 22, date: "2026-12-24", text: "Cold mass = conductor mass times 1.5 (formers, bands, helium vessel). Rough assumption. Densities: copper 8960, NbTi 6100 kg/m3."}
+- {id: A-444, chapter: 22, date: "2026-12-24", text: "Limits of the design: 10 ppm peak-to-peak on 45 cm; 0.5 mT within 3 m x 5 m (Parizh 2017, Table 1, typical values)."}
+- {id: A-445, chapter: 22, date: "2026-12-24", text: "Random errors of position and radius: normal, standard deviation 0.05, 0.2 and 0.5 mm, independent for eight windings. Chosen for teaching."}
+- {id: A-446, chapter: 22, date: "2026-12-24", text: "Limits for accepting the design: current at most 70 % on the load line (Parizh 2017 names about 70 % of the critical current), mean hoop stress on the metal at most 100 MPa (Parizh 2017: typical 50 to 100 MPa; yield strength of a conductor above 100 MPa). Temperature margin at least 1 K and charging within 2 h are chosen for teaching."}

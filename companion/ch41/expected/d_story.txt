@@ -1,0 +1,39 @@
+OldControl
+   calibration started
+   stopped
+   calibration finished, number 6000
+   scan started, number 6000
+   scan finished
+   number of the scan: 6000
+CheckTop
+   calibration started
+   stopped
+   calibration finished, number 6000
+   calibration started
+   calibration finished, number 22000
+   scan started, number 22000
+   scan finished
+   number of the scan: 22000
+FirstStates
+   new object, ignored
+   start, calibrating
+   stop, stopping
+   outputs off, idle
+   start, calibrating
+   series good, ready
+   start, running
+   table ended, ready
+   number of the scan: 22000.0
+Control
+   new object, ignored
+   start, calibrating
+   stop, stopping
+   answer of run, 1, thrown away
+   outputs off, idle
+   start, calibrating
+   series good, ready
+   start, running
+   table ended, ready
+   number of the scan: 22000.0
+table of states: 6 states x 10 events = 60 cells; 15 arrows, the interlock in
+    6, 39 without a change

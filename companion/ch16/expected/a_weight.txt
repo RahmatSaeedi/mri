@@ -1,0 +1,15 @@
+SE 800/23: white 0.304  grey 0.281  CSF 0.163  fat 0.559  lesion 0.305;
+    lesion/white 1.001
+SE 400/15: white 0.208  grey 0.174  CSF 0.085  fat 0.460  lesion 0.186;
+    lesion/white 0.893
+SE 4000/100: white 0.166  grey 0.256  CSF 0.567  fat 0.207  lesion 0.339;
+    lesion/white 2.038
+SE 4000/15: white 0.560  grey 0.659  CSF 0.600  fat 0.722  lesion 0.690;
+    lesion/white 1.232
+one line per TR, 1 x 1 x 5 mm, 4 ms: WG 7.1 sd 8 %; LW 0.1 sd 0 %; LC 43.4 sd
+    46 %; LF 78.2 sd 45 %     separated: LC LF
+no contrast lesion/white: TE 0 TR 1854, TE 20 TR 903, TE 24 TR 755, TE 30 TR
+    549, TE 40 TR 242
+factors recovery, decay, water: white 0.604 0.720 0.70; lesion 0.450 0.826
+    0.82
+only one time changed: 400/23 0.94, 800/60 1.24, 800/100 1.56

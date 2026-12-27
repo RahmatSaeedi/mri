@@ -1,0 +1,16 @@
+% Where the electric field is largest: elliptic body, transverse gradient coil.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=52mm, xmin=0, xmax=80, ymin=0, ymax=10, xtick={0,20,40,60,80}, ytick={0,2,4,6,8,10}, xlabel={فاصله از مرکز در راستای تونل ($\mathrm{cm}$)}, ylabel={بیشینه میدان الکتریکی ($\mathrm{V/m}$)}]
+    \addplot[draw=none, fill=cGridline, forget plot] coordinates {(0,0) (20,0) (20,10) (0,10)} \closedcycle;
+    \addplot[s3, solid] table[col sep=comma, x=z, y=y] {data/ch29-skin.csv};
+    \addplot[s1] table[col sep=comma, x=z, y=x] {data/ch29-skin.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=zc] {data/ch29-skin.csv};
+    \node[anchor=south west] at (axis cs:37,8.6) {سیم‌پیچ $y$};
+    \node[anchor=south west] at (axis cs:29,5.2) {سیم‌پیچ $x$};
+    \node[anchor=north] at (axis cs:33,3.7) {سیم‌پیچ $z$};
+    \node[note, anchor=north] at (axis cs:10,9.8) {ناحیه خطی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Warm coil close to the sample, cold coil behind an insulating wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c3!25] (0,0) circle (12mm); \draw[c3, line width=0.8pt] (0,0) circle (12mm);
+  \node at (0,0) {نمونه};
+  \draw[c2, line width=2pt] (0,0) circle (15mm);
+  \node[anchor=north, align=center] at (0,-27mm) {سیم‌پیچ گرم\\$293\ \mathrm{K}$};
+  \begin{scope}[xshift=72mm]
+  \fill[c3!25] (0,0) circle (12mm); \draw[c3, line width=0.8pt] (0,0) circle (12mm);
+  \node at (0,0) {نمونه};
+  \fill[cFill] (0,0) circle (24mm); \fill[white] (0,0) circle (15mm); \fill[c3!25] (0,0) circle (12mm); \draw[c3, line width=0.8pt] (0,0) circle (12mm); \node at (0,0) {نمونه};
+  \draw[cInkB] (0,0) circle (24mm) (0,0) circle (15mm);
+  \draw[c1, line width=2pt] (0,0) circle (21.5mm);
+  \draw[dimline] (15mm,0) -- (21mm,0); \draw[cInkB, line width=0.4pt] (18mm,0) -- (31mm,9mm); \node[anchor=west] at (31mm,9mm) {ضخامت عایق، $d$};
+  \node[anchor=north, align=center] at (0,-27mm) {سیم‌پیچ سرد\\$77\ \mathrm{K}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

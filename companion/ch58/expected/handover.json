@@ -1,0 +1,50 @@
+{
+  "demand_length": {
+    "value": 4.0,
+    "unit": "mm",
+    "note": "largest error of the distance of two tubes 160 mm apart along the bore, bench; own demand of the group, one voxel",
+    "tag": "assumed",
+    "source": "chapter 58",
+    "retrieved": "2026-12-24"
+  },
+  "limit_magnet_pair": {
+    "value": 15.0,
+    "unit": "uT",
+    "note": "largest field difference between -80 and +80 mm on the bore axis, 300 ppm, readout 10 mT/m",
+    "tag": "assumed",
+    "source": "error budget of chapter 58",
+    "retrieved": "2026-12-24"
+  },
+  "limit_gradient_change": {
+    "value": 1.0,
+    "unit": "%",
+    "note": "largest change of the bore gradient after its calibration, warm or cold",
+    "tag": "assumed",
+    "source": "error budget of chapter 58",
+    "retrieved": "2026-12-24"
+  },
+  "acceptance_gradient_change": {
+    "value": 0.6,
+    "unit": "%",
+    "note": "limit 1 % less two standard uncertainties of 0.2 %, outside resistor, after 40 min of the sequence",
+    "tag": "computed",
+    "source": "companion/ch58/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "fault_warm_gradient_error": {
+    "value": -3.38,
+    "unit": "%",
+    "note": "simulated current-sense resistor of 1400 ppm/K, after four scans",
+    "tag": "computed",
+    "source": "companion/ch58/machine.py",
+    "retrieved": "2026-12-24"
+  },
+  "fault_warm_length": {
+    "value": 154.1,
+    "unit": "mm",
+    "note": "simulated image, true distance 160 mm",
+    "tag": "computed",
+    "source": "companion/ch58/machine.py",
+    "retrieved": "2026-12-24"
+  }
+}

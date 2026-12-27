@@ -1,0 +1,17 @@
+% Currents of the four pairs when they are split with 1 ohm and no heaters.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=62mm, xmin=0, xmax=60, ymin=0, ymax=680, xtick={0,20,40,60}, ytick={0,200,400,600},
+      xlabel={زمان ($\mathrm{s}$)}, ylabel={جریان ($\mathrm{A}$)}]
+    \addplot[s1, color=c5, line width=1.5pt] table[col sep=comma, x=t, y=i3] {data/ch24-split.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=i1] {data/ch24-split.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=i2] {data/ch24-split.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=i4] {data/ch24-split.csv};
+    \node[anchor=west] at (axis cs:2,60) {انتهایی (عادی)};
+    \node[anchor=west] at (axis cs:14,610) {دوم};
+    \node[anchor=west] at (axis cs:3,545) {وسطی};
+    \node[anchor=west] at (axis cs:20,235) {پوششی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

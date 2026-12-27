@@ -1,0 +1,82 @@
+{
+  "orange_spokes": {
+    "value": 24,
+    "unit": "",
+    "note": "spokes of the story file, 127 samples each; full recording 101",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_spot_depth": {
+    "value": 0.13,
+    "unit": "",
+    "note": "spot of 5 mm, signal 0.13 below the pulp (pulp 1)",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_beta": {
+    "value": 0.0019,
+    "unit": "",
+    "note": "weight of the total variation at which the misfit equals the noise; A scaled to largest singular value 1",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_error_stopped": {
+    "value": 11.1,
+    "unit": "%",
+    "note": "story file, conjugate gradients stopped at the noise, against all 64 lines without noise",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_error_tv": {
+    "value": 10.1,
+    "unit": "%",
+    "note": "story file, total variation, same reference",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_best_round": {
+    "value": 6,
+    "unit": "",
+    "note": "round of conjugate gradients with the smallest error, story file",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_limit": {
+    "value": 0.067,
+    "unit": "",
+    "note": "95 of 100 pictures of a spotless orange show no place deeper than this, stopped conjugate gradients, 400 files",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_seen": {
+    "value": 0.077,
+    "unit": "",
+    "note": "depth of the spot in the stopped picture of the story file",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_returned_stopped": {
+    "value": 0.52,
+    "unit": "",
+    "note": "share of the depth 0.13 that returns, stopped conjugate gradients, mean of ten places",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  },
+  "orange_returned_tv": {
+    "value": 0.31,
+    "unit": "",
+    "note": "the same with total variation at the noise weight; a later method should be compared with this and with the detection rate",
+    "tag": "computed",
+    "source": "companion/ch46/iterate.py",
+    "retrieved": "2026-12-24"
+  }
+}

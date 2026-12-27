@@ -1,0 +1,62 @@
+strip 35 MN/m2 (vertical); worst repeat time between 80 and 250 ms; per um of
+    support
+one oscillator, 4-30 Hz: largest 9.18
+one oscillator, 30-50 Hz: largest 1.65
+one oscillator, above 50 Hz: largest 0.60
+ 15 kg | supports: f  18.64 Hz, sag 0.860 mm, difference 2.89 um/um, sound
+    path 0.8774 | strip: f 196.89 Hz, sag 0.007 mm, difference 0.01 um/um,
+    sound path 0.0616
+ 30 kg | supports: f  15.89 Hz, sag 1.191 mm, difference 1.19 um/um, sound
+    path 0.7418 | strip: f 160.63 Hz, sag 0.011 mm, difference 0.02 um/um,
+    sound path 0.0572
+ 75 kg | supports: f  12.77 Hz, sag 1.892 mm, difference 7.08 um/um, sound
+    path 0.4450 | strip: f 118.37 Hz, sag 0.019 mm, difference 0.02 um/um,
+    sound path 0.0694
+135 kg | supports: f   9.92 Hz, sag 3.120 mm, difference 11.27 um/um, sound
+    path 0.3463 | strip: f  90.28 Hz, sag 0.033 mm, difference 0.05 um/um,
+    sound path 0.0734
+250 kg | supports: f   7.48 Hz, sag 5.475 mm, difference 9.40 um/um, sound
+    path 0.0258 | strip: f  67.26 Hz, sag 0.060 mm, difference 0.11 um/um,
+    sound path 0.0336
+75 kg on supports, repeat times twice as long, worst: 3.52
+largest over persons of 15 to 250 kg in steps of 10: supports 11.36, strip
+    0.11, ratio 103
+allowed motion of the support, one excitation, limit at the board's own
+    frequency: supports 15 kg 14.7, 30 kg 42.0, 75 kg 8.8, 135 kg 7.1, 250 kg
+    11.3 um
+the same on strips, computed board: 15 kg 533, 30 kg 322, 75 kg 359, 135 kg
+    161, 250 kg 107 um
+careful value, one oscillator anywhere above 45 Hz: difference 0.60 per um,
+    allowed motion 18 um; ratio to the first board 2.5
+several excitations without correction (0.47 um): first board 0.041 um, strips
+    0.78 (careful) and 4.2 um (computed)
+head on a pad that sinks 3 mm: 9.1 Hz, damping 0.04: difference 8.9 per um,
+    allowed motion of the board 10 um
+head on a pad that sinks 3 mm: 9.1 Hz, damping 0.20: difference 1.6 per um,
+    allowed motion of the board 56 um
+head on a pad that sinks 3 mm: 9.1 Hz, damping 0.30: difference 1.0 per um,
+    allowed motion of the board 87 um
+75 kg: stiffness times 15 to reach 50 Hz with the same mass
+250 kg: stiffness times 45 to reach 50 Hz with the same mass
+75 kg, damping 0.020: supports 8.41, strip 0.03
+75 kg, damping 0.036: supports 7.08, strip 0.02
+75 kg, damping 0.100: supports 3.25, strip 0.01
+75 kg, damping 0.200: supports 1.57, strip 0.00
+strip    12 MN/m2: f 120 70 40 Hz; difference 0.10 0.07 0.16; sound path 0.020
+    0.024 0.012 (15, 75, 250 kg)
+strip    25 MN/m2: f 168 100 57 Hz; difference 0.03 0.01 0.06; sound path
+    0.042 0.049 0.022 (15, 75, 250 kg)
+strip    35 MN/m2: f 197 118 67 Hz; difference 0.01 0.02 0.11; sound path
+    0.062 0.069 0.034 (15, 75, 250 kg)
+strip    50 MN/m2: f 233 141 80 Hz; difference 0.02 0.01 0.02; sound path
+    0.087 0.090 0.066 (15, 75, 250 kg)
+strip   100 MN/m2: f 322 197 111 Hz; difference 0.01 0.01 0.02; sound path
+    0.394 0.276 0.133 (15, 75, 250 kg)
+strip   400 MN/m2: f 622 378 214 Hz; difference 0.00 0.00 0.01; sound path
+    5.594 1.804 0.406 (15, 75, 250 kg)
+closed board, 75 kg: 5.14
+carbon skins, 75 kg: f 21.2, 5.78
+75 kg on supports, repeat 143 ms: 0.50; twice 286 ms: 0.33
+heaviest metre: 1788 N/m, squeeze of the strips 51 um
+liner radius 350 mm, wall 8 mm as a beam between its ends: EI 20.0 MN m2, with
+    250 kg uniform and own 33 kg/m: 166 Hz

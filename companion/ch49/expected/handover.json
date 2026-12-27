@@ -1,0 +1,98 @@
+{
+  "gel_volume_first": {
+    "value": 22.62,
+    "unit": "mL",
+    "note": "simulated gel, first date, old processing",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "gel_volume_second": {
+    "value": 21.78,
+    "unit": "mL",
+    "note": "one year later, processing with smoothing",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "gel_change_mixed": {
+    "value": -3.7,
+    "unit": "%",
+    "note": "old processing, then new",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "gel_change_old": {
+    "value": -0.8,
+    "unit": "%",
+    "note": "old processing at both dates",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "gel_change_new": {
+    "value": 1.0,
+    "unit": "%",
+    "note": "new processing at both dates",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "gel_change_true": {
+    "value": -1.0,
+    "unit": "%",
+    "note": "built into the simulation",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "repeatability_old": {
+    "value": 2.3,
+    "unit": "%",
+    "note": "repeat limit, 20 same-day pairs; 95 % interval 1.8 to 3.3",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "repeatability_new": {
+    "value": 3.5,
+    "unit": "%",
+    "note": "the same with the new processing",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "smoothing_error_gel": {
+    "value": -3.2,
+    "unit": "%",
+    "note": "mean volume error, gel of 22.6 mL",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "smoothing_error_small": {
+    "value": -19.0,
+    "unit": "%",
+    "note": "mean volume error, gel of 2.8 mL",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "darker_error": {
+    "value": 16.9,
+    "unit": "%",
+    "note": "volume error, pictures 10 % darker than in training",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  },
+  "darker_overlap": {
+    "value": 0.92,
+    "unit": "",
+    "note": "overlap for the same pictures",
+    "tag": "computed",
+    "source": "companion/ch49/outline.py",
+    "retrieved": "2026-12-24"
+  }
+}

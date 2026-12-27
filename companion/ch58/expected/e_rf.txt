@@ -1,0 +1,10 @@
+180 degrees in 600 us: 19.6 uT; 8.12 V peak in 50 ohm for 0.66 W; 1 mW is
+    0.316 V
+uncertainty of the ratio 0.71 %, acceptance 3.6 %
+  good: gain at 1 mW 1.0000, at half level 1.0000, ratio 0.997; pulse of 180
+    becomes 179 degrees, Mz -1.000
+  supply too low: gain at 1 mW 1.0000, at half level 0.9979, ratio 0.907;
+    pulse of 180 becomes 163 degrees, Mz -0.958
+gain 5 % low at half level as well: ratio 0.955
+1 dB of cable: 0.83 W, 9.1 V at the amplifier; ceiling 16 V is 2.6 W
+5 % short: 171 degrees, Mz -0.988

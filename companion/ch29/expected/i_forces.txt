@@ -1,0 +1,9 @@
+force on 1 m of a wire that runs round the tube, 1200 A in 3 T: 3600 N
+x: sideways force on the band from the middle to the centre of the eyes: inner
+    87.5 kN, outer 67.3 kN; moment of one half -10255 and 8747 A m2, sum
+    -1508: torque -4524 N m on each half, opposite
+y: sideways force on the band from the middle to the centre of the eyes: inner
+    90.0 kN, outer 69.5 kN; moment of one half -10414 and 8896 A m2, sum
+    -1518: torque -4553 N m on each half, opposite
+one-sided head coil, two saddles 120 degrees, radius 0.19, length 0.20 m,
+    10000 A-turns: 1316 A m2, torque 3949 N m = 7898 N at 0.5 m

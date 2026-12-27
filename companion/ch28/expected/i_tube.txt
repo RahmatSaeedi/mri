@@ -1,0 +1,10 @@
+wall mm   ring model   elements 8, 1 through the wall   (1 ms after the ramp)
+aluminium 5 mm: ring 0.4997, elements 0.4980, finer 0.4976
+steel 3 mm: ring 0.9148, elements 0.9136, finer 0.9143
+  2.5   0.5252   0.5254   0.5246   crossing time 0.020 ms
+  5.0   0.4997   0.4979   0.4962   crossing time 0.080 ms
+ 10.0   0.4950   0.4889   0.4829   crossing time 0.318 ms
+ 15.0   0.5008   0.4884   0.4768   crossing time 0.716 ms
+ 20.0   0.5092   0.4882   0.4728   crossing time 1.273 ms
+ 30.0   0.5281   0.4878   0.4681   crossing time 2.865 ms
+ 40.0   0.5474   0.4871   0.4655   crossing time 5.093 ms

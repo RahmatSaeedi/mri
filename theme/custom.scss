@@ -21,7 +21,9 @@ div.sourceCode, pre.text, pre code {
   direction: ltr;
   text-align: left;
   unicode-bidi: isolate;
-  font-family: "JetBrains Mono", "Cascadia Code", "Consolas", monospace;
+  // Vazirmatn before the generic fallback: Persian inside code (comments,
+  // strings) would otherwise fall to Courier New, whose Arabic looks broken.
+  font-family: "JetBrains Mono", "Cascadia Code", "Consolas", "Vazirmatn", monospace;
 }
 
 .math, mjx-container, .katex, .katex-display {
@@ -30,10 +32,22 @@ div.sourceCode, pre.text, pre code {
 }
 
 // Long display equations scroll horizontally instead of overflowing the page.
+// MathJax 4 gives numbered equations a min-width, so max-width alone is not enough.
+span.math.display { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
+  min-width: 0 !important;
   max-width: 100%;
+}
+
+// Phones: a wide table scrolls by itself, long titles and addresses wrap.
+@media (max-width: 767.98px) {
+  main table {
+    display: block; width: fit-content; max-width: 100%;
+    margin-left: auto; margin-right: auto; overflow-x: auto;
+  }
+  main p, main li, .csl-entry { overflow-wrap: anywhere; }
 }
 
 // Wrap long code lines so they never overflow the column (RTL page + LTR code).
@@ -61,3 +75,6 @@ figure, .figure, figcaption { text-align: center; }
 
 // Tables read right-to-left by default.
 table { direction: rtl; }
+
+/* The source list is English: left to right, with the hanging indent on the left. */
+.csl-entry { direction: ltr; text-align: left; overflow-wrap: anywhere; }

@@ -1,0 +1,17 @@
+% Field on the surface of the imaging sphere: with and without plate, and the difference.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=72mm, height=66mm, xmin=0, xmax=180, xtick={0,90,180}, ymin=-600, ymax=600, xlabel={زاویه از محور (درجه)}, ylabel={انحراف میدان ($\mathrm{ppm}$)}, title={با ورق و بدون آن}]
+    \addplot[s1] table[col sep=comma, x=a, y=bare] {data/ch28-sphere.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=plate] {data/ch28-sphere.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(82mm,0)}, anchor=south west, width=72mm, height=66mm, xmin=0, xmax=180, xtick={0,90,180}, ymin=-2, ymax=2, xlabel={زاویه از محور (درجه)}, ylabel={}, title={تفاوت دو میدان ($\mathrm{ppm}$)}]
+    \addplot[s4] table[col sep=comma, x=a, y=mirror] {data/ch28-sphere.csv};
+    \addplot[s1] table[col sep=comma, x=a, y=full] {data/ch28-sphere.csv};
+    \addplot[s2] table[col sep=comma, x=a, y=charges] {data/ch28-sphere.csv};
+    \node[font=\footnotesize, anchor=south west, align=center] at (axis cs:48,0.85) {مدل کامل\\و راه دوم};
+    \node[font=\footnotesize, anchor=south] at (axis cs:148,0.22) {مدل نیمه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

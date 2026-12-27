@@ -1,0 +1,15 @@
+40 pictures of the story file: misfit 1.04 to 1.10, error 10.0 to 11.9 %,
+    their mean 9.2 %
+segment of the story: depth -0.009 +- 0.018, pip drawn in 0 of 40; all
+    segments 0 0 0 0 0 0 0 0 0 0
+inside the orange: spread 0.050, true error of the mean 0.078; pixels whose
+    true value is outside all 40 pictures 16 % (perfect samples: 5 %)
+share of the spread in the missing part 85 %
+12 oranges, 120 segments: pip in 0 to 20 % of 16 pictures: 118 segments, 52
+    with a pip in the orange
+12 oranges, 120 segments: pip in 20 to 50 % of 16 pictures: 2 segments, 2 with
+    a pip in the orange
+12 oranges, 120 segments: pip in 50 to 80 % of 16 pictures: 0 segments, 0 with
+    a pip in the orange
+12 oranges, 120 segments: pip in 80 to 100 % of 16 pictures: 0 segments, 0
+    with a pip in the orange

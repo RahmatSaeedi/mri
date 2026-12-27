@@ -1,0 +1,6 @@
+echo at 100 ms: 0.9672 (isochromats), 0.9672 (formula); voltage 0.5589 uV
+5 ms before the echo: 0.4961; formula 0.4964
+without 180 deg: 0.87 pV
+second 90 deg instead: 0.0189 uV; ratio 29.5
+refocusing by 150 deg only: 0.9023; sin^2(75 deg) x decay 0.9024
+white matter 3 T, 80 ms: spin echo 0.319; without 180 0.176

@@ -1,0 +1,26 @@
+% One phase shifter, two directions: transmission turns with the spins, reception cancels.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % transmission
+  \node[anchor=south] at (62mm,16mm) {\textbf{فرستادن}};
+  \node[blk, minimum width=22mm] (t) at (0,0) {فرستنده};
+  \node[blk, minimum width=22mm] (p) at (36mm,-9mm) {تغییر فاز\\$+90^\circ$};
+  \node[blkC, minimum width=27mm] (x) at (76mm,9mm) {جریان حلقه $x$\\$0^\circ$};
+  \node[blkC, minimum width=27mm] (y) at (76mm,-9mm) {جریان حلقه $y$\\$90^\circ$};
+  \node[blkD, minimum width=34mm] (f) at (120mm,0) {میدان ساعت‌گرد\\{\footnotesize با اسپین‌ها می‌چرخد}};
+  \draw[flow] (t.north) |- (x.west); \draw[flow] (t.south) |- (p.west); \draw[flow] (p) -- (y);
+  \draw[flow] (x.east) -| (f.north); \draw[flow] (y.east) -| (f.south);
+  % reception
+  \begin{scope}[yshift=-39mm]
+  \node[anchor=south] at (62mm,16mm) {\textbf{دریافت با همان مدار}};
+  \node[blkD, minimum width=22mm] (t) at (120mm,0) {مغناطش\\ساعت‌گرد};
+  \node[blkC, minimum width=27mm] (x) at (76mm,9mm) {ولتاژ حلقه $x$\\$0^\circ$};
+  \node[blkC, minimum width=27mm] (y) at (76mm,-9mm) {ولتاژ حلقه $y$\\$90^\circ$};
+  \node[blk, minimum width=22mm] (p) at (36mm,-9mm) {تغییر فاز\\$+90^\circ$};
+  \node[blk, minimum width=22mm] (s) at (0,0) {جمع: صفر};
+  \draw[flow] (t.north) |- (x.east); \draw[flow] (t.south) |- (y.east); \draw[flow] (y) -- (p);
+  \draw[flow] (x.west) -| (s.north) node[pos=0.25, above] {$0^\circ$}; \draw[flow] (p.west) -| (s.south) node[pos=0.25, below] {$180^\circ$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

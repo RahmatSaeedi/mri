@@ -1,0 +1,14 @@
+% 2000 readings of the same quantity and the density.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=62mm, xmin=62, xmax=138, ymin=0, ymax=0.049, xtick={70,80,90,100,110,120,130}, ytick={0,0.02,0.04}, yticklabels={$0$,$0.02$,$0.04$}, xlabel={خوانش (واحد گیرنده)}, ylabel={سهم خوانش‌ها بر واحد}]
+    \addplot[ybar, bar width=5, bar shift=0pt, fill=c4!22, draw=c4!60] table[col sep=comma, x=x, y=n] {data/ch06-histogram.csv};
+    \addplot[s2, solid] table[col sep=comma, x=x, y=p] {data/ch06-density.csv};
+    \draw[cInkB, densely dashed] (axis cs:100,0) -- (axis cs:100,0.0435);
+    \draw[dimline] (axis cs:90,0.0242) -- (axis cs:110,0.0242);
+    \node[fill=white, inner sep=1.5pt, anchor=south] at (axis cs:100,0.0252) {$2\sigma$};
+    \node[anchor=south] at (axis cs:100,0.0435) {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

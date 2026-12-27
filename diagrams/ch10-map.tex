@@ -1,0 +1,13 @@
+% Chapter map: heat to remove, price of the coolant, leak, litres.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=43mm, minimum height=24mm] (a) at (50mm,0) {گرمای فلز چقدر است؟\\{\footnotesize\color{cInkB}قانون اول، عامل بولتزمان،}\\{\footnotesize\color{cInkB}ظرفیت گرمایی}};
+  \node[blkB, minimum width=43mm, minimum height=24mm] (b) at (0,0) {هر لیتر چقدر گرما می‌گیرد؟\\{\footnotesize\color{cInkB}تبخیر و گرم شدن گاز،}\\{\footnotesize\color{cInkB}قانون دوم}};
+  \node[blkC, minimum width=43mm, minimum height=24mm] (c) at (-50mm,0) {چقدر گرما نشت می‌کند؟\\{\footnotesize\color{cInkB}رسانش،}\\{\footnotesize\color{cInkB}تابش و گاز باقی‌مانده}};
+  \node[blkD, minimum width=66mm, minimum height=13mm] (d) at (0,-29mm) {سفارش هلیوم: چند لیتر؟};
+  \draw[flow] (a.south) |- (d.east);
+  \draw[flow] (b.south) -- (d.north);
+  \draw[flow] (c.south) |- (d.west);
+\end{tikzpicture}}
+\end{document}

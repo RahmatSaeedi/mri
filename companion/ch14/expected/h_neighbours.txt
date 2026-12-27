@@ -1,0 +1,23 @@
+fat 434 Hz: 0.87 mm at 2.5 kHz, 2.17 mm at 1 kHz; bench fat 7.2 Hz = 0.017 mm
+bench drift 2555 Hz per degree = 6.00 mm
+  0.0 degree: plug tube / full tube 0.0001
+  0.1 degree: plug tube / full tube 0.0007
+  0.2 degree: plug tube / full tube 0.0007
+  0.3 degree: plug tube / full tube 0.0036
+  0.4 degree: plug tube / full tube 0.0366
+  0.5 degree: plug tube / full tube 0.1168
+  1.0 degree: plug tube / full tube 0.6912
+TR 0.5 s, gap 0%: in order 0.874, every second slice first 0.878
+TR 0.5 s, gap 10%: in order 0.934, every second slice first 0.936
+TR 0.5 s, gap 20%: in order 0.975, every second slice first 0.976
+TR 3.0 s, gap 0%: in order 0.968, every second slice first 0.985
+TR 3.0 s, gap 10%: in order 0.987, every second slice first 0.994
+TR 3.0 s, gap 20%: in order 0.996, every second slice first 0.998
+TR 3 s, no gap, all excitations in 1.5 s and a pause: first group 0.994,
+    second group 0.963
+2 slices at once: peak 2.00 with equal phases, best of 4000 random phase sets
+    1.97
+3 slices at once: peak 3.00 with equal phases, best of 4000 random phase sets
+    2.22
+4 slices at once: peak 4.00 with equal phases, best of 4000 random phase sets
+    2.47

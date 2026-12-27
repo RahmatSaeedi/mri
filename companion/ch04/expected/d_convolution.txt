@@ -1,0 +1,6 @@
+0 4 0 0 2 0 with 1/4 1/2 1/4: [1.  2.  1.  0.5 1.  0.5]
+mean over 2 ms: factor at 100, 250, 500 Hz: 0.935, 0.637, 0.000
+trapezoid 1.2 ms * 0.2 ms: S(0) = 1.2 ms; at 2 kHz 0.1146 ms, square alone
+    0.1514
+direct: 0.1146 ms
+at 5 kHz: -0.0000; at 4.6: -0.00594, square alone -0.0691

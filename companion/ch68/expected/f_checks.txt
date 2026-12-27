@@ -1,0 +1,29 @@
+sign 42 days, need 3 days, every   7 days: seen in time 100.0 %
+sign 42 days, need 3 days, every  14 days: seen in time 100.0 %
+sign 42 days, need 3 days, every  28 days: seen in time 100.0 %
+sign 42 days, need 3 days, every  39 days: seen in time 100.0 %
+sign 42 days, need 3 days, every  56 days: seen in time  69.6 %
+sign 42 days, need 3 days, every  84 days: seen in time  46.4 %
+sign 42 days, need 3 days, every 182 days: seen in time  21.4 %
+sign 42 days, need 3 days, every 365 days: seen in time  10.7 %
+every  13 days, warning times of mean 42: even 0 to 84  89 %, exponential  80
+    %
+every  28 days, warning times of mean 42: even 0 to 84  80 %, exponential  68
+    %
+every  39 days, warning times of mean 42: even 0 to 84  73 %, exponential  61
+    %
+every  56 days, warning times of mean 42: even 0 to 84  63 %, exponential  51
+    %
+every  84 days, warning times of mean 42: even 0 to 84  46 %, exponential  40
+    %
+every 182 days, warning times of mean 42: even 0 to 84  21 %, exponential  21
+    %
+every 365 days, warning times of mean 42: even 0 to 84  11 %, exponential  11
+    %
+each check finds the sign in 80 of 100: every 28 days one or two chances;
+    every 13 days three: missed 0.008
+drift .1 % a month, limit 2 %, uncertainty .5 %: 15 months
+hidden: one failure in 5 years, test yearly 10 %, monthly 0.8 %
+morning check in Japan: 0.169 of the failures; 10.8 failures a year and
+    machine
+check only: planned exchange near the end of life, 1 month early: 4.3 h a year

@@ -1,0 +1,121 @@
+{
+  "chain_scene_steps": {
+    "value": [
+      254.0,
+      67.1,
+      334.6,
+      9.5,
+      512.0
+    ],
+    "unit": "ms",
+    "note": "rest of the scan after the middle line, cable 1 Gbit/s, calculation, screen, until the next image; 128 lines of 4 ms, 32 receivers, simulated scan, measured program",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "chain_card_steps": {
+    "value": [
+      254.0,
+      67.1,
+      20.0,
+      7.7,
+      512.0
+    ],
+    "unit": "ms",
+    "note": "the same with a graphics processor for the calculation",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "chain_final_steps": {
+    "value": [
+      2.0,
+      0.5,
+      10.7,
+      8.0,
+      128.0
+    ],
+    "unit": "ms",
+    "note": "32 of 128 lines, middle line last, lines sent and transformed at once, weights prepared",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "chain_oldest_image": {
+    "value": [
+      1177.0,
+      861.0,
+      210.0,
+      169
+    ],
+    "unit": "ms",
+    "note": "mean final age, just before the next image: scene, card, quarter of the lines, middle line last (by the place of the tube)",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "chain_goal": {
+    "value": 200.0,
+    "unit": "ms",
+    "note": "tube of 10 mm moved at 50 mm/s lags by less than its own diameter; chosen by the story, no medical limit",
+    "tag": "assumed",
+    "source": "story of chapter 48",
+    "retrieved": "2026-12-24"
+  },
+  "queue_growth": {
+    "value": 112,
+    "unit": "ms",
+    "note": "age added by every image when a program slower than the image interval of 128 ms treats all images",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "memory_order_ratio": {
+    "value": 10,
+    "unit": "",
+    "note": "sum of 4096 x 4096 numbers of 4 bytes by columns over by rows, numpy, one thread, row length 4096 (a power of two: conflicts in the cache)",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "memory_order_ratio_longer_row": {
+    "value": 3,
+    "unit": "",
+    "note": "the same numbers with a row length of 4112",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "card_calculation": {
+    "value": 0.522,
+    "unit": "ms",
+    "note": "time of the calculation alone on a consumer graphics processor of 2018, 128 lines, 32 receivers",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "card_whole_step": {
+    "value": 8.915,
+    "unit": "ms",
+    "note": "the same with collecting, copying, starting and copying back, repeated without pause",
+    "tag": "data",
+    "source": "companion/ch48/measure.py, one busy computer",
+    "retrieved": "2026-12-24"
+  },
+  "fixed_16_bits_share_of_noise": {
+    "value": 0.00043,
+    "unit": "",
+    "note": "rounding error of the weighted sum with 16 bits over the noise of the image",
+    "tag": "computed",
+    "source": "companion/ch48/results.py",
+    "retrieved": "2026-12-24"
+  },
+  "raw_bytes_per_image": {
+    "value": 8388608,
+    "unit": "byte",
+    "note": "128 lines, 256 samples, 32 receivers, 8 bytes",
+    "tag": "computed",
+    "source": "companion/ch48/results.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "protocol_four_time": {
+    "value": 372.4,
+    "unit": "s",
+    "note": "T2, FLAIR, T2* and diffusion series of the exercise, 3 T",
+    "tag": "computed",
+    "source": "companion/ch74/clinic.py",
+    "retrieved": "2026-12-24"
+  },
+  "protocol_three_time": {
+    "value": 316.4,
+    "unit": "s",
+    "note": "the same without the T2 series",
+    "tag": "computed",
+    "source": "companion/ch74/clinic.py",
+    "retrieved": "2026-12-24"
+  },
+  "smallest_margin_without_t2": {
+    "value": 1.24,
+    "unit": "",
+    "note": "1 is the limit: 5 sd and 10 %; ten pairs of tissue groups",
+    "tag": "computed",
+    "source": "companion/ch74/clinic.py",
+    "retrieved": "2026-12-24"
+  },
+  "diffusion_phase_bandwidth": {
+    "value": 25.8,
+    "unit": "Hz/pixel",
+    "note": "single-shot EPI, 56 lines in the train, 2 mm pixels",
+    "tag": "computed",
+    "source": "companion/ch74/clinic.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "clinical_layer_gap": {
+    "value": 0.002,
+    "unit": "m",
+    "note": "between neighbouring copper layers, instead of 1 and 0.5 mm of the first drawing; radii of the middles and order x, y, z kept",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_copper_thickness": {
+    "value": [
+      0.004,
+      0.0035
+    ],
+    "unit": "m",
+    "note": "primary, shield; 5 mm in the first drawing",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_resistance_factor": {
+    "value": 1.33,
+    "unit": "",
+    "note": "each axis, direct current, against 5 mm copper",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_insulation_voltage": {
+    "value": 2600.0,
+    "unit": "V",
+    "note": "between two axes, each symmetric about earth, full bank of chapter 31",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_insulation_design_voltage": {
+    "value": 3000.0,
+    "unit": "V",
+    "note": "between two axes; partial discharge must start above it (2 mm, 1.5 kV/mm); choose again if the measured resistance at 1 kHz needs a higher bank",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_loss_factor_960Hz": {
+    "value": 2.3,
+    "unit": "",
+    "note": "heat of all copper layers at 960 Hz over the direct-current heat of the driven axis; estimate, 1.8 to 3; to be measured",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_loss_factor_range": {
+    "value": [
+      1.8,
+      3.0
+    ],
+    "unit": "",
+    "note": "range of the estimate",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_heat_load": {
+    "value": 38000.0,
+    "unit": "W",
+    "note": "head EPI 60 % of the time, other axes 20 % of x; 30 to 50 kW with the range of the loss factor",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_water_flow": {
+    "value": 55.0,
+    "unit": "L/min",
+    "note": "38 kW, 10 K",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_resin_conductivity_needed": {
+    "value": 1.3,
+    "unit": "W/m/K",
+    "note": "across the 2 mm gaps, so that the closest turns of x stay near 80 C with water at 30 C; a demand, not a product",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_copper_temperature": {
+    "value": 80.0,
+    "unit": "C",
+    "note": "closest turns of x, head EPI 60 % of the time, no spreading along the strip",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_inner_surface_temperature": {
+    "value": 80.0,
+    "unit": "C",
+    "note": "inner surface of the coil before liner and air gap; upper estimate, equal to the copper of x",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_full_gradient_time": {
+    "value": 11.0,
+    "unit": "s",
+    "note": "no permitted time: 45 mT/m on one axis, primary layer from 20 to 90 C, no cooling, direct current",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_full_gradient_time_shield": {
+    "value": 8.0,
+    "unit": "s",
+    "note": "the same for the thinner shield layer (8.3), rounded down; this one decides",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_full_gradient_time_hot": {
+    "value": 1.0,
+    "unit": "s",
+    "note": "shield layer from 80 to 90 C (1.1), rounded down",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_lead_force": {
+    "value": 3600.0,
+    "unit": "N/m",
+    "note": "single lead across the field",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_coil_mass": {
+    "value": 690.0,
+    "unit": "kg",
+    "note": "three axes with resin, without shims",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_tube_young": {
+    "value": 15000000000.0,
+    "unit": "Pa",
+    "note": "whole layered tube; must be measured on the real one",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_tube_damping": {
+    "value": 0.02,
+    "unit": "",
+    "note": "every mode",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_bending_modes": {
+    "value": [
+      493,
+      553,
+      757,
+      822
+    ],
+    "unit": "Hz",
+    "note": "free tube, one full wave round the tube, 15 GPa; the second and third are not excited by the x coil",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_sound_difference": {
+    "value": 9.0,
+    "unit": "dB(A)",
+    "note": "wall vibration, 15 GPa assumed; sign changes with the stiffness; echo spacing 0.60 minus 0.52 ms",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_forbidden_echo_spacings": {
+    "value": [
+      [
+        0.37,
+        0.43
+      ],
+      [
+        0.54,
+        0.64
+      ],
+      [
+        0.97,
+        1.07
+      ]
+    ],
+    "unit": "ms",
+    "note": "example: 5 % round the excited modes at 15 GPa",
+    "tag": "assumed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_iron_shift": {
+    "value": 3.2,
+    "unit": "Hz/K",
+    "note": "8 kg of shim iron, chapter 27",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "clinical_offset_shift": {
+    "value": 1900.0,
+    "unit": "Hz",
+    "note": "coil 1 mm off centre along its gradient, 45 mT/m",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_duty_for_limit": {
+    "value": [
+      5,
+      15,
+      13
+    ],
+    "unit": "%",
+    "note": "bore, B0, up; each coil alone, 3.6 W",
+    "tag": "computed",
+    "source": "chapter 30, companion/ch30/making.py",
+    "retrieved": "2026-12-24"
+  }
+}

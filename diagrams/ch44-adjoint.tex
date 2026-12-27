@@ -1,0 +1,10 @@
+% Two pixels, two samples: the adjoint does not lead back, solving does.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=46mm, minimum height=19mm] (a) at (58mm,0mm) {تصویر\\{\footnotesize\color{cInkB}$(3,\ 1)$}};
+  \node[blkB, minimum width=46mm, minimum height=19mm] (b) at (0mm,0mm) {نمونه‌ها\\{\footnotesize\color{cInkB}$(4,\ 2.5-0.87i)$}};
+  \node[blkWarn, minimum width=46mm, minimum height=19mm] (c) at (-58mm,0mm) {تصویر دیگر\\{\footnotesize\color{cInkB}اندازه‌ها: $(3.28,\ 2.18)$}};
+  \draw[flow] (a) -- node[above] {$\mathbf A$} (b); \draw[flow] (b) -- node[above] {$\mathbf A^{H}$} (c); \draw[flow] (b.south) -- ++(0,-8mm) -| node[pos=0.25, below] {حل دو معادله} (a.south);
+\end{tikzpicture}}
+\end{document}

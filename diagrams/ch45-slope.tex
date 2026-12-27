@@ -1,0 +1,20 @@
+% Place is read from frequency: the steeper the line, the smaller the displacement.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(0,0)}, width=80mm, height=50mm, scale only axis, xmin=-12, xmax=12, ymin=-1500, ymax=1500, xlabel={مکان $x$ ($\mathrm{mm}$)}, ylabel={بسامد نسبت به آب در مرکز ($\mathrm{Hz}$)}, tick label style={font=\footnotesize, /pgf/number format/1000 sep=}, axis line style={draw=cInkB}, grid=major, grid style={cGridline}, clip=true]
+    \addplot[s1, domain=-12:12, samples=2] {50*x};
+    \addplot[s3, domain=-12:12, samples=2] {200*x};
+    \addplot[s2, domain=-12:12, samples=2] {-434};
+    \draw[<->, line width=0.7pt, c1] (axis cs:-8.68,-60) -- (axis cs:0,-60);
+    \draw[densely dashed, c1] (axis cs:-8.68,-434) -- (axis cs:-8.68,-60);
+    \node[anchor=south, font=\footnotesize, fill=white, inner sep=1pt] at (axis cs:-6.2,-20) {$8.7$};
+    \draw[<->, line width=0.7pt, c3] (axis cs:-2.17,-560) -- (axis cs:0,-560);
+    \draw[densely dashed, cInkB] (axis cs:0,-560) -- (axis cs:0,0);
+    \node[anchor=north, font=\footnotesize, fill=white, inner sep=1pt] at (axis cs:-1.0,-610) {$2.2$};
+    \node[anchor=west, font=\footnotesize, fill=white, inner sep=1pt] at (axis cs:2.6,-434) {بسامد چربی در مرکز};
+  \end{axis}
+  \node[note, anchor=west] at (81mm,35mm) {۱۰۰ هرتز\\بر پیکسل};
+  \node[note, anchor=west] at (68mm,53mm) {۴۰۰ هرتز بر پیکسل};
+\end{tikzpicture}}
+\end{document}

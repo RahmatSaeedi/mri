@@ -1,0 +1,5 @@
+counter3       from 0: n = 0 1 2 3 4 5 0* 1 2 3   (* lamp on)
+counter3       from 6: n = 6 7 0 1 2 3 4 5 0* 1   (* lamp on)
+counter3_safe  from 0: n = 0 1 2 3 4 5 0* 1 2 3   (* lamp on)
+counter3_safe  from 6: n = 6 0* 1 2 3 4 5 0* 1 2   (* lamp on)
+after a missed value: 3 bits come back after 8 ticks, 32 bits after 34.4 s

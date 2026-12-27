@@ -1,0 +1,16 @@
+% Chapter 69: way of the chapter, right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{st/.style={blk, minimum width=26mm, minimum height=15mm, font=\footnotesize}}
+  \node[st, draw=c1, fill=c1!9] (a) at (0,0) {کدام کمیت\\پیش از خرابی\\تغییر می‌کند؟};
+  \node[st, draw=c1, fill=c1!9] (b) at (-32,0) {حد هشدار\\و بهای آن};
+  \node[st, draw=c1, fill=c1!9] (c) at (-64,0) {تاریخ رسیدن به حد،\\با بازه};
+  \node[st, draw=c3, fill=c3!10] (d) at (0,-24) {کدام تغییر\\علت است؟};
+  \node[st, draw=c3, fill=c3!10] (e) at (-32,-24) {آزمایش\\و پرسیدن «چرا»};
+  \node[st, draw=c3, fill=c3!10] (f) at (-64,-24) {آیا اقدام اصلاحی\\اثر کرد؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (c.south) -- (-64,-12) -- (0,-12) -- (d.north);
+  \node[note, anchor=west] at (16,0) {دیدن}; \node[note, anchor=west] at (16,-24) {فهمیدن};
+\end{tikzpicture}}
+\end{document}

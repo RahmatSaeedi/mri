@@ -1,0 +1,34 @@
+{
+  "helmholtz_factor": {
+    "value": 0.7155417527999328,
+    "unit": "",
+    "note": "B at the centre of a Helmholtz pair = factor mu0 N I / R",
+    "tag": "computed",
+    "source": "companion/ch07/fields.py",
+    "retrieved": "2026-12-24"
+  },
+  "test_pair_voltage": {
+    "value": 0.000377854,
+    "unit": "V",
+    "note": "amplitude in the 1 cm receive loop; pair R = 10 cm, 10 mA, 50 mT frequency",
+    "tag": "computed",
+    "source": "companion/ch07/fields.py",
+    "retrieved": "2026-12-24"
+  },
+  "test_pair_current_for_water": {
+    "value": 1.529e-05,
+    "unit": "A",
+    "note": "current that imitates the water signal of ch 11",
+    "tag": "computed",
+    "source": "companion/ch07/fields.py",
+    "retrieved": "2026-12-24"
+  },
+  "receive_loop_field_per_ampere": {
+    "value": 6.28319e-05,
+    "unit": "T/A",
+    "note": "centre of one turn, radius 1 cm",
+    "tag": "computed",
+    "source": "companion/ch07/fields.py",
+    "retrieved": "2026-12-24"
+  }
+}

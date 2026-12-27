@@ -1,0 +1,23 @@
+% Lines of equal field change of one screw in the plane across the bore, 50 mm from its middle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=104mm, height=104mm, xmin=-140, xmax=140, ymin=-140, ymax=140, axis equal image, ymajorgrids=false, xtick={-100,-50,0,50,100}, ytick={-100,-50,0,50,100}, xlabel={فاصله از محور تونل در راستای $\mathbf B_0$ ($\mathrm{mm}$)}, ylabel={فاصله از محور تونل رو به بالا ($\mathrm{mm}$)}]
+    \draw[cRule, line width=0.8pt, fill=c1!7] (axis cs:0,0) circle [radius=86.6];
+    \addplot[sInk, line width=0.6pt, dotted, unbounded coords=jump] table[col sep=comma,x=z,y=y] {data/ch50-map-zero.csv};
+    \foreach \n in {p10,p30,p100,p300} {\edef\t{\noexpand\addplot[c2, line width=1.1pt, unbounded coords=jump] table[col sep=comma,x=z,y=y] {data/ch50-map-\n.csv};}\t}
+    \foreach \n in {m10,m30,m100} {\edef\t{\noexpand\addplot[c4, line width=1.1pt, densely dashed, unbounded coords=jump] table[col sep=comma,x=z,y=y] {data/ch50-map-\n.csv};}\t}
+    \fill[c5] (axis cs:86.3,-86.3) circle [radius=3];
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:-87.0,-104.5) {$+10$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:-34.0,-77.5) {$+30$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:6.9,-79.0) {$+100$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:32.0,-86.0) {$+300$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:87.0,52.9) {$-10$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:86.0,9.9) {$-30$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:86.0,-22.5) {$-100$};
+    \node[font=\footnotesize, text=cInk, fill=white, inner sep=0.8pt] at (axis cs:-28.8,76.0) {$0$};
+    
+  \end{axis}
+  \draw[-{Stealth[length=3mm]}, c1, line width=1.3pt] (70mm,86mm) -- (92mm,86mm) node[midway, above] {$\mathbf B_0$};
+\end{tikzpicture}}
+\end{document}

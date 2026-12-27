@@ -1,0 +1,20 @@
+cube 12 mm, moment 1.856 A m2, at z = +-260 mm, moment along B0
+
+point        cube at +z (ppm)       cube at -z      field before
+            absolute  minus centre  minus centre  minus centre (ppm)
+centre           423            0             0                0
+z = +10 cm      1815         1392          -264              208
+z = -10 cm       159         -264          1392             1179
+y = +10 cm       277         -146          -146             -954
+y = -10 cm       277         -146          -146            -1067
+x = +10 cm       277         -146          -146              253
+x = -10 cm       277         -146          -146             -332
+
+one cube against the value at -z: -0.85 cubes
+two unknowns: -0.322 at +z and -0.908 at -z
+none  poles z    208   1179, y   -954  -1067, x    253   -332; whole sphere
+    3311 ppm
+one   poles z    432      0, y   -831   -944, x    376   -209; whole sphere
+    2850 ppm
+two   poles z      0      0, y   -775   -888, x    432   -153; whole sphere
+    2664 ppm

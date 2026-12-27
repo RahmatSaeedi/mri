@@ -1,0 +1,80 @@
+--- slice 10 mm
+none: limits none broken; largest change from row to row 0 deg; record against
+    wish no difference; echoes 1 to 4 over the healthy ones [1.0, 1.0, 1.0,
+    1.0]
+angle from the centre: limits none broken; largest change from row to row 0
+    deg; record against wish ['angle']; echoes 1 to 4 over the healthy ones
+    [1.0, 0.63, 0.56, 0.54]
+angle runs on between pulses: limits none broken; largest change from row to
+    row 158 deg; record against wish ['angle']; echoes 1 to 4 over the healthy
+    ones [1.0, 0.99, 0.99, 0.99]
+Q reversed: limits none broken; largest change from row to row 0 deg; record
+    against wish ['angle']; echoes 1 to 4 over the healthy ones [0.0, 0.0,
+    0.0, 0.0]
+delays added: limits none broken; largest change from row to row 0 deg; record
+    against wish ['angle', 'time']; echoes 1 to 4 over the healthy ones [1.0,
+    0.93, 0.92, 0.92]
+steps rounded one by one: limits none broken; largest change from row to row 0
+    deg; record against wish ['angle', 'time']; echoes 1 to 4 over the healthy
+    ones [1.0, 1.0, 1.0, 1.0]
+old calibration number: limits none broken; largest change from row to row 0
+    deg; record against wish no difference; echoes 1 to 4 over the healthy
+    ones [0.96, 0.97, 0.96, 0.96]
+gradient path 33 us, table says 20: limits none broken; largest change from
+    row to row 0 deg; record against wish no difference; echoes 1 to 4 over
+    the healthy ones [1.0, 0.98, 0.98, 0.98]
+repetition 300 ms: limits ['slice: heat of the amplifier']; largest change
+    from row to row 0 deg; record against wish no difference; echoes 1 to 4
+    over the healthy ones [1.0, 1.0, 1.0, 1.0]
+--- slice 15 mm
+none: limits none broken; largest change from row to row 0 deg; record against
+    wish no difference; echoes 1 to 4 over the healthy ones [1.0, 1.0, 1.0,
+    1.0]
+angle from the centre: limits none broken; largest change from row to row 0
+    deg; record against wish no difference; echoes 1 to 4 over the healthy
+    ones [1.0, 1.0, 1.0, 1.0]
+angle runs on between pulses: limits none broken; largest change from row to
+    row 122 deg; record against wish ['angle']; echoes 1 to 4 over the healthy
+    ones [1.0, 0.54, 0.42, 0.39]
+Q reversed: limits none broken; largest change from row to row 0 deg; record
+    against wish ['angle']; echoes 1 to 4 over the healthy ones [0.0, 0.0,
+    0.0, 0.0]
+delays added: limits none broken; largest change from row to row 0 deg; record
+    against wish ['angle', 'time']; echoes 1 to 4 over the healthy ones [1.0,
+    0.86, 0.84, 0.83]
+steps rounded one by one: limits none broken; largest change from row to row 0
+    deg; record against wish ['angle', 'time']; echoes 1 to 4 over the healthy
+    ones [1.0, 1.0, 1.0, 1.0]
+old calibration number: limits none broken; largest change from row to row 0
+    deg; record against wish no difference; echoes 1 to 4 over the healthy
+    ones [0.96, 0.97, 0.96, 0.96]
+gradient path 33 us, table says 20: limits none broken; largest change from
+    row to row 0 deg; record against wish no difference; echoes 1 to 4 over
+    the healthy ones [1.0, 0.96, 0.96, 0.96]
+repetition 300 ms: limits ['slice: heat of the amplifier']; largest change
+    from row to row 0 deg; record against wish no difference; echoes 1 to 4
+    over the healthy ones [1.0, 1.0, 1.0, 1.0]
+--- opening fault, record against wish, slice 10 mm
+   pulse e  size 1.000 lateness   0.00 us angle    -0.0 deg
+   slice    size 1.000 lateness   0.00 us angle     0.0 deg
+   read     size 1.000 lateness  -0.00 us angle     0.0 deg
+   slice    size 1.000 lateness  -0.00 us angle     0.0 deg
+   pulse r  size 1.000 lateness  -0.00 us angle   120.0 deg
+--- faults of wiring, record against wish: rows (kind of event) that differ
+read and phase swapped: ['size'] in ['phase', 'phase elsewhere', 'read', 'read
+    elsewhere']
+read reversed: ['size'] in ['read']
+phase missing: ['size'] in ['phase']
+read 13 us late: ['time'] in ['read']
+receive window 96 us late: ['time'] in ['receive']
+gain missing: ['size'] in ['gain']
+--- gradient late by a true delay that is not in the table: echoes 1, 2, 4
+    over the healthy ones, slices 0, 5, 10, 15, 20 mm
+13 us: [[0.999, 0.994, 0.995], [0.999, 0.991, 0.99], [0.999, 0.98, 0.978],
+    [0.999, 0.963, 0.958], [0.999, 0.939, 0.93]]
+270 us: [[0.96, 0.661, 0.674], [0.96, 0.351, 0.348], [0.96, 0.353, 0.342],
+    [0.96, 0.662, 0.669], [0.96, 0.35, 0.34]]
+-134 us: [[1.01, 0.982, 0.969], [1.009, 0.601, 0.499], [1.009, 0.608, 0.51],
+    [1.01, 0.982, 0.966], [1.01, 0.594, 0.49]]
+delay of the gradient path from one simulated record (true 20 us): 20.21 us;
+    forty records: mean 20.04, usual scatter 0.27

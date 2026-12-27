@@ -1,0 +1,6 @@
+- {id: A-760, chapter: 27, date: "2026-12-24", text: "Shim trays of the bench magnet outside the main array: centre radius 0.26 m, 16 trays x 15 pockets, 36 mm pitch; drawer of 6, 8, 10, 12 mm cubes and stacks of two or three 12 mm cubes, Br 1.35 T. Chosen for teaching."}
+- {id: A-761, chapter: 27, date: "2026-12-24", text: "Bench map: 200 points on the 20 cm sphere, noise 20 ppm, probe place 0.3 mm, frame 0.5 mm, 5 per cent of a 1 K drift left after the reference probe. Assumed; alternatives printed."}
+- {id: A-762, chapter: 27, date: "2026-12-24", text: "Shim cubes as placed: strength 2 per cent each and 5 per cent common, angle 2 degrees, place 0.5 mm. Assumed; alternatives printed."}
+- {id: A-763, chapter: 27, date: "2026-12-24", text: "Iron trays of the 3 T magnet: 24 x 15 pockets, radius 0.43 m, length 1.2 m, 100 g per pocket; error fields random with terms falling as 0.45^n. Assumed."}
+- {id: A-764, chapter: 27, date: "2026-12-24", text: "Model head: ellipsoid of tissue with five round air spaces, first order in susceptibility. For teaching; only the order of the methods is used."}
+- {id: A-765, chapter: 27, date: "2026-12-24", text: "Drift correction: 10 degrees of phase at an echo time of 20 ms allowed. Assumed; 30 degrees also printed."}

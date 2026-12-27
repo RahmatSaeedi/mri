@@ -1,0 +1,12 @@
+% Chapter 56: change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \node[blkA, minimum width=34mm, minimum height=15mm] (a) at (123,0) {چه چیزی عوض شد؟\\{\footnotesize\color{cInkB}شست‌وشوی مکعب}};
+  \node[blkB, minimum width=36mm, minimum height=15mm] (b) at (82,0) {کدام خواسته؟\\{\footnotesize\color{cInkB}ماندن مکعب در حفره}};
+  \node[blkD, minimum width=36mm, minimum height=15mm] (c) at (40,0) {کدام آزمون؟\\{\footnotesize\color{cInkB}اتصال، پس از رطوبت}};
+  \node[blkC, minimum width=30mm, minimum height=15mm] (d) at (1,0) {از کدام حلقه؟\\{\footnotesize\color{cInkB}شماره ۱۶۱}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east);
+  \node[note, text=cInk] (e) at (62,-17) {آزمون نهایی همان است که بود و این تغییر را نشان نمی‌دهد};
+\end{tikzpicture}}
+\end{document}

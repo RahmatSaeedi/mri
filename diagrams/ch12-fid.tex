@@ -1,0 +1,14 @@
+% Free induction decay of the water ball; oscillation drawn at 200 Hz.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=52mm, xmin=0, xmax=40, ymin=-1.05, ymax=1.15, xtick={0,10,20,30,40}, ytick={-1,0,1},
+      xlabel={زمان پس از پالس $90^\circ$ ($\mathrm{ms}$)}, ylabel={سیگنال نسبی}]
+    \addplot[s1, line width=0.8pt] table[col sep=comma, x=t, y=si] {data/ch12-fid.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=env] {data/ch12-fid.csv};
+    \addplot[sLimit] table[col sep=comma, x=t, y=t2] {data/ch12-fid.csv};
+    \node[anchor=north, text=cInk] at (axis cs:27,0.96) {مغناطش عرضی هر ایزوکرومات: $e^{-t/T_2}$};
+    \node[anchor=west, text=cInk] at (axis cs:9.5,0.42) {دامنه مجموع: $e^{-t/T_2^{*}}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

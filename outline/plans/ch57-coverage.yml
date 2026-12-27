@@ -1,0 +1,8 @@
+- {id: ch57-b1, kind: bullet, text: "Use oscilloscopes, spectrum/vector-network analyzers, field cameras, and phantoms.", sections: [sec-ch57-d-scope, sec-ch57-e-probe, sec-ch57-f-plane, sec-ch57-g-spectrum, sec-ch57-h-phantom, sec-ch57-k-field]}
+- {id: ch57-b2, kind: bullet, text: "Plan a measurement strategy with uncertainty.", sections: [sec-ch57-a-word, sec-ch57-b-budget, sec-ch57-c-limit, sec-ch57-j-answer, sec-ch57-l-plan]}
+- {id: ch57-x1, kind: audit, text: "Old chapter: bandwidth, rise time, sampling and memory of the oscilloscope", sections: [sec-ch57-d-scope, sec-ch57-derivations]}
+- {id: ch57-x2, kind: audit, text: "Old chapter: probe loading, ground lead, high-voltage probes", sections: [sec-ch57-e-probe]}
+- {id: ch57-x3, kind: audit, text: "Old chapter: one-port calibration and reference plane", sections: [sec-ch57-f-plane, sec-ch57-derivations]}
+- {id: ch57-x4, kind: audit, text: "Old chapter: resolution bandwidth, noise reading, Y factor", sections: [sec-ch57-g-spectrum, sec-ch57-examples]}
+- {id: ch57-x5, kind: audit, text: "Old chapter: signal-to-noise methods of the image", sections: [sec-ch57-i-region, sec-ch57-j-answer]}
+- {id: ch57-x6, kind: audit, text: "Old chapter: uncertainty budget, guard band, traceability", sections: [sec-ch57-b-budget, sec-ch57-c-limit, sec-ch57-l-plan]}

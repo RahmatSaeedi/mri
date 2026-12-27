@@ -1,0 +1,266 @@
+{
+  "discharge_time": {
+    "value": 7.8,
+    "unit": "s",
+    "note": "field at the centre halved, passive protection, start in an end coil; currents and field against time in diagrams/data/ch24-run-end.csv; start in an inner coil: ch24-run-passive.csv",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "time_to_20mT_button": {
+    "value": 23,
+    "unit": "s",
+    "note": "from the emergency button to 20 mT at the centre, heaters on all coils",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "time_to_20mT_passive": {
+    "value": 26,
+    "unit": "s",
+    "note": "longest of four starting coils, passive protection",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "hot_spot_temperature": {
+    "value": 108,
+    "unit": "K",
+    "note": "highest of four starting coils, passive protection, no heat leaves the hottest turn",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "hot_spot_unprotected": {
+    "value": 342,
+    "unit": "K",
+    "note": "closed circuit without heaters, worst starting coil",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "highest_inner_voltage": {
+    "value": 740.0,
+    "unit": "V",
+    "note": "between any two points of the winding, passive protection, worst of four starting coils",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "highest_inner_voltage_unprotected": {
+    "value": 3530.0,
+    "unit": "V",
+    "note": "closed circuit without heaters",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "helium_energy_share": {
+    "value": 0.35,
+    "unit": "",
+    "note": "latent heat of 1500 L over the stored energy: upper limit of what boiling can take",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "boiloff_rate": {
+    "value": 95,
+    "unit": "L/s",
+    "note": "largest rate, liquid, latent heat only, passive protection",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "gas_flow": {
+    "value": 11.8,
+    "unit": "kg/s",
+    "note": "largest helium flow, same case (passive protection, start in an end coil; ch24-run-end.csv); half and double heat transfer: gas_flow_low, gas_flow_high",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "gas_flow_low": {
+    "value": 6.2,
+    "unit": "kg/s",
+    "note": "gas_flow with half the heat transfer",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "gas_flow_high": {
+    "value": 21.6,
+    "unit": "kg/s",
+    "note": "gas_flow with twice the heat transfer; not an upper bound: liquid carried out by the gas is not in the model",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "gas_flow_with_vacuum_loss": {
+    "value": 17,
+    "unit": "kg/s",
+    "note": "middle value plus vacuum loss of chapter 25: upper estimate for both at once, because part of the liquid is gone by then",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "liquid_gone_time": {
+    "value": 21,
+    "unit": "s",
+    "note": "1500 L evaporated, same case",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "liquid_gone_time_low": {
+    "value": 12,
+    "unit": "s",
+    "note": "the same with twice the heat transfer",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "liquid_gone_time_high": {
+    "value": 43,
+    "unit": "s",
+    "note": "the same with half the heat transfer",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "stray_05mT_quench_radial": {
+    "value": 3.59,
+    "unit": "m",
+    "note": "farthest 0.5 mT line in the plane z = 0 during a quench, worst starting coil (shield), passive protection",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "stray_05mT_quench_axial": {
+    "value": 5.34,
+    "unit": "m",
+    "note": "the same on the axis",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "stray_05mT_quench_seconds": {
+    "value": 8,
+    "unit": "s",
+    "note": "time with the 0.5 mT line beyond 3 m in the plane z = 0",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "stray_09mT_quench_radial": {
+    "value": 3.0,
+    "unit": "m",
+    "note": "farthest 0.9 mT line in the plane z = 0 during a quench, worst starting coil",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "stray_09mT_quench_axial": {
+    "value": 4.56,
+    "unit": "m",
+    "note": "the same on the axis",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "hot_spot_one_circuit_dead": {
+    "value": 115,
+    "unit": "K",
+    "note": "one of the two heater circuits does nothing, worst starting coil",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "inner_voltage_one_circuit_dead": {
+    "value": 820.0,
+    "unit": "V",
+    "note": "the same; between any two points of the winding",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "layer_voltage_one_circuit_dead": {
+    "value": 108,
+    "unit": "V",
+    "note": "the same; between two neighbouring layers",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "heater_resistance": {
+    "value": 200.0,
+    "unit": "ohm",
+    "note": "one heater circuit across one section; two circuits in parallel per section, each on all eight coils",
+    "tag": "assumed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "switch_diode_voltage": {
+    "value": 12.0,
+    "unit": "V",
+    "note": "three cold diodes in series across the persistent switch, each direction",
+    "tag": "assumed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_mass_after_quench": {
+    "value": 51,
+    "unit": "K",
+    "note": "whole cold mass after all 1500 L have boiled, cold gas not counted",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "refill_litres": {
+    "value": 2500.0,
+    "unit": "L",
+    "note": "cooling from there with half of the heat the gas can take, filling 1500 L, 80 % arriving",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "shield_quench_pressure": {
+    "value": 120000.0,
+    "unit": "Pa",
+    "note": "outwards on a long uncut aluminium tube, 0.48 m, 3 mm, 250 MS/m at 50 K, with its heating; upper estimate; a cut shield has much less",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "largest_field_rate": {
+    "value": 0.34,
+    "unit": "T/s",
+    "note": "at the centre, largest of all cases",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "charge_time": {
+    "value": 74,
+    "unit": "min",
+    "note": "L I / V at 10 V, without pauses",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "coil_surface": {
+    "value": 20.0,
+    "unit": "m2",
+    "note": "surface of the eight coils that touches helium",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  },
+  "passive_mean_temperature": {
+    "value": 63,
+    "unit": "K",
+    "note": "wire, mean over the length, after a passive quench",
+    "tag": "computed",
+    "source": "companion/ch24/quench.py",
+    "retrieved": "2026-12-24"
+  }
+}

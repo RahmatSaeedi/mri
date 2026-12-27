@@ -1,0 +1,11 @@
+% Phase difference of two opposite readouts against x.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=95mm, height=56mm, xmin=-85, xmax=85, ymin=-110, ymax=110, xtick={-80,-40,0,40,80}, ytick={-100,-50,0,50,100}, xlabel={$x$ ($\mathrm{mm}$)}, ylabel={اختلاف فاز (درجه)}]
+    \addplot[only marks, mark=*, mark size=1.1pt, c4] table[col sep=comma, x=x, y=p] {data/ch15-slope-data.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=p] {data/ch15-slope.csv};
+    \node[anchor=west, text=cInk] at (axis cs:8,-40) {شیب: $19.9\ \mathrm{rad/m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,36 @@
+bench thin: best radius 4.64 cm, SNR 22.31 = 1.005 of the 5 cm loop, 1.005 of
+    the thin 5 cm loop; share of load 0.088
+bench thick: best radius 3.98 cm, SNR 43.81 = 1.051 of the 5 cm loop, 1.973 of
+    the thin 5 cm loop; share of load 0.256
+   thick a = 2.0 cm: SNR / thin 5 cm 1.364, Rc 3.221 mohm, Rb 0.2173, Qu 206,
+    Ql 193.2, beta 1.61
+   thick a = 2.5 cm: SNR / thin 5 cm 1.648, Rc 4.121 mohm, Rb 0.4801, Qu 224,
+    Ql 200.9, beta 2.25
+   thick a = 3.0 cm: SNR / thin 5 cm 1.840, Rc 5.037 mohm, Rb 0.9048, Qu 238,
+    Ql 202.2, beta 2.85
+   thick a = 3.5 cm: SNR / thin 5 cm 1.943, Rc 5.967 mohm, Rb 1.531, Qu 250,
+    Ql 199.0, beta 3.38
+   thick a = 4.0 cm: SNR / thin 5 cm 1.973, Rc 6.909 mohm, Rb 2.398, Qu 260,
+    Ql 192.9, beta 3.83
+   thick a = 6.0 cm: SNR / thin 5 cm 1.677, Rc 10.77 mohm, Rb 9.012, Qu 288,
+    Ql 156.8, beta 4.74
+   gap 3 mm, thin wire, a 3 cm, point 4 cm below the surface: 1.180
+   gap 5 mm, thin wire, a 3 cm, point 4 cm below the surface: 1.078
+clinical thin: best radius 2.21 cm, SNR 7581 = 1.415 of the 5 cm loop, 1.415
+    of the thin 5 cm loop; share of load 0.822
+clinical thick: best radius 1.76 cm, SNR 8213 = 1.514 of the 5 cm loop, 1.533
+    of the thin 5 cm loop; share of load 0.899
+   thick a = 2.0 cm: SNR / thin 5 cm 1.526, Rc 61.17 mohm, Rb 715.5, Qu 652,
+    Ql 51.3, beta 1.81
+   thick a = 2.5 cm: SNR / thin 5 cm 1.476, Rc 84.02 mohm, Rb 1537, Qu 660, Ql
+    34.2, beta 2.53
+   thick a = 3.0 cm: SNR / thin 5 cm 1.398, Rc 109.8 mohm, Rb 2802, Qu 656, Ql
+    24.8, beta 3.21
+   thick a = 3.5 cm: SNR / thin 5 cm 1.305, Rc 139.2 mohm, Rb 4564, Qu 643, Ql
+    19.0, beta 3.81
+   thick a = 4.0 cm: SNR / thin 5 cm 1.206, Rc 173 mohm, Rb 6850, Qu 623, Ql
+    15.3, beta 4.30
+   thick a = 6.0 cm: SNR / thin 5 cm 0.843, Rc 376.5 mohm, Rb 2.09e+04, Qu
+    494, Ql 8.7, beta 5.24
+   gap 3 mm, thin wire, a 3 cm, point 4 cm below the surface: 1.484
+   gap 5 mm, thin wire, a 3 cm, point 4 cm below the surface: 1.449

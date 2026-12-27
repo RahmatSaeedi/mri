@@ -1,0 +1,21 @@
+% Chapter 69: the band of possible dates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \begin{axis}[bookplot, hide axis, scale only axis, width=108mm, height=52mm, xmin=0, xmax=11, ymin=19, ymax=34]
+    \addplot[name path=h, draw=none] table[col sep=comma, x=week, y=high] {data/ch69-band.csv};
+    \addplot[name path=l, draw=none] table[col sep=comma, x=week, y=low] {data/ch69-band.csv};
+    \addplot[c1!16] fill between[of=h and l];
+    \fill[c5!25] (axis cs:8.0,29.8) rectangle (axis cs:9.6,30.2);
+  \end{axis}
+  \begin{axis}[bookplot, scale only axis, width=108mm, height=52mm, xmin=0, xmax=11, ymin=19, ymax=34, xtick={0,1,...,11}, ytick={20,25,30}, xlabel={هفته، از نصب ماژول چهارم}, ylabel={گرم شدن (K)}]
+    \addplot[s1] table[col sep=comma, x=week, y=mid] {data/ch69-band.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, cInk] table[col sep=comma, x=week, y=rise] {data/ch69-means.csv};
+    \draw[sLimit] (axis cs:0,30) -- (axis cs:11,30); \node[anchor=south west, font=\footnotesize] at (axis cs:0.1,30) {حد اقدام};
+    \draw[c5, line width=.8pt] (axis cs:8.0,30) -- (axis cs:8.0,19); \draw[c5, line width=.8pt] (axis cs:9.6,30) -- (axis cs:9.6,19);
+    \draw[dimline] (axis cs:8.0,20.6) -- (axis cs:9.6,20.6); \node[anchor=south, font=\footnotesize] at (axis cs:8.8,20.7) {بازه تاریخ};
+    \draw[cInkB, line width=.5pt] (axis cs:5,19) -- (axis cs:5,28); \node[anchor=south, font=\footnotesize] at (axis cs:5,28) {امروز};
+    \node[anchor=east, font=\footnotesize] at (axis cs:4.2,26) {سنجیده}; \node[anchor=north west, font=\footnotesize] at (axis cs:5.6,25) {ادامه خط};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,99 @@
+EXPECTED
+  pulse 19.57 uT, 300 us: 0.634 W = 28.0 dBm in the coil, -9.0 dBm from the
+    console
+  bottle 0.25 L: -73.4 dBm, 650 times the noise in 20 kHz
+  drop of 1 mL: 2.6; field at the ends of the bottle 0.84; whole bottle 0.952
+  line in the spectrum 1900 times the noise; first clean sample 287 us; spread
+    89 Hz
+  calculated: console 113 mV, amplifier 7.96 V, B1 19.6 uT, pick-up 41.1 mV
+     coil 67.3 uV, after preamplifier 1.20 mV, converter 67.3 mV = 551 steps,
+    noise 0.60 steps
+  evening: console 110 mV, amplifier 7.81 V, B1 19.2 uT, pick-up 40.3 mV
+     coil 0.0 uV, after preamplifier 0.00 mV, converter 0.0 mV = 0 steps,
+    noise 0.60 steps
+  reference corrected: console 110 mV, amplifier 7.81 V, B1 19.2 uT, pick-up
+    40.3 mV
+     coil 63.9 uV, after preamplifier 1.14 mV, converter 63.9 mV = 524 steps,
+    noise 0.60 steps
+NOISE over the healthy noise
+  healthy: 1.01; open: 0.52; preamplifier off: 0.12; gain on: 1.70; city: 2.53
+  first evening with the cable: 2.22 in 20 kHz = 1.33 steps; 1.72 in 40 kHz
+ONE FAULT: share of the line, noise, height over the noise
+  half voltage                  0.68731   1.00    1306
+  double voltage                0.12517   1.00     238
+  coil 5 % off                  0.06454   0.54     227
+  no shimming                   0.10153   1.00     193
+  receiver 2 ms late            0.22767   1.00     433
+  gain on                       1.00000   1.70    1120
+  field 2 % off                 0.00000   1.00       0
+  no pulse                      0.00000   1.00       0
+  cable to preamplifier open    0.00000   0.52       0
+  preamplifier off              0.00000   0.12       0
+SOURCES AGAINST TESTS  (water, holder, ringing, carrier, cable, station)
+  phase     X X X - - -   1.00 bit
+  zero      X X X - - -   1.00 bit
+  reference X X - - X X   0.92 bit
+  both      X - - - X -   0.92 bit
+  bottle    X - - - - -   0.65 bit
+  warm      X X - - - -   0.92 bit
+  wait      X X - - - -   0.92 bit
+  record cut in two, first and second 4 ms: wave 17.4 17.4, water of the same
+    height 34.3 0.6; with noise 17.1 18.4, 34.7 2.2
+  steady wave that passes 0.8: steps of 90 degrees 0.091, irregular order
+    0.000, highest value there 0.50
+  random phases that pass 0.8: 0.0034
+  converter raised by 0.1 kHz: peak from -2500 to -2000 Hz
+  order of the pulse phases [0, 270, 0, 90, 270, 180, 90, 180]
+  phases, peak of the evening [0, 332, 355, 221, 262, 11, 198, 244]
+  phases, water [0, 270, 0, 90, 270, 180, 90, 180]
+  64 records: noise 0.125, unwanted peak 0.129, signal 1
+TEMPERATURE
+  air 1 K: -2555 Hz; peak at -2474 Hz; magnet after 30 min 0.33 K = -847 Hz;
+    next 30 min -558 Hz
+  built field 49.3 mT: 2099070 Hz at 20 C; evening 2098235 Hz, offset -30639
+    Hz
+HALVING
+  n, one by one, halving: 4: 2.25 2.00; 8: 4.38 3.00; 12: 6.42 3.67; 16: 8.44
+    4.00; 32: 16.47 5.00
+  12 places, one with half of the chance: halving 2.77, most likely first 3.95
+  best orders without a test of the last: frequency, cable, preamplifier,
+    pulse: 3.90; cable, frequency, preamplifier, pulse: 4.05; frequency,
+    preamplifier, cable, pulse: 4.80
+  chance over minutes ['frequency', 'cable', 'pulse', 'preamplifier']: 6.15
+    min; pulse first 10.95 min
+  fault present in 30 % of the trials, missed after n good trials: 1: 0.700,
+    3: 0.343, 6: 0.118, 9: 0.040
+SEARCH
+  2 % lower: line 0.00011, records to 5: 2.02e+09, hours 8.4e+05
+  evening: line 0.023, records to 5: 4.8e+04, hours 20
+  line at +25 kHz: filter 0.128, printed at -15 kHz; at 22 kHz 0.333
+  drift -0.38 Hz/s, in 64 records of 1.5 s -36 Hz; width of the line 211 Hz
+  batch 46835 Hz, 2 K 5109 Hz, sum 51945 Hz
+  one record with 90 degrees shows water from -25250 to 25250 Hz, 48750 Hz of
+    93670: 0.52
+  share at the offset of the evening: pulse and coil 0.010556, with filter
+    0.00001202; filter at 14, 20, 26, 30 kHz: 0.9192, 0.4970, 0.0808, 0.0012
+  offsets without signal, 300 us: 3228, 6614, 9965, 13307; 60 us: 16646; share
+    on resonance 60 us 0.298
+  250 mL, 300 us: height 1900, step 26.0 kHz, 4 places, 1 records each, 6.0 s
+  250 mL, 60 us: height 1900, step 26.0 kHz, 4 places, 1 records each, 1.0 s
+  10 mL, 300 us: height 76, step 6.0 kHz, 18 places, 1 records each, 27.0 s
+  10 mL, 60 us: height 76, step 26.0 kHz, 4 places, 1 records each, 1.0 s
+  1 mL, 300 us: height 8, step 3.5 kHz, 30 places, 1 records each, 45.0 s
+  1 mL, 60 us: height 8, step 10.5 kHz, 10 places, 7 records each, 17.5 s
+  centre, place and height of the highest peak, does its phase follow the
+    pulse
+  -39 kHz: -30.62 kHz, height 128.5, phase follows 1.00
+  -13 kHz: -2.50 kHz, height 23.3, phase follows 0.17
+  +13 kHz: +1.38 kHz, height 1.6, phase follows 0.32
+  +39 kHz: +49.38 kHz, height 1.4, phase follows 0.46
+LADDER
+  largest at 1.04 (1 = 90 degrees in the centre), opposite at 3.12 with 0.973;
+    at a third: from first 0.50, from second 1.03; half: 0.71, 0.73
+  readout at 100 000 numbers per second: end of the profile at 19.5 kHz,
+    filter of 40 000 per second leaves 0.54, of 100 000 1.00; delay 71 us
+  echo at TE 10 ms: 10.151 ms, 0.94 of the first signal, TE 12 ms: 12.151 ms,
+    0.93 of the first signal; delay 167 us
+  bottle of 100 mm at 9.17 mT/m: 39044 Hz
+  picture: water 0.319, noise of a pixel 0.0175, ratio 18; bottle 50 pixels
+    long; scan 24 s

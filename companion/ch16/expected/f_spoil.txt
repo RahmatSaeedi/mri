@@ -1,0 +1,13 @@
+increment 0: white 1.810  grey 2.358  lesion 2.550
+increment 50: white 0.957  grey 0.936  lesion 0.921
+increment 90: white 1.212  grey 1.389  lesion 1.541
+increment 117: white 0.971  grey 0.949  lesion 0.936
+increment 120: white 1.320  grey 1.562  lesion 1.737
+increment 150: white 0.999  grey 1.024  lesion 1.071
+white 0.0397 grey 0.0312 difference +0.0085 (no transverse left)
+white 0.0718 grey 0.0735 difference -0.0017 (gradient only)
+white 0.0385 grey 0.0296 difference +0.0089 (117)
+phase of paths with 1, 2, 3, 4 periods out and back, 117: 243 252 27 288
+phase of paths with 1, 2, 3, 4 periods out and back, 120: 240 240 0 240
+phase of paths with 1, 2, 3, 4 periods out and back, 60: 300 120 180 120
+phases of the first pulses, 117: 0 117 351 342 90 315

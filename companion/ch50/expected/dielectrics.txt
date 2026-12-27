@@ -1,0 +1,50 @@
+tuning capacitance 16.8 pF
+stray 0.5 pF PLA silver, printed        eps*tan 0.0265  Q  45.3  signal to
+    noise 0.982
+stray 0.5 pF PLA green, printed         eps*tan 0.0255  Q  45.4  signal to
+    noise 0.983
+stray 0.5 pF PETG, printed              eps*tan 0.0994  Q  41.3  signal to
+    noise 0.937
+stray 0.5 pF ABS, printed               eps*tan 0.0345  Q  44.8  signal to
+    noise 0.977
+stray 0.5 pF FR-4, maker A, dry         eps*tan 0.1250  Q  40.0  signal to
+    noise 0.923
+stray 0.5 pF FR-4, maker A, 48 h at 50 C wet eps*tan 0.2430  Q  35.1  signal
+    to noise 0.864
+stray 0.5 pF FR-4, maker B, dry         eps*tan 0.0816  Q  42.2  signal to
+    noise 0.948
+stray 0.5 pF PTFE                       eps*tan 0.0006  Q  47.0  signal to
+    noise 1.000
+stray 1.0 pF PLA silver, printed        eps*tan 0.0265  Q  43.8  signal to
+    noise 0.965
+stray 1.0 pF PLA green, printed         eps*tan 0.0255  Q  43.9  signal to
+    noise 0.966
+stray 1.0 pF PETG, printed              eps*tan 0.0994  Q  36.8  signal to
+    noise 0.885
+stray 1.0 pF ABS, printed               eps*tan 0.0345  Q  42.9  signal to
+    noise 0.955
+stray 1.0 pF FR-4, maker A, dry         eps*tan 0.1250  Q  34.8  signal to
+    noise 0.861
+stray 1.0 pF FR-4, maker A, 48 h at 50 C wet eps*tan 0.2430  Q  28.0  signal
+    to noise 0.772
+stray 1.0 pF FR-4, maker B, dry         eps*tan 0.0816  Q  38.3  signal to
+    noise 0.903
+stray 1.0 pF PTFE                       eps*tan 0.0006  Q  46.9  signal to
+    noise 0.999
+stray 2.0 pF PLA silver, printed        eps*tan 0.0265  Q  40.9  signal to
+    noise 0.933
+stray 2.0 pF PLA green, printed         eps*tan 0.0255  Q  41.1  signal to
+    noise 0.936
+stray 2.0 pF PETG, printed              eps*tan 0.0994  Q  30.2  signal to
+    noise 0.802
+stray 2.0 pF ABS, printed               eps*tan 0.0345  Q  39.4  signal to
+    noise 0.916
+stray 2.0 pF FR-4, maker A, dry         eps*tan 0.1250  Q  27.7  signal to
+    noise 0.768
+stray 2.0 pF FR-4, maker A, 48 h at 50 C wet eps*tan 0.2430  Q  20.0  signal
+    to noise 0.652
+stray 2.0 pF FR-4, maker B, dry         eps*tan 0.0816  Q  32.3  signal to
+    noise 0.829
+stray 2.0 pF PTFE                       eps*tan 0.0006  Q  46.9  signal to
+    noise 0.998
+1 pF in air, 1000 V peak: FR-4 0.836 W, at 127.7 MHz 50.1 W

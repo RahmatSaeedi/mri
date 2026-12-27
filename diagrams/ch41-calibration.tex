@@ -1,0 +1,12 @@
+% Chapter 41: calibration
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=114mm, height=60mm, xmin=0, xmax=34, ymin=0, ymax=1.12, xtick={0,4,...,32}, xticklabels={0,4000,8000,12000,16000,20000,24000,28000,32000}, ytick={0,.2,.4,.6,.8,1}, xlabel={عدد فرستاده‌شده به کنسول}, ylabel={سیگنال، نسبت به بیشینه}]
+    \addplot[s1] table[col sep=comma, x=n, y=s] {data/ch41-calibration-line.csv};
+    \addplot[only marks, mark=*, mark size=1.6pt, color=c4] table[col sep=comma, x=n, y=s] {data/ch41-calibration.csv};
+    \draw[sLimit] (axis cs:22,0) -- (axis cs:22,1.06); \node[font=\footnotesize, anchor=south] at (axis cs:22,1.05) {$90^\circ$};
+    \node[font=\footnotesize, anchor=west] at (axis cs:4.6,.2) {منحنی: سینوس با زاویه درست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

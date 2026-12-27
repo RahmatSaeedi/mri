@@ -1,0 +1,24 @@
+% Tip of the field vector of the loop at 127.7 MHz at three points 4 cm deep. B0 towards the reader.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=46mm, height=46mm, scale only axis=false, xmin=-6, xmax=6, ymin=-6, ymax=6, axis lines=middle, xtick=\empty, ytick=\empty, clip=false, name=a, at={(0mm,0)}]
+    \addplot[s2, solid] table[col sep=comma,x=ax,y=ay] {data/ch32-ellipse.csv};
+    \addplot[s2, solid, -{Stealth[length=2.6mm]}] table[col sep=comma,x=ax,y=ay,skip coords between index={8}{73}] {data/ch32-ellipse.csv};
+    \node[anchor=north] at (axis cs:0,-6.2) {$y=-3\ \mathrm{cm}$};
+  \end{axis}
+  \begin{axis}[bookplot, width=46mm, height=46mm, scale only axis=false, xmin=-6, xmax=6, ymin=-6, ymax=6, axis lines=middle, xtick=\empty, ytick=\empty, clip=false, name=b, at={(46mm,0)}]
+    \addplot[s2, solid] table[col sep=comma,x=bx,y=by] {data/ch32-ellipse.csv};
+    \addplot[s2, solid, -{Stealth[length=2.6mm]}] table[col sep=comma,x=bx,y=by,skip coords between index={8}{73}] {data/ch32-ellipse.csv};
+    \node[anchor=north] at (axis cs:0,-6.2) {$y=0$};
+  \end{axis}
+  \begin{axis}[bookplot, width=46mm, height=46mm, scale only axis=false, xmin=-6, xmax=6, ymin=-6, ymax=6, axis lines=middle, xtick=\empty, ytick=\empty, clip=false, name=c, at={(92mm,0)}]
+    \addplot[s2, solid] table[col sep=comma,x=cx,y=cy] {data/ch32-ellipse.csv};
+    \addplot[s2, solid, -{Stealth[length=2.6mm]}] table[col sep=comma,x=cx,y=cy,skip coords between index={8}{73}] {data/ch32-ellipse.csv};
+    \node[anchor=north] at (axis cs:0,-6.2) {$y=+3\ \mathrm{cm}$};
+    \node[anchor=west] at (axis cs:6.2,0) {$x$}; \node[anchor=south] at (axis cs:0,6.2) {$y$};
+  \end{axis}
+  \draw[c1, line width=0.8pt] (150mm,24mm) circle (2.2mm); \fill[c1] (150mm,24mm) circle (0.7mm); \node[anchor=south] at (150mm,27mm) {$B_0$};
+  \draw[c4, line width=1.2pt, -{Stealth[length=2.6mm]}] (150mm,12mm) arc[start angle=90, end angle=-200, radius=5mm]; \node[anchor=north] at (150mm,0mm) {چرخش مغناطش};
+\end{tikzpicture}}
+\end{document}

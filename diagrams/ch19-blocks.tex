@@ -1,0 +1,38 @@
+% One repetition of the bench spin echo, amplitudes to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, dashed] (0.00mm,13mm) -- (0.00mm,-42mm);
+  \draw[cRule, dashed] (4.50mm,13mm) -- (4.50mm,-42mm);
+  \draw[cRule, dashed] (43.65mm,13mm) -- (43.65mm,-42mm);
+  \draw[cRule, dashed] (50.85mm,13mm) -- (50.85mm,-42mm);
+  \draw[cRule, dashed] (83.70mm,13mm) -- (83.70mm,-42mm);
+  \draw[cRule, dashed] (100.80mm,13mm) -- (100.80mm,-42mm);
+  \draw[cRule, dashed] (127.80mm,13mm) -- (127.80mm,-42mm);
+  \node[text=cInkB, font=\footnotesize] at (2.25mm,12mm) {$1$};
+  \node[text=cInkB, font=\footnotesize] at (24.07mm,12mm) {$2$};
+  \node[text=cInkB, font=\footnotesize] at (47.25mm,12mm) {$3$};
+  \node[text=cInkB, font=\footnotesize] at (67.28mm,12mm) {$4$};
+  \node[text=cInkB, font=\footnotesize] at (92.25mm,12mm) {$5$};
+  \node[text=cInkB, font=\footnotesize] at (114.30mm,12mm) {$6$};
+  \node[text=cInkB, font=\footnotesize] at (135.00mm,12mm) {$7$};
+  \draw[cRule] (-1mm,0mm) -- (142.2mm,0mm); \node[anchor=east] at (-2mm,2mm) {$B_1$};
+  \draw[cRule] (-1mm,-15mm) -- (142.2mm,-15mm); \node[anchor=east] at (-2mm,-13mm) {$G_x$};
+  \draw[cRule] (-1mm,-28mm) -- (142.2mm,-28mm); \node[anchor=east] at (-2mm,-26mm) {$G_y$};
+  \draw[cRule] (-1mm,-38mm) -- (142.2mm,-38mm); \node[anchor=east] at (-2mm,-36mm) {ثبت};
+  \filldraw[draw=c2, fill=c2!30] (0.9mm,0) rectangle (3.6mm,7mm); \filldraw[draw=c2, fill=c2!30] (44.550000000000004mm,0) rectangle (49.949999999999996mm,7mm);
+  \filldraw[draw=c3, fill=c3!25] (4.50mm,-15mm) -- (7.56mm,-8.41mm) -- (40.59mm,-8.41mm) -- (43.65mm,-15mm);
+  \filldraw[draw=c3, fill=c3!25] (50.85mm,-15mm) -- (53.91mm,-9.00mm) -- (80.64mm,-9.00mm) -- (83.70mm,-15mm);
+  \filldraw[draw=c3, fill=c3!25] (83.70mm,-15mm) -- (86.49mm,-6.75mm) -- (98.01mm,-6.75mm) -- (100.80mm,-15mm);
+  \filldraw[draw=c3, fill=c3!25] (100.80mm,-15mm) -- (103.86mm,-9.52mm) -- (124.74mm,-9.52mm) -- (127.80mm,-15mm);
+  \filldraw[draw=c3, fill=c3!25] (4.50mm,-28mm) -- (7.56mm,-25.08mm) -- (40.59mm,-25.08mm) -- (43.65mm,-28mm);
+  \filldraw[draw=c3, fill=c3!25] (100.80mm,-28mm) -- (103.86mm,-23.60mm) -- (124.74mm,-23.60mm) -- (127.80mm,-28mm);
+  \filldraw[draw=c4, fill=c4!25] (86.49mm,-38mm) rectangle (98.01mm,-34mm);
+  \draw[->] (0,-44mm) -- (142.2mm,-44mm);
+  \draw (0.0mm,-44mm) -- (0.0mm,-45.2mm) node[below] {$0$};
+  \draw (45.0mm,-44mm) -- (45.0mm,-45.2mm) node[below] {$5$};
+  \draw (90.0mm,-44mm) -- (90.0mm,-45.2mm) node[below] {$10$};
+  \draw (135.0mm,-44mm) -- (135.0mm,-45.2mm) node[below] {$15$};
+  \node[anchor=north] at (67.5mm,-49mm) {زمان ($\mathrm{ms}$)};
+\end{tikzpicture}}
+\end{document}

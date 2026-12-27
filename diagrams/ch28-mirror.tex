@@ -1,0 +1,17 @@
+% What the mirror plane does: a second plate on the other side.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=13mm, y=13mm]
+  \draw[cRule, line width=0.6pt] (-4.4,0) -- (4.4,0);
+  \foreach \s in {1,-1} {\fill[c2!60] (0.05*\s,0.5) rectangle (0.8*\s,0.58); \fill[c2!60] (0.05*\s,-0.5) rectangle (0.8*\s,-0.58);}
+  \draw[cInk, line width=0.8pt] (0,0) circle (0.225);
+  \fill[cInk] (3.5,-1.4) rectangle (3.56,1.4);
+  \draw[c5, line width=1pt, densely dashed] (-3.5,-1.4) rectangle (-3.56,1.4);
+  \draw[c4, line width=1.2pt, dash pattern=on 5pt off 3pt] (0,-1.5) -- (0,1.5);
+  \node[note, anchor=south] at (0,1.55) {صفحه تقارن مدل};
+  \node[note, anchor=south] at (3.5,1.45) {ورق فولادی};
+  \node[note, anchor=south] at (-3.5,1.45) {ورق دومی\\که وجود ندارد};
+  \draw[flow, c1] (0.35,0) -- (2.2,0); \draw[flow, c5, densely dashed] (-0.35,0) -- (-2.2,0);
+  \node[note, anchor=north] at (1.25,-0.62) {آهنربا};
+\end{tikzpicture}}
+\end{document}

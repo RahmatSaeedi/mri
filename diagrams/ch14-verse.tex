@@ -1,0 +1,22 @@
+% The plain and the VERSE pulse, their gradients, and the slices.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=76mm, height=42mm, at={(0,36mm)}, xmin=0, xmax=4, ymin=-1.5, ymax=11, xticklabels=\empty, ylabel={$B_1$ ($\mathrm{\mu T}$)}]
+    \addplot[s2] table[col sep=comma, x=t, y=b0] {data/ch14-verse-wave.csv}; \addplot[s1] table[col sep=comma, x=t, y=b1] {data/ch14-verse-wave.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=76mm, height=42mm, at={(0,0)}, xmin=0, xmax=4, ymin=0, ymax=8, xlabel={زمان ($\mathrm{ms}$)}, ylabel={$G$ ($\mathrm{mT/m}$)}]
+    \addplot[s2] table[col sep=comma, x=t, y=g0] {data/ch14-verse-wave.csv}; \addplot[s1] table[col sep=comma, x=t, y=g1] {data/ch14-verse-wave.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=72mm, height=42mm, at={(84mm,36mm)}, xmin=-6, xmax=6, ymin=0, ymax=1, xticklabels=\empty, ylabel={$\lvert b\rvert^2$}]
+    \addplot[s2, restrict x to domain=-6:6] table[col sep=comma, x=z, y=q] {data/ch14-verse-plain.csv}; \addplot[s1, restrict x to domain=-6:6] table[col sep=comma, x=z, y=q] {data/ch14-verse-verse.csv};
+    \node[anchor=north west, text=cInk] at (axis cs:-6,1) {در تشدید};
+  \end{axis}
+  \begin{axis}[bookplot, width=72mm, height=42mm, at={(84mm,0)}, xmin=-6, xmax=6, ymin=0, ymax=1, xlabel={$z$ ($\mathrm{mm}$)}, ylabel={$\lvert b\rvert^2$}]
+    \addplot[s2, restrict x to domain=-6:6] table[col sep=comma, x=z, y=q] {data/ch14-verse-plain-off.csv}; \addplot[s1, restrict x to domain=-6:6] table[col sep=comma, x=z, y=q] {data/ch14-verse-verse-off.csv};
+    \node[anchor=north west, text=cInk] at (axis cs:-6,1) {$-100\ \mathrm{Hz}$};
+  \end{axis}
+  \draw[s2] (24mm,-17mm) -- +(9mm,0) node[right, text=cInk] {گرادیان ثابت}; \draw[s1] (82mm,-17mm) -- +(9mm,0) node[right, text=cInk] {VERSE};
+\end{tikzpicture}}
+\end{document}

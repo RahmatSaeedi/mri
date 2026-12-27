@@ -1,0 +1,27 @@
+% Two loops with opposite currents and the field on the axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-62mm,26mm)}]
+    \draw[cRule, line width=0.6pt] (-22mm,0) -- (22mm,0) node[right, text=cInkB] {$z$};
+    \draw[c3, line width=1.6pt] (-10mm,0) ellipse (3.4mm and 11.6mm);
+    \draw[c3, line width=1.6pt] (10mm,0) ellipse (3.4mm and 11.6mm);
+    \draw[c3, line width=1.2pt, ->] (-6.6mm,-1mm) -- (-6.6mm,1.5mm);
+    \draw[c3, line width=1.2pt, ->] (13.4mm,1mm) -- (13.4mm,-1.5mm);
+    \node at (-10mm,15mm) {$-I$};
+    \node at (10mm,15mm) {$+I$};
+    \fill (0,0) circle (0.8mm);
+    \draw[dimline] (0,-15mm) -- (10mm,-15mm) node[midway, below, text=cInkB] {$d$};
+    \draw[dimline] (-10mm,0) -- (-10mm,11.6mm) node[midway, left=2.6mm, text=cInkB] {$a$};
+  \end{scope}
+  \begin{axis}[bookplot, width=88mm, height=62mm, xmin=-45, xmax=45, ymin=-0.45, ymax=0.45, xtick={-40,-20,0,20,40}, xticklabels={$-40$,$-20$,$0$,$20$,$40$}, ytick={-0.4,-0.2,0,0.2,0.4},
+      yticklabels={$-0.4$,$-0.2$,$0$,$0.2$,$0.4$}, xlabel={فاصله از مرکز روی محور، $z$ ($\mathrm{cm}$)}, ylabel={$B_z/G$ ($\mathrm{m}$)}, restrict x to domain=-45:45]
+    \addplot[draw=none, fill=c3, fill opacity=0.10, forget plot] coordinates {(-20,-0.45) (20,-0.45) (20,0.45) (-20,0.45)} \closedcycle;
+    \addplot[cInkB, line width=0.6pt, dashed] table[col sep=comma, x=z, y=ideal] {data/ch29-pair.csv};
+    \addplot[s4] table[col sep=comma, x=z, y=near] {data/ch29-pair.csv};
+    \addplot[sInk, c3] table[col sep=comma, x=z, y=best] {data/ch29-pair.csv};
+    \node[anchor=north west] at (axis cs:22,0.13) {$d=0.5\,a$};
+    \node[anchor=south east] at (axis cs:30,0.31) {$d=0.87\,a$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

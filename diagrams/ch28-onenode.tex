@@ -1,0 +1,22 @@
+% A square bar cut into four triangles with one unknown node.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!10] (0,0) rectangle (52mm,52mm);
+  \draw[cInk, line width=1.6pt] (0,0) rectangle (52mm,52mm);
+  \draw[cInkB, line width=0.6pt] (0,0) -- (52mm,52mm) (0,52mm) -- (52mm,0);
+  \fill[c1] (26mm,26mm) circle (1.4mm);
+  \foreach \x/\y in {0/0,52/0,0/52,52/52} \draw[cInk, fill=white, line width=0.8pt] (\x mm,\y mm) circle (1.2mm);
+  \node[anchor=west, font=\small] at (29mm,26mm) {$A_0$};
+  \node[anchor=south] at (26mm,53mm) {$A=0$}; \node[anchor=east] at (-1mm,26mm) {$A=0$};
+  \draw[dimline] (26mm,-5mm) -- node[below, font=\footnotesize] {$a$} (52mm,-5mm);
+  \draw[dimline] (26mm,2mm) -- node[left, font=\footnotesize] {$a$} (26mm,24mm);
+  \begin{scope}[shift={(72mm,8mm)}]
+    \draw[cRule, line width=0.6pt] (0,0) -- (52mm,0);
+    \draw[s1] (0,0) -- (26mm,26mm) -- (52mm,0);
+    \draw[sLimit] plot[domain=-1:1, samples=41] ({(26+26*\x)*1mm},{23*(1-\x*\x)*(1-0.12*\x*\x)*1mm}) ;
+    \fill[c1] (26mm,26mm) circle (1.2mm); \node[above=1mm] at (26mm,26mm) {$A_0$};
+    \node[note, anchor=north] at (26mm,-1mm) {دیواره \hspace{14mm} مرکز \hspace{14mm} دیواره};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

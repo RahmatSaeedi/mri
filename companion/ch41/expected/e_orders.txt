@@ -1,0 +1,140 @@
+series of 4 pulses; right numbers 2 and 3, in turn; at most 5 messages under
+    way
+old: length, orders without a broken rule, orders stopped at a broken rule,
+    conditions, new ones
+                1               3               0               3
+    2
+                2              10               0               5
+    2
+                3              37               0              11
+    6
+                4             152               0              31
+    20
+                5             688               1              87
+    56
+                6           3,395              12             238
+    151
+                7          18,061              85             649
+    411
+                8         102,235             498           1,794
+    1,145
+                9         606,764           2,679           5,025
+    3,231
+               10       3,722,601          13,751          13,688
+    8,663
+               11      23,350,275          70,970          34,869
+    21,181
+               12     148,816,226         387,384          82,430
+    47,561
+               13     962,083,403       2,273,921         181,756
+    99,326
+               14   6,317,989,031      14,059,271         374,902
+    193,146
+   shortest against rule 'number', 5 events: start; send; stop; answer 1 (run
+    1) arrives; start
+top: length, orders without a broken rule, orders stopped at a broken rule,
+    conditions, new ones
+                1               3               0               3
+    2
+                2              10               0               5
+    2
+                3              37               0              11
+    6
+                4             152               0              31
+    20
+                5             689               0              87
+    56
+                6           3,410               0             238
+    151
+                7          18,195               0             651
+    413
+                8         103,205               0           1,804
+    1,153
+                9         613,091               0           5,062
+    3,258
+               10       3,761,466             148          13,812
+    8,750
+               11      23,581,795           3,950          35,259
+    21,447
+               12     150,183,557          57,798          83,596
+    48,337
+               13     970,205,875         623,799         185,176
+    101,580
+               14   6,366,887,293       5,560,115         384,360
+    199,184
+   shortest against rule 'number', 10 events: start; send; send; new object;
+    send; stop; answer 1 (run 1) arrives; answer 2 (run 1) arrives; answer 3
+    (run 1) arrives; start
+first: length, orders without a broken rule, orders stopped at a broken rule,
+    conditions, new ones
+                1               4               0               4
+    3
+                2              19               0              12
+    8
+                3             100               1              28
+    16
+                4             550              12              68
+    40
+                5           3,098              97             186
+    118
+                6          17,812             677             530
+    344
+                7         104,615           4,463           1,525
+    995
+                8         627,937          29,278           4,300
+    2,775
+                9       3,852,634         193,024          11,577
+    7,277
+               10      24,171,795       1,265,091          28,822
+    17,245
+               11     155,091,194       8,211,935          63,963
+    35,141
+               12   1,016,891,300      52,787,395         124,621
+    60,658
+               13   6,802,636,240     336,198,430         216,975
+    92,354
+               14  46,318,407,565   2,124,195,657         351,237
+    134,262
+   shortest against rule 'outputs', 3 events: start; interlock; cause removed
+   shortest against rule 'number', 11 events: start; send; new object; send;
+    send; send; answer 1 (run 1) arrives; answer 2 (run 1) arrives; answer 3
+    (run 1) arrives; answer 4 (run 1) arrives; start
+complete: length, orders without a broken rule, orders stopped at a broken
+    rule, conditions, new ones
+                1               4               0               4
+    3
+                2              20               0              13
+    9
+                3             113               0              31
+    18
+                4             668               0              74
+    43
+                5           4,031               0             189
+    115
+                6          24,650               0             503
+    314
+                7         152,291               0           1,313
+    810
+                8         949,145               0           3,307
+    1,994
+                9       5,965,521               0           7,719
+    4,412
+               10      37,825,002               0          15,964
+    8,245
+               11     242,078,815               0          28,826
+    12,862
+               12   1,564,339,777               0          47,760
+    18,934
+               13  10,206,540,796               0          76,923
+    29,163
+               14  67,201,784,490               0         122,036
+    45,113
+complete program, any number of events, at most 2 messages under way: 3,830
+    conditions, the farthest after 26 events, broken rule None, search
+    complete True
+complete program, any number of events, at most 3 messages under way: 51,590
+    conditions, the farthest after 39 events, broken rule None, search
+    complete True
+complete program, any number of events, at most 4 messages under way: 477,882
+    conditions, the farthest after 52 events, broken rule None, search
+    complete True

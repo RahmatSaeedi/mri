@@ -1,0 +1,3 @@
+- {id: A-920, chapter: 45, date: "2026-12-24", text: "Assumed: simulated belly slice (ellipses), heart 1.0 Hz, vessel signal 1 + 0.55 cos, noise 0.02; decides nothing but the brightness of spot B"}
+- {id: A-921, chapter: 45, date: "2026-12-24", text: "Assumed: breathing 0.25 Hz, front wall 10 mm; no measured source found; lesson c states other values"}
+- {id: A-922, chapter: 45, date: "2026-12-24", text: "Assumed: air sphere of 14 mm radius 24 mm below the slice (159 Hz); size of the distortion follows from it"}

@@ -1,0 +1,23 @@
+per length of one diameter: 32.0 dB far below cutoff
+pipe 5 cm x 30 cm: cutoff 3.51 GHz, 192 dB
+pipe 5 cm x 5 cm: cutoff 3.51 GHz, 32 dB
+pipe 10 cm x 30 cm: cutoff 1.76 GHz, 96 dB
+pipe 15 cm x 30 cm: cutoff 1.17 GHz, 64 dB
+pipe 15 cm x 50 cm: cutoff 1.17 GHz, 106 dB
+length for 100 dB: 15.6 cm at 5 cm, 47.2 cm at 15 cm
+filled with pure water (eps 80): cutoff 393 MHz at 5 cm, 131 MHz at 15 cm
+pure water, 80, 5e-06 S/m: metal pipe full of it, 5 x 30 cm 181 dB, 15 x 30 cm
+    14 dB
+  plastic hose in the empty pipe of 5 x 30 cm: 8 mm inside 76 dB, 12 mm inside
+    57 dB, 20 mm inside 42 dB
+tap water, 78, 0.05 S/m: metal pipe full of it, 5 x 30 cm 182 dB, 15 x 30 cm
+    19 dB
+  plastic hose in the empty pipe of 5 x 30 cm: 8 mm inside 76 dB, 12 mm inside
+    58 dB, 20 mm inside 43 dB
+salt water, 75, 1.5 S/m: metal pipe full of it, 5 x 30 cm 184 dB, 15 x 30 cm
+    73 dB
+  plastic hose in the empty pipe of 5 x 30 cm: 8 mm inside 37 dB, 12 mm inside
+    27 dB, 20 mm inside 20 dB
+hose of salt water in a pipe of 8 x 25 cm: 10 mm 23 dB, 20 mm 13 dB
+with a wire of radius 2 mm in the axis: coaxial line of 151 ohm, no cutoff,
+    loss 0 dB

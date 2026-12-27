@@ -1,0 +1,3 @@
+morning  water  101.3, corner without signal 4.71 (noise of one channel 3.76)
+dark     water   43.5, corner without signal 5.55 (noise of one channel 4.43)
+right    water  101.3, corner without signal 5.05 (noise of one channel 4.03)

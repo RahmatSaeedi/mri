@@ -1,0 +1,74 @@
+{
+  "shelf_saving": {
+    "value": {
+      "chosen five": 1077,
+      "most failures": 609,
+      "highest price": 440,
+      "no stock": 1301
+    },
+    "unit": "h/year",
+    "note": "story, eight scanners in four hospitals; counts, prices and delivery times assumed: saved waiting hours; last entry: lost without stock",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  },
+  "shelf_choice": {
+    "value": [
+      "fan",
+      "supply",
+      "RF module",
+      "pump",
+      "control board"
+    ],
+    "unit": "",
+    "note": "story, eight scanners in four hospitals; counts, prices and delivery times assumed: one of each, price 44 of 45",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  },
+  "last_order_boards": {
+    "value": {
+      "rate known": 6,
+      "rate from two failures": 10,
+      "rate from two failures, stored boards fail": 11
+    },
+    "unit": "",
+    "note": "story, eight scanners in four hospitals; counts, prices and delivery times assumed: enough with 95 per cent for six years",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  },
+  "firm_parts": {
+    "value": {
+      "parts": [
+        "fan",
+        "supply",
+        "pump",
+        "control board"
+      ],
+      "price": 19,
+      "saving": 899
+    },
+    "unit": "h/year",
+    "note": "story, eight scanners in four hospitals; counts, prices and delivery times assumed: stay in the purchase in nearly every tested case",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  },
+  "repair_pays_from_years": {
+    "value": 1.7,
+    "unit": "year",
+    "note": "assumed prices: repair 120, old 60 a year, new 1000 for 10 years and 30 a year",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  },
+  "scanner_copper_mass": {
+    "value": 2900.0,
+    "unit": "kg",
+    "note": "estimate from the conductor mass of chapter 22, copper ratio 8, densities 8.96 and 6.0",
+    "tag": "computed",
+    "source": "companion/ch72/shelf.py",
+    "retrieved": "2026-12-24"
+  }
+}

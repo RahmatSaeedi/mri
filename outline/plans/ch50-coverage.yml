@@ -1,0 +1,8 @@
+- {id: ch50-b1, kind: bullet, text: "Select conductors, dielectrics, structural, non-magnetic, and biocompatible materials.", sections: [sec-ch50-b-steel, sec-ch50-d-stiff, sec-ch50-e-conduct, sec-ch50-f-loss, sec-ch50-i-touch, sec-ch50-j-choice]}
+- {id: ch50-b2, kind: bullet, text: "Match material properties to subsystem requirements.", sections: [sec-ch50-d-stiff, sec-ch50-g-cold, sec-ch50-h-creep, sec-ch50-j-choice]}
+- {id: ch50-x1, kind: audit, text: "Old chapter: susceptibility budget of a screw, cold work", sections: [sec-ch50-a-field, sec-ch50-b-steel]}
+- {id: ch50-x2, kind: audit, text: "Old chapter: material indices after Ashby, ranking", sections: [sec-ch50-d-stiff, sec-ch50-derivations, sec-ch50-examples]}
+- {id: ch50-x3, kind: audit, text: "Old chapter: conductors, skin depth, eddy currents, silver", sections: [sec-ch50-e-conduct]}
+- {id: ch50-x4, kind: audit, text: "Old chapter: dielectric loss, formers, nickel terminations", sections: [sec-ch50-f-loss]}
+- {id: ch50-x5, kind: audit, text: "Old chapter: low temperature, contraction, straps", sections: [sec-ch50-g-cold]}
+- {id: ch50-x6, kind: audit, text: "Old chapter: biocompatibility and patient contact", sections: [sec-ch50-i-touch]}

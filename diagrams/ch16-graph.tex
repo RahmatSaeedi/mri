@@ -1,0 +1,21 @@
+% Phase graph: spin echo path and stimulated path.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=42mm, y=17mm]
+    \foreach \t/\n in {0.5/1, 1.5/2} {\fill[c2!12] (\t-0.02,-1.0) rectangle (\t+0.02,1.7); \node[anchor=south, text=cInk] at (\t,1.7) {پالس $120^\circ$};}
+    \fill[c2!12] (-0.02,-1.0) rectangle (0.02,1.7); \node[anchor=south, text=cInk] at (-0.03,1.7) {پالس $90^\circ$};
+    \draw[cRule] (0,0) -- (2.55,0); \draw[-{Stealth[length=1.8mm]}, cInkB] (0,-1.1) -- (2.6,-1.1) node[below, text=cInkB] {$t$};
+    \draw[c2, line width=1.5pt] (0,0) -- (0.5,0.5) (0.5,-0.5) -- (1.5,0.5) (1.5,-0.5) -- (2.5,0.5);
+    \draw[c2, line width=0.9pt, densely dashed] (0.5,0.5) -- (1.5,1.5);
+    \draw[c2, line width=0.7pt, dotted] (0.5,0.5) -- (0.5,-0.5) (1.5,0.5) -- (1.5,-0.5);
+    \draw[c1, line width=1.7pt] (0.5,0.46) -- (1.5,0.46);
+    \draw[c1, line width=1.2pt, -{Stealth[length=2.2mm]}] (1.5,0.46) to[bend left=35] (1.62,-0.36);
+    \fill[c2] (1,0) circle (1.2mm) (2,0) circle (1.2mm);
+    \node[anchor=north west, text=cInk] at (1.0,-0.08) {اکوی ۱}; \node[anchor=north west, text=cInk, align=left] at (2.0,-0.08) {اکوی ۲};
+    \node[anchor=south, text=cInk, fill=white, inner sep=1.5pt] at (1.06,0.52) {ذخیره در راستای طولی};
+    \node[anchor=east, text=cInk, align=center] at (-0.08,0.3) {پراکندگی\\فاز};
+    \node[anchor=east, text=cMuted] at (-0.08,-0.2) {$0$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

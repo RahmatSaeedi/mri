@@ -1,0 +1,13 @@
+stuck pulse: 76 W/kg reaches 40 J/kg in 0.53 s; whole amplifier 152 W/kg in
+    0.26 s
+pulse limit 10 ms: 1.5 J/kg; watchdog 250 ms: 38 J/kg; computer late 44 ms:
+    6.7 J/kg
+six pulses of the limit length in a row: 9.1 J/kg; pulses needed for 40 J/kg
+    26
+trip of the amplifier: test of the maker 100 us
+gradient: hard stop 264 T/m/s in 171 us; soft 18.4 T/m/s, time constant 2.45
+    ms
+bank 40.6 kJ stays; 5 kohm: 237 s to 50 V
+magnet: 23 s to 20 mT, energy 11.1 MJ, gas 1125 m3
+window watchdog 0.8 to 2 ms: healthy None, stops at 10 ms -> 12.0, runs away
+    after 10 ms -> 10.1

@@ -1,0 +1,11 @@
+copper     127.7 MHz: conduction/displacement = 8.16e+09
+steel 304  127.7 MHz: conduction/displacement = 1.96e+08
+muscle    2.13 MHz: ratio 6.06, wavelength 268.9 cm (no loss 508.1), depth
+    50.45 cm, metal formula 46.47 cm, eps/sigma 12.34 ns
+muscle   63.87 MHz: ratio 2.68, wavelength 39.7 cm (no loss 55.2), depth 9.11
+    cm, metal formula 7.59 cm, eps/sigma 0.93 ns
+muscle  127.73 MHz: ratio 1.59, wavelength 24.5 cm (no loss 29.5), depth 7.06
+    cm, metal formula 5.25 cm, eps/sigma 0.78 ns
+muscle  298.04 MHz: ratio 0.80, wavelength 12.4 cm (no loss 13.2), depth 5.62
+    cm, metal formula 3.32 cm, eps/sigma 0.67 ns
+aluminium 1 kHz: conduction/displacement = 4.49e+14

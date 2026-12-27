@@ -1,0 +1,8 @@
+3 T magnet of chapter 22, eight windings, 45 cm sphere, ppm peak to peak
+design 9
+places along the axis wrong by 0.1 mm (root mean square):
+  stretched in proportion (0.021 % of the length): 12
+  every winding 0.1 mm outwards: 93
+  independent errors: 5 % 55, median 144, 95 % 302
+  one winding alone, 0.1 mm: 81, 55, 89, 16  (centres 0.08, 0.28, 0.65, 0.60
+    m)

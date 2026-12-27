@@ -1,0 +1,17 @@
+% Order of thought on the day of an alarm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=17mm] (a) at (0,0) {نشانه خطر هست؟\\{\small\color{cInkB}بو، دود، گرما، صدا، گاز}};
+  \node[blk, minimum width=40mm, minimum height=17mm] (b) at (0,-24mm) {ثبت، سپس تکرار آزمون\\{\small\color{cInkB}بطری از نو گذاشته شود}};
+  \node[blk, minimum width=50mm, minimum height=17mm] (c) at (-71mm,-24mm) {کدام کمیت‌ها با هم تغییر کرده‌اند؟\\{\small\color{cInkB}همه نمودارها و گزارش رویدادها}};
+  \node[blkC, minimum width=50mm, minimum height=17mm] (d) at (-71mm,-48mm) {فقط یک چیز تغییر داده شود\\{\small\color{cInkB}داده تازه، قاعده از پیش نوشته}};
+  \node[blkWarn, minimum width=40mm, minimum height=17mm] (e) at (71mm,0) {کار متوقف می‌شود\\{\small\color{cInkB}به مسئول دستگاه خبر دهید}};
+  \node[blk, minimum width=40mm, minimum height=17mm] (f) at (71mm,-24mm) {هشدار ثبت می‌شود\\{\small\color{cInkB}خواندن فردا مانند همیشه}};
+  \draw[flow] (a.east) -- node[above] {بله} (e.west);
+  \draw[flow] (a.south) -- node[right] {نه} (b.north);
+  \draw[flow] (b.west) -- node[below, align=center] {تکرار هم\\بیرون، یا\\هشدار مجموع} (c.east);
+  \draw[flow] (b.east) -- node[below, align=center] {هشدار یک\\نقطه، تکرار\\درون حد} (f.west);
+  \draw[flow] (c.south) -- (d.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+% Area that belongs to each of the twelve samples of four spokes; picture of the spokes file without weights.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2!14, even odd rule] (0,0) circle (22.5mm) (0,0) circle (7.5mm); \fill[c4!25] (0,0) circle (7.5mm);
+  \draw[cInkB, line width=0.6pt] (0,0) circle (22.5mm) (0,0) circle (7.5mm);
+  \draw[c1!55, line width=0.7pt] (0:-25.5mm) -- (0:25.5mm); \draw[cInkB, line width=0.4pt, densely dashed] (22.5:7.5mm) -- (22.5:22.5mm) (202.5:7.5mm) -- (202.5:22.5mm);
+  \fill[c1] (0:15mm) circle (1.1mm) (180:15mm) circle (1.1mm);
+  \draw[c1!55, line width=0.7pt] (45:-25.5mm) -- (45:25.5mm); \draw[cInkB, line width=0.4pt, densely dashed] (67.5:7.5mm) -- (67.5:22.5mm) (247.5:7.5mm) -- (247.5:22.5mm);
+  \fill[c1] (45:15mm) circle (1.1mm) (225:15mm) circle (1.1mm);
+  \draw[c1!55, line width=0.7pt] (90:-25.5mm) -- (90:25.5mm); \draw[cInkB, line width=0.4pt, densely dashed] (112.5:7.5mm) -- (112.5:22.5mm) (292.5:7.5mm) -- (292.5:22.5mm);
+  \fill[c1] (90:15mm) circle (1.1mm) (270:15mm) circle (1.1mm);
+  \draw[c1!55, line width=0.7pt] (135:-25.5mm) -- (135:25.5mm); \draw[cInkB, line width=0.4pt, densely dashed] (157.5:7.5mm) -- (157.5:22.5mm) (337.5:7.5mm) -- (337.5:22.5mm);
+  \fill[c1] (135:15mm) circle (1.1mm) (315:15mm) circle (1.1mm);
+  \fill[c1] (0,0) circle (1.3mm);
+  \node[anchor=west, align=right] (n1) at (31mm,11mm) {هر نمونه حلقه: $\pi/4$}; \draw[cInkB, line width=0.4pt] (n1.west) -- (15:18.75mm);
+  \node[anchor=west, align=right] (n2) at (31mm,-11mm) {چهار نمونه در مرکز،\\هر کدام $\pi/16$}; \draw[cInkB, line width=0.4pt] (n2.west) -- (-2:3mm);
+  \begin{axis}[at={(-78mm,-22.5mm)}, width=45mm, height=45mm, scale only axis, xmin=-0.5, xmax=63.5, ymin=-0.5, ymax=63.5, axis line style={draw=cInkB}, xtick=\empty, ytick=\empty, colormap={ink}{rgb255=(11,11,11) rgb255=(255,255,255)}, clip=true, point meta min=0, point meta max=1.8]
+    \addplot[matrix plot*, mesh/cols=64, point meta=explicit] table[col sep=comma, x=x, y=y, meta=v] {data/ch44-unweighted.csv};
+  \end{axis}
+  \node[align=center] at (-55.5mm,-28mm) {تصویر بدون وزن};
+  \node[align=center] at (0mm,-28mm) {سهم هر نمونه از سطح};
+\end{tikzpicture}}
+\end{document}

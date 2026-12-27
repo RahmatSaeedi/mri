@@ -1,0 +1,11 @@
+- {id: ch46-b1, kind: bullet, text: "Formulate inverse problems, regularization, and compressed-sensing recon.", sections: [sec-ch46-a-choice, sec-ch46-b-rounds, sec-ch46-e-soft, sec-ch46-f-edges, sec-ch46-g-promise, sec-ch46-h-weight]}
+- {id: ch46-b2, kind: bullet, text: "Implement an iterative reconstructor.", sections: [sec-ch46-c-turn, sec-ch46-d-fast, sec-ch46-e-soft, sec-ch46-f-edges, sec-ch46-tools]}
+- {id: ch46-x1, kind: audit, text: "Old chapter: forward model, null space, bias and variance, semiconvergence", sections: [sec-ch46-a-choice, sec-ch46-c-turn, sec-ch46-derivations]}
+- {id: ch46-x2, kind: audit, text: "Old chapter: MAP and priors, Gaussian factor", sections: [sec-ch46-b-rounds, sec-ch46-derivations]}
+- {id: ch46-x3, kind: audit, text: "Old chapter: conjugate gradient, matrix-free operators, memory, preconditioning", sections: [sec-ch46-d-fast, sec-ch46-derivations]}
+- {id: ch46-x4, kind: audit, text: "Old chapter: proximal operator, ISTA, FISTA", sections: [sec-ch46-e-soft, sec-ch46-derivations]}
+- {id: ch46-x5, kind: audit, text: "Old chapter: total variation, ADMM", sections: [sec-ch46-f-edges, sec-ch46-derivations]}
+- {id: ch46-x6, kind: audit, text: "Old chapter: compressed sensing theory, incoherence, sample count", sections: [sec-ch46-g-promise]}
+- {id: ch46-x7, kind: audit, text: "Old chapter: L-curve, SURE, cross-validation, Morozov, error measures", sections: [sec-ch46-c-turn, sec-ch46-h-weight]}
+- {id: ch46-x8, kind: audit, text: "Old chapter: low rank, L+S", sections: [sec-ch46-l-rank]}
+- {id: ch46-x9, kind: audit, text: "Promise: bench machine, averages against fewer samples; state at the end of 2026", sections: [sec-ch46-k-time, sec-ch46-m-market]}

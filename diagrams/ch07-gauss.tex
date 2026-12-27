@@ -1,0 +1,21 @@
+% Flux through two spheres, and the pillbox at a charged plate.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+  \draw[cInkB,line width=0.8pt] (0,0) circle (10mm) circle (20mm);
+  \foreach \a in {0,30,...,330}{ \draw[-{Stealth[length=1.8mm]},c1,line width=0.8pt] (\a:3mm) -- (\a:25mm); }
+  \fill[c5!25,draw=c5] (0,0) circle (3mm); \node at (0,0) {$+$};
+  \node[align=center] at (0,-31mm) {دوازده خط از هر دو کره می‌گذرد};
+  \end{scope}
+  \begin{scope}[xshift=68mm]
+  \fill[c5!30,draw=c5] (-28mm,12mm) rectangle (28mm,14.5mm); \fill[c4!25,draw=c4] (-28mm,-14.5mm) rectangle (28mm,-12mm);
+  \foreach \x in {-24,-16,...,24}{ \draw[-{Stealth[length=1.8mm]},c1,line width=0.8pt] (\x mm,12mm) -- (\x mm,-11.5mm); }
+  \draw[boundary,cInk,fill=white,fill opacity=0.25] (-12mm,2mm) rectangle (12mm,19mm);
+  \node[anchor=west] at (30mm,13mm) {$+Q$}; \node[anchor=west] at (30mm,-13mm) {$-Q$};
+  \node[fill=white,inner sep=1.5pt] at (0,-5mm) {$E$}; \node at (0,22.5mm) {قوطی};
+  \draw[dimline] (-32mm,-12mm) -- (-32mm,12mm) node[midway,left,text=cInkB] {$d$};
+  \node[align=center] at (0,-31mm) {شار فقط از وجه پایینی قوطی می‌گذرد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

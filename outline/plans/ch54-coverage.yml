@@ -1,0 +1,11 @@
+- {id: ch54-b1, kind: bullet, text: "Design the Faraday cage and magnetic shielding; plan facility siting.", sections: [sec-ch54-a-need, sec-ch54-b-sheet, sec-ch54-c-slot, sec-ch54-d-door, sec-ch54-e-pipe, sec-ch54-f-room, sec-ch54-g-answer, sec-ch54-i-magnet, sec-ch54-j-people]}
+- {id: ch54-b2, kind: bullet, text: "Address portable-MRI siting.", sections: [sec-ch54-h-bench]}
+- {id: ch54-x1, kind: audit, text: "Old chapter: noise budget, induced voltage, narrow and broad band", sections: [sec-ch54-a-need]}
+- {id: ch54-x2, kind: audit, text: "Old chapter: reflection, absorption, transmission-line derivation, near field", sections: [sec-ch54-b-sheet, sec-ch54-derivations]}
+- {id: ch54-x3, kind: audit, text: "Old chapter: slot, holes, net, door, window", sections: [sec-ch54-c-slot, sec-ch54-d-door, sec-ch54-derivations]}
+- {id: ch54-x4, kind: audit, text: "Old chapter: waveguide below cutoff, honeycomb", sections: [sec-ch54-e-pipe, sec-ch54-derivations]}
+- {id: ch54-x5, kind: audit, text: "Old chapter: penetration panel, filters, earth", sections: [sec-ch54-b-sheet, sec-ch54-g-answer]}
+- {id: ch54-x6, kind: audit, text: "Old chapter: acceptance measurement, IEEE 299", sections: [sec-ch54-f-room]}
+- {id: ch54-x7, kind: audit, text: "Old chapter: stray field, zones, floor load, moving iron, plate", sections: [sec-ch54-i-magnet]}
+- {id: ch54-x8, kind: audit, text: "Old chapter: quench pipe, oxygen, ventilation, emergencies", sections: [sec-ch54-j-people]}
+- {id: ch54-x9, kind: audit, text: "Old chapter: portable machine, reference coils, limit of the subtraction", sections: [sec-ch54-h-bench]}

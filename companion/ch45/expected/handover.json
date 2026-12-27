@@ -1,0 +1,50 @@
+{
+  "head_epi_phase_bandwidth": {
+    "value": 30.05,
+    "unit": "Hz/px",
+    "note": "64 lines, 0.52 ms between them, no parallel imaging",
+    "tag": "computed",
+    "source": "computed in companion/ch45/artifacts.py",
+    "retrieved": "2026-12-24"
+  },
+  "head_epi_shift_150hz": {
+    "value": 4.99,
+    "unit": "px",
+    "note": "displacement along the phase direction for 150 Hz",
+    "tag": "computed",
+    "source": "computed in companion/ch45/artifacts.py",
+    "retrieved": "2026-12-24"
+  },
+  "vessel_ghost_shift": {
+    "value": 30.7,
+    "unit": "mm",
+    "note": "1.0 Hz, one line every 120 ms, field of view 256 mm",
+    "tag": "computed",
+    "source": "computed in companion/ch45/artifacts.py",
+    "retrieved": "2026-12-24"
+  },
+  "vessel_beat": {
+    "value": 0.55,
+    "unit": "1",
+    "note": "assumed: the vessel signal is a (1 + 0.55 cos)",
+    "tag": "assumed",
+    "source": "example of chapter 45",
+    "retrieved": "2026-12-24"
+  },
+  "fat_shift_100hz_per_pixel": {
+    "value": -8.7,
+    "unit": "mm",
+    "note": "3 T, pixel 2 mm",
+    "tag": "computed",
+    "source": "computed in companion/ch45/artifacts.py",
+    "retrieved": "2026-12-24"
+  },
+  "spiral_base_frequencies": {
+    "value": 7,
+    "unit": "1",
+    "note": "1 % from the exact conjugate phase sum; 25.8 ms, 130 Hz spread",
+    "tag": "computed",
+    "source": "computed in companion/ch45/artifacts.py",
+    "retrieved": "2026-12-24"
+  }
+}

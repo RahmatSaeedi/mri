@@ -1,0 +1,9 @@
+3 x 4 image, bright pixel column 3 row 2: (3.0, 5.0, 20.0); spacing exchanged:
+    (12.0, -1.0, 20.0)
+row directed to the right hand: (-9.0, 5.0, 20.0)
+bench: column 47 row 26: (30.0, -12.0, 20.0); column 17: (-30.0, -12.0, 20.0)
+tilted by 30 degree, centre (0, 0, 40), 64 pixels of 2 mm: first (-64.0,
+    -55.4, 8.0), marker column 40 row 20 (16.0, -20.8, 28.0), normal [ 0.
+    -0.5    0.866]
+sagittal (0,1,0,0,0,-1): normal [-1  0  0]
+256 pixels, 240 mm: N/2 -120.0, (N-1)/2 -119.531

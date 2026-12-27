@@ -1,0 +1,130 @@
+{
+  "story_leaked_mass": {
+    "value": 6.5,
+    "unit": "kg",
+    "note": "helium into the room; opening 10 cm2 in the pipe 3 m from the magnet, outlet 70 % open, 250 mm, 20 m, flow of chapter 24",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_leaked_share": {
+    "value": 0.035,
+    "unit": "",
+    "note": "same case, share of the helium of the magnet",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_leaked_volume": {
+    "value": 39,
+    "unit": "m3",
+    "note": "same case, at 20 degrees C",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_mean_oxygen": {
+    "value": 15.9,
+    "unit": "%",
+    "note": "same case, fully mixed in 142 m3, gas at 20 degrees C",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_time_18_nose": {
+    "value": 13,
+    "unit": "s",
+    "note": "oxygen at 1.5 m below 18 %, mixing 0.1 m2/s; 11 to 18 s for 0.03 to 1 m2/s, never for 0.003; not a time to stay",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_time_alarm": {
+    "value": 17,
+    "unit": "s",
+    "note": "sensor at 1.5 m, time constant 15 s, level 19.5 %; not a time to stay",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "vent_peak_pressure": {
+    "value": 80,
+    "unit": "kPa",
+    "note": "vessel over atmosphere, pipe 250 mm, 20 m, 4 bends, warm at the start; heating after Dittus and Boelter, upper end of the range 50 to 80; about 5.5 s",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "vent_peak_pressure_low": {
+    "value": 53,
+    "unit": "kPa",
+    "note": "same pipe, heat transfer weakened by (T_wall/T_gas)^-0.5; about 8 s, not after the largest flow",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_leaked_mass_high": {
+    "value": 7.4,
+    "unit": "kg",
+    "note": "as story_leaked_mass with this weaker heating",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "story_time_18_nose_down": {
+    "value": 10,
+    "unit": "s",
+    "note": "as story_time_18_nose, jet points to the floor; not a time to stay",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "jet_reach_18": {
+    "value": 8.7,
+    "unit": "m",
+    "note": "oxygen below 18 % on the centre line of the free jet; opening 10 cm2 in the wall of a pipe, helium 15 K; 11.2 m for a nozzle",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "sensor_reading_error_level_measured": {
+    "value": 17.9,
+    "unit": "%",
+    "note": "as sensor_reading_error_level with the exponent 0.65 measured at Jefferson Lab",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "vent_peak_pressure_blocked": {
+    "value": 129,
+    "unit": "kPa",
+    "note": "same pipe, 70 % of the outlet open",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "equal_density_temperature": {
+    "value": 40.5,
+    "unit": "K",
+    "note": "helium gas as dense as air at 20 degrees C",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "net_volume_cold_helium": {
+    "value": 1.9,
+    "unit": "m3/kg",
+    "note": "volume that 1 kg of helium at 15 K adds before walls give heat",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  },
+  "sensor_reading_error_level": {
+    "value": 18.5,
+    "unit": "%",
+    "note": "true oxygen when a capillary sensor set in air reads 19.5 % in a mixture with helium",
+    "tag": "computed",
+    "source": "companion/ch65/run.py",
+    "retrieved": "2026-12-24"
+  }
+}

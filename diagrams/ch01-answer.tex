@@ -1,0 +1,20 @@
+% Field lines of the test coil and the field at the sample.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[hide axis, scale only axis, x=5.2mm, y=5.2mm, xmin=-1.5, xmax=17.5, ymin=-3.5, ymax=8.2, clip=true]
+    \foreach \k in {1,2,3,4,5} { \addplot[c1, line width=0.8pt] table[col sep=comma, x=z, y=rho] {data/ch01-line-\k.csv};
+      \addplot[c1, line width=0.8pt] table[col sep=comma, x=z, y expr=-\thisrow{rho}] {data/ch01-line-\k.csv}; }
+    \draw[cInkB, densely dashed, line width=0.5pt] (axis cs:-1.5,0) -- (axis cs:17.4,0);
+    \draw[-{Stealth[length=3.2mm]}, cInk, line width=1.8pt] (axis cs:10,0) -- (axis cs:13.887,0);
+    \draw[-{Stealth[length=3.2mm]}, c2, line width=1.8pt] (axis cs:10,3) -- (axis cs:13.687,3.861);
+    \draw[cInkB, line width=0.5pt] (axis cs:10,3) -- (axis cs:13.8,3);
+    \fill[c4] (axis cs:10,3) circle (1.1mm);
+    \node[anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:13.9,3.35) {$13^\circ$};
+    \node[anchor=south, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:12.0,4.0) {$1.08\ \mathrm{mT}$};
+    \node[anchor=north, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:12.0,-0.35) {$1.11\ \mathrm{mT}$};
+    \draw[cRule, line width=0.6pt] (axis cs:0,-3.5) -- (axis cs:0,8);
+    \node[anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:0.2,7.5) {صفحه سیم‌پیچ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

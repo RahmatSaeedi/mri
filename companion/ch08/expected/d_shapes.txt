@@ -1,0 +1,17 @@
+water against air: -9.41 ppm; proton frequency at 3 T 127.732 MHz: 1 ppm =
+    127.7 Hz
+long cylinder along the field    N = 0.000  B   -9.41 ppm   proton  -3.14 ppm
+    =    -401 Hz
+sphere                           N = 0.333  B   -6.27 ppm   proton  -0.00 ppm
+    =      -0 Hz
+long cylinder across the field   N = 0.500  B   -4.71 ppm   proton   1.57 ppm
+    =     200 Hz
+thin plate across the field      N = 1.000  B   -0.00 ppm   proton   6.27 ppm
+    =     801 Hz
+air ball in tissue, dchi = 9.41: pole 6.27 ppm = 801 Hz, side -3.14 ppm = -401
+    Hz; at 2a 100 and -50 Hz
+the same at 50 mT: 13.4 and -6.7 Hz
+bone in tissue: -2.25 ppm; fat in tissue 0.65 ppm
+titanium ball in tissue: pole 127.4 ppm = 16.3 kHz; below 1 ppm beyond r/a =
+    5.03
+exact iron ball mu_r = 1000: B/B0 = 2.9940

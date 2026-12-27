@@ -1,0 +1,10 @@
+- {id: ch04-b1, kind: bullet, text: "Develop Fourier series/transform intuition and the convolution theorem", sections: [sec-ch04-a-series, sec-ch04-b-transform, sec-ch04-c-rules, sec-ch04-d-convolution]}
+- {id: ch04-b2, kind: bullet, text: "Establish sampling, Nyquist, aliasing - the conceptual heart of k-space", sections: [sec-ch04-g-sampling, sec-ch04-i-space, sec-ch04-j-alias]}
+- {id: ch04-x1, kind: audit, text: "Old chapter: rules of the transform, rect and sinc, Gauss, width product", sections: [sec-ch04-b-transform, sec-ch04-c-rules, sec-ch04-derivations]}
+- {id: ch04-x2, kind: audit, text: "Old chapter: finite record, resolution, leakage, zero filling", sections: [sec-ch04-e-record, sec-ch04-h-dft]}
+- {id: ch04-x3, kind: audit, text: "Old chapter: Gibbs ringing and windows", sections: [sec-ch04-f-ringing, sec-ch04-derivations]}
+- {id: ch04-x4, kind: audit, text: "Old chapter: DFT, FFT, circular convolution", sections: [sec-ch04-h-dft, sec-ch04-derivations]}
+- {id: ch04-x5, kind: audit, text: "Old chapter: Dirac comb and Poisson summation", sections: [sec-ch04-derivations]}
+- {id: ch04-x6, kind: audit, text: "Old chapter: band-pass sampling and clock jitter", sections: [sec-ch04-examples, sec-ch04-derivations, sec-ch04-exercises]}
+- {id: ch04-x7, kind: audit, text: "Old chapter: Hilbert space, completeness, unitarity, noise", sections: [sec-ch04-k-functional]}
+- {id: ch04-x8, kind: audit, text: "Reviews: starting phase of two lines; decay and Lorentzian line; transform in two dimensions; shift of the input", sections: [sec-ch04-e-record, sec-ch04-derivations, sec-ch04-i-space, sec-ch04-h-dft]}

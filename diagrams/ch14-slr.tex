@@ -1,0 +1,13 @@
+% The way from the wanted slice to the pulse.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \node[blkA, minimum width=40mm, minimum height=20mm] (a) at (96mm,0) {نیم‌رخ مطلوب\\{\footnotesize\color{cInkB}ضخامت، زاویه، خطا}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (b) at (48mm,0) {چندجمله‌ای $B$\\{\footnotesize\color{cInkB}طراحی فیلتر}};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (c) at (0,0) {چندجمله‌ای $A$\\{\footnotesize\color{cInkB}$\lvert A\rvert^2+\lvert B\rvert^2=1$}};
+  \node[blkB, minimum width=40mm, minimum height=20mm] (d) at (-48mm,0) {پالس $B_1(t)$\\{\footnotesize\color{cInkB}از آخرین پالس سخت به عقب}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flowinfo] (d.south) -- ++(0,-9mm) -| node[pos=0.25, below, note] {وارسی: معادله بلاخ باید همان نیم‌رخ را بدهد} (a.south);
+\end{tikzpicture}}
+\end{document}

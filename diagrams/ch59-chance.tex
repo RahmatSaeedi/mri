@@ -1,0 +1,10 @@
+% Right answers by pure guessing among four places, 20 pictures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, tick label style={font=\small}, width=100mm, height=58mm, ybar, bar width=3.2mm, xmin=-0.7, xmax=15.7, ymin=0, ymax=24, xtick={0,5,10,15}, ytick={0,10,20}, xlabel={پاسخ درست از $20$ تصویر}, ylabel={احتمال (درصد)}]
+    \addplot[draw=c1, fill=c1!30] table[col sep=comma, x=k, y=p] {data/ch59-chance.csv};
+    \draw[sLimit] (axis cs:9.5,0) -- (axis cs:9.5,17); \node[anchor=south west, align=center] at (axis cs:9.3,17) {$10$ یا بیشتر: $1.4$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

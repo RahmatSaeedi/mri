@@ -1,0 +1,7 @@
+energy 11.06 MJ; conductor 76.0 km; per metre 146 J/m
+all the wire, evenly: 64.0 K
+  one coil main 1    3.46 km:   3194 J/m, mean  281.1 K
+  one coil main 2    5.26 km:   2104 J/m, mean  215.5 K
+  one coil end      15.54 km:    712 J/m, mean  119.9 K
+  one coil shield   13.74 km:    805 J/m, mean  127.2 K
+heat in 1 m of normal wire at 7 K, 5.119 T: 20.5 W; copper 4.253 mm2

@@ -1,0 +1,21 @@
+% Closed ring: resistive voltage up in one coil, induced voltage down everywhere.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[->, cInkB] (0,0) -- (112mm,0); \draw[->, cInkB] (0,-14mm) -- (0,40mm);
+    \node[anchor=south west] at (1mm,36mm) {ولتاژ نسبت به انتهای چپ مدار};
+    \fill[c5!18] (34mm,-14mm) rectangle (58mm,30mm);
+    \draw[c1, line width=1.6pt] (0,0) -- (34mm,-11mm) -- (58mm,24mm) -- (104mm,0);
+    \fill[c1] (0,0) circle (1mm) (104mm,0) circle (1mm);
+    \draw[<->, cInk] (63mm,-11mm) -- (63mm,24mm);
+    \draw[densely dotted, cInkB] (34mm,-11mm) -- (63mm,-11mm) (58mm,24mm) -- (63mm,24mm);
+    \node[anchor=west] at (64mm,-7mm) {۲۷۰۰ ولت};
+    \node[anchor=south, align=center] at (46mm,30.5mm) {سیم‌پیچ عادی};
+    \node[anchor=south west, align=center] at (78mm,14mm) {سیم‌پیچ‌های ابررسانا};
+    \node[anchor=north] at (0mm,-14.5mm) {انتهای چپ: صفر};
+    \node[anchor=north] at (104mm,-2mm) {انتهای دیگر: صفر};
+    \node[anchor=north] at (56mm,-16mm) {جای نقطه در طول سیم};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

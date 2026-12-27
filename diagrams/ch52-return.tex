@@ -1,0 +1,24 @@
+% Return current for 1 A in the dashed trace; 50 Hz on the right (read first).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[at={(98mm,0)}, bookplot, scale only axis, width=42mm, height=28mm, xmin=0, xmax=60, ymin=0, ymax=40, xtick={0,30,60}, ytick={0,20,40}, ymajorgrids=false, xlabel={طول برد ($\mathrm{mm}$)}, colormap={r}{color(0cm)=(c4!6) color(1cm)=(c4!65) color(2cm)=(c5)}, point meta min=0, point meta max=1, colorbar, colorbar style={ytick={0,0.5,1}, width=2.5mm, axis line style={draw=none}, ymajorgrids=false, ylabel={چگالی جریان ($150\ \mathrm{A/m}$)}, ylabel style={font=\footnotesize}}]
+    \addplot[scatter, only marks, mark=square*, mark size=1.08pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}] table[col sep=comma, x=x, y=y, meta=d] {data/ch52-return0.csv};
+  \end{axis}
+  \begin{axis}[at={(49mm,0)}, bookplot, scale only axis, width=42mm, height=28mm, xmin=0, xmax=60, ymin=0, ymax=40, xtick={0,30,60}, ytick={0,20,40}, ymajorgrids=false, xlabel={طول برد ($\mathrm{mm}$)}, colormap={r}{color(0cm)=(c4!6) color(1cm)=(c4!65) color(2cm)=(c5)}, point meta min=0, point meta max=1]
+    \addplot[scatter, only marks, mark=square*, mark size=1.08pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}] table[col sep=comma, x=x, y=y, meta=d] {data/ch52-return1.csv};
+  \end{axis}
+  \begin{axis}[at={(0mm,0)}, bookplot, scale only axis, width=42mm, height=28mm, xmin=0, xmax=60, ymin=0, ymax=40, xtick={0,30,60}, ytick={0,20,40}, ymajorgrids=false, xlabel={طول برد ($\mathrm{mm}$)}, ylabel={پهنای برد ($\mathrm{mm}$)}, colormap={r}{color(0cm)=(c4!6) color(1cm)=(c4!65) color(2cm)=(c5)}, point meta min=0, point meta max=1]
+    \addplot[scatter, only marks, mark=square*, mark size=1.08pt, scatter src=explicit, scatter/use mapped color={draw=mapped color, fill=mapped color}] table[col sep=comma, x=x, y=y, meta=d] {data/ch52-return2.csv};
+  \end{axis}
+  \foreach \q in {0,49,98} \draw[draw=cInk, line width=0.8pt, densely dashed, shift={(\q mm,0)}, x=0.7mm, y=0.7mm] (8.5,8.5) -- (8.5,32.5) -- (52.5,32.5) -- (52.5,8.5);
+  \begin{axis}[at={(98mm,0)}, scale only axis, width=42mm, height=28mm, xmin=0, xmax=60, ymin=0, ymax=40, hide axis]
+    \addplot[draw=c1, line width=0.6pt] table[col sep=comma, x=x, y=a] {data/ch52-flow.csv};
+    \addplot[draw=c1, line width=0.6pt] table[col sep=comma, x=x, y=b] {data/ch52-flow.csv};
+    \addplot[draw=c1, line width=0.6pt] table[col sep=comma, x=x, y=c] {data/ch52-flow.csv};
+    \addplot[draw=c1, line width=0.6pt] table[col sep=comma, x=x, y=d] {data/ch52-flow.csv};
+    \addplot[draw=c1, line width=0.6pt] table[col sep=comma, x=x, y=e] {data/ch52-flow.csv};
+  \end{axis}
+  \node[anchor=south] at (21mm,30mm) {۲٫۱ مگاهرتز}; \node[anchor=south] at (70mm,30mm) {۱۰ کیلوهرتز}; \node[anchor=south] at (119mm,30mm) {۵۰ هرتز};
+\end{tikzpicture}}
+\end{document}

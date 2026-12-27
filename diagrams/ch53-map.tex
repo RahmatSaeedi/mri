@@ -1,0 +1,9 @@
+% Chapter 53 map, right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\s/\t/\u/\v in {111/blkA/نیرو/بار، نیروی آهنربا/پیچ, 74/blkD/خمش/خیز/بسامد طبیعی, 37/blkB/فاز/جابه‌جایی سر/سیگنال دیفیوژن, 0/blkC/محاسبه/ماده و شکل/اجزای محدود, -37/blkWarn/پایه/جداسازی لرزش/تکیه‌گاه تخته}
+    \node[\s, minimum width=31mm, minimum height=25mm] at (\x mm,0) {\t\\{\footnotesize\color{cInkB}\u}\\{\footnotesize\color{cInkB}\v}};
+  \foreach \x in {111,74,37,0} \draw[flow] ({\x mm-15.5mm},0) -- ({\x mm-21.5mm},0);
+\end{tikzpicture}}
+\end{document}

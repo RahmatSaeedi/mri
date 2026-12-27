@@ -1,0 +1,27 @@
+two pixels m = (3, 1), samples k = 0, 0, 1/2 turn per pixel
+  samples [4. 4. 2.], plain sum [10.  6.], weights 1/2 1/2 1: [6. 2.]
+4 spokes, samples at -1, 0, 1: ring 0.5 to 1.5 has the area 2 pi, 8 samples,
+    pi/4 each; disc of radius 0.5 has pi/4, 4 samples, pi/16 each
+  centre worth 4, ring worth 1: share of the centre, plain 0.667, weighted
+    0.333; sum of the weights 2.250 pi
+no weights       : water 1.000 big 1.018 empty 0.785 rim 0.807 difference
+    33.85 %
+area, centre 1/4 : water 1.029 big 1.488 empty 0.049 rim 0.998 difference 3.20
+    %
+centre 1/6       : water 0.997 big 1.504 empty 0.069 rim 0.998 difference 0.96
+    %
+sum of the weights / area of the circle 1.00004
+constant left by the area rule: pi h^2/12 s(0) = 0.0318
+1/h (mm): best centre / (pi h^2), difference (%) with 1/6 and with 1/4
+  512: 0.169, 0.7, 1.1
+  256: 0.174, 0.8, 3.2
+  160: 0.190, 2.7, 6.4
+  128: 0.211, 7.9, 7.2
+  112: 0.242, 18.4, 9.3
+true share of the central disc 0.977 of its area rule; all rings together give
+    too much by 0.36 of it
+iterated weights (12 steps): big 1.506 empty 0.071, difference 1.24 %
+spiral, whole distance to the next sample as weight: difference 63 %
+spiral, 8 arms, 12800 samples, weights from the area rule: big 1.505,
+    difference 4.82 %
+  the same spiral, iterated weights: big 1.508, difference 2.31 %

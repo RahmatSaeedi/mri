@@ -1,0 +1,15 @@
+% First law on the cold mass: liquid in, gas out.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[boundary] (-37mm,-17mm) rectangle (37mm,17mm);
+  \node[blkA, minimum width=48mm, minimum height=17mm] (m) at (0,0) {جرم سرد\\انرژی درونی $U$};
+  \draw[flow, draw=c4, line width=1.3pt] (68mm,8mm) -- (25mm,8mm);
+  \node[anchor=south, align=center] at (54mm,9mm) {هلیوم مایع\\$4.2\ \mathrm{K}$};
+  \draw[flow, draw=c2, line width=1.3pt] (-25mm,8mm) -- (-68mm,8mm);
+  \node[anchor=south, align=center] at (-54mm,9mm) {گاز هلیوم\\سرد یا گرم};
+  \draw[flow, draw=c5, line width=1.3pt] (0,-31mm) -- (0,-9.5mm);
+  \node[anchor=west] at (2mm,-25mm) {نشت گرمایی از بیرون};
+  \node[note, anchor=south] at (0,18mm) {مرز سامانه};
+\end{tikzpicture}}
+\end{document}

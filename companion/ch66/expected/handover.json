@@ -1,0 +1,90 @@
+{
+  "old_out": {
+    "value": 157.0,
+    "unit": "s",
+    "note": "drill of the story, patient out of the room",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "new_out": {
+    "value": 52.0,
+    "unit": "s",
+    "note": "new plan, same durations",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "old_connect": {
+    "value": 172.0,
+    "unit": "s",
+    "note": "defibrillator connected, old plan",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "new_connect": {
+    "value": 70.0,
+    "unit": "s",
+    "note": "defibrillator connected, new plan",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "new_lock": {
+    "value": 57.0,
+    "unit": "s",
+    "note": "door of the magnet room locked, new plan",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "team_arrival": {
+    "value": 100.0,
+    "unit": "s",
+    "note": "resuscitation team at the door of zone 3",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "phone_first_out": {
+    "value": 72.0,
+    "unit": "s",
+    "note": "new plan, but the colleague phones first",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "share_within_60": {
+    "value": 0.36,
+    "unit": "1",
+    "note": "random durations, new plan",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "field_at_18_percent": {
+    "value": 0.28,
+    "unit": "T",
+    "note": "central field when oxygen at the nose is 18 % (chapter 65)",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_nut_torque": {
+    "value": 0.09,
+    "unit": "N m",
+    "note": "nut 1.25 mm, efficiency 0.2, against the largest attraction of a ring, 87 N",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  },
+  "bench_nut_torque_repulsion": {
+    "value": 0.6,
+    "unit": "N m",
+    "note": "same nut, all of the largest repulsion 614 N on one rod",
+    "tag": "computed",
+    "source": "companion/ch66/program.py",
+    "retrieved": "2026-12-24"
+  }
+}

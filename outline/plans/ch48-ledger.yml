@@ -1,0 +1,7 @@
+- {id: A-970, chapter: 48, date: "2026-12-24", text: "Simulated scan: 128 lines of 4 ms, 256 samples, 32 receivers of a wire model at 130 mm, pixel 2 mm, steady signal, no eddy currents."}
+- {id: A-971, chapter: 48, date: "2026-12-24", text: "Tube of 10 mm in a water dish of 180 mm, moving at 50 mm/s."}
+- {id: A-972, chapter: 48, date: "2026-12-24", text: "Goal of the story: largest age 200 ms (lag below the diameter of the tube); no medical limit."}
+- {id: A-973, chapter: 48, date: "2026-12-24", text: "Cable 1 Gbit/s without overhead, simulated by waiting; screen 60 pictures per second, calculated."}
+- {id: A-974, chapter: 48, date: "2026-12-24", text: "Noise 0.02 of water per part of a pixel with all lines."}
+- {id: A-975, chapter: 48, date: "2026-12-24", text: "Field map -100 to 100 Hz, readout of all samples 32 ms, 64 x 64 pixels, no noise, exact map."}
+- {id: A-976, chapter: 48, date: "2026-12-24", text: "Circuit clock 125 MHz as in chapter 39."}

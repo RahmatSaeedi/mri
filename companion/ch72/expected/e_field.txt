@@ -1,0 +1,12 @@
+right part in the car 0.3: 1.70 visits, 20.4 h
+right part in the car 0.8: 1.20 visits, 15.4 h
+right part in the car 0.95: 1.05 visits, 13.6 h
+one hour of reading pays from a rise of 0.083
+at 4.5 m, as the American rule prints it: 24 limits
+complete array 24.0 A m2: 0.52 microtesla at 2.1 m (second line 0.2), 0.094 of
+    the limit at 4.6 m
+cubes of one direction 11.9 microtesla at 4.6 m = 23 limits; limit reached at
+    13.0 m
+conductor 3143.0 kg: copper 2900, NbTi 243 kg; energy 11.06 MJ
+seven machines: no stock 1138, chosen five save 944; tested gradient module
+    and coil of the old machine 180 more

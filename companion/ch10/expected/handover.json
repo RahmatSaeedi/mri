@@ -1,0 +1,74 @@
+{
+  "cold_mass_heat_293_to_4K": {
+    "value": 383600000.0,
+    "unit": "J",
+    "note": "heat removed from the clinical cold mass (rough 4714 kg), 293 to 4.22 K, NIST fits",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "cold_mass_heat_below_77K": {
+    "value": 26020000.0,
+    "unit": "J",
+    "note": "part of it below 77.36 K",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "cooldown_helium_from_77K_half_gas": {
+    "value": 1366.0,
+    "unit": "L",
+    "note": "liquid helium, half of the heat of the cold gas used (assumed)",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "cooldown_helium_from_77K_lower_limit": {
+    "value": 513.0,
+    "unit": "L",
+    "note": "all gas leaves at 77 K to the end; not reachable in practice",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "cooldown_helium_from_77K_upper_limit": {
+    "value": 10150.0,
+    "unit": "L",
+    "note": "evaporation only",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "boil_off_without_cooler": {
+    "value": 45.0,
+    "unit": "L/day",
+    "note": "3 percent of 1500 L a day, maker's article (gratz2021helium)",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "vacuum_loss_heat_flux": {
+    "value": 6000.0,
+    "unit": "W/m2",
+    "note": "air into the vacuum, ten layers of insulation",
+    "tag": "document",
+    "source": "parma2015cryostat",
+    "retrieved": "2026-12-24"
+  },
+  "cryostat_load_4K": {
+    "value": 0.4889,
+    "unit": "W",
+    "note": "simple budget at 4.2 K, assumed surfaces and supports, shield at 50 K",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  },
+  "cryostat_load_shield": {
+    "value": 23.48,
+    "unit": "W",
+    "note": "simple budget of the shield at 50 K, LHC blanket value 1 W/m2",
+    "tag": "computed",
+    "source": "companion/ch10/cold.py",
+    "retrieved": "2026-12-24"
+  }
+}

@@ -1,0 +1,16 @@
+% Feed-forward and feedback, right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=24mm] (r) at (100mm,0) {جریان خواسته};
+  \node[blkD, minimum width=30mm] (f) at (62mm,14mm) {پیش‌خور\\$L\dot I+RI$};
+  \node[blkD, minimum width=30mm] (b) at (62mm,-14mm) {بازخورد\\خطا ضرب در $K$};
+  \node[draw=cInkB, circle, inner sep=1.5pt] (s) at (36mm,0) {$+$};
+  \node[blkA, minimum width=24mm] (p) at (14mm,0) {پل‌ها\\و بانک خازن};
+  \node[blkC, minimum width=22mm] (c) at (-18mm,0) {سیم‌پیچ};
+  \draw[flowinfo] (r.north) |- (f.east); \draw[flowinfo] (r.south) |- (b.east);
+  \draw[flowinfo] (f.west) -| (s.north); \draw[flowinfo] (b.west) -| (s.south);
+  \draw[flowinfo] (s) -- (p); \draw[flow] (p) -- (c);
+  \draw[flowinfo] (c.south) -- ++(0,-22mm) -| node[note, pos=0.25, below] {جریان سنجیده} (b.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+matrix 224 x 224 x 120, 64 channels, readout oversampled twice, 8 bytes per
+    number
+raw data 6.17 GB; after the transform along the readout and the cut 3.08 GB
+one channel 48 MB; magnitude picture, 2 bytes per voxel 12 MB
+one partition, all channels, zero-free 26 MB
+ball of 224^3: 78817 spokes against 50176 lines (1.57); samples 35 million
+exact sum 4.0e+14 multiplications; gridding W=4, alpha=2 3.4e+09; ratio
+    115109; at 1e10 per second 11.0 h and 0.34 s
+  fine grid alpha 2: 0.72 GB per channel
+  fine grid alpha 1.25: 0.18 GB per channel
+bench: exact sum 53 million, gridding 0.32 million, ratio 165

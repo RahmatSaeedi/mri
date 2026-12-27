@@ -1,0 +1,11 @@
+bench: 0.4258 kHz/mm; band for 5 mm 2129 Hz; z = 20 mm needs 8515 Hz
+clinic, 45 mT/m: band for 5 mm 9580 Hz
+rectangular 294 us: width at half height 10.9 mm, in frequency 4649 Hz
+signal after the ramp, no rephasing: full tube 0.83, plug tube 0.94 (mm of
+    water, of 100 and 90)
+with the half area reversed: 7.93 and 0.96, ratio 0.121
+share of the arrows (sizes) outside the plug 0.545
+no ramp: middle 3.56, rest 0.59, opposite direction, full tube 2.97
+50 T/m/s: middle 0.62, rest 0.54, same direction, full tube 1.16
+30 T/m/s: middle 1.77, rest 0.94, opposite direction, full tube 0.83
+20 T/m/s: middle 1.30, rest 1.22, opposite direction, full tube 0.09

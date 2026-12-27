@@ -1,0 +1,20 @@
+90 deg 2 ms: peak 12.1 uT, energy 62.1; allowed per refocusing pulse 46.1
+180 deg, 5.19 ms: peak 15.0, energy 156.4; B1rms 3.58 uT, 321% of the limit
+120 deg, 4 ms, G 4.70: peak 9.83, energy 67.6; B1rms 2.39 uT, 143% of the
+    limit
+the same with VERSE, at most 7 mT/m: peak 4.03, energy 37.6, G in the middle
+    1.92; B1rms 1.82 uT, 83% of the limit
+  plain     0 Hz: from -2.36 to 2.36 mm, highest 0.76
+  VERSE     0 Hz: from -2.36 to 2.36 mm, highest 0.76
+  plain  -100 Hz: from -1.86 to 2.86 mm, highest 0.76
+  VERSE  -100 Hz: from -1.40 to 3.13 mm, highest 0.83
+  plain  -434 Hz: from -0.19 to 4.53 mm, highest 0.76
+  VERSE  -434 Hz: from 3.07 to 5.87 mm, highest 0.94
+  plain: signal after both pulses at 100, 200, -434 Hz: 0.99, 0.97, 0.88
+  VERSE: signal after both pulses at 100, 200, -434 Hz: 0.95, 0.80, 0.34
+VERSE below 10 mT/m: energy 31.9
+transmitter on 33% of the time; clinic 90: width 5.18 mm, G 9.39, rephaser
+    9.62 mT ms/m
+echo train at 120 deg: first 0.75, second 0.94, mean of the later ones 0.865
+bench: 1.88 ms, peak 12.8 uT, width 5.18 mm, full 5.17, plug 0.000, ratio
+    0.0001, energy 66.1, B1rms at 1 s 0.257 uT

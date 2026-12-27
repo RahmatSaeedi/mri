@@ -1,0 +1,16 @@
+% Clearance and creepage; a groove cut into the insulation, not through it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {0,72}{
+    \draw[draw=cInkB, fill=cFill] (\x mm,0) rectangle +(56mm,9mm);
+    \fill[c5!75] (\x mm+4mm,9mm) rectangle +(12mm,2mm); \fill[c4!75] (\x mm+40mm,9mm) rectangle +(12mm,2mm);
+    \draw[dimline] (\x mm+16mm,14mm) -- node[above] {فاصله هوایی} +(24mm,0);
+  }
+  \fill[white] (97mm,3mm) rectangle +(6mm,6.4mm);
+  \draw[draw=cInkB] (97mm,9mm) -- (97mm,3mm) -- (103mm,3mm) -- (103mm,9mm);
+  \draw[draw=c5, line width=1pt, densely dashed] (16mm,9.2mm) -- (40mm,9.2mm);
+  \draw[draw=c5, line width=1pt, densely dashed] (88mm,9.2mm) -- (97.2mm,9.2mm) -- (97.2mm,3.2mm) -- (102.8mm,3.2mm) -- (102.8mm,9.2mm) -- (112mm,9.2mm);
+  \node[anchor=north] at (28mm,-1mm) {سطح پیوسته}; \node[anchor=north] at (100mm,-1mm) {شیار بریده در عایق};
+\end{tikzpicture}}
+\end{document}

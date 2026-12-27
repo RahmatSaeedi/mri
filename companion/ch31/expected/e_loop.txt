@@ -1,0 +1,21 @@
+g = 0.1: 10.0 10.0 9.0 8.0 7.1 6.3 5.6 5.0 4.4 3.9 3.5 3.1 2.7 | margin exact
+    81 deg, with delay 1.5 T 81 deg, crossover 2.0 kHz
+g = 0.25: 10.0 10.0 7.5 5.0 3.1 1.9 1.1 0.6 0.4 0.2 0.1 0.1 0.0 | margin exact
+    68 deg, with delay 1.5 T 69 deg, crossover 5.0 kHz
+g = 0.35: 10.0 10.0 6.5 3.0 0.7 -0.3 -0.6 -0.5 -0.3 -0.1 -0.0 0.0 0.0 | margin
+    exact 60 deg, with delay 1.5 T 60 deg, crossover 7.0 kHz
+g = 0.5: 10.0 10.0 5.0 0.0 -2.5 -2.5 -1.2 0.0 0.6 0.6 0.3 0.0 -0.2 | margin
+    exact 47 deg, with delay 1.5 T 47 deg, crossover 9.9 kHz
+g = 1.0: 10.0 10.0 0.0 -10.0 -10.0 0.0 10.0 10.0 0.0 -10.0 -10.0 0.0 10.0 |
+    margin exact 0 deg, with delay 1.5 T 4 deg, crossover 19.9 kHz
+g = 1.2: 10.0 10.0 -2.0 -14.0 -11.6 5.2 19.1 12.9 -10.1 -25.5 -13.4 17.2 33.3
+    | margin exact -21 deg, with delay 1.5 T -13 deg, crossover 23.9 kHz
+50 V for 8 us on 400 uH: 1.0 A; period of the oscillation at g = 1: 6 steps =
+    48 us = 20.8 kHz
+design: K = 16.7 V/A, crossover 6.96 kHz, 1/wc 23 us
+feedback alone on a ramp of 5.33 A/us: error 122 A; on the flat top without
+    integral 8.1 A
+model 1 % wrong in L: 20 V missing, error 1.2 A
+bus 10 % lower and not measured: 204 V missing, error 12 A
+late by 1.5 steps: 12 us, that is 64 A on a ramp
+integral time 200 us takes 6.5 deg from the margin of 60 deg

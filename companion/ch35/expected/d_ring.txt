@@ -1,0 +1,5 @@
+3 T: from 66.8 dBm to -120.5 dBm = 187 dB; tau 0.145 us, 3.1 us
+3 T, coil empty: tau 0.36 us, 7.8 us
+bench: Q 47, from 28.2 to -129.7 dBm = 158 dB; tau 7.0 us, 127 us
+3 T: down to the preamplifier's limit after 0.8 us; empty 2.0 us
+bench with a tenth of the Q during the wait: 13 us

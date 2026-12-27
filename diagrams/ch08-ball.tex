@@ -1,0 +1,17 @@
+% Contours of the relative field change around an air ball in tissue.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=92mm, height=92mm, xmin=-3.2, xmax=3.2, ymin=-3.2, ymax=3.2, axis equal image, ymajorgrids=false, xtick={-3,-2,-1,0,1,2,3}, ytick={-3,-2,-1,0,1,2,3}, xlabel={فاصله از محور کاواک، تقسیم بر شعاع}, ylabel={فاصله در راستای $\mathbf B_0$، تقسیم بر شعاع}]
+    \draw[cInkB,line width=1pt,fill=cFill] (axis cs:0,0) circle [radius=1];
+    \addplot[c2,line width=1.2pt,unbounded coords=jump] table[col sep=comma,x=x,y=z] {data/ch08-ball-p1.csv};
+    \addplot[c2,line width=1.2pt,unbounded coords=jump] table[col sep=comma,x=x,y=z] {data/ch08-ball-p02.csv};
+    \addplot[c4,line width=1.2pt,densely dashed,unbounded coords=jump] table[col sep=comma,x=x,y=z] {data/ch08-ball-m05.csv};
+    \addplot[c4,line width=1.2pt,densely dashed,unbounded coords=jump] table[col sep=comma,x=x,y=z] {data/ch08-ball-m01.csv};
+    \node[text=cInk] at (axis cs:0,0) {هوا};
+    \node[font=\footnotesize,text=cInk,fill=white,inner sep=1pt] at (axis cs:0,1.84) {$+1$}; \node[font=\footnotesize,text=cInk,fill=white,inner sep=1pt] at (axis cs:0,3.02) {$+0.2$};
+    \node[font=\footnotesize,text=cInk,fill=white,inner sep=1pt] at (axis cs:1.84,0) {$-0.5$}; \node[font=\footnotesize,text=cInk,fill=white,inner sep=1pt] at (axis cs:2.9,0.55) {$-0.1$};
+  \end{axis}
+  \draw[-{Stealth[length=3mm]},c1,line width=1.4pt] (84mm,20mm) -- (84mm,50mm); \node[anchor=west] at (85mm,46mm) {$\mathbf B_0$};
+\end{tikzpicture}}
+\end{document}

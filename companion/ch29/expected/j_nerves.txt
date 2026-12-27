@@ -1,0 +1,26 @@
+body 34 x 20 cm: x ratio 1.25, 80 % at 99; y ratio 1.93, 80 % at 57; z ratio
+    0.98, 80 % at 141
+body 40 x 20 cm: x ratio 1.26, 80 % at 99; y ratio 2.21, 80 % at 48; z ratio
+    1.06, 80 % at 126
+body 45 x 25 cm: x ratio 1.56, 80 % at 74; y ratio 2.46, 80 % at 42; z ratio
+    1.28, 80 % at 96
+body 50 x 30 cm: x ratio 1.85, 80 % at 59; y ratio 2.70, 80 % at 38; z ratio
+    1.50, 80 % at 78
+y: the place of the largest field jumps from the front (angle 268) to the side
+    (182) at z = 8 cm: corner of the curve
+x: 24.9 mV/m per T/m/s at z 34 cm, angle 88; at 200: 4.97 V/m; swing -45 to
+    +45 in 0.45 ms, threshold 3.96, ratio 1.26; slew for 80 % with this swing
+    99 T/m/s; dGmin 31.9 mT/m, SRmin 89; swing from 0 to 45: ratio 0.87
+   largest swing at 200 T/m/s with 80 %: 39.5 mT/m
+y: 43.8 mV/m per T/m/s at z 34 cm, angle 178; at 200: 8.76 V/m; swing -45 to
+    +45 in 0.45 ms, threshold 3.96, ratio 2.21; slew for 80 % with this swing
+    48 T/m/s; dGmin 18.1 mT/m, SRmin 50; swing from 0 to 45: ratio 1.53
+   largest swing at 200 T/m/s with 80 %: 18.1 mT/m
+z: 21.0 mV/m per T/m/s at z 36 cm, angle 88; at 200: 4.19 V/m; swing -45 to
+    +45 in 0.45 ms, threshold 3.96, ratio 1.06; slew for 80 % with this swing
+    126 T/m/s; dGmin 37.8 mT/m, SRmin 105; swing from 0 to 45: ratio 0.73
+   largest swing at 200 T/m/s with 80 %: 52.1 mT/m
+y, sphere 35 cm: 41.5
+y, sphere 45 cm: 47.1
+y, halves 10 cm shorter: 41.4
+chapter 15 EPI, x: swing 37.3 mT/m at 116.5: 2.90 V/m against 4.68

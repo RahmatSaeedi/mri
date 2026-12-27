@@ -1,0 +1,10 @@
+% Loss of the switches against switching frequency at 382 A.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=54mm, xmode=log, ymode=log, xmin=1, xmax=100, ymin=0.5, ymax=300, xtick={1,3,10,30,100}, xticklabels={1,3,10,30,100}, ytick={1,10,100}, yticklabels={1,10,100}, xlabel={بسامد کلیدزنی (کیلوهرتز)}, ylabel={اتلاف کلیدها (کیلووات)}, clip=true, legend style={at={(0.03,0.97)}, anchor=north west, legend columns=1}]
+    \addplot[s2] table[col sep=comma,x=f,y=igbt] {data/ch31-loss.csv}; \addlegendentry{سیلیسیم، ۱۰۰۰ آمپری}
+    \addplot[s1] table[col sep=comma,x=f,y=sic] {data/ch31-loss.csv}; \addlegendentry{کاربید سیلیسیم، سه ماژول ۳۸۰ آمپری}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+4 virtual channels, speed 1: mean 2.40%, largest 10.76%
+4 virtual channels, speed 2: mean 2.93%, largest 15.86%
+4 virtual channels, speed 4: mean 40.08%, largest 206.64%
+6 virtual channels, speed 1: mean 0.35%, largest 2.22%
+6 virtual channels, speed 2: mean 0.40%, largest 2.57%
+6 virtual channels, speed 4: mean 3.02%, largest 20.01%
+8 virtual channels, speed 1: mean 0.05%, largest 0.39%
+8 virtual channels, speed 2: mean 0.06%, largest 0.44%
+8 virtual channels, speed 4: mean 0.28%, largest 1.53%
+12 virtual channels, speed 1: mean 0.00%, largest 0.01%
+12 virtual channels, speed 2: mean 0.00%, largest 0.01%
+12 virtual channels, speed 4: mean 0.00%, largest 0.02%

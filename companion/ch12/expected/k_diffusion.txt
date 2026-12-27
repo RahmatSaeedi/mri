@@ -1,0 +1,7 @@
+rms displacement of water at 20 C in 0.1 s: 20.1 um; in 1 s 64 um; across 1
+    cm: 6.9 h
+gradient 10 mT/m, echo at 100 ms: b = 596.4 s/mm^2 (integral 596.4)
+  factor exp(-bD) = 0.2998; random walk 0.3026
+  frequency difference over 20 um: 8.52 Hz
+field of the ball, 0.5 uT over 1 cm: b = 0.0149 s/mm^2, loss 3.0e-05
+echo at 50 ms: factor 0.860

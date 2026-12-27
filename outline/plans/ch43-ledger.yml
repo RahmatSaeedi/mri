@@ -1,0 +1,6 @@
+- {id: A-860, chapter: 43, date: "2026-12-24", text: "Test object: water disc 100 mm (1), two pairs of tubes (0.5), capsule (1.8) at (30, -12, 20) mm in patient axes; no noise, no decay."}
+- {id: A-861, chapter: 43, date: "2026-12-24", text: "Buffer example: readout every 10 ms, 4 ms to save, one pause of 50 ms, 4 places."}
+- {id: A-862, chapter: 43, date: "2026-12-24", text: "Year of data: 20 examinations on 250 days, each MPRAGE and three protocols of 20 slices, 64 channels; one fifth of the raw data kept."}
+- {id: A-863, chapter: 43, date: "2026-12-24", text: "Studio: all delays, gradients, times and the marker (24, 10, -15) mm are teaching values."}
+- {id: A-864, chapter: 43, date: "2026-12-24", text: "Clinical 3 T buffer: whole scan in memory, because the measured disk writes 40 MB/s on average and stops for up to 1.7 s."}
+- {id: A-865, chapter: 43, date: "2026-12-24", text: "Studio checker: gradients and receiver may stay on at most 500 us beyond need (teaching value, printed in the conditions)."}

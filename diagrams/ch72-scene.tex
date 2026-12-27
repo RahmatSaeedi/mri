@@ -1,0 +1,13 @@
+% Chapter 72: four hospitals, eight scanners, one store with empty shelves
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \tikzset{hos/.style={blk, minimum width=27mm, minimum height=15mm, font=\footnotesize}}
+  \foreach \x/\n/\k in {0/۱/A,-34/۲/B,-68/۳/C,-102/۴/D} {\node[hos] (h\k) at (\x,26) {مرکز \n\\دو دستگاه};}
+  \draw[cInkB, line width=.6pt] (-87,-12) rectangle (-15,6);
+  \foreach \x in {-24,-33,-42,-51,-60,-69,-78} \draw[cInkB, line width=.4pt] (\x,-12)--(\x,6);
+  \foreach \x in {-19.5,-28.5,-37.5,-46.5,-55.5,-64.5,-73.5,-82.5} \node[font=\large, text=c5] at (\x,-3) {؟};
+  \node[note] at (-51,-17) {یک انبار مشترک، ۴۵ واحد پول};
+  \draw[flow] (-22,6)--(hA.south); \draw[flow] (-42,6)--(hB.south); \draw[flow] (-60,6)--(hC.south); \draw[flow] (-80,6)--(hD.south);
+\end{tikzpicture}}
+\end{document}

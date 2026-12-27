@@ -1,0 +1,12 @@
+% Map of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=36mm, minimum height=30mm] (a) at (118mm,0) {یک پیکسل\\{\small\color{cInkB}نسبت سیگنال به نوفه}\\{\small\color{cInkB}با کدام شرط؟}};
+  \node[blk, minimum width=36mm, minimum height=30mm] (b) at (76mm,0) {کل تصویر\\{\small\color{cInkB}تیزی، شکل}\\{\small\color{cInkB}شبح، یکنواختی}\\{\small\color{cInkB}هر عدد چه پنهان می‌کند؟}};
+  \node[blk, minimum width=36mm, minimum height=30mm] (c) at (34mm,0) {خواسته\\{\small\color{cInkB}لکه کم‌کنتراست}\\{\small\color{cInkB}پیدا می‌شود یا نه؟}};
+  \node[blk, minimum width=30mm, minimum height=30mm] (d) at (-5mm,0) {تصمیم\\{\small\color{cInkB}چند آزمون با هم}\\{\small\color{cInkB}قاعده پیش از داده}};
+  \node[blkD, minimum width=24mm, minimum height=30mm] (e) at (-38mm,0) {پاسخ\\{\small\color{cInkB}$A$ یا $B$؟}};
+  \draw[flow] (a.west) -- (b.east); \draw[flow] (b.west) -- (c.east); \draw[flow] (c.west) -- (d.east); \draw[flow] (d.west) -- (e.east);
+\end{tikzpicture}}
+\end{document}

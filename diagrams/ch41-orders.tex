@@ -1,0 +1,13 @@
+% Chapter 41: orders
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\n in {0/{توقف پس از پاسخ}, -30/{توقف پیش از پاسخ}} {
+    \draw[flow, draw=cInkB] (0,\y mm) -- (112mm,\y mm); \node[anchor=west] at (0,\y mm+14mm) {\n};}
+  \node[note] at (106mm,-34mm) {زمان};
+  \foreach \x/\y/\s/\n in {18/0/blkB/{پالس سوم}, 46/0/blkD/{پاسخ سوم}, 78/0/blkWarn/{توقف}, 18/-30/blkB/{پالس سوم}, 40/-30/blkWarn/{توقف}, 68/-30/blkD/{پاسخ سوم}}
+    \node[\s, minimum width=17mm, minimum height=7mm, font=\footnotesize] at (\x mm,\y mm) {\n};
+  \node[note, anchor=north] at (78mm,-5mm) {فهرست پالس‌ها خالی، کالیبراسیون ناتمام};
+  \node[note, anchor=north] at (68mm,-35mm) {فهرست خالی است: «سری تمام شد»، عدد $6000$};
+\end{tikzpicture}}
+\end{document}
