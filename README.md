@@ -358,7 +358,7 @@ python tools/build_app.py
 [`.github/workflows/build.yml`](.github/workflows/build.yml) در هر push به `main` سایت آماده را از `_site/` در
 GitHub Pages منتشر می‌کند و چیزی نمی‌سازد؛ ساختن کامل هر دو کتاب در گیت‌هاب فقط با اجرای دستی
 [`full-build.yml`](.github/workflows/full-build.yml) است (در تنظیمات Pages، منبع باید «GitHub Actions» باشد).
-[`.gitlab-ci.yml`](.gitlab-ci.yml) همان سایت را با نسخه وب هر دو کتاب در GitLab Pages منتشر می‌کند و برای PDF و EPUB به GitHub Pages پیوند می‌دهد.
+[`.gitlab-ci.yml`](.gitlab-ci.yml) همان پوشه `_site/` را، با همه پرونده‌ها، در GitLab Pages منتشر می‌کند.
 
 ---
 

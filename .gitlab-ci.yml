@@ -1,103 +1,24 @@
-# Both books behind one landing page (tools/build_site.py), web editions only: the PDF, EPUB and Kindle files
-# are built by the GitHub workflow, and the landing page links to them there. The two books render side by side.
+# Publishes the committed website _site/ to GitLab Pages: the landing page and both books with all their files,
+# the same site as on GitHub (.github/workflows/build.yml). Nothing is rendered here.
+# Locally: `python tools/build_release.py` (it ends with tools/build_site.py), then commit _site/.
 stages:
-  - build
   - deploy
-
-variables:
-  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
-
-.book_tools:
-  stage: build
-  image: debian:bookworm-slim
-  cache:
-    key: "${CI_COMMIT_REF_SLUG}-pip"
-    paths:
-      - .cache/pip/
-  before_script:
-    - |
-      set -euo pipefail
-      apt-get update && apt-get install -y --no-install-recommends \
-        curl ca-certificates git make python3 python3-pip python3-venv \
-        python-is-python3 fontconfig perl default-jre-headless xz-utils
-      rm -rf /var/lib/apt/lists/*
-    - |
-      set -euo pipefail
-      DEB_URL="$(curl -fsSL https://api.github.com/repos/quarto-dev/quarto-cli/releases/latest | python3 -c 'import sys, json; data = json.load(sys.stdin); print(next(a["browser_download_url"] for a in data["assets"] if a["name"].endswith("-linux-amd64.deb")))')"
-      curl -fSL -o quarto.deb "$DEB_URL"
-      dpkg-deb --info quarto.deb >/dev/null
-      apt-get install -y --no-install-recommends ./quarto.deb && rm -f quarto.deb
-      quarto --version
-    - quarto install tinytex --no-prompt
-    - |
-      set -euo pipefail
-      TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
-      export PATH="$(dirname "$TLMGR"):$PATH"
-      tlmgr update --self
-      PKGS="$(grep -v '^\s*#' tools/tex-packages.txt | awk 'NF {print $1}')"
-      if [ -n "$PKGS" ]; then
-        tlmgr install $PKGS
-      fi
-      export OSFONTDIR="$PWD/fonts"
-      luaotfload-tool --update --force
-    - |
-      set -euo pipefail
-      python3 -m venv .venv
-      export PATH="$PWD/.venv/bin:$PATH"
-      python -m pip install --upgrade pip
-      python -m pip install -r requirements.txt
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-
-build_first:
-  extends: .book_tools
-  timeout: 3h
-  script:
-    - |
-      set -euo pipefail
-      TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
-      export PATH="$PWD/.venv/bin:$(dirname "$TLMGR"):$PATH"
-      export QUARTO_PYTHON="$PWD/.venv/bin/python"
-      export OSFONTDIR="$PWD/fonts"
-      PY="$PWD/.venv/bin/python"
-      cd editions/first
-      make -C diagrams PYTHON="$PY"
-      quarto render --to html
-  artifacts:
-    paths:
-      - editions/first/_book
-    expire_in: 1 day
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-
-build_companion:
-  extends: .book_tools
-  timeout: 3h
-  script:
-    - |
-      set -euo pipefail
-      TLMGR="$(find "$HOME/.TinyTeX/bin" -maxdepth 2 -name tlmgr | head -n1)"
-      export PATH="$PWD/.venv/bin:$(dirname "$TLMGR"):$PATH"
-      export QUARTO_PYTHON="$PWD/.venv/bin/python"
-      export OSFONTDIR="$PWD/fonts"
-      PY="$PWD/.venv/bin/python"
-      make -C diagrams PYTHON="$PY"
-      quarto render --to html
-  artifacts:
-    paths:
-      - _book
-    expire_in: 1 day
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
 pages:
   stage: deploy
-  image: python:3.14-slim
-  needs: [build_first, build_companion]
+  image: alpine:latest
   script:
-    - python tools/build_site.py --out public --downloads https://rahmatsaeedi.github.io/mri/
+    - |
+      set -eu
+      for f in index.html privacy.html first/index.html companion/index.html \
+               first/MRI-first-book.pdf companion/MRI-companion.pdf; do
+        test -f "_site/$f" || { echo "ERROR: _site/$f missing: run tools/build_release.py and commit _site/"; exit 1; }
+      done
+      echo "site files: $(find _site -type f | wc -l), size: $(du -sh _site | cut -f1)"
+      rm -rf public && mv _site public
   artifacts:
     paths:
       - public
+    expire_in: 1 day
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

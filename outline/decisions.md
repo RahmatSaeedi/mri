@@ -132,6 +132,7 @@ has not confirmed them and may change any of them.
 - Volumes and releases (author, 2026-12-26): both books are also published as eleven volumes, and the volume number stands on
   every volume: cover (`cover/volume.tex` prints it on the approved cover), title, opening page. Both books get the same set of
   files with `tools/build_release.py`. Volume identifiers come from `ident` in `tools/build_volume.py`: never change them.
-  Both websites are on GitHub Pages (with all files) and GitLab Pages (files linked to GitHub).
+  Both websites are on GitHub Pages and GitLab Pages, with all files: both publish the committed `_site/`
+  and render nothing (author, 2026-12-26).
 - Kindle formulas (2026-12-26): short formulas written as text stand in `<span dir="ltr">`, otherwise a reader shows 1/(1-Y)
   as (Y-1)/1. The fix is in `tools/build_kindle_epub.py` of both books; a Kindle file older than it must be rebuilt.

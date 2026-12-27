@@ -124,7 +124,7 @@ States: draft (first draft, not touched), writing, review, round two, closed.
 
 ## Windows app 2026-12-26: one UWP app with both books, not committed
 
-- `python tools/build_app.py` -> `_app/MRIStudyGuide_1.0.0.msix`; Store identity in `app/app.yml`; no `runFullTrust`; x64 only; no printing.
+- `python tools/build_app.py` -> `_app/MRIStudyGuide_1.0.1.msix`; Store identity in `app/app.yml`; no `runFullTrust`; x64 only; no printing.
 - `name` in `app/app.yml` is the name reserved in Partner Center (author, 2026-12-26). Needs the author: Microsoft's certification kit and upload.
 - The `.msix` files in `_release/first/` and `_release/companion/` are the old separate apps: do not upload them.
 
@@ -137,10 +137,10 @@ States: draft (first draft, not touched), writing, review, round two, closed.
   `_release/first/MRI-kindle*` are the old names of `MRI-first-book-kindle*`.
 - Next: the author's word to commit and push (the new CI has never run on GitHub or GitLab); Partner Center values for the apps.
 
-## Publishing 2026-12-26 (author): GitHub publishes the committed `_site/`, it renders nothing
+## Publishing 2026-12-26 (author): GitHub and GitLab publish the committed `_site/`, they render nothing
 
 - `.github/workflows/build.yml` uploads `_site/`; `full-build.yml` (by hand) builds from the sources and publishes nothing.
-- After a change of the text: `python tools/build_release.py`, then commit `_site/`. GitLab still renders the web editions itself.
+- After a change of the text: `python tools/build_release.py`, then commit `_site/`. `.gitlab-ci.yml` publishes the same folder.
 
 ## Running now
 

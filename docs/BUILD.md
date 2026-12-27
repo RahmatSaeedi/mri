@@ -87,8 +87,8 @@ opens the volume. The cover of a volume is the approved cover of the book with n
 by `cover/volume.tex`. Every volume has its own fixed identifier (`tools/build_volume.py`, `ident`).
 
 `python tools/build_site.py` puts the web editions and files of both books behind the landing page
-`site/index.html` in `_site/`. GitHub Pages carries both websites and all files; GitLab Pages carries both websites and
-links to the files on GitHub Pages. `_site/` is committed (about 570 MB): GitHub renders nothing, it only publishes that
+`site/index.html` in `_site/`. GitHub Pages and GitLab Pages carry the same site: both websites and all
+files. `_site/` is committed (about 590 MB): neither of them renders anything, they only publish that
 folder, so a change of the text reaches the readers only after `build_release.py` and a commit of `_site/`. Every
 rebuilt PDF and EPUB stays in the git history, so commit `_site/` for a release, not for every small change. Each book has its own cover and a fixed `identifier` in `_quarto.yml`: never change it,
 the stores recognise a book by it.
