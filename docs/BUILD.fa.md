@@ -25,7 +25,7 @@ powershell -ExecutionPolicy Bypass -File tools\setup_windows.ps1 `
 python tools\check_env.py         # همهٔ سطرها باید OK باشند
 python tools\build_all.py         # همه‌چیز را در _book\ می‌سازد (در آزمونِ اتاقِ تمیز ۷۰ دقیقه)
 
-# ۴. commitِ تغییراتِ منبع (خروجی‌ها در گیت نادیده گرفته می‌شوند)
+# ۴. commitِ تغییراتِ منبع و سایت آماده _site/ (خروجی‌های دیگر در گیت نادیده گرفته می‌شوند)
 git status
 git add -A
 git commit -m "Describe the change"
@@ -43,7 +43,7 @@ git push
 
 | فایل در `_book/` | چیست | کجا می‌رود |
 |---|---|---|
-| `index.html` و `chapters/`، `site_libs/`، … | وب‌سایت | GitHub Pages (CI در هر push به `main` منتشرش می‌کند) |
+| `index.html` و `chapters/`، `site_libs/`، … | وب‌سایت | GitHub Pages (پوشه `_site/` در مخزن است و CI در هر push به `main` منتشرش می‌کند) |
 | `ساخت-دستگاه-پیشرفتهٔ-MRI--از-دبیرستان-تا-مهندسی.pdf` | نسخهٔ PDF/چاپی (حدودِ ۲٬۹۰۰ صفحه) | خوانندگان، چاپ |
 | `ساخت-دستگاه-پیشرفتهٔ-MRI--از-دبیرستان-تا-مهندسی.epub` | EPUB 3 با معادله‌های MathML و شکل‌های برداری | **Apple Books**، Google Play Books، Kobo، … |
 | `MRI-kindle.epub` | نسخهٔ کیندل (معادله به متن/PNG، شکل به PNG، کدِ شکسته‌شونده) | **فقط Amazon KDP** |
@@ -86,7 +86,9 @@ python tools\build_release.py companion    # یک کتاب؛ گزینه‌ها: 
 
 برنامه `python tools/build_site.py` نسخه وب و پرونده‌های هر دو کتاب را همراه صفحه فرود `site/index.html` در `_site/`
 می‌گذارد. GitHub Pages هر دو سایت و همه پرونده‌ها را دارد؛ GitLab Pages هر دو سایت را دارد و برای پرونده‌ها به GitHub Pages
-پیوند می‌دهد. هر کتاب جلد و `identifier` ثابت خود را در `_quarto.yml` دارد. این شناسه را هرگز
+پیوند می‌دهد. پوشه `_site/` (حدود ۵۷۰ مگابایت) در مخزن commit می‌شود: گیت‌هاب چیزی نمی‌سازد و فقط همین پوشه را منتشر
+می‌کند. پس تغییر متن تنها پس از `build_release.py` و commit کردن `_site/` به خواننده می‌رسد. هر PDF و EPUB تازه در
+تاریخچه گیت می‌ماند؛ `_site/` را برای هر انتشار commit کنید، نه برای هر تغییر کوچک. هر کتاب جلد و `identifier` ثابت خود را در `_quarto.yml` دارد. این شناسه را هرگز
 تغییر ندهید، چون فروشگاه‌ها کتاب را با آن می‌شناسند.
 
 ---
@@ -141,7 +143,7 @@ python tools\build_release.py companion    # یک کتاب؛ گزینه‌ها: 
 ### ۳٫۳ لینوکس و مک
 
 همان گام‌ها به‌صورتِ دستی. گردشِ کارِ CI
-([`.github/workflows/build.yml`](../.github/workflows/build.yml)) نسخهٔ آزموده‌شدهٔ همین
+([`.github/workflows/full-build.yml`](../.github/workflows/full-build.yml)) نسخهٔ آزموده‌شدهٔ همین
 دستور روی لینوکس است؛ آزمونِ اتاقِ تمیزِ بالا روی ویندوز بود.
 
 ```bash
@@ -282,7 +284,7 @@ epubcheck و `kindle_audit.py` بررسی می‌شود.
 
 | مسیر | دوباره ساخته می‌شود با |
 |---|---|
-| `_book/`، `_site/` | `build_all.py`. هرگز این‌ها را از نادیده‌گرفتن خارج نکنید: روی‌هم حدودِ ۴۰۰ مگابایت‌اند و فایلِ ۲۶۰ مگابایتیِ `.kpf` به‌تنهایی از سقفِ ۱۰۰ مگابایتیِ هر فایل در گیت‌هاب بزرگ‌تر است، پس push رد می‌شود |
+| `_book/` | `build_all.py`. هرگز آن را از نادیده‌گرفتن خارج نکنید: حدودِ ۴۰۰ مگابایت است و فایلِ ۲۶۰ مگابایتیِ `.kpf` به‌تنهایی از سقفِ ۱۰۰ مگابایتیِ هر فایل در گیت‌هاب بزرگ‌تر است، پس push رد می‌شود |
 | `.quarto/` | Quarto |
 | `.kindle-build/` | `build_kindle_epub.py` |
 | `.tools/` | `verify_epub.py --install-tools` |
@@ -303,6 +305,7 @@ epubcheck و `kindle_audit.py` بررسی می‌شود.
 1. `python tools/build_all.py` را اجرا کنید. گامِ پایانیِ آن گزارش می‌دهد «the build left the
    git working tree as it found it».
 2. `git status` فقط فایل‌های منبعی را نشان می‌دهد که قصدِ تغییرشان را داشتید.
-3. commit و push کنید. CI وب‌سایت، PDF و EPUB را رِندر می‌کند، EPUBِ کیندل را می‌سازد،
-   epubcheck را به‌عنوانِ دروازه اجرا می‌کند و وب‌سایت را منتشر می‌کند. این را یک بار در
+3. commit و push کنید. CI چیزی نمی‌سازد و فقط `_site/` را منتشر می‌کند. پیش از هر انتشار
+   `python tools/build_release.py` را اجرا کنید (epubcheck و بررسی کیندل در آن است). `full-build.yml` را می‌توان دستی از
+   بخش *Actions* اجرا کرد: هر دو کتاب را از منبع می‌سازد و چیزی منتشر نمی‌کند. انتشار را یک بار در
    *Settings → Pages → Source: GitHub Actions* فعال کنید.

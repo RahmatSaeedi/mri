@@ -4,7 +4,7 @@
 #   * tlmgr installs the first column        (tools/setup_windows.ps1, CI)
 #   * kpsewhich looks for the second column  (tools/check_env.py), which works
 #     with any TeX distribution, not only TinyTeX.
-# Single source of truth: .github/workflows/build.yml reads this file too.
+# Single source of truth: .github/workflows/full-build.yml reads this file too.
 #
 # Why each group is needed:
 #   figures (diagrams/*.tex are compiled by plain lualatex, outside Quarto, so

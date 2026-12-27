@@ -80,7 +80,7 @@
 ├── fonts/                   # فونت Vazirmatn (.ttf، درون مخزن، هنگام ساخت با مسیر بار می‌شود)
 ├── cover/                   # طرح جلد (png برای وب، pdf/tex برای چاپ)
 ├── smoke-test.qmd           # سندِ اعتبارسنجیِ زنجیرهٔ ابزار (فارسی+ریاضی+کد+TikZ)
-└── .github/workflows/       # CI: ساختن هر دو کتاب در هر push و استقرار روی Pages
+└── .github/workflows/       # CI: انتشار `_site/` در هر push؛ ساختن کامل فقط با اجرای دستی
 ```
 
 > **مهم:** فهرستِ فصل‌ها در `_quarto.yml` و اسکلتِ فایل‌های `chapters/` **تولیدشده‌اند**.
@@ -355,8 +355,9 @@ python tools/build_release.py
 python tools/build_app.py
 ```
 
-[`.github/workflows/build.yml`](.github/workflows/build.yml) هر دو کتاب را در هر push به `main` می‌سازد و سایت را در
-GitHub Pages منتشر می‌کند (در تنظیمات Pages، منبع باید «GitHub Actions» باشد).
+[`.github/workflows/build.yml`](.github/workflows/build.yml) در هر push به `main` سایت آماده را از `_site/` در
+GitHub Pages منتشر می‌کند و چیزی نمی‌سازد؛ ساختن کامل هر دو کتاب در گیت‌هاب فقط با اجرای دستی
+[`full-build.yml`](.github/workflows/full-build.yml) است (در تنظیمات Pages، منبع باید «GitHub Actions» باشد).
 [`.gitlab-ci.yml`](.gitlab-ci.yml) همان سایت را با نسخه وب هر دو کتاب در GitLab Pages منتشر می‌کند و برای PDF و EPUB به GitHub Pages پیوند می‌دهد.
 
 ---

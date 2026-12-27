@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ساخت دستگاه پیشرفته MRI: کتاب نخست و کتاب همراه</title>
+<meta name="description" content="دو کتاب فارسی درباره فیزیک، طراحی، ساخت، آزمون و ایمنی دستگاه MRI، برای خواندن در وب و دریافت PDF و EPUB.">
+<meta property="og:title" content="ساخت دستگاه پیشرفته MRI: کتاب نخست و کتاب همراه">
+<meta property="og:image" content="companion/cover/cover.png">
+<!-- Template of the landing page: tools/build_site.py fills the {{...}} marks. -->
+<style>
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Bold.ttf);font-weight:700;font-display:swap}
+:root{--bg:#faf8f5;--ink:#1c1a22;--soft:#5b5763;--line:#ddd7cf;--card:#fff;--first:#0e5c74;--comp:#1f6b35;--note:#fff4dc;--noteline:#c98a1b}
+@media(prefers-color-scheme:dark){:root{--bg:#16141b;--ink:#eeeaf2;--soft:#b3adbd;--line:#37323f;--card:#201d27;--first:#6fd0e4;--comp:#8fdc9f;--note:#2d2616;--noteline:#c98a1b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.95 Vazirmatn,Tahoma,sans-serif}
+main,footer{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header{max-width:62rem;margin:0 auto;padding:3rem 1.25rem 1.5rem}
+h1{font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.5;margin:0 0 .6rem}
+h2{font-size:1.35rem;margin:0 0 .3rem;line-height:1.7}
+h3{font-size:1.2rem;margin:2.5rem 0 .6rem}
+p{margin:0 0 1rem}
+.lead{max-width:44rem;color:var(--soft)}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.5rem}
+.book{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column}
+.book img{width:min(11rem,55%);height:auto;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.25);margin:0 auto 1.2rem;display:block}
+.sub{color:var(--soft);margin-bottom:.8rem;min-height:5.8em}
+.read{display:block;text-align:center;text-decoration:none;font-weight:700;color:var(--card);border-radius:8px;padding:.6rem 1rem;margin:0 0 .9rem}
+.first .read{background:var(--first)}.comp .read{background:var(--comp)}
+.first h2{color:var(--first)}.comp h2{color:var(--comp)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--noteline);outline-offset:3px}
+ul.files{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.files li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.35rem 0}
+.size,.kinds{color:var(--soft);white-space:nowrap}.kinds a{color:var(--ink)}
+details{margin-top:.8rem}summary{cursor:pointer;font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:right;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid var(--line)}
+.note{background:var(--note);border-right:4px solid var(--noteline);border-radius:8px;padding:1rem 1.2rem;margin:2rem 0}
+.note p:last-child{margin:0}
+footer{color:var(--soft);padding-top:2rem;padding-bottom:3rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+<h1>ساخت دستگاه پیشرفته MRI</h1>
+<p class="lead">دو کتاب فارسی درباره یک موضوع: دستگاه تصویربرداری تشدید مغناطیسی چگونه کار می‌کند، چگونه طراحی و ساخته می‌شود، و چگونه آزموده و نگه‌داری می‌شود. هر دو کتاب ۷۷ فصل با شماره‌های یکسان دارند. نویسنده: رحمت سعیدی.</p>
+</header>
+<main>
+<div class="books">
+<section class="book first" aria-labelledby="b1">
+<img src="first/cover/cover.png" alt="جلد کتاب نخست، با زمینه آبی" width="445" height="640">
+<h2 id="b1">کتاب نخست: از دبیرستان تا مهندسی</h2>
+<p class="sub">رساله‌ای فشرده و دانشنامه‌ای. برای کسی که می‌خواهد همه رابطه‌ها و موضوع‌های یک زیرسامانه را کنار هم ببیند.</p>
+<a class="read" href="first/index.html">خواندن کتاب نخست</a>
+<ul class="files"><li><a href="first/MRI-first-book.pdf">PDF، همه کتاب</a><span class="size">۲۸٫۹ مگابایت</span></li><li><a href="first/MRI-first-book.epub">EPUB، همه کتاب</a><span class="size">۱۳٫۱ مگابایت</span></li><li><a href="first/MRI-first-book-kindle.epub">EPUB برای کیندل، همه کتاب</a><span class="size">۳۸٫۹ مگابایت</span></li></ul><details><summary>جلد به جلد (۱۱ جلد)</summary><ul class="files"><li><span><strong>جلد ۱</strong>: مبانی ریاضی و فیزیک</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-01.pdf" title="۳٫۴ مگابایت" aria-label="PDF، جلد ۱">PDF</a> · <a href="first/volumes/MRI-first-book-volume-01.epub" title="۱٫۵ مگابایت" aria-label="EPUB، جلد ۱">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-01-kindle.epub" title="۶٫۷ مگابایت" aria-label="کیندل، جلد ۱">کیندل</a></span></li><li><span><strong>جلد ۲</strong>: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-02.pdf" title="۳٫۴ مگابایت" aria-label="PDF، جلد ۲">PDF</a> · <a href="first/volumes/MRI-first-book-volume-02.epub" title="۱٫۵ مگابایت" aria-label="EPUB، جلد ۲">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-02-kindle.epub" title="۵٫۳ مگابایت" aria-label="کیندل، جلد ۲">کیندل</a></span></li><li><span><strong>جلد ۳</strong>: مهندسی آهنربا، برودت‌زایی و میدان</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-03.pdf" title="۳٫۷ مگابایت" aria-label="PDF، جلد ۳">PDF</a> · <a href="first/volumes/MRI-first-book-volume-03.epub" title="۲٫۰ مگابایت" aria-label="EPUB، جلد ۳">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-03-kindle.epub" title="۵٫۲ مگابایت" aria-label="کیندل، جلد ۳">کیندل</a></span></li><li><span><strong>جلد ۴</strong>: الکترونیک گرادیان و رادیوفرکانس</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-04.pdf" title="۴٫۱ مگابایت" aria-label="PDF، جلد ۴">PDF</a> · <a href="first/volumes/MRI-first-book-volume-04.epub" title="۲٫۱ مگابایت" aria-label="EPUB، جلد ۴">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-04-kindle.epub" title="۵٫۶ مگابایت" aria-label="کیندل، جلد ۴">کیندل</a></span></li><li><span><strong>جلد ۵</strong>: کنسول، میان‌افزار و نرم‌افزار سامانه</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-05.pdf" title="۲٫۵ مگابایت" aria-label="PDF، جلد ۵">PDF</a> · <a href="first/volumes/MRI-first-book-volume-05.epub" title="۱٫۷ مگابایت" aria-label="EPUB، جلد ۵">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-05-kindle.epub" title="۲٫۸ مگابایت" aria-label="کیندل، جلد ۵">کیندل</a></span></li><li><span><strong>جلد ۶</strong>: بازسازی تصویر و تصویربرداری محاسباتی</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-06.pdf" title="۲٫۲ مگابایت" aria-label="PDF، جلد ۶">PDF</a> · <a href="first/volumes/MRI-first-book-volume-06.epub" title="۱٫۳ مگابایت" aria-label="EPUB، جلد ۶">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-06-kindle.epub" title="۳٫۱ مگابایت" aria-label="کیندل، جلد ۶">کیندل</a></span></li><li><span><strong>جلد ۷</strong>: ساخت و یکپارچه‌سازی سامانه</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-07.pdf" title="۲٫۷ مگابایت" aria-label="PDF، جلد ۷">PDF</a> · <a href="first/volumes/MRI-first-book-volume-07.epub" title="۱٫۶ مگابایت" aria-label="EPUB، جلد ۷">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-07-kindle.epub" title="۳٫۴ مگابایت" aria-label="کیندل، جلد ۷">کیندل</a></span></li><li><span><strong>جلد ۸</strong>: آزمون، راستی‌آزمایی و راه‌اندازی</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-08.pdf" title="۱٫۹ مگابایت" aria-label="PDF، جلد ۸">PDF</a> · <a href="first/volumes/MRI-first-book-volume-08.epub" title="۱٫۳ مگابایت" aria-label="EPUB، جلد ۸">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-08-kindle.epub" title="۲٫۷ مگابایت" aria-label="کیندل، جلد ۸">کیندل</a></span></li><li><span><strong>جلد ۹</strong>: مهندسی ایمنی: بیمار و دستگاه</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-09.pdf" title="۲٫۰ مگابایت" aria-label="PDF، جلد ۹">PDF</a> · <a href="first/volumes/MRI-first-book-volume-09.epub" title="۱٫۵ مگابایت" aria-label="EPUB، جلد ۹">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-09-kindle.epub" title="۲٫۶ مگابایت" aria-label="کیندل، جلد ۹">کیندل</a></span></li><li><span><strong>جلد ۱۰</strong>: سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-10.pdf" title="۲٫۳ مگابایت" aria-label="PDF، جلد ۱۰">PDF</a> · <a href="first/volumes/MRI-first-book-volume-10.epub" title="۱٫۷ مگابایت" aria-label="EPUB، جلد ۱۰">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-10-kindle.epub" title="۳٫۳ مگابایت" aria-label="کیندل، جلد ۱۰">کیندل</a></span></li><li><span><strong>جلد ۱۱</strong>: پزشکی، مقررات و تجاری‌سازی</span><span class="kinds"><a href="first/volumes/MRI-first-book-volume-11.pdf" title="۲٫۲ مگابایت" aria-label="PDF، جلد ۱۱">PDF</a> · <a href="first/volumes/MRI-first-book-volume-11.epub" title="۱٫۵ مگابایت" aria-label="EPUB، جلد ۱۱">EPUB</a> · <a href="first/volumes/MRI-first-book-volume-11-kindle.epub" title="۳٫۲ مگابایت" aria-label="کیندل، جلد ۱۱">کیندل</a></span></li></ul></details>
+</section>
+<section class="book comp" aria-labelledby="b2">
+<img src="companion/cover/cover.png" alt="جلد کتاب همراه، با زمینه سبز" width="445" height="640">
+<h2 id="b2">کتاب همراه: آموزش گام‌به‌گام</h2>
+<p class="sub">همان موضوع‌ها، از نو و برای یادگیری. هر فصل با یک مسئله آغاز می‌شود و خودآزمایی، مثال حل‌شده، تمرین با پاسخ و برنامه دارد.</p>
+<a class="read" href="companion/index.html">خواندن کتاب همراه</a>
+<ul class="files"><li><a href="companion/MRI-companion.pdf">PDF، همه کتاب</a><span class="size">۵۱٫۳ مگابایت</span></li><li><a href="companion/MRI-companion.epub">EPUB، همه کتاب</a><span class="size">۲۸٫۱ مگابایت</span></li><li><a href="companion/MRI-companion-kindle.epub">EPUB برای کیندل، همه کتاب</a><span class="size">۳۶٫۴ مگابایت</span></li></ul><details><summary>جلد به جلد (۱۱ جلد)</summary><ul class="files"><li><span><strong>جلد ۱</strong>: مبانی ریاضی و فیزیک</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-01.pdf" title="۷٫۳ مگابایت" aria-label="PDF، جلد ۱">PDF</a> · <a href="companion/volumes/MRI-companion-volume-01.epub" title="۳٫۴ مگابایت" aria-label="EPUB، جلد ۱">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-01-kindle.epub" title="۷٫۵ مگابایت" aria-label="کیندل، جلد ۱">کیندل</a></span></li><li><span><strong>جلد ۲</strong>: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-02.pdf" title="۸٫۲ مگابایت" aria-label="PDF، جلد ۲">PDF</a> · <a href="companion/volumes/MRI-companion-volume-02.epub" title="۳٫۹ مگابایت" aria-label="EPUB، جلد ۲">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-02-kindle.epub" title="۵٫۷ مگابایت" aria-label="کیندل، جلد ۲">کیندل</a></span></li><li><span><strong>جلد ۳</strong>: مهندسی آهنربا، برودت‌زایی و میدان</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-03.pdf" title="۵٫۱ مگابایت" aria-label="PDF، جلد ۳">PDF</a> · <a href="companion/volumes/MRI-companion-volume-03.epub" title="۳٫۲ مگابایت" aria-label="EPUB، جلد ۳">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-03-kindle.epub" title="۴٫۴ مگابایت" aria-label="کیندل، جلد ۳">کیندل</a></span></li><li><span><strong>جلد ۴</strong>: الکترونیک گرادیان و رادیوفرکانس</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-04.pdf" title="۶٫۳ مگابایت" aria-label="PDF، جلد ۴">PDF</a> · <a href="companion/volumes/MRI-companion-volume-04.epub" title="۳٫۶ مگابایت" aria-label="EPUB، جلد ۴">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-04-kindle.epub" title="۴٫۷ مگابایت" aria-label="کیندل، جلد ۴">کیندل</a></span></li><li><span><strong>جلد ۵</strong>: کنسول، سفت‌افزار و نرم‌افزار سامانه</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-05.pdf" title="۳٫۹ مگابایت" aria-label="PDF، جلد ۵">PDF</a> · <a href="companion/volumes/MRI-companion-volume-05.epub" title="۳٫۸ مگابایت" aria-label="EPUB، جلد ۵">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-05-kindle.epub" title="۳٫۴ مگابایت" aria-label="کیندل، جلد ۵">کیندل</a></span></li><li><span><strong>جلد ۶</strong>: بازسازی تصویر و تصویربرداری محاسباتی</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-06.pdf" title="۶٫۶ مگابایت" aria-label="PDF، جلد ۶">PDF</a> · <a href="companion/volumes/MRI-companion-volume-06.epub" title="۳٫۸ مگابایت" aria-label="EPUB، جلد ۶">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-06-kindle.epub" title="۳٫۶ مگابایت" aria-label="کیندل، جلد ۶">کیندل</a></span></li><li><span><strong>جلد ۷</strong>: ساخت و یکپارچه‌سازی سامانه</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-07.pdf" title="۳٫۹ مگابایت" aria-label="PDF، جلد ۷">PDF</a> · <a href="companion/volumes/MRI-companion-volume-07.epub" title="۲٫۶ مگابایت" aria-label="EPUB، جلد ۷">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-07-kindle.epub" title="۳٫۰ مگابایت" aria-label="کیندل، جلد ۷">کیندل</a></span></li><li><span><strong>جلد ۸</strong>: آزمون، راستی‌آزمایی و راه‌اندازی</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-08.pdf" title="۲٫۷ مگابایت" aria-label="PDF، جلد ۸">PDF</a> · <a href="companion/volumes/MRI-companion-volume-08.epub" title="۱٫۸ مگابایت" aria-label="EPUB، جلد ۸">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-08-kindle.epub" title="۲٫۰ مگابایت" aria-label="کیندل، جلد ۸">کیندل</a></span></li><li><span><strong>جلد ۹</strong>: مهندسی ایمنی: بیمار و دستگاه</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-09.pdf" title="۲٫۷ مگابایت" aria-label="PDF، جلد ۹">PDF</a> · <a href="companion/volumes/MRI-companion-volume-09.epub" title="۱٫۹ مگابایت" aria-label="EPUB، جلد ۹">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-09-kindle.epub" title="۲٫۱ مگابایت" aria-label="کیندل، جلد ۹">کیندل</a></span></li><li><span><strong>جلد ۱۰</strong>: سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-10.pdf" title="۲٫۷ مگابایت" aria-label="PDF، جلد ۱۰">PDF</a> · <a href="companion/volumes/MRI-companion-volume-10.epub" title="۲٫۳ مگابایت" aria-label="EPUB، جلد ۱۰">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-10-kindle.epub" title="۲٫۴ مگابایت" aria-label="کیندل، جلد ۱۰">کیندل</a></span></li><li><span><strong>جلد ۱۱</strong>: پزشکی، مقررات و تجاری‌سازی</span><span class="kinds"><a href="companion/volumes/MRI-companion-volume-11.pdf" title="۳٫۳ مگابایت" aria-label="PDF، جلد ۱۱">PDF</a> · <a href="companion/volumes/MRI-companion-volume-11.epub" title="۲٫۳ مگابایت" aria-label="EPUB، جلد ۱۱">EPUB</a> · <a href="companion/volumes/MRI-companion-volume-11-kindle.epub" title="۲٫۷ مگابایت" aria-label="کیندل، جلد ۱۱">کیندل</a></span></li></ul></details>
+</section>
+</div>
+
+<div class="note" role="note">
+<p><strong>اگر عددها فرق دارند، از کتاب همراه استفاده کنید.</strong> هنگام نوشتن کتاب همراه در دسامبر ۲۰۲۶، عددها و منبع‌ها دوباره بررسی شدند و در کتاب نخست خطاهایی پیدا شد، از جمله در موضوع‌های ایمنی. متن فصل‌های کتاب نخست تغییر نکرده است.</p>
+</div>
+
+<h3>کدام را بخوانم؟</h3>
+<div class="scroll"><table>
+<thead><tr><th scope="col">پرسش</th><th scope="col">کتاب نخست</th><th scope="col">کتاب همراه</th></tr></thead>
+<tbody>
+<tr><th scope="row">شیوه نوشتن</th><td>فشرده، رابطه‌محور</td><td>مسئله، توضیح، مثال، خودآزمایی</td></tr>
+<tr><th scope="row">برای چه کاری؟</th><td>مرور سریع و دیدن گستره موضوع</td><td>یادگیری از پایه و حل مسئله</td></tr>
+<tr><th scope="row">برنامه‌ها</th><td>درون متن</td><td>پوشه جداگانه با آزمون</td></tr>
+<tr><th scope="row">فایل‌ها</th><td colspan="2">هر دو کتاب: PDF، EPUB و نسخه کیندل، همه کتاب یا هر یک از یازده جلد</td></tr>
+<tr><th scope="row">خبرها و مقررات</th><td>به‌روز نشده است</td><td>تا دسامبر ۲۰۲۶</td></tr>
+</tbody></table></div>
+
+<h3>پیش از استفاده</h3>
+<p>در نوشتن هر دو کتاب از ابزارهای هوش مصنوعی استفاده شده است و نویسنده متخصص این رشته نیست. پیش از هر تصمیم طراحی، بالینی یا ایمنی، مطلب را با منبع اصلی و استاندارد معتبر بسنجید. هیچ بخشی از این کتاب‌ها اجازه یا دستور تصویربرداری از انسان با دستگاهی خودساخته نیست.</p>
+</main>
+<footer>
+<p>متن اصلی هر دو کتاب و برنامه‌ها: <a href="https://github.com/RahmatSaeedi/mri" dir="ltr">github.com/RahmatSaeedi/mri</a> · <a href="privacy.html">حریم خصوصی برنامه‌های ویندوز</a></p>
+<p lang="en" dir="ltr">Two Persian books on the physics, design, construction, testing and safety of MRI scanners: the original treatise and its step-by-step companion.</p>
+</footer>
+</body>
+</html>

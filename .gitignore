@@ -3,9 +3,8 @@
 
 # Quarto build outputs. Never commit these: _book/ is ~400 MB (the Kindle
 # Previewer .kpf alone is ~260 MB, over GitHub's 100 MB per-file limit, so a
-# push containing it is rejected), and CI rebuilds and deploys them anyway.
+# push containing it is rejected), and the finished website is in _site/, which IS committed: CI only publishes it.
 /_book/kindle-preview/
-/_site/
 /.quarto/
 # left behind only if tools/build_all.py / check_env.py is interrupted mid-probe
 /_book.locktest/
@@ -35,6 +34,8 @@ CLAUDE.local.md
 # the landing page of the two books (tools/build_site.py copies it to _site/):
 !site/index.html
 !site/privacy.html
+# the finished website of both books is committed, so that GitHub only publishes it:
+!/_site/**/*.html
 # build outputs of the earlier edition
 /editions/*/_book/
 /editions/*/.quarto/

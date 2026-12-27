@@ -1,0 +1,2089 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Appendix D — پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز – ساخت دستگاه پیشرفتهٔ MRI: از دبیرستان تا مهندسی</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/E-reference-designs-bom.html" rel="next">
+<link href="../appendices/C-reference-tables.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-11f78d473773e9ffd0a66044aa1b92f8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">Appendices</a></li><li class="breadcrumb-item"><a href="../appendices/D-tools-software.html"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="two-books-home" style="font-size:.85rem;padding:.2rem 0 .4rem"><a href="../../index.html">هر دو کتاب</a> · <a href="../../companion/index.html">کتاب همراه</a></div><div class="sidebar-title mb-0 py-0">
+      <a href="../">ساخت دستگاه پیشرفتهٔ MRI: از دبیرستان تا مهندسی</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">جلد 1 — مبانی ریاضی و فیزیک</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-calculus-vector-calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">حساب دیفرانسیل و انتگرال و حساب برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-complex-numbers-rotating-frame.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">اعداد مختلط، آنالیز مختلط و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-linear-algebra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">جبر خطی: تبدیل‌ها، تجزیهٔ ویژه و SVD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-fourier-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آنالیز فوریه و تابعی؛ نظریهٔ نمونه‌برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-differential-equations-numerics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">معادلات دیفرانسیل و روش‌های عددی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-probability-noise-estimation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">احتمال، نوفه و تخمین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-classical-em-maxwell.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">الکترومغناطیس کلاسیک تا معادلات ماکسول</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-em-in-matter-quasistatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">میدان‌های الکترومغناطیسی در ماده، شبه‌ایستایی و جریان‌های گردابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-quantum-spin-density-matrix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">مکانیک کوانتومی اسپین: از شهود تا فرمول‌بندی ماتریس چگالی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-thermo-stat-mech-cryo-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">ترمودینامیک، مکانیک آماری و فیزیک دمای پایین</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">جلد 2 — فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-nuclear-magnetism-resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">مغناطش هسته‌ای، قطبش، تشدید و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-bloch-equations-relaxation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">معادلات بلاخ و واهلش (T1/T2/T2*)؛ بلاخ–توری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-signal-formation-kspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">شکل‌گیری سیگنال، معادلهٔ سیگنال MR و نظریهٔ فضای‑کی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-rf-excitation-pulse-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">برانگیزش رادیوفرکانس: انتخاب برش، طراحی پالس و SAR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-gradients-spatial-encoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">گرادیان‌ها و کدگذاری مکانی؛ مسیرهای فضای‑کی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-core-sequences-contrast.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">توالی‌های پایه (SE, GRE, IR, EPI, bSSFP) و سازوکارهای کنتراست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-quantitative-advanced-mri.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">MRI کمی و پیشرفته: دیفیوژن/DTI، پرفیوژن، fMRI، MRS، اثرانگشت مغناطیسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-acceleration-parallel-cs-sms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">شتاب‌دهی: تصویربرداری موازی (SENSE/GRAPPA)، چندبرشی هم‌زمان، حس‌گری فشرده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-bloch-pulseq-simulation-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی بلاخ و توالی (PyPulseq/KomaMRI)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">جلد 3 — مهندسی آهنربا، برودت‌زایی و میدان</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-magnet-requirements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">الزامات سامانهٔ آهنربا: شدت میدان، یکنواختی، پایداری و میدان پراکنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-superconductivity-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">مهندسی ابررسانایی: NbTi/Nb3Sn، HTS و انتخاب رسانا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-superconducting-magnet-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">طراحی آهنربای ابررسانا: طرح‌های پوشش‌دار فعال و بهینه‌سازی میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-magnet-manufacturing-winding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">ساخت آهنربا: سیم‌پیچی، قالب‌ها، اتصالات و کلید جریان پایا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-quench-physics-protection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">فیزیک و حفاظت کوئنچ: آشکارسازی، مقاومت تخلیه و گرم‌کن‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-cryostat-cryogenics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">مهندسی کرایوستات و برودت‌زایی؛ آهنرباهای بدون هلیوم و کرایوکولر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-permanent-halbach-lowfield.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آهنربای دائمی و هالباخ؛ آهنربای مقاومتی؛ معماری میدان‑پایین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-shimming-field-monitoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">شیم‌بندی: شیم غیرفعال و فعال، پایش میدان و نقشه‌برداری B0</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-em-multiphysics-sim-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی الکترومغناطیس/چندفیزیک (FEMM/Elmer)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">جلد 4 — الکترونیک گرادیان و رادیوفرکانس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-gradient-coil-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">طراحی سیم‌پیچ گرادیان: روش میدان‑هدف/تابع‑جریان و پوشش فعال</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-gradient-coil-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ساخت و خنک‌کاری سیم‌پیچ گرادیان؛ نوفهٔ صوتی و نیروها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-gradient-power-amplifier.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">طراحی تقویت‌کنندهٔ توان گرادیان (IGBT/MOSFET) و حلقه‌های کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-rf-coil-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">نظریهٔ سیم‌پیچ رادیوفرکانس: تشدید، میدان B1، تقابل و SNR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-rf-transmit-coil-ptx.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">طراحی و ساخت سیم‌پیچ فرستندهٔ RF: بردکیج، TEM و آرایه‌های pTx</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-rf-receive-arrays-lna.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">آرایه‌های گیرندهٔ RF پرچگال، واهم‌بندی و پیش‌تقویت‌کنندهٔ کم‌نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-rf-power-amplifier-tr-switch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">طراحی تقویت‌کنندهٔ توان RF (کیلووات)، کلید T/R و بلنکینگ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-digital-receiver-chain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">زنجیرهٔ گیرندهٔ دیجیتال: تبدیل پایین، ADC و بودجهٔ نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-rf-safety-sar-em-sim.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ایمنی RF، محاسبهٔ SAR و شبیه‌سازی الکترومغناطیسی سیم‌پیچ (openEMS)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">جلد 5 — کنسول، میان‌افزار و نرم‌افزار سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-console-spectrometer-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">معماری کنسول/طیف‌سنج: TX/RX، زمان‌بندی و هم‌زمانی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-fpga-firmware-realtime.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">میان‌افزار FPGA (Verilog/VHDL): توالی‌سازی بی‌درنگ و زمان‌بندی قطعی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-opensource-consoles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">کنسول‌های متن‌باز: OCRA، MaRCoS و Red Pitaya</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-realtime-control-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">نرم‌افزار کنترل بی‌درنگ: کامپایل توالی، انتزاع سخت‌افزار و RTOS</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-pulseq-end-to-end.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">چارچوب‌های توالی پالس: Pulseq/PyPulseq به‌صورت سرتاسری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-data-acquisition-dicom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">اکتساب داده، شبکه، DICOM و ذخیره‌سازی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">جلد 6 — بازسازی تصویر و تصویربرداری محاسباتی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-fourier-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">بازسازی فوریه (۲بعدی/۳بعدی) و گریدینگ غیرکارتزین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-artifacts-corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">آرتیفکت‌ها: حرکت، الایاسینگ، گوست و خارج‑تشدید</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/46-iterative-model-based-cs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">بازسازی تکراری و مدل‑مبنا؛ منظم‌سازی و حس‌گری فشرده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/47-deep-learning-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">بازسازی یادگیری ژرف: شبکه‌های بازشده/تغییراتی، مدل‌های انتشار و fastMRI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/48-realtime-hpc-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">محاسبات بی‌درنگ و کارایی‑بالا: GPU/CUDA و بازسازی روی FPGA</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/49-ai-beyond-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">هوش مصنوعی فراتر از بازسازی: نوفه‌زدایی، اَبَرتفکیک و قطعه‌بندی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">جلد 7 — ساخت و یکپارچه‌سازی سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/50-materials-science-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">علم مواد و انتخاب آن (رسانا، دی‌الکتریک، سازه‌ای، غیرمغناطیسی، زیست‌سازگار)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/51-precision-machining-3dprint.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">ماشین‌کاری دقیق، رواداری، GD&amp;T و پرینت سه‌بعدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/52-pcb-design-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">طراحی و ساخت PCB (KiCad)، مونتاژ، حفاظ و زمین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/53-mechanical-structural-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">طراحی مکانیکی و سازه‌ای: بور، تخت بیمار و جداسازی ارتعاش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/54-rf-shielded-room-facility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">اتاق حفاظ‌دار RF/قفس فارادی، حفاظ مغناطیسی و مکان‌یابی تأسیسات</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/55-system-integration-first-signal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">یکپارچه‌سازی سامانه: گرفتن «اولین سیگنال» و عیب‌یابی کل زنجیره</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/56-quality-management-iso13485.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">مدیریت کیفیت و ISO 13485: پروندهٔ طراحی، اعتبارسنجی فرایند و کنترل تأمین‌کننده</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">جلد 8 — آزمون، راستی‌آزمایی و راه‌اندازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/57-test-engineering-equipment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">مهندسی آزمون و تجهیزات: اسیلوسکوپ، تحلیل‌گر شبکه، دوربین میدان و فانتوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/58-subsystem-test-plans.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">طرح‌های آزمون زیرسامانه با معیار قبول/رد (آهنربا، گرادیان، RF، کنسول)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/59-system-acceptance-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">آزمون سطح‑سامانه و پذیرش: SNR/CNR، تفکیک، دقت هندسی و پایداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/60-qa-programs-phantoms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">برنامه‌های تضمین کیفیت: QA دوره‌ای، فانتوم ACR/IEC و کالیبراسیون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/61-verification-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">راستی‌آزمایی و صحه‌گذاری در برابر الزامات؛ ردیابی و مستندسازی آزمون</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">جلد 9 — مهندسی ایمنی: بیمار و دستگاه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/62-safety-by-design-risk.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">ایمنی در طراحی: تحلیل خطر، مدیریت ریسک (ISO 14971)، اینترلاک و حالت ایمن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/63-patient-safety-iec60601.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">ایمنی بیمار: IEC 60601-1/-2-33، اثرات زیستی، حدود SAR/صوتی و ایمپلنت‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/64-device-electrical-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">ایمنی برقی و دستگاه: ولتاژ بالا، زمین، حفاظت خطا، LOTO و EMC</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/65-cryogenic-magnet-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">ایمنی برودتی و آهنربا: کوئنچ، واحد تخلیهٔ اضطراری (ERDU) و پایش اکسیژن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/66-operator-emergency-procedures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">رویه‌های اپراتور و اضطراری: توقف اضطراری، پاسخ به خطا و آموزش</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">جلد 10 — سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/67-lifecycle-serviceability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">چرخهٔ عمر و قابلیت سرویس: طراحی برای نگه‌داری و مستندسازی سرویس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/68-preventive-maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">نگه‌داری پیشگیرانه: زمان‌بندی، مدیریت هلیوم/سرد‌سر و کالیبراسیون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/69-condition-monitoring-diagnostics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">پایش وضعیت و عیب‌یابی: ثبت/تله‌متری، نگه‌داری پیش‌بینانه و تحلیل ریشه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/70-fault-trees-failure-modes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">درخت‌های خطا و حالت‌های خرابی هر زیرسامانه (علائم ← تشخیص)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/71-repair-procedures-knowledge-base.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">رویه‌های تعمیر و پایگاه دانش تعمیرات: مدخل‌های علامت←علت←درمان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/72-spares-logistics-decommission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">قطعات یدکی، تدارکات، گردش‑کار سرویس میدانی و از‑رده‑خارج‌سازی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">جلد 11 — پزشکی، مقررات و تجاری‌سازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/73-anatomy-physiology-clinical.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">آناتومی/فیزیولوژی و زمینهٔ بالینی موردنیاز مهندس MRI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/74-clinical-protocols-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">پروتکل‌های بالینی، مبانی تفسیر تصویر و نیاز رادیولوژیست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/75-regulatory-pathways.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">مسیرهای مقرراتی: FDA 510(k)، CE/MDR، ایران (IR-FDA) و نظارت پساعرضه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/76-manufacturing-business-opensource.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">ساخت به‌مثابهٔ کسب‌وکار: زنجیرهٔ تأمین، مدل هزینه و فرصت متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/77-frontiers-roadmaps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">مرزهای دانش و نقشه‌راه: میدان‌فوق‌بالا، مدل‌های بنیادی هوش مصنوعی و آینده</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-answer-key.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">پیوست الف: کلید پاسخ‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">پیوست ب: واژه‌نامهٔ فارسی–انگلیسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-reference-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-tools-software.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-reference-designs-bom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">پیوست ث: طرح‌های مرجع و فهرست قطعات (BOM)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-maintenance-repair-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">پیوست ج: زمان‌بندی نگه‌داری و قالب‌های پایگاه دانش تعمیرات</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-safety-qa-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">پیوست چ: سیاهه‌های ایمنی و فرم‌های آزمون/کیفیت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-d-intro" id="toc-sec-d-intro" class="nav-link active" data-scroll-target="#sec-d-intro"><span class="header-section-number">D.1</span> دربارهٔ این پیوست</a></li>
+  <li><a href="#sec-d-python" id="toc-sec-d-python" class="nav-link" data-scroll-target="#sec-d-python"><span class="header-section-number">D.2</span> زبان و کتابخانه‌های علمیِ پایتون</a></li>
+  <li><a href="#sec-d-pulseq" id="toc-sec-d-pulseq" class="nav-link" data-scroll-target="#sec-d-pulseq"><span class="header-section-number">D.3</span> طراحی و شبیه‌سازی توالی پالس: Pulseq و PyPulseq</a></li>
+  <li><a href="#sec-d-bloch" id="toc-sec-d-bloch" class="nav-link" data-scroll-target="#sec-d-bloch"><span class="header-section-number">D.4</span> شبیه‌سازهای بلوخ</a></li>
+  <li><a href="#sec-d-recon" id="toc-sec-d-recon" class="nav-link" data-scroll-target="#sec-d-recon"><span class="header-section-number">D.5</span> بازسازی تصویر و یادگیری ماشین</a></li>
+  <li><a href="#sec-d-em" id="toc-sec-d-em" class="nav-link" data-scroll-target="#sec-d-em"><span class="header-section-number">D.6</span> شبیه‌سازی الکترومغناطیس و چندفیزیک (FEM/EM)</a></li>
+  <li><a href="#sec-d-eda" id="toc-sec-d-eda" class="nav-link" data-scroll-target="#sec-d-eda"><span class="header-section-number">D.7</span> طراحی مدار و PCB (ابزارهای EDA)</a></li>
+  <li><a href="#sec-d-fpga" id="toc-sec-d-fpga" class="nav-link" data-scroll-target="#sec-d-fpga"><span class="header-section-number">D.8</span> طراحی FPGA و جریان‌های منطقِ باز</a></li>
+  <li><a href="#sec-d-console" id="toc-sec-d-console" class="nav-link" data-scroll-target="#sec-d-console"><span class="header-section-number">D.9</span> سخت‌افزار و کنسول‌های متن‌بازِ MRI</a></li>
+  <li><a href="#sec-d-data" id="toc-sec-d-data" class="nav-link" data-scroll-target="#sec-d-data"><span class="header-section-number">D.10</span> مجموعه‌داده‌ها و منابعِ مرجع</a></li>
+  <li><a href="#sec-d-book" id="toc-sec-d-book" class="nav-link" data-scroll-target="#sec-d-book"><span class="header-section-number">D.11</span> زنجیرهٔ ابزارِ خودِ این کتاب</a></li>
+  <li><a href="#sec-d-summary" id="toc-sec-d-summary" class="nav-link" data-scroll-target="#sec-d-summary"><span class="header-section-number">D.12</span> جمع‌بندی</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">Appendices</a></li><li class="breadcrumb-item"><a href="../appendices/D-tools-software.html"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Appendix D — پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- title_en: Appendix D: Software/EDA/FEM tools and open-source projects -->
+<section id="sec-d-intro" class="level2" data-number="D.1">
+<h2 data-number="D.1" class="anchored" data-anchor-id="sec-d-intro"><span class="header-section-number">D.1</span> دربارهٔ این پیوست</h2>
+<p>این پیوست، <strong>سیاههٔ مرجعِ</strong> همهٔ ابزارهای نرم‌افزاری، بسته‌های طراحیِ الکترونیک (<span class="ltr" dir="ltr">EDA</span>)، حل‌گرهای شبیه‌سازی و پروژه‌های متن‌بازی است که در سراسر این کتاب به‌کار رفته یا توصیه شده‌اند. هدفْ آن است که خواننده یک‌جا بداند <strong>هر ابزار برای چیست</strong>، <strong>کجا در کتاب از آن استفاده شده</strong> و <strong>از کجا قابل دریافت است</strong>.</p>
+<p>چند نکتهٔ کاربردی پیش از شروع:</p>
+<ul>
+<li>نشانیِ هر ابزار به‌صورتِ یک جزیرهٔ چپ‌به‌راست (مثلاً <span class="ltr" dir="ltr">numpy.org</span>) آمده است؛ برای رسیدن به آن کافی است نام دامنه را در مرورگر وارد کنید یا نام پروژه را در <span class="ltr" dir="ltr">GitHub</span> جست‌وجو کنید.</li>
+<li>مجوزِ متن‌باز (<span class="ltr" dir="ltr">license</span>) هر پروژه را در ستون جداگانه آورده‌ایم؛ برای کاربرد تجاری/پزشکی، همواره متنِ دقیق مجوز را پیش از استفاده وارسی کنید — به‌ویژه تفاوتِ مجوزهای سهل‌گیرانه مانند <span class="ltr" dir="ltr">MIT</span>/<span class="ltr" dir="ltr">BSD</span>/<span class="ltr" dir="ltr">Apache-2.0</span> با مجوزهای کپی‌لفتِ <span class="ltr" dir="ltr">GPL</span>/<span class="ltr" dir="ltr">AGPL</span> که می‌توانند بر محصول نهایی اثر بگذارند.</li>
+<li>نسخه‌ها و نشانی‌ها تا میانهٔ سال ۲۰۲۶ معتبرند؛ بوم‌سازگانِ متن‌باز سریع تغییر می‌کند، پس همیشه مستندِ رسمیِ نسخهٔ جاری را مبنا بگیرید.</li>
+<li>معیار گزینش ما در این کتاب، <strong>متن‌باز بودن، در دسترس بودن و بازتولیدپذیری</strong> است؛ هرجا معادلِ تجاریِ پرکاربردی وجود دارد (مانند <span class="ltr" dir="ltr">MATLAB</span>، <span class="ltr" dir="ltr">COMSOL</span>، <span class="ltr" dir="ltr">ANSYS</span>، <span class="ltr" dir="ltr">CST</span>، <span class="ltr" dir="ltr">Altium</span>)، آن را برای مقایسه نام برده‌ایم اما بر گزینهٔ باز تأکید کرده‌ایم.</li>
+</ul>
+<p>دسته‌بندیِ این پیوست چنین است: زبان و کتابخانه‌های علمیِ <span class="ltr" dir="ltr">Python</span> (<a href="#sec-d-python" class="quarto-xref"><span>Section D.2</span></a>)، طراحی و شبیه‌سازی توالی پالس (<a href="#sec-d-pulseq" class="quarto-xref"><span>Section D.3</span></a>)، شبیه‌سازهای بلوخ (<a href="#sec-d-bloch" class="quarto-xref"><span>Section D.4</span></a>)، بازسازی تصویر و یادگیری ماشین (<a href="#sec-d-recon" class="quarto-xref"><span>Section D.5</span></a>)، شبیه‌سازی الکترومغناطیس و چندفیزیک/<span class="ltr" dir="ltr">FEM</span> (<a href="#sec-d-em" class="quarto-xref"><span>Section D.6</span></a>)، طراحی مدار و <span class="ltr" dir="ltr">PCB</span> (<span class="ltr" dir="ltr">EDA</span>) (<a href="#sec-d-eda" class="quarto-xref"><span>Section D.7</span></a>)، طراحی <span class="ltr" dir="ltr">FPGA</span> و جریان‌های منطقِ باز (<a href="#sec-d-fpga" class="quarto-xref"><span>Section D.8</span></a>)، سخت‌افزار و کنسول‌های متن‌بازِ <span class="ltr" dir="ltr">MRI</span> (<a href="#sec-d-console" class="quarto-xref"><span>Section D.9</span></a>)، مجموعه‌داده‌ها و مرجع‌ها (<a href="#sec-d-data" class="quarto-xref"><span>Section D.10</span></a>)، و سرانجام زنجیرهٔ ابزارِ خودِ این کتاب (<a href="#sec-d-book" class="quarto-xref"><span>Section D.11</span></a>).</p>
+</section>
+<section id="sec-d-python" class="level2" data-number="D.2">
+<h2 data-number="D.2" class="anchored" data-anchor-id="sec-d-python"><span class="header-section-number">D.2</span> زبان و کتابخانه‌های علمیِ پایتون</h2>
+<p>ستون فقراتِ همهٔ آزمایشگاه‌های محاسباتیِ این کتاب — از شبیه‌سازی بلوخ (فصل ۱۹) تا بازسازی فوریه (فصل ۴۴) و یادگیری عمیق (فصل ۴۷) — زبان <strong><span class="ltr" dir="ltr">Python</span></strong> و پشتهٔ علمیِ آن است. دلیلِ این انتخاب صرفاً رواج نیست؛ بلکه ترکیبِ بازبودن، کتابخانه‌های بالغ، و چسبندگی به سخت‌افزار (مانند <span class="ltr" dir="ltr"><code>marcos_client</code></span> در فصل ۴۰) است که آن را به زبانِ مشترکِ مهندسیِ <span class="ltr" dir="ltr">MRI</span>ِ مدرن بدل کرده.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Python</span> (نسخهٔ <span class="ltr" dir="ltr">3.10+</span>)</td>
+<td>زبان میزبانِ همهٔ کدها، اسکریپت‌نویسیِ توالی و پساپردازش</td>
+<td><span class="ltr" dir="ltr">python.org</span></td>
+<td><span class="ltr" dir="ltr">PSF</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">NumPy</span></td>
+<td>آرایه‌های عددی، جبر خطی، بنیادِ همهٔ محاسبات (فصل‌های ۳ و ۴)</td>
+<td><span class="ltr" dir="ltr">numpy.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">SciPy</span></td>
+<td>حل <span class="ltr" dir="ltr">ODE</span> (فصل ۵)، بهینه‌سازی، پردازش سیگنال، آمار، فیلترها</td>
+<td><span class="ltr" dir="ltr">scipy.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Matplotlib</span></td>
+<td>رسم نمودار، نمایش تصویر و فضای <span class="ltr" dir="ltr">k</span>، شکل‌های آزمایشگاهی</td>
+<td><span class="ltr" dir="ltr">matplotlib.org</span></td>
+<td><span class="ltr" dir="ltr">PSF-like</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Jupyter</span></td>
+<td>دفترچهٔ تعاملی برای آزمایشگاه‌ها و آموزش گام‌به‌گام</td>
+<td><span class="ltr" dir="ltr">jupyter.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">pandas</span></td>
+<td>جدول‌های داده، تحلیل آماری نتایج آزمون و <span class="ltr" dir="ltr">QA</span></td>
+<td><span class="ltr" dir="ltr">pandas.pydata.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">scikit-image</span></td>
+<td>پردازش تصویرِ پزشکی، سنجه‌های کیفیت، فانتوم</td>
+<td><span class="ltr" dir="ltr">scikit-image.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">pydicom</span></td>
+<td>خواندن/نوشتنِ فایل‌های <span class="ltr" dir="ltr">DICOM</span> (فصل ۴۳)</td>
+<td><span class="ltr" dir="ltr">pydicom.github.io</span></td>
+<td><span class="ltr" dir="ltr">MIT</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">h5py</span></td>
+<td>ذخیرهٔ دادهٔ خام <span class="ltr" dir="ltr">k-space</span> در قالب <span class="ltr" dir="ltr">HDF5</span> (مثلاً <span class="ltr" dir="ltr">fastMRI</span>)</td>
+<td><span class="ltr" dir="ltr">h5py.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+</tbody>
+</table>
+<p>نقش هر یک از سه ستونِ اصلی:</p>
+<ul>
+<li><strong><span class="ltr" dir="ltr">NumPy</span></strong>: همهٔ سیگنال‌های مختلطِ گیرنده، ماتریس‌های دورانِ بلوخ و فضای <span class="ltr" dir="ltr">k</span> به‌صورتِ آرایهٔ <span class="ltr" dir="ltr">NumPy</span> نمایش داده می‌شوند. عملیاتِ برداری‌شدهٔ آن، حلقه‌های کندِ پایتون را به فراخوانیِ کتابخانه‌های بهینهٔ <span class="ltr" dir="ltr">BLAS</span>/<span class="ltr" dir="ltr">LAPACK</span> تبدیل می‌کند.</li>
+<li><strong><span class="ltr" dir="ltr">SciPy</span></strong>: حل‌گرهای معادلهٔ دیفرانسیلِ زیرماژولِ <span class="ltr" dir="ltr"><code>scipy.integrate</code></span> (مانند <span class="ltr" dir="ltr"><code>solve_ivp</code></span>) برای انتگرال‌گیریِ عددیِ معادلات بلوخ (فصل ۱۲)، و <span class="ltr" dir="ltr"><code>scipy.signal</code></span> برای طراحی فیلترِ <span class="ltr" dir="ltr">FIR</span>/<span class="ltr" dir="ltr">CIC</span> و کاهش‌نرخ در زنجیرهٔ گیرنده (فصل ۳۶) به‌کار می‌روند.</li>
+<li><strong><span class="ltr" dir="ltr">Matplotlib</span></strong>: نمایش پروفایلِ برانگیزش، نقشهٔ میدان، تصویرِ بازسازی‌شده و قطرِ نوفه؛ تقریباً همهٔ شکل‌های آزمایشگاهی با آن تولید شده‌اند.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>محیط بازتولیدپذیر
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>برای بازتولید دقیقِ آزمایشگاه‌ها، نسخهٔ بسته‌ها را در فایل <span class="ltr" dir="ltr"><code>requirements.txt</code></span> (یا یک محیطِ <span class="ltr" dir="ltr">conda</span>/<span class="ltr" dir="ltr">uv</span>) قفل کنید. مدیریتِ بسته با <span class="ltr" dir="ltr">pip</span> (<span class="ltr" dir="ltr">pypi.org</span>) یا <span class="ltr" dir="ltr">conda</span>/<span class="ltr" dir="ltr">mamba</span> (<span class="ltr" dir="ltr">conda-forge.org</span>) انجام می‌شود. در محصول پزشکی، نسخهٔ دقیقِ هر وابستگی باید بخشی از سابقهٔ پیکربندیِ نرم‌افزار (<span class="ltr" dir="ltr">SOUP</span>: نرم‌افزار با منشأ نامعلوم) در پروندهٔ <span class="ltr" dir="ltr">IEC 62304</span> باشد (فصل‌های ۵۶ و ۶۱).</p>
+</div>
+</div>
+</section>
+<section id="sec-d-pulseq" class="level2" data-number="D.3">
+<h2 data-number="D.3" class="anchored" data-anchor-id="sec-d-pulseq"><span class="header-section-number">D.3</span> طراحی و شبیه‌سازی توالی پالس: Pulseq و PyPulseq</h2>
+<p>قالبِ <strong><span class="ltr" dir="ltr">Pulseq</span></strong> یک استانداردِ بازِ توصیفِ توالیِ پالس است که توالی را مستقل از سازنده، در یک فایلِ متنیِ <span class="ltr" dir="ltr"><code>.seq</code></span> توصیف می‌کند: فهرستی از بلوک‌ها که هر بلوک شامل رویدادهای <span class="ltr" dir="ltr">RF</span>، گرادیان، <span class="ltr" dir="ltr">ADC</span> و تأخیر است. همین فایل می‌تواند هم در شبیه‌ساز اجرا شود و هم — از طریق مفسرهای سخت‌افزاری — روی اسکنرِ واقعی (سیمنس، زیمنس، <span class="ltr" dir="ltr">GE</span>، و کنسول‌های متن‌باز). این، هستهٔ فصل‌های ۱۹ و ۴۲ و حلقهٔ اتصالِ شبیه‌سازی به سخت‌افزار است.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Pulseq</span> (استاندارد + جعبه‌ابزار <span class="ltr" dir="ltr">MATLAB</span>)</td>
+<td>قالبِ بازِ توالی پالس، تعریف فایل <span class="ltr" dir="ltr"><code>.seq</code></span> <span class="citation" data-cites="pulseq">(<a href="#ref-pulseq" role="doc-biblioref">Pulseq, بدون تاریخ</a>)</span></td>
+<td><span class="ltr" dir="ltr">pulseq.github.io</span></td>
+<td><span class="ltr" dir="ltr">GPL/سهل‌گیرانه</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">PyPulseq</span></td>
+<td>پیاده‌سازیِ <span class="ltr" dir="ltr">Pulseq</span> در پایتون؛ ساخت توالی با <span class="ltr" dir="ltr">NumPy</span> (فصل‌های ۱۹، ۴۲)</td>
+<td><span class="ltr" dir="ltr">github.com/imr-framework/pypulseq</span></td>
+<td><span class="ltr" dir="ltr">AGPL-3.0</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">flocra-pulseq</span></td>
+<td>مفسرِ <span class="ltr" dir="ltr">Pulseq</span> به رویدادهای <span class="ltr" dir="ltr">MaRCoS</span> برای اجرای روی <span class="ltr" dir="ltr">Red Pitaya</span> (فصل ۴۰)</td>
+<td><span class="ltr" dir="ltr">github.com/lcbMGH/flocra-pulseq</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Pulseq-CEST</span></td>
+<td>افزونهٔ <span class="ltr" dir="ltr">Pulseq</span> برای توالی‌های <span class="ltr" dir="ltr">CEST</span> و شبیه‌سازیِ آن‌ها</td>
+<td><span class="ltr" dir="ltr">pulseq-cest.github.io</span></td>
+<td>متن‌باز</td>
+</tr>
+</tbody>
+</table>
+<p>نقشِ کلیدیِ این پشته در کتاب:</p>
+<ul>
+<li>در <strong>فصل ۱۹</strong> نخستین توالی‌های <span class="ltr" dir="ltr">FID</span>، اسپین‌اکو و <span class="ltr" dir="ltr">GRE</span> را با <span class="ltr" dir="ltr">PyPulseq</span> می‌سازیم و در شبیه‌ساز بلوخ اجرا می‌کنیم.</li>
+<li>در <strong>فصل ۴۲</strong> همان فایلِ <span class="ltr" dir="ltr"><code>.seq</code></span> را از طریق <span class="ltr" dir="ltr">flocra-pulseq</span> روی کنسولِ واقعی <span class="ltr" dir="ltr">MaRCoS</span> اجرا می‌کنیم — یعنی همان توالیِ شبیه‌سازی‌شده، بدونِ بازنویسی، سیگنالِ واقعی می‌گیرد. این «یک‌بار بنویس، همه‌جا اجرا کن» مهم‌ترین ارزشِ <span class="ltr" dir="ltr">Pulseq</span> است.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>دقت در مجوز PyPulseq
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><span class="ltr" dir="ltr">PyPulseq</span> تحتِ مجوزِ کپی‌لفتِ <span class="ltr" dir="ltr">AGPL-3.0</span> منتشر شده است؛ اگر آن را در یک سرویس یا محصول بسته به‌کار ببرید، تعهداتِ افشای کدِ این مجوز را وارسی کنید. برای کاربردِ پژوهشی و آموزشی محدودیتی نیست.</p>
+</div>
+</div>
+</section>
+<section id="sec-d-bloch" class="level2" data-number="D.4">
+<h2 data-number="D.4" class="anchored" data-anchor-id="sec-d-bloch"><span class="header-section-number">D.4</span> شبیه‌سازهای بلوخ</h2>
+<p>شبیه‌سازِ بلوخ، معادلات بلوخ (فصل ۱۲) را برای جمعیتی از اسپین‌ها (ایزوکرومات‌ها) با موقعیت، آهنگ آهستگی (<span class="ltr" dir="ltr">off-resonance</span>) و زمان‌های آسایشِ متفاوت، تحتِ یک توالیِ مشخص، عددی حل می‌کند. این هستهٔ راستی‌آزماییِ توالی پیش از اجرا روی سخت‌افزار است.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">KomaMRI.jl</span></td>
+<td>شبیه‌سازِ بلوخِ سریعِ مبتنی بر <span class="ltr" dir="ltr">GPU</span>، با ورودیِ <span class="ltr" dir="ltr">Pulseq</span>، به زبان <span class="ltr" dir="ltr">Julia</span></td>
+<td><span class="ltr" dir="ltr">komamri.org</span></td>
+<td><span class="ltr" dir="ltr">MIT</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">MRiLab</span></td>
+<td>شبیه‌سازِ بلوخِ جامع با رابط گرافیکی (<span class="ltr" dir="ltr">MATLAB</span>/<span class="ltr" dir="ltr">C</span>)</td>
+<td><span class="ltr" dir="ltr">mrilab.sourceforge.net</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">JEMRIS</span></td>
+<td>شبیه‌سازِ بلوخِ پیشرفته با مدل‌سازیِ موازی و اثرات غیرایده‌آل</td>
+<td><span class="ltr" dir="ltr">jemris.org</span></td>
+<td><span class="ltr" dir="ltr">GPL-2.0</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">BlochSimulator</span> / کدِ هارگریوز (<span class="ltr" dir="ltr">Hargreaves</span>)</td>
+<td>شبیه‌سازِ مرجعِ آموزشی، پایه برای شهودِ دوران</td>
+<td><span class="ltr" dir="ltr">mrsrl.stanford.edu</span></td>
+<td>آموزشی</td>
+</tr>
+<tr class="odd">
+<td>شبیه‌سازِ بومی این کتاب (فصل ۱۹)</td>
+<td>پیاده‌سازیِ گام‌به‌گام در <span class="ltr" dir="ltr">NumPy</span> برای آموزش</td>
+<td><span class="ltr" dir="ltr">در پوشهٔ <code>code/</code></span></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>توضیح:</p>
+<ul>
+<li><strong><span class="ltr" dir="ltr">KomaMRI</span></strong>: گزینهٔ پیشنهادیِ ما برای شبیه‌سازیِ سریع است. ورودیِ آن مستقیماً فایلِ <span class="ltr" dir="ltr"><code>.seq</code></span>ِ <span class="ltr" dir="ltr">Pulseq</span> است، روی <span class="ltr" dir="ltr">GPU</span> (و <span class="ltr" dir="ltr">CPU</span>) اجرا می‌شود و خروجیِ <span class="ltr" dir="ltr">k-space</span> می‌دهد که آمادهٔ بازسازیِ فصل ۴۴ است. این، حلقهٔ کاملِ «توالیِ <span class="ltr" dir="ltr">PyPulseq</span> ← شبیه‌سازِ <span class="ltr" dir="ltr">Koma</span> ← بازسازی» را بدونِ هیچ سخت‌افزاری می‌بندد (فصل ۱۹).</li>
+<li><strong><span class="ltr" dir="ltr">JEMRIS</span></strong> و <strong><span class="ltr" dir="ltr">MRiLab</span></strong>: شبیه‌سازهای بالغ‌تری‌اند که اثراتِ غیرایده‌آل (ناهمگنیِ میدان، حرکت، تبادلِ شیمیایی) را دقیق‌تر مدل می‌کنند؛ هنگامی مفیدند که می‌خواهید آرتیفکت‌های فصل ۴۵ را پیش‌بینی کنید.</li>
+<li>مدلِ ریاضیِ مشترکِ همه: حلِ <span class="math inline">\(\frac{d\mathbf{M}}{dt} = \gamma\,\mathbf{M}\times\mathbf{B} - \frac{M_x\hat{x}+M_y\hat{y}}{T_2} - \frac{(M_z-M_0)\hat{z}}{T_1}\)</span> روی شبکه‌ای از اسپین‌ها، که گام‌به‌گام در فصل ۱۲ استخراج شده است.</li>
+</ul>
+</section>
+<section id="sec-d-recon" class="level2" data-number="D.5">
+<h2 data-number="D.5" class="anchored" data-anchor-id="sec-d-recon"><span class="header-section-number">D.5</span> بازسازی تصویر و یادگیری ماشین</h2>
+<p>برای بازسازیِ تصویر از دادهٔ خام (فصل‌های ۴۴ تا ۴۹) — از فوریهٔ ساده تا بازسازیِ تنکِ تکراری (<span class="ltr" dir="ltr">CS</span>) و یادگیری عمیق — پشتهٔ زیر به‌کار می‌رود.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">SigPy</span></td>
+<td>بازسازیِ موازی و تنک، عملگرهای <span class="ltr" dir="ltr">NUFFT</span>/<span class="ltr" dir="ltr">SENSE</span>/<span class="ltr" dir="ltr">ESPIRiT</span> در پایتون</td>
+<td><span class="ltr" dir="ltr">github.com/mikgroup/sigpy</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">BART</span></td>
+<td>جعبه‌ابزارِ مرجعِ بازسازیِ پیشرفته (<span class="ltr" dir="ltr">C</span>/<span class="ltr" dir="ltr">CLI</span>)، <span class="ltr" dir="ltr">PI</span>+<span class="ltr" dir="ltr">CS</span>، <span class="ltr" dir="ltr">ESPIRiT</span></td>
+<td><span class="ltr" dir="ltr">mrirecon.github.io/bart</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">PyTorch</span></td>
+<td>چارچوبِ یادگیری عمیق برای بازسازیِ شبکه‌ای (فصل‌های ۴۷، ۴۹)</td>
+<td><span class="ltr" dir="ltr">pytorch.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">fastMRI</span> (کدِ مرجع)</td>
+<td>پیاده‌سازیِ مدل‌های <span class="ltr" dir="ltr">VarNet</span>/<span class="ltr" dir="ltr">U-Net</span> و بارگذارِ داده</td>
+<td><span class="ltr" dir="ltr">github.com/facebookresearch/fastMRI</span></td>
+<td><span class="ltr" dir="ltr">MIT</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">PyNUFFT</span></td>
+<td>تبدیل فوریهٔ غیریکنواخت برای پیمایش‌های غیردکارتی (شعاعی/مارپیچ)</td>
+<td><span class="ltr" dir="ltr">github.com/jyhmiinlin/pynufft</span></td>
+<td><span class="ltr" dir="ltr">BSD</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">ismrmrd</span></td>
+<td>قالبِ بازِ دادهٔ خامِ <span class="ltr" dir="ltr">MR</span> (<span class="ltr" dir="ltr">ISMRM Raw Data</span>) برای تبادلِ داده</td>
+<td><span class="ltr" dir="ltr">ismrmrd.github.io</span></td>
+<td>متن‌باز</td>
+</tr>
+</tbody>
+</table>
+<p>نقش‌ها:</p>
+<ul>
+<li><strong><span class="ltr" dir="ltr">SigPy</span></strong>: کتابخانهٔ اصلیِ ما در فصل ۴۶ (بازسازیِ تکراری و مدل‌بنیان)؛ عملگرهای خطیِ آن (<span class="ltr" dir="ltr"><code>Linop</code></span>) و حل‌گرهای تکراری (مانند <span class="ltr" dir="ltr"><code>App</code></span>ِ <span class="ltr" dir="ltr">ADMM</span>/<span class="ltr" dir="ltr">L1Wavelet</span>) مسئلهٔ بهینه‌سازیِ <span class="math inline">\(\min_{\mathbf{x}} \tfrac{1}{2}\lVert \mathbf{A}\mathbf{x}-\mathbf{y}\rVert_2^2 + \lambda\,\lVert \mathbf{\Psi}\mathbf{x}\rVert_1\)</span> را که در فصل ۱۸ معرفی شد، حل می‌کنند.</li>
+<li><strong><span class="ltr" dir="ltr">BART</span></strong>: مرجعِ طلاییِ بازسازیِ موازی و فشرده؛ به‌ویژه برای استخراجِ نقشهٔ حساسیتِ سیم‌پیچ با <span class="ltr" dir="ltr">ESPIRiT</span>. گردش‌کارِ آن مبتنی بر خط فرمان است و به‌خوبی با اسکریپت ترکیب می‌شود.</li>
+<li><strong><span class="ltr" dir="ltr">PyTorch</span> + <span class="ltr" dir="ltr">fastMRI</span></strong>: در فصل ۴۷ مدل‌های بازسازیِ عمیق (<span class="ltr" dir="ltr">end-to-end VarNet</span> <span class="citation" data-cites="sriram2020e2evarnet">(<a href="#ref-sriram2020e2evarnet" role="doc-biblioref">Sriram و همکاران 2020</a>)</span>) را روی مجموعه‌دادهٔ <span class="ltr" dir="ltr">fastMRI</span> (<a href="#sec-d-data" class="quarto-xref"><span>Section D.10</span></a>) آموزش و ارزیابی می‌کنیم.</li>
+</ul>
+</section>
+<section id="sec-d-em" class="level2" data-number="D.6">
+<h2 data-number="D.6" class="anchored" data-anchor-id="sec-d-em"><span class="header-section-number">D.6</span> شبیه‌سازی الکترومغناطیس و چندفیزیک (FEM/EM)</h2>
+<p>طراحیِ آهنربا (فصل‌های ۲۰ تا ۲۸)، سیم‌پیچ‌های گرادیان (فصل ۲۹)، سیم‌پیچ‌های <span class="ltr" dir="ltr">RF</span> و <span class="ltr" dir="ltr">SAR</span> (فصل ۳۷) همگی به حل‌گرهای میدان نیاز دارند. این کتاب بر زنجیرهٔ ابزارِ بازِ زیر تکیه می‌کند که در آزمایشگاهِ فصل ۲۸ به‌تفصیل به‌کار رفته است.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>حوزهٔ فیزیک</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">FEMM</span></td>
+<td>مغناطیس‌ایستا/جریان گردابیِ دوبعدی و متقارن‌محوری</td>
+<td>طراحی و یکنواختیِ <span class="math inline">\(B_0\)</span>، میدانِ پراکنده (فصل‌های ۲۲، ۲۸)</td>
+<td><span class="ltr" dir="ltr">femm.info</span></td>
+<td><span class="ltr" dir="ltr">Aladdin</span> (رایگان)</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Elmer</span> (<span class="ltr" dir="ltr">ElmerFEM</span>)</td>
+<td>چندفیزیکِ سه‌بعدی: حرارت، مکانیک، <span class="ltr" dir="ltr">EM</span></td>
+<td>تحلیلِ حرارتیِ گرادیان و سپرِ کرایوستات (فصل ۲۸)</td>
+<td><span class="ltr" dir="ltr">elmerfem.org</span></td>
+<td><span class="ltr" dir="ltr">GPL</span>/<span class="ltr" dir="ltr">LGPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">getDP</span> (در <span class="ltr" dir="ltr">ONELAB</span>)</td>
+<td>حل‌گرِ عمومیِ <span class="ltr" dir="ltr">PDE</span> با فرمول‌بندیِ ضعیفِ سفارشی</td>
+<td>فرمول‌بندیِ دلخواهِ مغناطیسی/گردابی (فصل ۲۸)</td>
+<td><span class="ltr" dir="ltr">getdp.info</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Gmsh</span></td>
+<td>مش‌سازِ سه‌بعدی، همراهِ <span class="ltr" dir="ltr">getDP</span> و <span class="ltr" dir="ltr">Elmer</span></td>
+<td>تولیدِ شبکهٔ هندسهٔ آهنربا/سیم‌پیچ</td>
+<td><span class="ltr" dir="ltr">gmsh.info</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">ONELAB</span></td>
+<td>بستهٔ یکپارچهٔ <span class="ltr" dir="ltr">Gmsh</span>+<span class="ltr" dir="ltr">getDP</span> با رابط پارامتری</td>
+<td>گردش‌کارِ پارامتریِ طراحی میدان</td>
+<td><span class="ltr" dir="ltr">onelab.info</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">openEMS</span></td>
+<td><span class="ltr" dir="ltr">FDTD</span>ِ تمام‌موج برای <span class="ltr" dir="ltr">EM</span> بسامد بالا</td>
+<td>تشدید سیم‌پیچ <span class="ltr" dir="ltr">RF</span>، <span class="ltr" dir="ltr">SAR</span>، <span class="ltr" dir="ltr">B_1</span> (فصل‌های ۳۲، ۳۷)</td>
+<td><span class="ltr" dir="ltr">openems.de</span></td>
+<td><span class="ltr" dir="ltr">GPL-3.0</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">SfePy</span></td>
+<td><span class="ltr" dir="ltr">FEM</span> عمومی در پایتون</td>
+<td>تحلیل سفارشیِ اسکریپتی</td>
+<td><span class="ltr" dir="ltr">sfepy.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">magpylib</span></td>
+<td>میدانِ تحلیلیِ آهنرباها و سیم‌پیچ‌ها در پایتون</td>
+<td>طراحیِ سریعِ هالباخ و آرایه‌ها (فصل ۲۶)</td>
+<td><span class="ltr" dir="ltr">magpylib.readthedocs.io</span></td>
+<td><span class="ltr" dir="ltr">BSD-2</span></td>
+</tr>
+</tbody>
+</table>
+<p>تقسیم کارِ پیشنهادیِ کتاب:</p>
+<ul>
+<li><strong>میدان‌های مغناطیسیِ کم‌بسامد</strong> (آهنربا، گرادیان، شیم): از <span class="ltr" dir="ltr">FEMM</span> برای مدل‌های دوبعدی/متقارن‌محور آغاز کنید (سریع و کافی برای یکنواختی و میدانِ پراکنده)، سپس برای سه‌بعدیِ کامل و چندفیزیک به <span class="ltr" dir="ltr">Elmer</span> یا <span class="ltr" dir="ltr">getDP</span> بروید. برای آرایه‌های آهنربای دائم و هالباخ، <span class="ltr" dir="ltr">magpylib</span> پاسخِ تحلیلیِ بسیار سریع می‌دهد.</li>
+<li><strong>میدان‌های <span class="ltr" dir="ltr">RF</span>ِ بسامد بالا</strong> (سیم‌پیچ تشدید، توزیع <span class="ltr" dir="ltr">B_1</span>، <span class="ltr" dir="ltr">SAR</span>): اینجا باید معادلاتِ کاملِ ماکسول حل شود؛ <strong><span class="ltr" dir="ltr">openEMS</span></strong> (یک حل‌گرِ <span class="ltr" dir="ltr">FDTD</span>ِ بازِ کارآمد) ابزارِ اصلیِ فصل‌های ۳۲ و ۳۷ است که در آن نرخ جذب ویژه با <span class="math inline">\(\text{SAR} = \frac{\sigma\,\lvert \mathbf{E}\rvert^{2}}{2\rho}\)</span> از میدانِ الکتریکیِ شبیه‌سازی‌شده استخراج می‌شود.</li>
+<li><strong>مقایسه با تجاری</strong>: معادل‌های صنعتیِ این ابزارها <span class="ltr" dir="ltr">COMSOL Multiphysics</span>، <span class="ltr" dir="ltr">ANSYS Maxwell/HFSS</span>، <span class="ltr" dir="ltr">CST Studio</span> و <span class="ltr" dir="ltr">Opera</span>/<span class="ltr" dir="ltr">Simcenter MAGNET</span> هستند؛ در فصل ۲۸ گردش‌کارِ باز را در برابر این‌ها از نظر دقت، صحت‌سنجی و هزینه سنجیده‌ایم. برای صحت‌سنجیِ هر مدلِ باز، همواره یک مسئلهٔ بستهٔ تحلیلی (مثلاً میدانِ مرکزِ سولنوئید) را به‌عنوان مرجع حل کنید.</li>
+</ul>
+</section>
+<section id="sec-d-eda" class="level2" data-number="D.7">
+<h2 data-number="D.7" class="anchored" data-anchor-id="sec-d-eda"><span class="header-section-number">D.7</span> طراحی مدار و PCB (ابزارهای EDA)</h2>
+<p>الکترونیکِ گرادیان (فصل ۳۱)، زنجیرهٔ گیرنده و <span class="ltr" dir="ltr">LNA</span> (فصل ۳۴)، تقویت‌کنندهٔ توان و کلید <span class="ltr" dir="ltr">T/R</span> (فصل ۳۵) و گیرندهٔ دیجیتال (فصل ۳۶) همه به طراحیِ مدار و بردِ چاپی نیاز دارند. ابزارِ مرجعِ کتاب در فصل ۵۲، <strong><span class="ltr" dir="ltr">KiCad</span></strong> است.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">KiCad</span></td>
+<td>شِما، چیدمانِ <span class="ltr" dir="ltr">PCB</span>، خروجیِ <span class="ltr" dir="ltr">Gerber</span>/<span class="ltr" dir="ltr">drill</span>/<span class="ltr" dir="ltr">BOM</span> (فصل ۵۲)</td>
+<td><span class="ltr" dir="ltr">kicad.org</span></td>
+<td><span class="ltr" dir="ltr">GPL-3.0</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">ngspice</span></td>
+<td>شبیه‌سازیِ مدارِ آنالوگ (<span class="ltr" dir="ltr">SPICE</span>)، درونِ <span class="ltr" dir="ltr">KiCad</span></td>
+<td><span class="ltr" dir="ltr">ngspice.sourceforge.io</span></td>
+<td><span class="ltr" dir="ltr">BSD</span>/<span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Qucs-S</span></td>
+<td>شبیه‌سازیِ مدار با تأکید بر <span class="ltr" dir="ltr">RF</span> و خطوط انتقال</td>
+<td><span class="ltr" dir="ltr">ra3xdh.github.io</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">scikit-rf</span></td>
+<td>تحلیل پارامترهای <span class="ltr" dir="ltr">S</span>، تطبیقِ امپدانس و شبکه‌ها در پایتون</td>
+<td><span class="ltr" dir="ltr">scikit-rf.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">FreeCAD</span></td>
+<td>مدل‌سازیِ <span class="ltr" dir="ltr">CAD</span> مکانیکی، محفظه و قطعات (فصل‌های ۵۱، ۵۳)</td>
+<td><span class="ltr" dir="ltr">freecad.org</span></td>
+<td><span class="ltr" dir="ltr">LGPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">OpenSCAD</span></td>
+<td><span class="ltr" dir="ltr">CAD</span>ِ اسکریپتیِ پارامتری برای فانتوم و قید</td>
+<td><span class="ltr" dir="ltr">openscad.org</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+</tbody>
+</table>
+<p>توضیح:</p>
+<ul>
+<li><strong><span class="ltr" dir="ltr">KiCad</span></strong> گردش‌کارِ کاملِ شِما تا تولیدِ فایل‌های ساخت (<span class="ltr" dir="ltr">Gerber</span>، <span class="ltr" dir="ltr">drill</span>، <span class="ltr" dir="ltr">BOM</span>) را به‌رایگان فراهم می‌کند و جایگزینِ معتبری برای <span class="ltr" dir="ltr">Altium</span>/<span class="ltr" dir="ltr">OrCAD</span> است. ماشین‌حسابِ خط انتقالِ آن در فصل ۵۲ برای محاسبهٔ پهنای ریزنوارِ <span class="ltr" dir="ltr">microstrip</span> با امپدانسِ مشخصهٔ <span class="math inline">\(Z_0 = 50\,\Omega\)</span> به‌کار رفت.</li>
+<li><strong><span class="ltr" dir="ltr">ngspice</span>/<span class="ltr" dir="ltr">Qucs-S</span></strong>: پیش از ساخت، رفتارِ مدارهای کلیدی (فیلتر، <span class="ltr" dir="ltr">LNA</span>، تطبیق) را شبیه‌سازی کنید؛ <strong><span class="ltr" dir="ltr">scikit-rf</span></strong> برای تحلیلِ پارامترِ <span class="ltr" dir="ltr">S</span> و طراحیِ شبکهٔ تطبیقِ سیم‌پیچ <span class="ltr" dir="ltr">RF</span> (فصل ۳۲) ابزارِ پایتونیِ سبکی است.</li>
+<li><strong><span class="ltr" dir="ltr">FreeCAD</span>/<span class="ltr" dir="ltr">OpenSCAD</span></strong>: برای محفظه‌ها، نگه‌دارنده‌های سیم‌پیچ و فانتوم‌های قابل چاپِ سه‌بعدی (فصل ۵۱).</li>
+</ul>
+</section>
+<section id="sec-d-fpga" class="level2" data-number="D.8">
+<h2 data-number="D.8" class="anchored" data-anchor-id="sec-d-fpga"><span class="header-section-number">D.8</span> طراحی FPGA و جریان‌های منطقِ باز</h2>
+<p>میان‌افزارِ بی‌درنگِ کنسول (فصل‌های ۳۸ و ۳۹) — توالی‌سازِ رویداد، <span class="ltr" dir="ltr">DDS</span>، گیرندهٔ دیجیتال — روی <span class="ltr" dir="ltr">FPGA</span> پیاده می‌شود. زبان‌های توصیفِ سخت‌افزار و جریان‌های ساختِ آن چنین‌اند.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>کاربرد در کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Verilog</span>/<span class="ltr" dir="ltr">SystemVerilog</span></td>
+<td>زبان توصیفِ سخت‌افزار برای منطق <span class="ltr" dir="ltr">PL</span> (فصل ۳۹)</td>
+<td><span class="ltr" dir="ltr">استانداردِ IEEE</span></td>
+<td>استاندارد</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">VHDL</span></td>
+<td>زبان توصیفِ سخت‌افزارِ جایگزین</td>
+<td><span class="ltr" dir="ltr">استانداردِ IEEE</span></td>
+<td>استاندارد</td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Verilator</span></td>
+<td>شبیه‌سازِ سریعِ <span class="ltr" dir="ltr">Verilog</span> (به <span class="ltr" dir="ltr">C++</span>) برای راستی‌آزمایی</td>
+<td><span class="ltr" dir="ltr">verilator.org</span></td>
+<td><span class="ltr" dir="ltr">LGPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Icarus Verilog</span> (<span class="ltr" dir="ltr">iverilog</span>)</td>
+<td>شبیه‌سازِ رویداد-محورِ <span class="ltr" dir="ltr">Verilog</span></td>
+<td><span class="ltr" dir="ltr">iverilog.icarus.com</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">GTKWave</span></td>
+<td>نمایشگرِ شکل‌موجِ <span class="ltr" dir="ltr">waveform</span> برای عیب‌یابیِ شبیه‌سازی</td>
+<td><span class="ltr" dir="ltr">gtkwave.sourceforge.net</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Yosys</span> + <span class="ltr" dir="ltr">nextpnr</span></td>
+<td>جریانِ کاملاً بازِ سنتز و <span class="ltr" dir="ltr">P&amp;R</span> (برای <span class="ltr" dir="ltr">FPGA</span>های پشتیبانی‌شده)</td>
+<td><span class="ltr" dir="ltr">yosyshq.net</span></td>
+<td><span class="ltr" dir="ltr">ISC</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">cocotb</span></td>
+<td>چارچوبِ راستی‌آزماییِ <span class="ltr" dir="ltr">HDL</span> با <span class="ltr" dir="ltr">Python</span></td>
+<td><span class="ltr" dir="ltr">cocotb.org</span></td>
+<td><span class="ltr" dir="ltr">BSD-3</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">AMD/Xilinx Vivado</span></td>
+<td>جریانِ رسمیِ ساختِ بیت‌استریم برای <span class="ltr" dir="ltr">Zynq</span> (<span class="ltr" dir="ltr">Red Pitaya</span>)</td>
+<td><span class="ltr" dir="ltr">amd.com</span></td>
+<td>اختصاصی (نسخهٔ رایگان)</td>
+</tr>
+</tbody>
+</table>
+<p>نکات مهم:</p>
+<ul>
+<li>بُردِ <strong><span class="ltr" dir="ltr">Red Pitaya</span></strong> بر سامانه‌روی‌تراشهٔ <span class="ltr" dir="ltr">Xilinx Zynq</span> استوار است؛ تولیدِ بیت‌استریمِ نهاییِ آن عملاً به <span class="ltr" dir="ltr">AMD/Xilinx Vivado</span> (نسخهٔ رایگانِ <span class="ltr" dir="ltr">WebPACK</span>) نیاز دارد، چون جریانِ کاملاً بازِ <span class="ltr" dir="ltr">Yosys</span>/<span class="ltr" dir="ltr">nextpnr</span> هنوز همهٔ خانواده‌های <span class="ltr" dir="ltr">Zynq</span> را پوشش نمی‌دهد. اما <strong>شبیه‌سازی و راستی‌آزماییِ</strong> منطق را می‌توان کاملاً با ابزارِ باز (<span class="ltr" dir="ltr">Verilator</span>، <span class="ltr" dir="ltr">Icarus</span>، <span class="ltr" dir="ltr">cocotb</span>، <span class="ltr" dir="ltr">GTKWave</span>) انجام داد — رویه‌ای که در فصل ۳۹ پیشنهاد شده است.</li>
+<li>جریانِ کاملاً بازِ <span class="ltr" dir="ltr">Yosys</span>+<span class="ltr" dir="ltr">nextpnr</span> برای خانواده‌هایی مانند <span class="ltr" dir="ltr">Lattice iCE40</span>/<span class="ltr" dir="ltr">ECP5</span> پختهٔ پختهٔ است و برای پروژه‌های آموزشیِ کوچک‌تر مناسب.</li>
+</ul>
+</section>
+<section id="sec-d-console" class="level2" data-number="D.9">
+<h2 data-number="D.9" class="anchored" data-anchor-id="sec-d-console"><span class="header-section-number">D.9</span> سخت‌افزار و کنسول‌های متن‌بازِ MRI</h2>
+<p>این بخش، پروژه‌های متن‌بازِ ویژهٔ <span class="ltr" dir="ltr">MRI</span> را گرد می‌آورد — همان‌هایی که در فصل ۴۰ (کنسول‌های متن‌باز) و فصل ۷۶ (تجاری‌سازیِ باز) محورِ بحث‌اند.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>پروژه</th>
+<th>چیست و کاربرد</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Red Pitaya</span></td>
+<td>بُردِ <span class="ltr" dir="ltr">SDR</span>ِ مبتنی بر <span class="ltr" dir="ltr">Zynq</span>؛ بسترِ دیجیتالِ کنسول (فصل ۴۰)</td>
+<td><span class="ltr" dir="ltr">redpitaya.com</span></td>
+<td>سخت‌افزار/<span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">OCRA</span></td>
+<td>نخستین طیف‌سنجِ کاملِ متن‌بازِ <span class="ltr" dir="ltr">MRI</span> روی <span class="ltr" dir="ltr">Red Pitaya</span> <span class="citation" data-cites="ocra">(<a href="#ref-ocra" role="doc-biblioref">Open Source Imaging Initiative, بدون تاریخ-a</a>)</span></td>
+<td><span class="ltr" dir="ltr">openmri.github.io/ocra</span></td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">OCRA1</span></td>
+<td>بُردِ جانبیِ <span class="ltr" dir="ltr">DAC</span> چهارکانالهٔ گرادیان/شیم (<span class="ltr" dir="ltr">18</span>/<span class="ltr" dir="ltr">20</span> بیت)</td>
+<td><span class="ltr" dir="ltr">github.com/OpenMRI/ocra</span></td>
+<td>سخت‌افزارِ باز</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">MaRCoS</span></td>
+<td>کنسولِ مدرنِ رویداد-محور؛ <span class="ltr" dir="ltr">marga</span>+<span class="ltr" dir="ltr">marcos_server</span>+<span class="ltr" dir="ltr">marcos_client</span> <span class="citation" data-cites="marcos2023">(<a href="#ref-marcos2023" role="doc-biblioref"><em><span>MaRCoS</span></em> 2023</a>)</span></td>
+<td><span class="ltr" dir="ltr">github.com/vnegnev</span> (سازمان <span class="ltr" dir="ltr">MaRCoS</span>)</td>
+<td><span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">OSI²</span> / <span class="ltr" dir="ltr">OSI²ONE</span></td>
+<td>کنسرسیومِ تصویربرداریِ متن‌باز و دستگاهِ مرجعِ آموزشیِ آن <span class="citation" data-cites="osii_one">(<a href="#ref-osii_one" role="doc-biblioref">Open Source Imaging Initiative, بدون تاریخ-b</a>)</span></td>
+<td><span class="ltr" dir="ltr">opensourceimaging.org</span></td>
+<td>متن‌باز</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">MRI4ALL</span></td>
+<td>رویداد/کیتِ آموزشیِ ساختِ اسکنرِ کم‌هزینه <span class="citation" data-cites="mri4all2023">(<a href="#ref-mri4all2023" role="doc-biblioref">CAI2R 2023</a>)</span></td>
+<td><span class="ltr" dir="ltr">mri4all.org</span></td>
+<td>متن‌باز</td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Gadgetron</span></td>
+<td>چارچوبِ بازسازیِ بی‌درنگِ سمتِ کنسول (پایپ‌لاین)</td>
+<td><span class="ltr" dir="ltr">gadgetron.github.io</span></td>
+<td><span class="ltr" dir="ltr">MPL-2.0</span></td>
+</tr>
+</tbody>
+</table>
+<p>توضیح:</p>
+<ul>
+<li><strong><span class="ltr" dir="ltr">Red Pitaya</span></strong> قلبِ دیجیتالِ پشتهٔ متن‌باز است: دو <span class="ltr" dir="ltr">ADC</span> و دو <span class="ltr" dir="ltr">DAC</span>ِ سریع به‌علاوهٔ <span class="ltr" dir="ltr">Zynq</span>؛ نمونه‌برداریِ مستقیمِ <span class="ltr" dir="ltr">RF</span> تا میدان‌های پایین (تا حدودِ <span class="math inline">\(0.5\,\text{T}\)</span>) را ممکن می‌کند (فصل ۴۰).</li>
+<li><strong><span class="ltr" dir="ltr">OCRA</span> ← <span class="ltr" dir="ltr">MaRCoS</span></strong>: تکاملِ تاریخیِ کنسول؛ <span class="ltr" dir="ltr">OCRA</span> (۲۰۱۸) اثبات کرد که شدنی است، و <span class="ltr" dir="ltr">MaRCoS</span> (۲۰۲۲+) با مدلِ رویداد-محور و پیوند به <span class="ltr" dir="ltr">Pulseq</span> آن را بالغ کرد. برای پروژهٔ جدید، <strong><span class="ltr" dir="ltr">MaRCoS</span> گزینهٔ پیشنهادی</strong> است.</li>
+<li><strong><span class="ltr" dir="ltr">OSI²ONE</span></strong> و <strong><span class="ltr" dir="ltr">MRI4ALL</span></strong>: کیت‌ها و کنسرسیوم‌هایی که کلِ طراحیِ یک اسکنرِ کم‌میدانِ آموزشی (آهنربا، گرادیان، <span class="ltr" dir="ltr">RF</span>، کنسول) را باز کرده‌اند — مرجعِ اصلیِ فصل ۷۶.</li>
+</ul>
+</section>
+<section id="sec-d-data" class="level2" data-number="D.10">
+<h2 data-number="D.10" class="anchored" data-anchor-id="sec-d-data"><span class="header-section-number">D.10</span> مجموعه‌داده‌ها و منابعِ مرجع</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>منبع</th>
+<th>چیست و کاربرد</th>
+<th>نشانی</th>
+<th>مجوز/دسترسی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">fastMRI</span></td>
+<td>مجموعه‌دادهٔ بازِ <span class="ltr" dir="ltr">k-space</span>ِ زانو و مغز برای آموزش بازسازی <span class="citation" data-cites="fastmri2018">(<a href="#ref-fastmri2018" role="doc-biblioref"><span class="nocase">Zbontar و همکاران</span> 2018</a>)</span></td>
+<td><span class="ltr" dir="ltr">fastmri.org</span></td>
+<td>پژوهشی (ثبت‌نام)</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">mridata.org</span></td>
+<td>بانکِ دادهٔ خامِ <span class="ltr" dir="ltr">MR</span> با چندین پیمایش</td>
+<td><span class="ltr" dir="ltr">mridata.org</span></td>
+<td>باز</td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">BrainWeb</span></td>
+<td>فانتومِ دیجیتالِ مغز برای شبیه‌سازی</td>
+<td><span class="ltr" dir="ltr">brainweb.bic.mni.mcgill.ca</span></td>
+<td>پژوهشی</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">ISMRMRD</span> نمونه‌داده</td>
+<td>دادهٔ نمونه در قالبِ بازِ <span class="ltr" dir="ltr">ISMRM Raw Data</span></td>
+<td><span class="ltr" dir="ltr">ismrmrd.github.io</span></td>
+<td>باز</td>
+</tr>
+</tbody>
+</table>
+<p>نقش در کتاب: مجموعهٔ <strong><span class="ltr" dir="ltr">fastMRI</span></strong> در فصل‌های ۴۷ و ۴۹ برای آموزش و ارزیابیِ مدل‌های بازسازیِ عمیق به‌کار می‌رود؛ قالبِ ذخیرهٔ آن <span class="ltr" dir="ltr">HDF5</span> است که با <span class="ltr" dir="ltr">h5py</span> (<a href="#sec-d-python" class="quarto-xref"><span>Section D.2</span></a>) خوانده می‌شود. نتایجِ چالشِ <span class="ltr" dir="ltr">fastMRI</span> <span class="citation" data-cites="muckley2021fastmri">(<a href="#ref-muckley2021fastmri" role="doc-biblioref"><span class="nocase">Muckley و همکاران</span> 2021</a>)</span> مرجعِ مقایسهٔ عملکردند.</p>
+</section>
+<section id="sec-d-book" class="level2" data-number="D.11">
+<h2 data-number="D.11" class="anchored" data-anchor-id="sec-d-book"><span class="header-section-number">D.11</span> زنجیرهٔ ابزارِ خودِ این کتاب</h2>
+<p>این کتاب نه‌تنها دربارهٔ ابزارهای باز است، بلکه <strong>خودش</strong> با زنجیرهٔ ابزارِ بازِ زیر ساخته شده و کاملاً بازتولیدپذیر است.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ابزار</th>
+<th>نقش در ساختِ کتاب</th>
+<th>نشانی</th>
+<th>مجوز</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Quarto</span></td>
+<td>سامانهٔ انتشارِ علمی؛ گردآوریِ فصل‌های <span class="ltr" dir="ltr"><code>.qmd</code></span> به کتابِ <span class="ltr" dir="ltr">PDF</span>/<span class="ltr" dir="ltr">HTML</span></td>
+<td><span class="ltr" dir="ltr">quarto.org</span></td>
+<td><span class="ltr" dir="ltr">MIT</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Pandoc</span></td>
+<td>موتورِ تبدیلِ زیرینِ <span class="ltr" dir="ltr">Quarto</span> (<span class="ltr" dir="ltr">Markdown</span> ← خروجی‌ها)</td>
+<td><span class="ltr" dir="ltr">pandoc.org</span></td>
+<td><span class="ltr" dir="ltr">GPL-2.0</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">LuaLaTeX</span> + <span class="ltr" dir="ltr">babel</span></td>
+<td>موتورِ ساختِ <span class="ltr" dir="ltr">PDF</span> با پشتیبانیِ دوسویه (<span class="ltr" dir="ltr">bidi</span>) فارسی</td>
+<td><span class="ltr" dir="ltr">tug.org</span></td>
+<td><span class="ltr" dir="ltr">LPPL</span></td>
+</tr>
+<tr class="even">
+<td>فونتِ <span class="ltr" dir="ltr">Vazirmatn</span></td>
+<td>قلمِ فارسیِ متنِ کتاب</td>
+<td><span class="ltr" dir="ltr">github.com/rastikerdar/vazirmatn</span></td>
+<td><span class="ltr" dir="ltr">OFL</span></td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">TikZ</span>/<span class="ltr" dir="ltr">Asymptote</span></td>
+<td>رسمِ شکل‌های برداری در پوشهٔ <span class="ltr" dir="ltr"><code>diagrams/</code></span></td>
+<td><span class="ltr" dir="ltr">tug.org</span></td>
+<td><span class="ltr" dir="ltr">LPPL</span>/<span class="ltr" dir="ltr">GPL</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">BibTeX</span>/<span class="ltr" dir="ltr"><code>refs.bib</code></span></td>
+<td>مدیریتِ استنادها و کتاب‌نامه</td>
+<td><span class="ltr" dir="ltr">استانداردِ LaTeX</span></td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Git</span></td>
+<td>کنترلِ نسخهٔ کلِ پروژه</td>
+<td><span class="ltr" dir="ltr">git-scm.com</span></td>
+<td><span class="ltr" dir="ltr">GPL-2.0</span></td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Make</span></td>
+<td>خودکارسازیِ تبدیلِ شکل‌ها (<span class="ltr" dir="ltr">SVG</span> برای وب، <span class="ltr" dir="ltr">PDF</span> برای چاپ)</td>
+<td><span class="ltr" dir="ltr">gnu.org/software/make</span></td>
+<td><span class="ltr" dir="ltr">GPL-3.0</span></td>
+</tr>
+</tbody>
+</table>
+<p>جزئیاتِ مهمِ زنجیرهٔ ساخت (برای کسی که بخواهد کتاب را بازتولید یا با آن مشارکت کند):</p>
+<ul>
+<li>خروجیِ <strong><span class="ltr" dir="ltr">PDF</span></strong> با <span class="ltr" dir="ltr">LuaLaTeX</span> و <span class="ltr" dir="ltr">babel</span> (در حالتِ <span class="ltr" dir="ltr">bidi=basic</span>) ساخته می‌شود؛ قلمِ فارسی <span class="ltr" dir="ltr">Vazirmatn</span> از طریقِ <span class="ltr" dir="ltr"><code>theme/preamble.tex</code></span> بارگذاری می‌شود. خروجیِ <strong><span class="ltr" dir="ltr">HTML</span></strong> با پوستهٔ <span class="ltr" dir="ltr">cosmo</span> به‌علاوهٔ <span class="ltr" dir="ltr"><code>theme/custom.scss</code></span> و با <span class="ltr" dir="ltr"><code>dir=rtl</code></span>/<span class="ltr" dir="ltr"><code>lang=fa</code></span> تولید می‌شود.</li>
+<li>جزایرِ چپ‌به‌راست (<span class="ltr" dir="ltr">LTR</span>) درون متنِ راست‌به‌چپ، توسطِ یک فیلترِ <span class="ltr" dir="ltr">Lua</span> به‌نامِ <span class="ltr" dir="ltr"><code>theme/ltr.lua</code></span> مدیریت می‌شوند — همان مکانیزمی که در سراسرِ این پیوست برای نمایشِ صحیحِ واژگانِ انگلیسی و نشانی‌ها به‌کار رفته است (نگاه کنید به قراردادهای نگارش در <span class="ltr" dir="ltr"><code>glossary/conventions.md</code></span>).</li>
+<li>ریاضیات در <span class="ltr" dir="ltr">HTML</span> با <span class="ltr" dir="ltr">MathJax</span> و در <span class="ltr" dir="ltr">PDF</span> به‌صورتِ بومیِ <span class="ltr" dir="ltr">LaTeX</span> رندر می‌شود.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>یادداشتِ مجوزها
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>مجوزهای ذکرشده راهنمای کلی‌اند و ممکن است در نسخه‌های جدید تغییر کنند. برای هرگونه استفادهٔ تجاری یا توزیعِ محصول، <strong>متنِ رسمیِ مجوزِ نسخهٔ مورد استفاده</strong> را وارسی کنید. به‌ویژه پروژه‌های با مجوزِ <span class="ltr" dir="ltr">GPL</span>/<span class="ltr" dir="ltr">AGPL</span> (مانند <span class="ltr" dir="ltr">PyPulseq</span>، <span class="ltr" dir="ltr">openEMS</span>، <span class="ltr" dir="ltr">KiCad</span>، <span class="ltr" dir="ltr">Elmer</span>) تعهداتِ کپی‌لفت دارند که باید در معماریِ محصول لحاظ شوند؛ این موضوع در فصل ۷۶ (کسب‌وکار و فرصت متن‌باز) و در چارچوبِ مدیریتِ <span class="ltr" dir="ltr">SOUP</span>ِ فصل ۵۶ بررسی شده است.</p>
+</div>
+</div>
+</section>
+<section id="sec-d-summary" class="level2" data-number="D.12">
+<h2 data-number="D.12" class="anchored" data-anchor-id="sec-d-summary"><span class="header-section-number">D.12</span> جمع‌بندی</h2>
+<p>پیامِ این پیوست یک جمله است: <strong>یک اسکنرِ <span class="ltr" dir="ltr">MRI</span>ِ آموزشی و پژوهشیِ کامل را می‌توان با زنجیره‌ای کاملاً متن‌باز طراحی، شبیه‌سازی، ساخت و بازسازی کرد.</strong> از طراحیِ میدان با <span class="ltr" dir="ltr">FEMM</span>/<span class="ltr" dir="ltr">Elmer</span>/<span class="ltr" dir="ltr">openEMS</span>، تا توالیِ <span class="ltr" dir="ltr">PyPulseq</span> و شبیه‌سازِ <span class="ltr" dir="ltr">KomaMRI</span>، تا کنسولِ <span class="ltr" dir="ltr">MaRCoS</span> روی <span class="ltr" dir="ltr">Red Pitaya</span>، تا بازسازیِ <span class="ltr" dir="ltr">SigPy</span>/<span class="ltr" dir="ltr">BART</span> و یادگیریِ عمیق با <span class="ltr" dir="ltr">PyTorch</span> روی دادهٔ <span class="ltr" dir="ltr">fastMRI</span> — و حتی خودِ این کتاب با <span class="ltr" dir="ltr">Quarto</span> — هیچ حلقه‌ای نیست که نیازمندِ نرم‌افزارِ بستهٔ گران‌قیمت باشد. این، دقیقاً همان دموکراتیزه‌شدنِ <span class="ltr" dir="ltr">MRI</span> است که نخ‌نمای اصلیِ این کتاب است (فصل‌های ۲۶، ۴۰ و ۷۶).</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-mri4all2023" class="csl-entry" role="listitem">
+CAI2R. 2023. <em>We hosted a hackathon to build a low-field <span>MRI</span> (the <span>Zeugmatron</span> <span>Z1</span>)</em>. <a href="https://cai2r.net/we-hosted-a-hackathon-to-build-a-low-field-mri/">https://cai2r.net/we-hosted-a-hackathon-to-build-a-low-field-mri/</a>.
+</div>
+<div id="ref-marcos2023" class="csl-entry" role="listitem">
+<em><span>MaRCoS</span>: an open-source electronic control system for low-field <span>MRI</span></em>. 2023. <a href="https://www.sciencedirect.com/science/article/abs/pii/S1090780723000599">https://www.sciencedirect.com/science/article/abs/pii/S1090780723000599</a>.
+</div>
+<div id="ref-muckley2021fastmri" class="csl-entry" role="listitem">
+<span class="nocase">Muckley, Matthew J. و همکاران</span>. 2021. <span>“Results of the 2020 <span>fastMRI</span> Challenge for Machine Learning <span>MR</span> Image Reconstruction.”</span> <em>IEEE Transactions on Medical Imaging</em>. <a href="https://ieeexplore.ieee.org/document/9420272">https://ieeexplore.ieee.org/document/9420272</a>.
+</div>
+<div id="ref-ocra" class="csl-entry" role="listitem">
+Open Source Imaging Initiative. بدون تاریخ-a. <em><span>OCRA</span>: open-source console for real-time acquisition</em>. <a href="https://www.opensourceimaging.org/project/ocra-open-source-console-for-real-time-acquisition/">https://www.opensourceimaging.org/project/ocra-open-source-console-for-real-time-acquisition/</a>.
+</div>
+<div id="ref-osii_one" class="csl-entry" role="listitem">
+Open Source Imaging Initiative. بدون تاریخ-b. <em><span>OSI<sup>2</sup> ONE</span>: an open-source low-field <span>MRI</span> scanner</em>. <a href="https://www.opensourceimaging.org/project/osii-one/">https://www.opensourceimaging.org/project/osii-one/</a>.
+</div>
+<div id="ref-pulseq" class="csl-entry" role="listitem">
+Pulseq. بدون تاریخ. <em>Pulseq: open-source pulse-sequence framework</em>. GitHub. <a href="https://github.com/pulseq/pulseq">https://github.com/pulseq/pulseq</a>.
+</div>
+<div id="ref-sriram2020e2evarnet" class="csl-entry" role="listitem">
+Sriram, Anuroop, Jure Zbontar, Tullie Murrell, و همکاران. 2020. <span>“End-to-End Variational Networks for Accelerated <span>MRI</span> Reconstruction.”</span> <em>Medical Image Computing and Computer Assisted Intervention (MICCAI)</em>. <a href="https://arxiv.org/abs/2004.06688">https://arxiv.org/abs/2004.06688</a>.
+</div>
+<div id="ref-fastmri2018" class="csl-entry" role="listitem">
+<span class="nocase">Zbontar, Jure و همکاران</span>. 2018. <span>“<span>fastMRI</span>: an open dataset and benchmarks for accelerated <span>MRI</span>.”</span> <em>arXiv preprint arXiv:1811.08839</em>. <a href="https://arxiv.org/abs/1811.08839">https://arxiv.org/abs/1811.08839</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../appendices/C-reference-tables.html" class="pagination-link" aria-label="پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../appendices/E-reference-designs-bom.html" class="pagination-link" aria-label="پیوست ث: طرح‌های مرجع و فهرست قطعات (BOM)">
+        <span class="nav-page-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">پیوست ث: طرح‌های مرجع و فهرست قطعات (BOM)</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,6 +1,6 @@
 name: book-tools
 description: Quarto, TinyTeX with the LaTeX packages of tools/tex-packages.txt, Python with requirements.txt, fonts
-# Shared by every job of .github/workflows/build.yml.
+# Shared by every job of .github/workflows/full-build.yml.
 runs:
   using: composite
   steps:

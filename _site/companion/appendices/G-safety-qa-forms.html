@@ -1,0 +1,2814 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>پیوست G — فرم‌های ایمنی و کیفیت – ساخت دستگاه پیشرفته MRI: کتاب همراه</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/F-maintenance-repair-templates.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5e850866a8b0b993e8786f504b987b8d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سند پیدا شد",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.)
+     `linebreaks.inline: false`: MathJax 4 breaks short formulas such as N-1 at the
+     end of a line; inside right-to-left text the halves then read in the wrong order. -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true, linebreaks: { inline: false } },
+  svg: { mtextInheritFont: true, linebreaks: { inline: false } }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش یا پنهان کردن نوار کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/G-safety-qa-forms.html"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌های ایمنی و کیفیت</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="two-books-home" style="font-size:.85rem;padding:.2rem 0 .4rem"><a href="../../index.html">هر دو کتاب</a> · <a href="../../first/index.html">کتاب نخست</a></div><div class="sidebar-title mb-0 py-0">
+      <a href="../">ساخت دستگاه پیشرفته MRI: کتاب همراه</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">جلد ۱: مبانی ریاضی و فیزیک</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-calculus-vector-calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">حساب دیفرانسیل و انتگرال و حساب برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-complex-numbers-rotating-frame.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">اعداد مختلط، آنالیز مختلط و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-linear-algebra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">جبر خطی: ماتریس، تجزیه ویژه و SVD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-fourier-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آنالیز فوریه و تابعی؛ نظریه نمونه‌برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-differential-equations-numerics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">معادلات دیفرانسیل و روش‌های عددی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-probability-noise-estimation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">احتمال، نوفه و برآورد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-classical-em-maxwell.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">الکترومغناطیس کلاسیک تا معادلات ماکسول</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-em-in-matter-quasistatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">میدان‌های الکترومغناطیسی در ماده، شبه‌ایستایی و جریان‌های گردابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-quantum-spin-density-matrix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">مکانیک کوانتومی اسپین: از شهود تا فرمول‌بندی ماتریس چگالی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-thermo-stat-mech-cryo-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">ترمودینامیک، مکانیک آماری و فیزیک دمای پایین</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">جلد ۲: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-nuclear-magnetism-resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">مغناطش هسته‌ای، قطبش، تشدید و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-bloch-equations-relaxation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">معادلات بلاخ و واهلش؛ معادله بلاخ–توری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-signal-formation-kspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">شکل‌گیری سیگنال، معادله سیگنال MR و نظریه فضای <span class="math inline">\(k\)</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-rf-excitation-pulse-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">برانگیزش رادیوفرکانس: انتخاب برش، طراحی پالس و SAR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-gradients-spatial-encoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">گرادیان‌ها و کدگذاری مکانی؛ مسیرهای فضای <span class="math inline">\(k\)</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-core-sequences-contrast.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">توالی‌های پایه (SE, GRE, IR, EPI, bSSFP) و سازوکارهای کنتراست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-quantitative-advanced-mri.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">MRI کمّی: واهلش، دیفیوژن، جریان خون و طیف</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-acceleration-parallel-cs-sms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">شتاب‌دهی: کوتاه کردن زمان تصویربرداری و بهای آن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-bloch-pulseq-simulation-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی: از معادلات بلاخ تا پیش‌بینی تصویر یک توالی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">جلد ۳: مهندسی آهنربا، برودت‌زایی و میدان</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-magnet-requirements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">الزامات سامانه آهنربا: شدت میدان، یکنواختی، پایداری و میدان پراکنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-superconductivity-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">مهندسی ابررسانایی: NbTi، Nb<sub>3</sub>Sn، ابررسانای دمابالا و انتخاب رسانا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-superconducting-magnet-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">طراحی آهنربای ابررسانا: طرح‌های پوشش‌دار فعال و بهینه‌سازی میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-magnet-manufacturing-winding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">ساخت آهنربا: سیم‌پیچی، قالب، اتصال ابررسانا و کلید جریان پایا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-quench-physics-protection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">فیزیک کوئنچ و حفاظت آهنربا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-cryostat-cryogenics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">مهندسی کرایوستات و سرماسازی: سردساز و آهنرباهای کم‌هلیوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-permanent-halbach-lowfield.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آهنربای دائمی، آرایه هالباخ و آهنرباهای میدان‌پایین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-shimming-field-monitoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">شیم‌بندی: اندازه‌گیری، اصلاح و پایش میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-em-multiphysics-sim-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی میدان و گرما: روش اجزای محدود</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">جلد ۴: الکترونیک گرادیان و رادیوفرکانس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-gradient-coil-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">طراحی سیم‌پیچ گرادیان: از میدان خواسته‌شده تا آرایش سیم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-gradient-coil-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ساخت سیم‌پیچ گرادیان: عایق، خنک‌سازی، لرزش و صدا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-gradient-power-amplifier.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">تقویت‌کننده توان گرادیان: انرژی پالس، کلیدزنی و کنترل جریان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-rf-coil-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">نظریه سیم‌پیچ رادیوفرکانس: تشدید، میدان <span class="math inline">\(B_1\)</span>، تقابل و <span class="ltr" dir="ltr">SNR</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-rf-transmit-coil-ptx.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">سیم‌پیچ فرستنده: بردکیج و ارسال موازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-rf-receive-arrays-lna.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">آرایه گیرنده و پیش‌تقویت‌کننده کم‌نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-rf-power-amplifier-tr-switch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">فرستنده رادیوفرکانس: تقویت‌کننده توان، کلید فرستنده/گیرنده و حفاظت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-digital-receiver-chain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">گیرنده دیجیتال: از ولتاژ سیم‌پیچ تا داده فضای k</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-rf-safety-sar-em-sim.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ایمنی RF: از توان پالس تا گرم شدن بافت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">جلد ۵: کنسول، سفت‌افزار و نرم‌افزار سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-console-spectrometer-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">کنسول: از جدول رویداد تا اجرای به‌موقع پالس و گرادیان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-fpga-firmware-realtime.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">سفت‌افزار FPGA: مداری که جدول رویداد را اجرا می‌کند</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-opensource-consoles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">کنسول‌های متن‌باز: انتخاب و آزمون روی میز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-realtime-control-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">نرم‌افزار کنترل: از پرونده توالی تا جدول رویداد و حالت‌های اسکن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-pulseq-end-to-end.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">از پرونده توالی تا داده: مفسّر <span class="ltr" dir="ltr">Pulseq</span> و آزمون آن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-data-acquisition-dicom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">مسیر داده: از خوانش تا پرونده <span class="ltr" dir="ltr">DICOM</span> و بایگانی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">جلد ۶: بازسازی تصویر و تصویربرداری محاسباتی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-fourier-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">بازسازی تصویر: از نمونه‌های فضای <span class="math inline">\(k\)</span> تا پیکسل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-artifacts-corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">آرتیفکت‌ها: از تصویر نادرست تا علت و اصلاح</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/46-iterative-model-based-cs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">تصویر از داده ناکافی: بازسازی تکراری و جریمه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/47-deep-learning-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">بازسازی با شبکه عصبی: از داده آموزش تا تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/48-realtime-hpc-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">بازسازی سریع برای جسم متحرک: سن تصویر، حافظه و پردازنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/49-ai-beyond-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">پس از بازسازی: کاهش نوفه، پیکسل ریزتر و اندازه‌گیری حجم از تصویر</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">جلد ۷: ساخت و یکپارچه‌سازی سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/50-materials-science-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">انتخاب ماده: از وظیفه قطعه تا آزمون قطعه تحویلی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/51-precision-machining-3dprint.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">ساخت دقیق قطعه: رواداری، ماشین‌کاری، چاپ سه‌بعدی و اندازه‌گیری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/52-pcb-design-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">برد مدار چاپی: طراحی، ساخت و راه جریان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/53-mechanical-structural-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">تخت بیمار و پایه آهنربا: نیرو، خمش و لرزش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/54-rf-shielded-room-facility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">اتاق محافظ در برابر موج رادیویی، و محل نصب دستگاه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/55-system-integration-first-signal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">اولین سیگنال: از بخش‌های آزموده تا تصویر فانتوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/56-quality-management-iso13485.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">مدیریت کیفیت: سابقه‌ها و ردیابی در ساخت ده آهنربا</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">جلد ۸: آزمون، راستی‌آزمایی و راه‌اندازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/57-test-engineering-equipment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">اندازه‌گیری و عدم قطعیت: ابزارها، فانتوم و تصمیم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/58-subsystem-test-plans.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">آزمون زیرسامانه‌ها: حد پذیرش، شرط و ابزار آزمون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/59-system-acceptance-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">آزمون پذیرش کل دستگاه: نوفه، تفکیک، اعوجاج هندسی، شبح و یکنواختی تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/60-qa-programs-phantoms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">پایش کیفیت دستگاه: از پراکندگی معمول تا دیدن یک تغییر کوچک</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/61-verification-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">از خواسته تا مدرک: راستی‌آزمایی، صحه‌گذاری و ردیابی خواسته‌ها</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">جلد ۹: مهندسی ایمنی: بیمار و دستگاه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/62-safety-by-design-risk.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">ایمنی در طراحی: تحلیل خطر، مدیریت ریسک، اینترلاک و حالت امن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/63-patient-safety-iec60601.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">ایمنی بیمار: نیروی آهنربا، گرما، صدا و ایمپلنت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/64-device-electrical-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">ایمنی برقی دستگاه: برق‌گرفتگی، اتصال زمین و انرژی ذخیره‌شده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/65-cryogenic-magnet-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">ایمنی آهنربا و هلیوم سرد: کوئنچ، لوله تخلیه گاز و کمبود اکسیژن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/66-operator-emergency-procedures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">آمادگی برای موقعیت اضطراری: نخستین کار، شبکه کارها و تمرین اضطراری</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">جلد ۱۰: سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/67-lifecycle-serviceability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">قابلیت نگه‌داری: زمان ازکارافتادگی، مرز ماژول و قطعه یدکی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/68-preventive-maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">نگه‌داری پیشگیرانه: سن تعویض، فاصله بازدید و نگه‌داری سردساز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/69-condition-monitoring-diagnostics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">پایش وضعیت و علت ریشه‌ای: از روند یک کمیت تا جلوگیری از خرابی بعدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/70-fault-trees-failure-modes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">عیب‌یابی: از نشانه خرابی تا بخش خراب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/71-repair-procedures-knowledge-base.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">تعمیر، آزمون دوباره و دفتر تعمیر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/72-spares-logistics-decommission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">قطعه یدکی، سفر سرویس‌کار و پایان عمر دستگاه</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">جلد ۱۱: پزشکی، مقررات و تجاری‌سازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/73-anatomy-physiology-clinical.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">بدن از دید مهندس MRI: از بافت تا تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/74-clinical-protocols-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">پروتکل‌های بالینی، مبانی تفسیر تصویر و خواسته‌های رادیولوژیست از دستگاه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/75-regulatory-pathways.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">مقررات دستگاه پزشکی: از کاربرد موردنظر تا گزارش پس از فروش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/76-manufacturing-business-opensource.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">ساخت و فروش دستگاه: هزینه، قیمت، پول لازم و طرح متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/77-frontiers-roadmaps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">سنجیدن ادعاهای تازه <span class="ltr" dir="ltr">MRI</span>: پنج نمونه از ۲۰۲۴ تا ۲۰۲۶ و انتخاب گام بعدی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">منابع</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-answer-key.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">جای پاسخ‌ها و برنامه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">واژه‌نامه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-reference-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">رابطه‌ها، ثابت‌ها و مقدارهای مرجع</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-tools-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">نرم‌افزارها و پروژه‌های باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-reference-designs-bom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">طرح‌های مرجع و فهرست قطعات (BOM)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-maintenance-repair-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">برنامه نگه‌داری و فرم‌های تعمیر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-safety-qa-forms.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌های ایمنی و کیفیت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-app-g-bench" id="toc-sec-app-g-bench" class="nav-link active" data-scroll-target="#sec-app-g-bench"><span class="header-section-number">G.1</span> پیش از هر اسکن فانتوم با دستگاه رومیزی</a></li>
+  <li><a href="#sec-app-g-people" id="toc-sec-app-g-people" class="nav-link" data-scroll-target="#sec-app-g-people"><span class="header-section-number">G.2</span> چه کسی می‌تواند نزدیک دستگاه رومیزی باشد؟</a></li>
+  <li><a href="#sec-app-g-daily" id="toc-sec-app-g-daily" class="nav-link" data-scroll-target="#sec-app-g-daily"><span class="header-section-number">G.3</span> خواندن روزانه و حد هشدار</a></li>
+  <li><a href="#sec-app-g-accept" id="toc-sec-app-g-accept" class="nav-link" data-scroll-target="#sec-app-g-accept"><span class="header-section-number">G.4</span> برگه آزمون پذیرش</a></li>
+  <li><a href="#sec-app-g-evidence" id="toc-sec-app-g-evidence" class="nav-link" data-scroll-target="#sec-app-g-evidence"><span class="header-section-number">G.5</span> جدول خواسته، آزمون و مدرک</a></li>
+  <li><a href="#sec-app-g-change" id="toc-sec-app-g-change" class="nav-link" data-scroll-target="#sec-app-g-change"><span class="header-section-number">G.6</span> فرم تغییر</a></li>
+  <li><a href="#sec-app-g-risk" id="toc-sec-app-g-risk" class="nav-link" data-scroll-target="#sec-app-g-risk"><span class="header-section-number">G.7</span> برگه ریسک</a></li>
+  <li><a href="#sec-app-g-screening" id="toc-sec-app-g-screening" class="nav-link" data-scroll-target="#sec-app-g-screening"><span class="header-section-number">G.8</span> ناحیه‌ها و غربالگری در مرکز بالینی</a></li>
+  <li><a href="#sec-app-g-emergency" id="toc-sec-app-g-emergency" class="nav-link" data-scroll-target="#sec-app-g-emergency"><span class="header-section-number">G.9</span> نخستین کار در اضطرار</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/G-safety-qa-forms.html"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌های ایمنی و کیفیت</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">پیوست G — فرم‌های ایمنی و کیفیت</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- title_en: Appendix G: Safety and quality forms -->
+<p>از فرم‌ها و فهرست‌های این پیوست کپی بگیرید و کپی را پر کنید. پیش از هر کدام یک جمله کاربرد آن را می‌گوید و درسی را نام می‌برد که آن را توضیح می‌دهد. ردیف‌هایی که با «ساختگی» آغاز می‌شوند فقط نشان می‌دهند خانه چگونه پر می‌شود. دستگاه رومیزی همان دستگاه ۵۰ میلی‌تسلای کتاب است.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>فرم پرشده مجوز نیست
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>این فرم‌ها جای قانون محل، دستور سازنده و رویه مرکز را نمی‌گیرند و هیچ‌کدام کامل نیست. فرم پرشده اجازه تصویربرداری از انسان، باز کردن کابینت یا از کار انداختن حفاظت نمی‌دهد. اگر پاسخ یک ردیف را نمی‌دانید، بنویسید «نامعلوم»؛ خانه را خالی نگذارید و پاسخ را حدس نزنید.</p>
+</div>
+</div>
+<section id="sec-app-g-bench" class="level2" data-number="G.1">
+<h2 data-number="G.1" class="anchored" data-anchor-id="sec-app-g-bench"><span class="header-section-number">G.1</span> پیش از هر اسکن فانتوم با دستگاه رومیزی</h2>
+<p>این فهرست برای کسی است که می‌خواهد نخستین پالس را بفرستد. توضیح آن در <a href="../chapters/71-repair-procedures-knowledge-base.html#sec-ch71-b-touched" class="quarto-xref"><span>بخش 71.3</span></a>، <a href="../chapters/62-safety-by-design-risk.html#sec-ch62-g-loop" class="quarto-xref"><span>بخش 62.8</span></a> و <a href="../chapters/65-cryogenic-magnet-safety.html#sec-ch65-l-bench" class="quarto-xref"><span>بخش 65.13</span></a> است. <strong>دستگاه رومیزی نباید برای تصویربرداری از انسان به کار رود، حتی از یک انگشت</strong> (<a href="../chapters/37-rf-safety-sar-em-sim.html#sec-ch37-k-bench" class="quarto-xref"><span>بخش 37.12</span></a>). اگر پاسخ حتی یک ردیف «بله» نیست، پالس نمی‌فرستید.</p>
+<div id="tbl-app-g-before" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-before-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.1: پیش از نخستین پالس. فهرست کامل نیست.
+</figcaption>
+<div aria-describedby="tbl-app-g-before-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 76%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">ردیف</th>
+<th style="text-align: left;">پیش از پالس</th>
+<th style="text-align: left;">بله، نه یا نامعلوم</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">جسم درون دستگاه فانتوم است، نه انسان و نه بخشی از بدن.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">کسی که ضربان‌ساز یا ایمپلنت الکترونیکی دارد در اتاق نیست.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">برچسب «میدان همیشه برقرار» روی آهنربا و روی در هست.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">ابزار فولادی از آهنربا دور است. مکعب لق یا پوشش ترک‌خورده دیده نمی‌شود.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">برچسب «به کار نبرید» روی دستگاه نیست.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">اگر برچسب راه‌حل موقت روی دستگاه هست، کار امروز در مرز استفاده آن می‌گنجد.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">از آخرین باز و بسته شدن کابینت، شخص صلاحیت‌دار آزمون برقی را انجام داده است (<a href="../chapters/64-device-electrical-safety.html#sec-ch64-h-answer" class="quarto-xref"><span>بخش 64.9</span></a>).</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">امروز هر کانال و هر حلقه توقف جداگانه آزموده شده و هر دو دوباره وصل‌اند.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">9</td>
+<td style="text-align: left;">همه پوشش‌ها و حفاظت‌ها سر جای خود هستند.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">هر کس روی دستگاه کار می‌کرد خبر داده که کارش تمام است.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">هیچ‌کس دست یا سر در تونل ندارد.</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>هنگام پالس هیچ‌کس به سیم‌پیچ یا خازن‌های آن دست نمی‌زند: سیم‌پیچ در ۲۰ میکروتسلا ۵۳۰ ولت دارد. دود، بو، جرقه، گرما یا شوک آزمون را پایان می‌دهد و آزمون تکرار نمی‌شود.</p>
+<div id="tbl-app-g-scan" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-scan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.2: ثبت هر اسکن فانتوم. دستگاه پیش از هر تصویر بسامد را از نو تنظیم می‌کند (<a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-g-adjust" class="quarto-xref"><span>بخش 60.8</span></a>)؛ مقدار تنظیم را بنویسید.
+</figcaption>
+<div aria-describedby="tbl-app-g-scan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 21%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">تاریخ و ساعت</th>
+<th style="text-align: left;">شماره فانتوم</th>
+<th style="text-align: left;">دمای آهنربا (درجه)</th>
+<th style="text-align: left;">بسامد مرکزی (کیلوهرتز)</th>
+<th style="text-align: left;">نام</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<section id="آزمون-هر-صبح-زنجیره-توقف" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="آزمون-هر-صبح-زنجیره-توقف">آزمون هر صبح زنجیره توقف</h5>
+<p>این جدول نتیجه آزمون جداگانه کانال‌ها را نگه می‌دارد (<a href="../chapters/62-safety-by-design-risk.html#sec-ch62-e-interval" class="quarto-xref"><span>بخش 62.6</span></a>). روش آزمون و حد زمان قطع را مسئول دستگاه پیش از نخستین آزمون می‌نویسد. اگر هر دو کانال با هم بی‌پاسخ بودند، کار متوقف می‌شود؛ خاموش و روشن کردن کابینت پاسخ نیست (<a href="../chapters/62-safety-by-design-risk.html#sec-ch62-j-answer" class="quarto-xref"><span>بخش 62.11</span></a>).</p>
+<div id="tbl-app-g-stop" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-stop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.3: آزمون جداگانه دو کانال. توقفی که رخ داده است خودبه‌خود برداشته نمی‌شود: فرد مسئول نخست علت را می‌یابد و محل را می‌بیند.
+</figcaption>
+<div aria-describedby="tbl-app-g-stop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">تاریخ</th>
+<th style="text-align: left;">کانال توان: قطع کرد؟</th>
+<th style="text-align: left;">کانال زمان: قطع کرد؟</th>
+<th style="text-align: left;">آزمون نزدیک حد</th>
+<th style="text-align: left;">هر دو دوباره وصل‌اند؟</th>
+<th style="text-align: left;">نام</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-app-g-people" class="level2" data-number="G.2">
+<h2 data-number="G.2" class="anchored" data-anchor-id="sec-app-g-people"><span class="header-section-number">G.2</span> چه کسی می‌تواند نزدیک دستگاه رومیزی باشد؟</h2>
+<p>این بخش برای مسئول اتاق است و پیش از ورود هر کس به کار می‌آید. توضیح آن در <a href="../chapters/65-cryogenic-magnet-safety.html#sec-ch65-l-bench" class="quarto-xref"><span>بخش 65.13</span></a>، <a href="../chapters/63-patient-safety-iec60601.html#sec-ch63-l-bench" class="quarto-xref"><span>بخش 63.13</span></a> و <a href="../chapters/66-operator-emergency-procedures.html#sec-ch66-j-bench" class="quarto-xref"><span>بخش 66.11</span></a> است.</p>
+<div id="tbl-app-g-near" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-near-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.4: افراد و جسم‌ها در اتاق آهنربای رومیزی. فهرست کامل نیست.
+</figcaption>
+<div aria-describedby="tbl-app-g-near-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 66%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">چه کسی یا چه چیزی</th>
+<th style="text-align: left;">حکم</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">کسی با ضربان‌ساز یا ایمپلنت الکترونیکی</td>
+<td style="text-align: left;">نباید وارد اتاق یا انبار مکعب‌ها شود. فاصله نوشته‌شده روی کف به او اجازه نزدیک شدن نمی‌دهد.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">کسی که درباره ایمپلنت از او پرسیده نشده است</td>
+<td style="text-align: left;">تا پرسش و پاسخ، بیرون اتاق می‌ماند.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">کسی که با فانتوم کار می‌کند</td>
+<td style="text-align: left;">خطرها را می‌شناسد. هنگام پالس دست او در تونل نیست.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">کسی که با حلقه‌ها یا مکعب‌ها کار می‌کند</td>
+<td style="text-align: left;">دو نفر آموزش‌دیده؛ هیچ‌کس تنها کار نمی‌کند.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ابزار فولادی</td>
+<td style="text-align: left;">دور از آهنربا می‌ماند. در ۲ سانتی‌متری سطح مکعب، یک میله باریک فولادی تا ۱۱ برابر وزنش کشیده می‌شود.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">مکعب شکسته</td>
+<td style="text-align: left;">هنوز آهنرباست. با دست بدون محافظ جمع نمی‌شود.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>برای علامت زدن محدوده دو عدد دارید. در آهنربای کامل، خط ۰٫۹ میلی‌تسلا حداکثر ۰٫۶۰ متر و خط ۰٫۵ میلی‌تسلا حداکثر ۰٫۶۶ متر از مرکز فاصله دارد. اگر همه مکعب‌ها در یک جعبه هم‌جهت باشند، خط ۰٫۵ میلی‌تسلا تا ۱٫۳۲ متر می‌رسد (<a href="../chapters/26-permanent-halbach-lowfield.html#sec-ch26-g-forces" class="quarto-xref"><span>بخش 26.8</span></a>). پس جعبه مکعب‌ها محدوده و برچسب خود را می‌خواهد. این فاصله‌ها از محاسبه آمده‌اند و مرز ایمن برای ایمپلنت یا ابزار فولادی نیستند.</p>
+<div id="tbl-app-g-names" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-names-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.5: فهرست کسانی که اجازه ورود دارند.
+</figcaption>
+<div aria-describedby="tbl-app-g-names-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 18%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">نام</th>
+<th style="text-align: left;">درباره ایمپلنت پرسیده شد؟</th>
+<th style="text-align: left;">آموزش دید (تاریخ)</th>
+<th style="text-align: left;">برای چه کاری؟</th>
+<th style="text-align: left;">اجازه را چه کسی داد؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-g-daily" class="level2" data-number="G.3">
+<h2 data-number="G.3" class="anchored" data-anchor-id="sec-app-g-daily"><span class="header-section-number">G.3</span> خواندن روزانه و حد هشدار</h2>
+<p>این دو برگه نشان می‌دهند آیا دستگاه رومیزی از روزهای سالم خود دور شده است. روش آن در <a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-e-price" class="quarto-xref"><span>بخش 60.6</span></a> و انتخاب کمیت‌ها در <a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-h-few" class="quarto-xref"><span>بخش 60.9</span></a> است.</p>
+<p><strong>پیش از نخستین روز پایش:</strong> از ۲۰ روز سالم، میانگین <span class="math inline">\(m\)</span> و انحراف معیار <span class="math inline">\(s\)</span> هر کمیت را حساب کنید و حدها را بنویسید: <span class="math inline">\(m-3s\)</span>، <span class="math inline">\(m+3s\)</span>، <span class="math inline">\(k=0.5s\)</span> و <span class="math inline">\(h=5s\)</span>. مبنا پس از ۴۰ روز سالم یک بار کامل می‌شود، در تاریخی که از پیش تعیین شده است. پس از آن فقط وقتی عوض می‌شود که خود شما بخشی از دستگاه، بطری یا روش را عوض کرده باشید.</p>
+<div id="tbl-app-g-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.6: مبنا و حدها، از پیش نوشته‌شده. نمونه از داستان <a href="../chapters/60-qa-programs-phantoms.html" class="quarto-xref"><span>فصل 60</span></a> است.
+</figcaption>
+<div aria-describedby="tbl-app-g-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">کمیت روزانه</th>
+<th style="text-align: center;"><span class="math inline">\(m\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(s\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(m-3s\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(m+3s\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(k\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(h\)</span></th>
+<th style="text-align: center;">حد پذیرش</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ساختگی: نسبت سیگنال به نوفه</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">94</td>
+<td style="text-align: center;">106</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">86</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">نسبت سیگنال به نوفه تصویر</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">بسامد مرکزی، پس از اصلاح دما</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">دمای آهنربا</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ولتاژ لازم برای پالس ۹۰ درجه</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">طول بطری، راستای اول</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">طول بطری، راستای دوم</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">شبح</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>حد هشدار و حد پذیرش یکی نیستند.</strong> بیرون افتادن از <span class="math inline">\(m\pm3s\)</span>، یا مجموعی بیشتر از <span class="math inline">\(h\)</span>، هشدار است: چیزی شاید تغییر کرده است. حد پذیرش می‌گوید عدد برای کار شما کافی است یا نه (<a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-b-limits" class="quarto-xref"><span>بخش 60.3</span></a>). هیچ‌کدام درباره ایمنی حکم نمی‌دهد. حد پذیرش هر کمیت از خواسته آن می‌آید؛ اگر خواسته‌ای ندارد، مسئول دستگاه آن را پیش از خواندن می‌نویسد.</p>
+<p>هر روز در همان ساعت همه مراحل را انجام دهید و برای هر کمیت یک نقطه بنویسید. <span class="math inline">\(S^-\)</span> افت و <span class="math inline">\(S^+\)</span> افزایش را جمع می‌کند. هر دو از صفر آغاز می‌شوند:</p>
+<p><span class="math display">\[
+S^-_i=\max(0,\;S^-_{i-1}+m-x_i-k),\qquad S^+_i=\max(0,\;S^+_{i-1}+x_i-m-k)
+\]</span></p>
+<p>کمیت: …………………… دستگاه و سیم‌پیچ: …………………… شماره بطری: …………</p>
+<div id="tbl-app-g-log" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-log-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.7: دفتر روزانه یک کمیت. در دو ردیف ساختگی، <span class="math inline">\(m=100\)</span>، <span class="math inline">\(k=1\)</span> و <span class="math inline">\(h=10\)</span> است و مجموع روز ۴ صفر بوده است.
+</figcaption>
+<div aria-describedby="tbl-app-g-log-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 11%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">روز و ساعت</th>
+<th style="text-align: center;">دما (درجه)</th>
+<th style="text-align: center;">عدد <span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(S^-\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(S^+\)</span></th>
+<th style="text-align: center;">هشدار؟</th>
+<th style="text-align: left;">نسخه برنامه، رویداد و نام</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ساختگی: 5</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">97</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">نه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">2.1</span>؛ بدون رویداد؛ نیلوفر</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ساختگی: 6</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">96</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">نه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">2.1</span>؛ بدون رویداد؛ نیلوفر</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>روز هشدار:</strong> نخست نشانه خطر را بررسی کنید، سپس ثبت کنید، سپس با همه مراحل تکرار کنید. هر دو عدد می‌مانند. تا این سه کار انجام نشده است، چیزی را تغییر ندهید. تکرار خوب، هشداری را که از مجموع آمده است رد نمی‌کند (<a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-i-alarm" class="quarto-xref"><span>بخش 60.10</span></a>).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>این نشانه‌ها منتظر هیچ حدی نمی‌مانند
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>بوی سوختگی، دود، جرقه، صدای نامعمول، سیم‌پیچ یا کابل داغ، عایق شکسته، شوک، آب روی زمین، بخار، نشت گاز یا هشدار اکسیژن: آزمون همان لحظه متوقف می‌شود. به چیزی دست نزنید، دور شوید و مسئول دستگاه را خبر کنید. با بخار یا هشدار اکسیژن، همه بی‌درنگ بیرون می‌روند. عدد خوب، سیم‌پیچ یا کابل مشکوک را ایمن نمی‌کند.</p>
+</div>
+</div>
+</section>
+<section id="sec-app-g-accept" class="level2" data-number="G.4">
+<h2 data-number="G.4" class="anchored" data-anchor-id="sec-app-g-accept"><span class="header-section-number">G.4</span> برگه آزمون پذیرش</h2>
+<p>این برگه، پیش از خواندن نخستین عدد، می‌نویسد چه چیزی و با چه حدی پذیرفته می‌شود. هشت بخش آن در <a href="../chapters/58-subsystem-test-plans.html#sec-ch58-k-sheet" class="quarto-xref"><span>بخش 58.12</span></a> و تفاوت حد خواسته با حد پذیرش در <a href="../chapters/57-test-engineering-equipment.html#sec-ch57-c-limit" class="quarto-xref"><span>بخش 57.4</span></a> توضیح داده شده است. برای هر خواسته یک برگه بردارید.</p>
+<div id="tbl-app-g-plan" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-plan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.8: طرح آزمون، پیش از آزمون.
+</figcaption>
+<div aria-describedby="tbl-app-g-plan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 39%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">بخش</th>
+<th style="text-align: left;">نمونه ساختگی: آهنربا</th>
+<th style="text-align: left;">نوشته شما</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">خواسته</td>
+<td style="text-align: left;">اختلاف میدان در دو سر فاصله ۱۶۰ میلی‌متری حداکثر ۳۰۰ <span class="ltr" dir="ltr">ppm</span></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">کمیت</td>
+<td style="text-align: left;">اختلاف میدان میان دو نقطه، در ۸۰ میلی‌متری دو طرف مرکز</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">شرط</td>
+<td style="text-align: left;">پس از ۴٫۲ ساعت کار با توان ثابت؛ دمای دو انتهای آهنربا ثبت شود؛ ترتیب الف، ب، الف</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ابزار، شماره، کالیبراسیون، عدم قطعیت</td>
+<td style="text-align: left;">پراب میدان؛ ۲۰ <span class="ltr" dir="ltr">ppm</span></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">حد پذیرش و قاعده</td>
+<td style="text-align: left;">حداکثر ۲۵۱ <span class="ltr" dir="ltr">ppm</span>: پذیرفته. میان ۲۵۱ و ۳۰۰: فقط یک تکرار با نصف عدم قطعیت</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">انتظار: سالم و معیوب</td>
+<td style="text-align: left;">سالم ۹۴ و معیوب ۴۱۳ <span class="ltr" dir="ltr">ppm</span></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">چه وقت آزمون متوقف می‌شود؟</td>
+<td style="text-align: left;">بو، دود، صدا یا دمای نامنتظر، قطع خودکار. هر کس حاضر است می‌تواند آزمون را پایان دهد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">چه چیزی ثبت می‌شود؟</td>
+<td style="text-align: left;">داده خام، دما، نسخه‌ها، نام</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>سه تصمیم دیگر هم پیش از آزمون نوشته می‌شود (<a href="../chapters/59-system-acceptance-testing.html#sec-ch59-h-many" class="quarto-xref"><span>بخش 59.9</span></a>): این ردیف تصمیم می‌گیرد یا فقط ثبت می‌شود؛ چند تصویر گرفته می‌شود و با کدام قاعده یکی کنار می‌رود؛ و چند تکرار مجاز است.</p>
+<div id="tbl-app-g-result" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-result-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.9: نتیجه آزمون. همه خواندن‌ها می‌مانند، از جمله خواندنی که پذیرفته نشد.
+</figcaption>
+<div aria-describedby="tbl-app-g-result-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 14%">
+<col style="width: 19%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">بار</th>
+<th style="text-align: left;">تاریخ و ساعت</th>
+<th style="text-align: left;">نتیجه و یکا</th>
+<th style="text-align: left;">عدم قطعیت</th>
+<th style="text-align: left;">شرط برقرار بود؟</th>
+<th style="text-align: left;">پذیرفته، نپذیرفته یا بی‌اعتبار</th>
+<th style="text-align: left;">نام</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>آزمون فقط وقتی «بی‌اعتبار» است که شرط برقرار نبوده و نشانه‌ای جدا از خود نتیجه آن را نشان دهد (<a href="../chapters/61-verification-validation.html#sec-ch61-h-deviation" class="quarto-xref"><span>بخش 61.9</span></a>). برای دستگاه بالینی، حدها از سازنده، قرارداد و استاندارد می‌آیند و آزمون آهنربا کار سازنده و کارشناس مجاز است (<a href="../chapters/59-system-acceptance-testing.html#sec-ch59-j-magnet" class="quarto-xref"><span>بخش 59.11</span></a>).</p>
+</section>
+<section id="sec-app-g-evidence" class="level2" data-number="G.5">
+<h2 data-number="G.5" class="anchored" data-anchor-id="sec-app-g-evidence"><span class="header-section-number">G.5</span> جدول خواسته، آزمون و مدرک</h2>
+<p>این جدول نشان می‌دهد برای هر خواسته چه مدرکی دارید و کدام خواسته بی‌مدرک است. روش آن در <a href="../chapters/61-verification-validation.html#sec-ch61-b-demand" class="quarto-xref"><span>بخش 61.3</span></a> و <a href="../chapters/61-verification-validation.html#sec-ch61-c-table" class="quarto-xref"><span>بخش 61.4</span></a> است. خواسته آزمودنی چهار بخش دارد: کمیت، حد، شرط و روش خواندن.</p>
+<p>پنج پرسش برای هر ردیف:</p>
+<ol type="1">
+<li>کدام آزمون، با کدام نسخه از طرح آزمون؟</li>
+<li>روی کدام دستگاه؟</li>
+<li>با کدام نسخه از هر چیزی که بر نتیجه اثر دارد؟</li>
+<li>در چه روزی و به دست چه کسی؟</li>
+<li>اگر خواسته برآورده نمی‌شد، این آزمون چه نشان می‌داد؟</li>
+</ol>
+<div id="tbl-app-g-trace" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-trace-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.10: یک ردیف برای هر خواسته. ردیف بی‌مدرک را پاک نکنید.
+</figcaption>
+<div aria-describedby="tbl-app-g-trace-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 18%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">خواسته</th>
+<th style="text-align: left;">آزمون و نسخه طرح</th>
+<th style="text-align: left;">دستگاه و نسخه‌ها</th>
+<th style="text-align: left;">روز و نام</th>
+<th style="text-align: left;">اگر برآورده نمی‌شد</th>
+<th style="text-align: left;">نتیجه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ساختگی: جرم حداکثر ۲۰ کیلوگرم</td>
+<td style="text-align: left;">وزن کردن، طرح ۱</td>
+<td style="text-align: left;">جعبه ۱، ترازوی ۲</td>
+<td style="text-align: left;">روز ۵، زهره</td>
+<td style="text-align: left;">ترازو بیش از ۲۰ نشان می‌داد</td>
+<td style="text-align: left;">پذیرفته</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ساختگی: درپوش با یک دست باز می‌شود</td>
+<td style="text-align: left;">هیچ</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">هیچ چیز نشان نمی‌داد</td>
+<td style="text-align: left;">بی‌مدرک</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-g-change" class="level2" data-number="G.6">
+<h2 data-number="G.6" class="anchored" data-anchor-id="sec-app-g-change"><span class="header-section-number">G.6</span> فرم تغییر</h2>
+<p>این فرم پس از هر تغییر نشان می‌دهد کدام مدرک‌ها دیگر معتبر نیستند (<a href="../chapters/61-verification-validation.html#sec-ch61-e-change" class="quarto-xref"><span>بخش 61.10</span></a>). تعویض قطعه، نسخه برنامه، تنظیم، ابزار و روش خواندن، همه تغییرند.</p>
+<div id="tbl-app-g-change" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.11: خود تغییر.
+</figcaption>
+<div aria-describedby="tbl-app-g-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 66%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">خانه</th>
+<th style="text-align: left;">نوشته</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">شماره و تاریخ</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">چه چیزی تغییر می‌کند؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">از کدام نسخه به کدام نسخه؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">چرا؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">درخواست‌کننده و تصویب‌کننده</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آیا به ایمنی مربوط است؟ جدول ریسک بازبینی شد؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">اگر نتیجه خوب نبود، چگونه برمی‌گردیم؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="tbl-app-g-effect" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-effect-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.12: اثر تغییر. هر ردیف یا دلیل دارد یا آزمون.
+</figcaption>
+<div aria-describedby="tbl-app-g-effect-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">خواسته‌ای که تغییر به آن می‌رسد</th>
+<th style="text-align: left;">از چه راهی؟</th>
+<th style="text-align: left;">مدرک پیشین معتبر است؟ دلیل در یک سطر</th>
+<th style="text-align: left;">آزمون دوباره، نتیجه و تاریخ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ساختگی: طول در تصویر</td>
+<td style="text-align: left;">برنامه تازه، تصویر را با ضریبی دیگر می‌سازد</td>
+<td style="text-align: left;">نه؛ بی‌مدرک تا آزمون دوباره</td>
+<td style="text-align: left;">اندازه‌گیری طول، طرح ۲؛ انجام نشده</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>در پایان یک یا دو آزمون کلی را هم تکرار کنید: شاید راهی باشد که در جدول نیاورده‌اید.</p>
+<p>آزمون کلی و نتیجه: ………………………………….</p>
+</section>
+<section id="sec-app-g-risk" class="level2" data-number="G.7">
+<h2 data-number="G.7" class="anchored" data-anchor-id="sec-app-g-risk"><span class="header-section-number">G.7</span> برگه ریسک</h2>
+<p>این برگه یک خطر را از علت تا آسیب دنبال می‌کند و نشان می‌دهد کدام اقدام ریسک را کم می‌کند. برای هر خطر یک برگه بردارید. زنجیره در <a href="../chapters/62-safety-by-design-risk.html#sec-ch62-b-parts" class="quarto-xref"><span>بخش 62.3</span></a>، برآورد و معیار در <a href="../chapters/62-safety-by-design-risk.html#sec-ch62-h-judge" class="quarto-xref"><span>بخش 62.9</span></a> و اقدام‌ها در <a href="../chapters/62-safety-by-design-risk.html#sec-ch62-i-order" class="quarto-xref"><span>بخش 62.10</span></a> توضیح داده شده‌اند.</p>
+<p><strong>مقیاس را پیش از برآورد بنویسید.</strong> <span class="ltr" dir="ltr">ISO 14971</span> سطح پذیرفتنی را تعیین نمی‌کند؛ معیار را سازنده می‌نویسد. جدول زیر مقیاس <a href="../chapters/62-safety-by-design-risk.html#fig-ch62-judge" class="quarto-xref">شکل&nbsp;<span>62.11</span></a> را نشان می‌دهد. این مقیاس مثال است، نه حد.</p>
+<div id="tbl-app-g-scales" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.13: دو مقیاس و معیار. شدت و احتمال جدا می‌مانند و در هم ضرب نمی‌شوند.
+</figcaption>
+<div aria-describedby="tbl-app-g-scales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 45%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">جزء</th>
+<th style="text-align: left;">مقیاس مثال در کتاب</th>
+<th style="text-align: left;">مقیاس و معیار شما، با تاریخ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">شدت آسیب</td>
+<td style="text-align: left;">سوختگی سطحی؛ سوختگی شدید؛ مرگ</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">احتمال آسیب</td>
+<td style="text-align: left;">در هر دستگاه و هر سال؛ هر خانه ده برابر خانه پیشین</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">معیار پذیرش</td>
+<td style="text-align: left;">سطح پذیرفتنی برای کار با انسان در کتاب نیامده است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="tbl-app-g-risk" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-risk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.14: یک خطر، یک برگه. عددهای نمونه فرض آموزشی <a href="../chapters/62-safety-by-design-risk.html#sec-ch62-h-judge" class="quarto-xref"><span>بخش 62.9</span></a> برای دستگاه ۳ تسلا روی کاغذ است.
+</figcaption>
+<div aria-describedby="tbl-app-g-risk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 39%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">خانه</th>
+<th style="text-align: left;">نمونه ساختگی</th>
+<th style="text-align: left;">نوشته شما</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">خطر</td>
+<td style="text-align: left;">انرژی پالس <span class="ltr" dir="ltr">RF</span></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">توالی رویدادها</td>
+<td style="text-align: left;">پالس قطع نمی‌شود و هر دو کانال توقف بی‌پاسخ‌اند</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">موقعیت خطرناک</td>
+<td style="text-align: left;">کسی درون دستگاه است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آسیب و شدت</td>
+<td style="text-align: left;">سوختگی شدید</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ورودی‌ها و منشأ هر کدام</td>
+<td style="text-align: left;">پالس گیرکرده ۰٫۱ در سال؛ هر دو کانال بی‌پاسخ ۰٫۰۰۵؛ کسی درون دستگاه ۰٫۵؛ سوختگی ۰٫۱. همه حدس</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">احتمال، با بازه</td>
+<td style="text-align: left;"><span class="math inline">\(2.5\times10^{-5}\)</span> در سال؛ بازه ۹۰ درصد از <span class="math inline">\(5.5\times10^{-7}\)</span> تا <span class="math inline">\(1.1\times10^{-3}\)</span></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">اقدام ۱: ایمنی در خود طرح</td>
+<td style="text-align: left;">تقویت‌کننده با توان کمتر</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">اقدام ۲: حفاظت</td>
+<td style="text-align: left;">دو حلقه اجازه جدا</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">اقدام ۳: اطلاعات برای ایمنی</td>
+<td style="text-align: left;">هشدار و رویه</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">مدرک اثر هر اقدام</td>
+<td style="text-align: left;">آزمون جداگانه هر کانال</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">خطر تازه‌ای که اقدام می‌سازد</td>
+<td style="text-align: left;">توقف بی‌دلیل، که وسوسه دور زدن حلقه را می‌سازد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ریسک باقی‌مانده و تصمیم</td>
+<td style="text-align: left;">نوشته نشده</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">نام، تاریخ، نسخه</td>
+<td style="text-align: left;">نوشته نشده</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<section id="برای-هر-بخش-حفاظتی-خرابیای-که-دیده-نمیشود" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="برای-هر-بخش-حفاظتی-خرابیای-که-دیده-نمیشود">برای هر بخش حفاظتی: خرابی‌ای که دیده نمی‌شود</h5>
+<p>این جدول می‌پرسد خود حفاظت چگونه خراب می‌شود و چه چیزی آن را آشکار می‌کند (<a href="../chapters/62-safety-by-design-risk.html#sec-ch62-e-interval" class="quarto-xref"><span>بخش 62.6</span></a>).</p>
+<div id="tbl-app-g-fmea" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-fmea-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.15: حالت‌های خرابی یک حفاظت.
+</figcaption>
+<div aria-describedby="tbl-app-g-fmea-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">حالت خرابی</th>
+<th style="text-align: left;">آنچه کانال می‌بیند</th>
+<th style="text-align: left;">اثر هنگام نیاز</th>
+<th style="text-align: left;">چه چیزی آن را آشکار می‌کند؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ساختگی: کابل نمونه‌برداری جدا</td>
+<td style="text-align: left;">صفر وات</td>
+<td style="text-align: left;">توقفی نیست</td>
+<td style="text-align: left;">فقط آزمون؛ نهفته</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-app-g-screening" class="level2" data-number="G.8">
+<h2 data-number="G.8" class="anchored" data-anchor-id="sec-app-g-screening"><span class="header-section-number">G.8</span> ناحیه‌ها و غربالگری در مرکز بالینی</h2>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>این فهرست فرم غربالگری نیست
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>آن را فقط برای مقایسه با فرم و رویه مرکز خود به کار ببرید: آیا فرم مرکز درباره این ردیف‌ها چیزی دارد؟ هیچ پاسخی در این فهرست، اجازه ورود کسی به اتاق آهنربا نمی‌دهد. فرم مرکز، کارکنان آموزش‌دیده و پزشک مسئول <span class="ltr" dir="ltr">MR</span> تصمیم می‌گیرند.</p>
+</div>
+</div>
+<p><a href="#tbl-app-g-zones" class="quarto-xref">جدول&nbsp;<span>G.16</span></a> برای بازدید از ساختمان است (<a href="../chapters/63-patient-safety-iec60601.html#sec-ch63-i-barriers" class="quarto-xref"><span>بخش 63.10</span></a>) و <a href="#tbl-app-g-screen" class="quarto-xref">جدول&nbsp;<span>G.17</span></a> برای خواندن فرم غربالگری مرکز (<a href="../chapters/63-patient-safety-iec60601.html#sec-ch63-h-implant" class="quarto-xref"><span>بخش 63.9</span></a> و <a href="../chapters/63-patient-safety-iec60601.html#sec-ch63-k-groups" class="quarto-xref"><span>بخش 63.12</span></a>).</p>
+<div id="tbl-app-g-zones" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-zones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.16: ناحیه‌ها و مانع‌ها. فهرست کامل نیست.
+</figcaption>
+<div aria-describedby="tbl-app-g-zones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 41%">
+<col style="width: 34%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">چه چیزی را در مرکز ببینید؟</th>
+<th style="text-align: left;">آنچه این مانع آشکار نمی‌کند</th>
+<th style="text-align: left;">آنچه دیدید</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">مرز ناحیه‌های ۱ تا ۴ روی نقشه و روی درها نوشته شده است.</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">هر جا میدان از ۰٫۹ میلی‌تسلا بیشتر است، در همه طبقه‌ها، ورود کنترل می‌شود.</td>
+<td style="text-align: left;">ایمن بودن یک ایمپلنت معین</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">در اتاق آهنربا بسته و قفل است و کسی مسئول آن است.</td>
+<td style="text-align: left;">جسمی که شخص غربالگری‌شده تازه برداشته است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">پرسش‌نامه با گفت‌وگو همراه است.</td>
+<td style="text-align: left;">آنچه بیمار نمی‌داند یا فراموش کرده</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">پرونده و تصویرهای پیشین دیده می‌شود.</td>
+<td style="text-align: left;">جراحی در مرکزی دیگر</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">لباس عوض می‌شود.</td>
+<td style="text-align: left;">جسم روی پوست یا درون بدن؛ لباس کارکنان</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">آشکارساز فرومغناطیس، اگر هست، جای غربالگری را نگرفته است.</td>
+<td style="text-align: left;">تیتانیوم، آلومینیوم، مس</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">پیش از در، یک بررسی نهایی انجام می‌شود.</td>
+<td style="text-align: left;">آنچه هیچ مرحله‌ای نپرسیده است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">جای احیا بیرون از اتاق آهنربا تعیین شده است.</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="tbl-app-g-screen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-screen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.17: موضوع‌هایی برای مقایسه با فرم مرکز. فهرست کامل نیست.
+</figcaption>
+<div aria-describedby="tbl-app-g-screen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 37%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">آیا فرم مرکز درباره این می‌پرسد؟</th>
+<th style="text-align: left;">چرا مهم است؟</th>
+<th style="text-align: left;">در فرم مرکز هست؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">هر چیز کاشته‌شده در بدن، غیرفعال یا فعال</td>
+<td style="text-align: left;">تا برچسب و شرط‌ها معلوم نشود، وضع آن نامعلوم است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">جراحی پیشین و ترکش</td>
+<td style="text-align: left;">شاید جسمی مانده باشد که بیمار نمی‌شناسد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">کارت یا سند ایمپلنت، با نام و مدل دقیق</td>
+<td style="text-align: left;">برچسب بدون مدل خوانده نمی‌شود</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>همه</strong> شرط‌های برچسب، یکی یکی</td>
+<td style="text-align: left;">یک شرط برقرار نباشد، برچسب چیزی را نشان نمی‌دهد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">بارداری</td>
+<td style="text-align: left;">تصمیم جداگانه لازم دارد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">نوزاد، یا کسی که بیهوش است یا نمی‌تواند پاسخ دهد</td>
+<td style="text-align: left;">گرما یا درد را خبر نمی‌دهد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">بیماری کلیه، اگر ماده کنتراست لازم است</td>
+<td style="text-align: left;">تصمیم با پزشک است</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">خالکوبی و هر چیز رسانا روی پوست</td>
+<td style="text-align: left;">ممکن است گرم شود</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ترس از جای بسته</td>
+<td style="text-align: left;">شاید اسکن نیمه‌کاره بماند</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">همراه بیمار و کارکنان</td>
+<td style="text-align: left;">آن‌ها هم وارد میدان می‌شوند</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>شرط‌های یک برچسب <span class="ltr" dir="ltr">MR Conditional</span></strong> معمولاً درباره این‌هاست: میدان ایستا، بیشترین شیب مکانی در مسیر از جمله دهانه تونل، نرخ تغییر گرادیان، <span class="ltr" dir="ltr">SAR</span> یا <span class="math inline">\(B_{1+\text{rms}}\)</span>، جای ایمپلنت و نوع سیم‌پیچ، مدت و استراحت، و حالت برنامه‌ریزی‌شده دستگاه فعال (<a href="../chapters/63-patient-safety-iec60601.html#tbl-ch63-conditions" class="quarto-xref">جدول&nbsp;<span>63.8</span></a>). ایمپلنت ناشناخته، یا شرطی که معلوم نیست، یعنی تا تصمیم گروه مسئول ورود ممنوع است. اسکن پیشین بدون حادثه مدرک ایمنی نیست.</p>
+</section>
+<section id="sec-app-g-emergency" class="level2" data-number="G.9">
+<h2 data-number="G.9" class="anchored" data-anchor-id="sec-app-g-emergency"><span class="header-section-number">G.9</span> نخستین کار در اضطرار</h2>
+<p>این جدول برای <strong>پیش از</strong> حادثه است: ستون آخر را با رویه مرکز خود پر کنید و هر اختلاف را با مسئول ایمنی در میان بگذارید. توضیح آن در <a href="../chapters/66-operator-emergency-procedures.html#sec-ch66-b-first" class="quarto-xref"><span>بخش 66.3</span></a> است. <strong>رویه مرکز بر این جدول مقدم است.</strong></p>
+<div id="tbl-app-g-first" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.18: نشانه و نخستین کار در دستگاه بالینی، از راهنماهای بریتانیا و آمریکا <span class="citation" data-cites="mhra2026mri acr2026mrsafety">(<a href="../references.html#ref-mhra2026mri" role="doc-biblioref">MHRA 2026</a>; <a href="../references.html#ref-acr2026mrsafety" role="doc-biblioref">ACR 2026</a>)</span>. جدول کامل نیست. «همه» شامل بیمار درون تونل، کودک و کسی است که نمی‌تواند راه برود، تا جایی که کمک به او برای امدادگر بی‌خطر باشد (<a href="../chapters/66-operator-emergency-procedures.html#sec-ch66-f-clocks" class="quarto-xref"><span>بخش 66.7</span></a>).
+</figcaption>
+<div aria-describedby="tbl-app-g-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 47%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">نشانه</th>
+<th style="text-align: left;">نخستین کار در راهنماها</th>
+<th style="text-align: left;">در رویه مرکز ما</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">بیمار پاسخ نمی‌دهد و نفس عادی ندارد</td>
+<td style="text-align: left;">توقف اسکن، اعلام بلند، آغاز احیا به دست فرد آموزش‌دیده و هم‌زمان بیرون بردن بیمار از اتاق آهنربا</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">بیمار پاسخ نمی‌دهد ولی نفس عادی دارد</td>
+<td style="text-align: left;">توقف اسکن، اعلام بلند، بیرون بردن از اتاق آهنربا، کمک پزشکی؛ قفسه سینه فشرده نمی‌شود</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">شاید جسم آهنی کسی را به آهنربا فشرده و جان یا اندام او در خطر باشد</td>
+<td style="text-align: left;">دکمه خاموش کردن اضطراری میدان، در تردید هم</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">جسمی چسبیده و دیده می‌شود که اتاق خالی است</td>
+<td style="text-align: left;">ورود ممنوع؛ تماس با سازنده</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">مه سفید، صدای کوئنچ یا هشدار اکسیژن</td>
+<td style="text-align: left;">همه بی‌درنگ از اتاق آهنربا و فضای اطراف آن بیرون می‌روند؛ کسی برنمی‌گردد</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">دود یا آتش</td>
+<td style="text-align: left;">توقف اسکن؛ همه با بیمار بیرون می‌روند؛ درها پشت سر آخرین نفر بسته می‌شود؛ خبر به آتش‌نشانی</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">برق می‌رود</td>
+<td style="text-align: left;">میدان را برقرار بدانید؛ بیمار با آزادکننده دستی تخت بیرون می‌آید</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>سه دکمه را پیش از حادثه پیدا کنید و جای آن‌ها را بنویسید. برای آزمایش آن‌ها را نزنید.</p>
+<div id="tbl-app-g-buttons" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-buttons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.19: سه دکمه متفاوت (<a href="../chapters/65-cryogenic-magnet-safety.html#tbl-ch65-buttons" class="quarto-xref">جدول&nbsp;<span>65.8</span></a>).
+</figcaption>
+<div aria-describedby="tbl-app-g-buttons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 46%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">دکمه</th>
+<th style="text-align: left;">چه چیزی باقی می‌ماند؟</th>
+<th style="text-align: left;">جای آن در مرکز ما</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">توقف اسکن یا تخت</td>
+<td style="text-align: left;">میدان، برق، هلیوم</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">قطع اضطراری برق</td>
+<td style="text-align: left;"><strong>میدان</strong>، خازن‌های باردار، هلیوم</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">خاموش کردن اضطراری میدان</td>
+<td style="text-align: left;">برق و خازن‌ها؛ گاز هلیوم تازه آزاد می‌شود؛ میدان ده‌ها ثانیه می‌ماند</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>چهار پرسشی که هنگام رسیدن تیم کمک پاسخ می‌دهید: چه شد؟ چه زمانی؟ تا اکنون چه کرده‌ایم؟ کجا نباید رفت؟ برای آهنربا جمله‌ای آماده داشته باشید: «میدان هنوز برقرار است.»</p>
+<section id="کارگاه-آهنربای-رومیزی" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="کارگاه-آهنربای-رومیزی">کارگاه آهنربای رومیزی</h5>
+<p>این برگه پیش از نخستین نزدیک کردن حلقه‌ها پر می‌شود (<a href="../chapters/66-operator-emergency-procedures.html#sec-ch66-j-bench" class="quarto-xref"><span>بخش 66.11</span></a>). این آهنربا دکمه خاموش کردن ندارد. پیش از شروع کار، این را به آتش‌نشانی بگویید.</p>
+<div id="tbl-app-g-workshop" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-g-workshop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;G.20: برگه کارگاه. درمان آسیب در این کتاب نیامده است.
+</figcaption>
+<div aria-describedby="tbl-app-g-workshop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 46%">
+<col style="width: 53%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">پرسش</th>
+<th style="text-align: left;">پاسخ کارگاه ما</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">کدام دو نفر آموزش‌دیده کار می‌کنند؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">چه کسی حلقه‌ها را جدا می‌کند، بی‌آنکه دستش در شکاف باشد؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">با کدام ابزار غیرآهنی، که بدون آهنربا آزموده شده است؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">چه کسی، با کدام شماره، کمک می‌خواهد؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">اگر ابزار کار نکرد؟ (هیچ تلاش تازه‌ای با ابزار دیگر)</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آتش‌نشانی و اورژانس کی آهنربا را دیده‌اند؟</td>
+<td style="text-align: left;"><br><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-acr2026mrsafety" class="csl-entry" role="listitem">
+ACR. 2026. <em>ACR Manual on MR Safety, 2024 edition updated March 2026</em>. <a href="https://www.acr.org/clinical-resources/radiology-safety/mr-safety">https://www.acr.org/clinical-resources/radiology-safety/mr-safety</a>.
+</div>
+<div id="ref-mhra2026mri" class="csl-entry" role="listitem">
+MHRA. 2026. <em>Safety guidelines for magnetic resonance imaging equipment in clinical use, version 5</em>. <a href="https://assets.publishing.service.gov.uk/media/6abcc48b386b60b8c599ea05/MHRA_MRI_Guidance_v5-0-04.pdf">https://assets.publishing.service.gov.uk/media/6abcc48b386b60b8c599ea05/MHRA_MRI_Guidance_v5-0-04.pdf</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../appendices/F-maintenance-repair-templates.html" class="pagination-link" aria-label="برنامه نگه‌داری و فرم‌های تعمیر">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">برنامه نگه‌داری و فرم‌های تعمیر</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

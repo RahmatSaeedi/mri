@@ -1,0 +1,2119 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>پیوست A — جای پاسخ‌ها و برنامه‌ها – ساخت دستگاه پیشرفته MRI: کتاب همراه</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/B-glossary.html" rel="next">
+<link href="../references.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5e850866a8b0b993e8786f504b987b8d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سند پیدا شد",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.)
+     `linebreaks.inline: false`: MathJax 4 breaks short formulas such as N-1 at the
+     end of a line; inside right-to-left text the halves then read in the wrong order. -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true, linebreaks: { inline: false } },
+  svg: { mtextInheritFont: true, linebreaks: { inline: false } }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش یا پنهان کردن نوار کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">جای پاسخ‌ها و برنامه‌ها</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="two-books-home" style="font-size:.85rem;padding:.2rem 0 .4rem"><a href="../../index.html">هر دو کتاب</a> · <a href="../../first/index.html">کتاب نخست</a></div><div class="sidebar-title mb-0 py-0">
+      <a href="../">ساخت دستگاه پیشرفته MRI: کتاب همراه</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">جلد ۱: مبانی ریاضی و فیزیک</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-calculus-vector-calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">حساب دیفرانسیل و انتگرال و حساب برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-complex-numbers-rotating-frame.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">اعداد مختلط، آنالیز مختلط و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-linear-algebra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">جبر خطی: ماتریس، تجزیه ویژه و SVD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-fourier-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آنالیز فوریه و تابعی؛ نظریه نمونه‌برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-differential-equations-numerics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">معادلات دیفرانسیل و روش‌های عددی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-probability-noise-estimation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">احتمال، نوفه و برآورد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-classical-em-maxwell.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">الکترومغناطیس کلاسیک تا معادلات ماکسول</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-em-in-matter-quasistatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">میدان‌های الکترومغناطیسی در ماده، شبه‌ایستایی و جریان‌های گردابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-quantum-spin-density-matrix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">مکانیک کوانتومی اسپین: از شهود تا فرمول‌بندی ماتریس چگالی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-thermo-stat-mech-cryo-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">ترمودینامیک، مکانیک آماری و فیزیک دمای پایین</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">جلد ۲: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-nuclear-magnetism-resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">مغناطش هسته‌ای، قطبش، تشدید و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-bloch-equations-relaxation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">معادلات بلاخ و واهلش؛ معادله بلاخ–توری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-signal-formation-kspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">شکل‌گیری سیگنال، معادله سیگنال MR و نظریه فضای <span class="math inline">\(k\)</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-rf-excitation-pulse-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">برانگیزش رادیوفرکانس: انتخاب برش، طراحی پالس و SAR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-gradients-spatial-encoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">گرادیان‌ها و کدگذاری مکانی؛ مسیرهای فضای <span class="math inline">\(k\)</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-core-sequences-contrast.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">توالی‌های پایه (SE, GRE, IR, EPI, bSSFP) و سازوکارهای کنتراست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-quantitative-advanced-mri.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">MRI کمّی: واهلش، دیفیوژن، جریان خون و طیف</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-acceleration-parallel-cs-sms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">شتاب‌دهی: کوتاه کردن زمان تصویربرداری و بهای آن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-bloch-pulseq-simulation-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی: از معادلات بلاخ تا پیش‌بینی تصویر یک توالی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">جلد ۳: مهندسی آهنربا، برودت‌زایی و میدان</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-magnet-requirements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">الزامات سامانه آهنربا: شدت میدان، یکنواختی، پایداری و میدان پراکنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-superconductivity-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">مهندسی ابررسانایی: NbTi، Nb<sub>3</sub>Sn، ابررسانای دمابالا و انتخاب رسانا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-superconducting-magnet-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">طراحی آهنربای ابررسانا: طرح‌های پوشش‌دار فعال و بهینه‌سازی میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-magnet-manufacturing-winding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">ساخت آهنربا: سیم‌پیچی، قالب، اتصال ابررسانا و کلید جریان پایا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-quench-physics-protection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">فیزیک کوئنچ و حفاظت آهنربا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-cryostat-cryogenics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">مهندسی کرایوستات و سرماسازی: سردساز و آهنرباهای کم‌هلیوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-permanent-halbach-lowfield.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آهنربای دائمی، آرایه هالباخ و آهنرباهای میدان‌پایین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-shimming-field-monitoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">شیم‌بندی: اندازه‌گیری، اصلاح و پایش میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-em-multiphysics-sim-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی میدان و گرما: روش اجزای محدود</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">جلد ۴: الکترونیک گرادیان و رادیوفرکانس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-gradient-coil-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">طراحی سیم‌پیچ گرادیان: از میدان خواسته‌شده تا آرایش سیم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-gradient-coil-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ساخت سیم‌پیچ گرادیان: عایق، خنک‌سازی، لرزش و صدا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-gradient-power-amplifier.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">تقویت‌کننده توان گرادیان: انرژی پالس، کلیدزنی و کنترل جریان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-rf-coil-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">نظریه سیم‌پیچ رادیوفرکانس: تشدید، میدان <span class="math inline">\(B_1\)</span>، تقابل و <span class="ltr" dir="ltr">SNR</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-rf-transmit-coil-ptx.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">سیم‌پیچ فرستنده: بردکیج و ارسال موازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-rf-receive-arrays-lna.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">آرایه گیرنده و پیش‌تقویت‌کننده کم‌نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-rf-power-amplifier-tr-switch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">فرستنده رادیوفرکانس: تقویت‌کننده توان، کلید فرستنده/گیرنده و حفاظت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-digital-receiver-chain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">گیرنده دیجیتال: از ولتاژ سیم‌پیچ تا داده فضای k</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-rf-safety-sar-em-sim.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ایمنی RF: از توان پالس تا گرم شدن بافت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">جلد ۵: کنسول، سفت‌افزار و نرم‌افزار سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-console-spectrometer-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">کنسول: از جدول رویداد تا اجرای به‌موقع پالس و گرادیان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-fpga-firmware-realtime.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">سفت‌افزار FPGA: مداری که جدول رویداد را اجرا می‌کند</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-opensource-consoles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">کنسول‌های متن‌باز: انتخاب و آزمون روی میز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-realtime-control-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">نرم‌افزار کنترل: از پرونده توالی تا جدول رویداد و حالت‌های اسکن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-pulseq-end-to-end.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">از پرونده توالی تا داده: مفسّر <span class="ltr" dir="ltr">Pulseq</span> و آزمون آن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-data-acquisition-dicom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">مسیر داده: از خوانش تا پرونده <span class="ltr" dir="ltr">DICOM</span> و بایگانی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">جلد ۶: بازسازی تصویر و تصویربرداری محاسباتی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-fourier-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">بازسازی تصویر: از نمونه‌های فضای <span class="math inline">\(k\)</span> تا پیکسل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-artifacts-corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">آرتیفکت‌ها: از تصویر نادرست تا علت و اصلاح</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/46-iterative-model-based-cs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">تصویر از داده ناکافی: بازسازی تکراری و جریمه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/47-deep-learning-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">بازسازی با شبکه عصبی: از داده آموزش تا تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/48-realtime-hpc-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">بازسازی سریع برای جسم متحرک: سن تصویر، حافظه و پردازنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/49-ai-beyond-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">پس از بازسازی: کاهش نوفه، پیکسل ریزتر و اندازه‌گیری حجم از تصویر</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">جلد ۷: ساخت و یکپارچه‌سازی سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/50-materials-science-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">انتخاب ماده: از وظیفه قطعه تا آزمون قطعه تحویلی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/51-precision-machining-3dprint.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">ساخت دقیق قطعه: رواداری، ماشین‌کاری، چاپ سه‌بعدی و اندازه‌گیری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/52-pcb-design-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">برد مدار چاپی: طراحی، ساخت و راه جریان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/53-mechanical-structural-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">تخت بیمار و پایه آهنربا: نیرو، خمش و لرزش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/54-rf-shielded-room-facility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">اتاق محافظ در برابر موج رادیویی، و محل نصب دستگاه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/55-system-integration-first-signal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">اولین سیگنال: از بخش‌های آزموده تا تصویر فانتوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/56-quality-management-iso13485.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">مدیریت کیفیت: سابقه‌ها و ردیابی در ساخت ده آهنربا</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">جلد ۸: آزمون، راستی‌آزمایی و راه‌اندازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/57-test-engineering-equipment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">اندازه‌گیری و عدم قطعیت: ابزارها، فانتوم و تصمیم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/58-subsystem-test-plans.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">آزمون زیرسامانه‌ها: حد پذیرش، شرط و ابزار آزمون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/59-system-acceptance-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">آزمون پذیرش کل دستگاه: نوفه، تفکیک، اعوجاج هندسی، شبح و یکنواختی تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/60-qa-programs-phantoms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">پایش کیفیت دستگاه: از پراکندگی معمول تا دیدن یک تغییر کوچک</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/61-verification-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">از خواسته تا مدرک: راستی‌آزمایی، صحه‌گذاری و ردیابی خواسته‌ها</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">جلد ۹: مهندسی ایمنی: بیمار و دستگاه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/62-safety-by-design-risk.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">ایمنی در طراحی: تحلیل خطر، مدیریت ریسک، اینترلاک و حالت امن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/63-patient-safety-iec60601.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">ایمنی بیمار: نیروی آهنربا، گرما، صدا و ایمپلنت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/64-device-electrical-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">ایمنی برقی دستگاه: برق‌گرفتگی، اتصال زمین و انرژی ذخیره‌شده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/65-cryogenic-magnet-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">ایمنی آهنربا و هلیوم سرد: کوئنچ، لوله تخلیه گاز و کمبود اکسیژن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/66-operator-emergency-procedures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">آمادگی برای موقعیت اضطراری: نخستین کار، شبکه کارها و تمرین اضطراری</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">جلد ۱۰: سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/67-lifecycle-serviceability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">قابلیت نگه‌داری: زمان ازکارافتادگی، مرز ماژول و قطعه یدکی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/68-preventive-maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">نگه‌داری پیشگیرانه: سن تعویض، فاصله بازدید و نگه‌داری سردساز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/69-condition-monitoring-diagnostics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">پایش وضعیت و علت ریشه‌ای: از روند یک کمیت تا جلوگیری از خرابی بعدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/70-fault-trees-failure-modes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">عیب‌یابی: از نشانه خرابی تا بخش خراب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/71-repair-procedures-knowledge-base.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">تعمیر، آزمون دوباره و دفتر تعمیر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/72-spares-logistics-decommission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">قطعه یدکی، سفر سرویس‌کار و پایان عمر دستگاه</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">جلد ۱۱: پزشکی، مقررات و تجاری‌سازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/73-anatomy-physiology-clinical.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">بدن از دید مهندس MRI: از بافت تا تصویر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/74-clinical-protocols-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">پروتکل‌های بالینی، مبانی تفسیر تصویر و خواسته‌های رادیولوژیست از دستگاه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/75-regulatory-pathways.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">مقررات دستگاه پزشکی: از کاربرد موردنظر تا گزارش پس از فروش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/76-manufacturing-business-opensource.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">ساخت و فروش دستگاه: هزینه، قیمت، پول لازم و طرح متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/77-frontiers-roadmaps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">سنجیدن ادعاهای تازه <span class="ltr" dir="ltr">MRI</span>: پنج نمونه از ۲۰۲۴ تا ۲۰۲۶ و انتخاب گام بعدی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">منابع</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-answer-key.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">جای پاسخ‌ها و برنامه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">واژه‌نامه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-reference-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">رابطه‌ها، ثابت‌ها و مقدارهای مرجع</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-tools-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">نرم‌افزارها و پروژه‌های باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-reference-designs-bom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">طرح‌های مرجع و فهرست قطعات (BOM)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-maintenance-repair-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">برنامه نگه‌داری و فرم‌های تعمیر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-safety-qa-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌های ایمنی و کیفیت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-app-a-v1" id="toc-sec-app-a-v1" class="nav-link active" data-scroll-target="#sec-app-a-v1"><span class="header-section-number">A.1</span> جلد ۱: مبانی ریاضی و فیزیک</a></li>
+  <li><a href="#sec-app-a-v2" id="toc-sec-app-a-v2" class="nav-link" data-scroll-target="#sec-app-a-v2"><span class="header-section-number">A.2</span> جلد ۲: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</a></li>
+  <li><a href="#sec-app-a-v3" id="toc-sec-app-a-v3" class="nav-link" data-scroll-target="#sec-app-a-v3"><span class="header-section-number">A.3</span> جلد ۳: مهندسی آهنربا، برودت‌زایی و میدان</a></li>
+  <li><a href="#sec-app-a-v4" id="toc-sec-app-a-v4" class="nav-link" data-scroll-target="#sec-app-a-v4"><span class="header-section-number">A.4</span> جلد ۴: الکترونیک گرادیان و رادیوفرکانس</a></li>
+  <li><a href="#sec-app-a-v5" id="toc-sec-app-a-v5" class="nav-link" data-scroll-target="#sec-app-a-v5"><span class="header-section-number">A.5</span> جلد ۵: کنسول، سفت‌افزار و نرم‌افزار سامانه</a></li>
+  <li><a href="#sec-app-a-v6" id="toc-sec-app-a-v6" class="nav-link" data-scroll-target="#sec-app-a-v6"><span class="header-section-number">A.6</span> جلد ۶: بازسازی تصویر و تصویربرداری محاسباتی</a></li>
+  <li><a href="#sec-app-a-v7" id="toc-sec-app-a-v7" class="nav-link" data-scroll-target="#sec-app-a-v7"><span class="header-section-number">A.7</span> جلد ۷: ساخت و یکپارچه‌سازی سامانه</a></li>
+  <li><a href="#sec-app-a-v8" id="toc-sec-app-a-v8" class="nav-link" data-scroll-target="#sec-app-a-v8"><span class="header-section-number">A.8</span> جلد ۸: آزمون، راستی‌آزمایی و راه‌اندازی</a></li>
+  <li><a href="#sec-app-a-v9" id="toc-sec-app-a-v9" class="nav-link" data-scroll-target="#sec-app-a-v9"><span class="header-section-number">A.9</span> جلد ۹: مهندسی ایمنی: بیمار و دستگاه</a></li>
+  <li><a href="#sec-app-a-v10" id="toc-sec-app-a-v10" class="nav-link" data-scroll-target="#sec-app-a-v10"><span class="header-section-number">A.10</span> جلد ۱۰: سرویس، نگه‌داری و پایگاه دانش تعمیرات</a></li>
+  <li><a href="#sec-app-a-v11" id="toc-sec-app-a-v11" class="nav-link" data-scroll-target="#sec-app-a-v11"><span class="header-section-number">A.11</span> جلد ۱۱: پزشکی، مقررات و تجاری‌سازی</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">جای پاسخ‌ها و برنامه‌ها</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">پیوست A — جای پاسخ‌ها و برنامه‌ها</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- title_en: Appendix A: Where to find answers and programs. Generated by tools/gen_answers.py; do not edit. -->
+<p>پاسخ تمرین‌ها و خودآزمایی‌های هر فصل در پایان همان فصل است، در بخش «پاسخ‌ها». این پیوست برای هر فصل نشان می‌دهد پاسخ‌ها در کدام بخش‌اند، چند تمرین دارد و برنامه‌ای که بیشتر عددهای فصل را حساب می‌کند در کدام پوشه است.</p>
+<p><strong>پیش از باز کردن پاسخ</strong>، حدس خود را بنویسید و محاسبه را تا آخر بروید. اگر عدد شما با کتاب فرق دارد، این سه چیز را به ترتیب بررسی کنید: یکاها، شرط رابطه، و گرد کردن عددهای میانی. اختلاف یک واحد در رقم آخر معمولاً از گرد کردن است.</p>
+<p>پوشه‌ها در <code>companion</code> قرار دارند. دستور اجرای هر برنامه در بخش «ابزارهای محاسباتی و وارسی» همان فصل آمده است و روش نصب در <a href="D-tools-software.html#sec-app-d-run" class="quarto-xref"><span>بخش D.2.1</span></a>.</p>
+<section id="sec-app-a-v1" class="level2" data-number="A.1">
+<h2 data-number="A.1" class="anchored" data-anchor-id="sec-app-a-v1"><span class="header-section-number">A.1</span> جلد ۱: مبانی ریاضی و فیزیک</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۱</td>
+<td style="text-align: left;">حساب دیفرانسیل و انتگرال و حساب برداری</td>
+<td style="text-align: left;">۱۸</td>
+<td style="text-align: left;"><a href="../chapters/01-calculus-vector-calculus.html#sec-ch01-solutions" class="quarto-xref"><span>بخش 1.16</span></a></td>
+<td style="text-align: left;"><code>ch01</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۲</td>
+<td style="text-align: left;">اعداد مختلط، آنالیز مختلط و چارچوب چرخان</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/02-complex-numbers-rotating-frame.html#sec-ch02-solutions" class="quarto-xref"><span>بخش 2.15</span></a></td>
+<td style="text-align: left;"><code>ch02</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۳</td>
+<td style="text-align: left;">جبر خطی: ماتریس، تجزیه ویژه و SVD</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/03-linear-algebra.html#sec-ch03-solutions" class="quarto-xref"><span>بخش 3.15</span></a></td>
+<td style="text-align: left;"><code>ch03</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴</td>
+<td style="text-align: left;">آنالیز فوریه و تابعی؛ نظریه نمونه‌برداری</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/04-fourier-sampling.html#sec-ch04-solutions" class="quarto-xref"><span>بخش 4.16</span></a></td>
+<td style="text-align: left;"><code>ch04</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۵</td>
+<td style="text-align: left;">معادلات دیفرانسیل و روش‌های عددی</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/05-differential-equations-numerics.html#sec-ch05-solutions" class="quarto-xref"><span>بخش 5.16</span></a></td>
+<td style="text-align: left;"><code>ch05</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;">احتمال، نوفه و برآورد</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/06-probability-noise-estimation.html#sec-ch06-solutions" class="quarto-xref"><span>بخش 6.17</span></a></td>
+<td style="text-align: left;"><code>ch06</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۷</td>
+<td style="text-align: left;">الکترومغناطیس کلاسیک تا معادلات ماکسول</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/07-classical-em-maxwell.html#sec-ch07-solutions" class="quarto-xref"><span>بخش 7.18</span></a></td>
+<td style="text-align: left;"><code>ch07</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;">میدان‌های الکترومغناطیسی در ماده، شبه‌ایستایی و جریان‌های گردابی</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/08-em-in-matter-quasistatics.html#sec-ch08-solutions" class="quarto-xref"><span>بخش 8.17</span></a></td>
+<td style="text-align: left;"><code>ch08</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;">مکانیک کوانتومی اسپین: از شهود تا فرمول‌بندی ماتریس چگالی</td>
+<td style="text-align: left;">۱۲</td>
+<td style="text-align: left;"><a href="../chapters/09-quantum-spin-density-matrix.html#sec-ch09-solutions" class="quarto-xref"><span>بخش 9.15</span></a></td>
+<td style="text-align: left;"><code>ch09</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;">ترمودینامیک، مکانیک آماری و فیزیک دمای پایین</td>
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;"><a href="../chapters/10-thermo-stat-mech-cryo-physics.html#sec-ch10-solutions" class="quarto-xref"><span>بخش 10.17</span></a></td>
+<td style="text-align: left;"><code>ch10</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v2" class="level2" data-number="A.2">
+<h2 data-number="A.2" class="anchored" data-anchor-id="sec-app-a-v2"><span class="header-section-number">A.2</span> جلد ۲: فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;">مغناطش هسته‌ای، قطبش، تشدید و چارچوب چرخان</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/11-nuclear-magnetism-resonance.html#sec-ch11-solutions" class="quarto-xref"><span>بخش 11.15</span></a></td>
+<td style="text-align: left;"><code>ch11</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۱۲</td>
+<td style="text-align: left;">معادلات بلاخ و واهلش؛ معادله بلاخ–توری</td>
+<td style="text-align: left;">۱۶</td>
+<td style="text-align: left;"><a href="../chapters/12-bloch-equations-relaxation.html#sec-ch12-solutions" class="quarto-xref"><span>بخش 12.17</span></a></td>
+<td style="text-align: left;"><code>ch12</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۱۳</td>
+<td style="text-align: left;">شکل‌گیری سیگنال، معادله سیگنال MR و نظریه فضای <span class="math inline">\(k\)</span></td>
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;"><a href="../chapters/13-signal-formation-kspace.html#sec-ch13-solutions" class="quarto-xref"><span>بخش 13.15</span></a></td>
+<td style="text-align: left;"><code>ch13</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;">برانگیزش رادیوفرکانس: انتخاب برش، طراحی پالس و SAR</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/14-rf-excitation-pulse-design.html#sec-ch14-solutions" class="quarto-xref"><span>بخش 14.16</span></a></td>
+<td style="text-align: left;"><code>ch14</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۱۵</td>
+<td style="text-align: left;">گرادیان‌ها و کدگذاری مکانی؛ مسیرهای فضای <span class="math inline">\(k\)</span></td>
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;"><a href="../chapters/15-gradients-spatial-encoding.html#sec-ch15-solutions" class="quarto-xref"><span>بخش 15.15</span></a></td>
+<td style="text-align: left;"><code>ch15</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۱۶</td>
+<td style="text-align: left;">توالی‌های پایه (SE, GRE, IR, EPI, bSSFP) و سازوکارهای کنتراست</td>
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;"><a href="../chapters/16-core-sequences-contrast.html#sec-ch16-solutions" class="quarto-xref"><span>بخش 16.17</span></a></td>
+<td style="text-align: left;"><code>ch16</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۱۷</td>
+<td style="text-align: left;">MRI کمّی: واهلش، دیفیوژن، جریان خون و طیف</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/17-quantitative-advanced-mri.html#sec-ch17-solutions" class="quarto-xref"><span>بخش 17.17</span></a></td>
+<td style="text-align: left;"><code>ch17</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۱۸</td>
+<td style="text-align: left;">شتاب‌دهی: کوتاه کردن زمان تصویربرداری و بهای آن</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/18-acceleration-parallel-cs-sms.html#sec-ch18-solutions" class="quarto-xref"><span>بخش 18.16</span></a></td>
+<td style="text-align: left;"><code>ch18</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۱۹</td>
+<td style="text-align: left;">آزمایشگاه شبیه‌سازی: از معادلات بلاخ تا پیش‌بینی تصویر یک توالی</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/19-bloch-pulseq-simulation-lab.html#sec-ch19-solutions" class="quarto-xref"><span>بخش 19.16</span></a></td>
+<td style="text-align: left;"><code>ch19</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v3" class="level2" data-number="A.3">
+<h2 data-number="A.3" class="anchored" data-anchor-id="sec-app-a-v3"><span class="header-section-number">A.3</span> جلد ۳: مهندسی آهنربا، برودت‌زایی و میدان</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۲۰</td>
+<td style="text-align: left;">الزامات سامانه آهنربا: شدت میدان، یکنواختی، پایداری و میدان پراکنده</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/20-magnet-requirements.html#sec-ch20-solutions" class="quarto-xref"><span>بخش 20.13</span></a></td>
+<td style="text-align: left;"><code>ch20</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۲۱</td>
+<td style="text-align: left;">مهندسی ابررسانایی: NbTi/Nb3Sn، HTS و انتخاب رسانا</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/21-superconductivity-engineering.html#sec-ch21-solutions" class="quarto-xref"><span>بخش 21.14</span></a></td>
+<td style="text-align: left;"><code>ch21</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۲۲</td>
+<td style="text-align: left;">طراحی آهنربای ابررسانا: طرح‌های پوشش‌دار فعال و بهینه‌سازی میدان</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/22-superconducting-magnet-design.html#sec-ch22-solutions" class="quarto-xref"><span>بخش 22.15</span></a></td>
+<td style="text-align: left;"><code>ch22</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۲۳</td>
+<td style="text-align: left;">ساخت آهنربا: سیم‌پیچی، قالب، اتصال ابررسانا و کلید جریان پایا</td>
+<td style="text-align: left;">۱۴</td>
+<td style="text-align: left;"><a href="../chapters/23-magnet-manufacturing-winding.html#sec-ch23-solutions" class="quarto-xref"><span>بخش 23.15</span></a></td>
+<td style="text-align: left;"><code>ch23</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۲۴</td>
+<td style="text-align: left;">فیزیک کوئنچ و حفاظت آهنربا</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/24-quench-physics-protection.html#sec-ch24-solutions" class="quarto-xref"><span>بخش 24.17</span></a></td>
+<td style="text-align: left;"><code>ch24</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۲۵</td>
+<td style="text-align: left;">مهندسی کرایوستات و سرماسازی: سردساز و آهنرباهای کم‌هلیوم</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/25-cryostat-cryogenics.html#sec-ch25-solutions" class="quarto-xref"><span>بخش 25.15</span></a></td>
+<td style="text-align: left;"><code>ch25</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۲۶</td>
+<td style="text-align: left;">آهنربای دائمی، آرایه هالباخ و آهنرباهای میدان‌پایین</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/26-permanent-halbach-lowfield.html#sec-ch26-solutions" class="quarto-xref"><span>بخش 26.15</span></a></td>
+<td style="text-align: left;"><code>ch26</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۲۷</td>
+<td style="text-align: left;">شیم‌بندی: اندازه‌گیری، اصلاح و پایش میدان</td>
+<td style="text-align: left;">۱۲</td>
+<td style="text-align: left;"><a href="../chapters/27-shimming-field-monitoring.html#sec-ch27-solutions" class="quarto-xref"><span>بخش 27.16</span></a></td>
+<td style="text-align: left;"><code>ch27</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۲۸</td>
+<td style="text-align: left;">آزمایشگاه شبیه‌سازی میدان و گرما: روش اجزای محدود</td>
+<td style="text-align: left;">۱۱</td>
+<td style="text-align: left;"><a href="../chapters/28-em-multiphysics-sim-lab.html#sec-ch28-solutions" class="quarto-xref"><span>بخش 28.16</span></a></td>
+<td style="text-align: left;"><code>ch28</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v4" class="level2" data-number="A.4">
+<h2 data-number="A.4" class="anchored" data-anchor-id="sec-app-a-v4"><span class="header-section-number">A.4</span> جلد ۴: الکترونیک گرادیان و رادیوفرکانس</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۲۹</td>
+<td style="text-align: left;">طراحی سیم‌پیچ گرادیان: از میدان خواسته‌شده تا آرایش سیم</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/29-gradient-coil-design.html#sec-ch29-solutions" class="quarto-xref"><span>بخش 29.17</span></a></td>
+<td style="text-align: left;"><code>ch29</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۳۰</td>
+<td style="text-align: left;">ساخت سیم‌پیچ گرادیان: عایق، خنک‌سازی، لرزش و صدا</td>
+<td style="text-align: left;">۷</td>
+<td style="text-align: left;"><a href="../chapters/30-gradient-coil-fabrication.html#sec-ch30-solutions" class="quarto-xref"><span>بخش 30.16</span></a></td>
+<td style="text-align: left;"><code>ch30</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۳۱</td>
+<td style="text-align: left;">تقویت‌کننده توان گرادیان: انرژی پالس، کلیدزنی و کنترل جریان</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/31-gradient-power-amplifier.html#sec-ch31-solutions" class="quarto-xref"><span>بخش 31.16</span></a></td>
+<td style="text-align: left;"><code>ch31</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۳۲</td>
+<td style="text-align: left;">نظریه سیم‌پیچ رادیوفرکانس: تشدید، میدان B1، تقابل و SNR</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/32-rf-coil-theory.html#sec-ch32-solutions" class="quarto-xref"><span>بخش 32.17</span></a></td>
+<td style="text-align: left;"><code>ch32</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۳۳</td>
+<td style="text-align: left;">سیم‌پیچ فرستنده: بردکیج و ارسال موازی</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/33-rf-transmit-coil-ptx.html#sec-ch33-solutions" class="quarto-xref"><span>بخش 33.18</span></a></td>
+<td style="text-align: left;"><code>ch33</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۳۴</td>
+<td style="text-align: left;">آرایه گیرنده و پیش‌تقویت‌کننده کم‌نوفه</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/34-rf-receive-arrays-lna.html#sec-ch34-solutions" class="quarto-xref"><span>بخش 34.17</span></a></td>
+<td style="text-align: left;"><code>ch34</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۳۵</td>
+<td style="text-align: left;">فرستنده رادیوفرکانس: تقویت‌کننده توان، کلید فرستنده/گیرنده و حفاظت</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/35-rf-power-amplifier-tr-switch.html#sec-ch35-solutions" class="quarto-xref"><span>بخش 35.16</span></a></td>
+<td style="text-align: left;"><code>ch35</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۳۶</td>
+<td style="text-align: left;">گیرنده دیجیتال: از ولتاژ سیم‌پیچ تا داده فضای k</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/36-digital-receiver-chain.html#sec-ch36-solutions" class="quarto-xref"><span>بخش 36.18</span></a></td>
+<td style="text-align: left;"><code>ch36</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۳۷</td>
+<td style="text-align: left;">ایمنی RF: از توان پالس تا گرم شدن بافت</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/37-rf-safety-sar-em-sim.html#sec-ch37-solutions" class="quarto-xref"><span>بخش 37.17</span></a></td>
+<td style="text-align: left;"><code>ch37</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v5" class="level2" data-number="A.5">
+<h2 data-number="A.5" class="anchored" data-anchor-id="sec-app-a-v5"><span class="header-section-number">A.5</span> جلد ۵: کنسول، سفت‌افزار و نرم‌افزار سامانه</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۳۸</td>
+<td style="text-align: left;">کنسول: از جدول رویداد تا اجرای به‌موقع پالس و گرادیان</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/38-console-spectrometer-architecture.html#sec-ch38-solutions" class="quarto-xref"><span>بخش 38.15</span></a></td>
+<td style="text-align: left;"><code>ch38</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۳۹</td>
+<td style="text-align: left;">سفت‌افزار FPGA: مداری که جدول رویداد را اجرا می‌کند</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/39-fpga-firmware-realtime.html#sec-ch39-solutions" class="quarto-xref"><span>بخش 39.15</span></a></td>
+<td style="text-align: left;"><code>ch39</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۴۰</td>
+<td style="text-align: left;">کنسول‌های متن‌باز: انتخاب و آزمون روی میز</td>
+<td style="text-align: left;">۷</td>
+<td style="text-align: left;"><a href="../chapters/40-opensource-consoles.html#sec-ch40-solutions" class="quarto-xref"><span>بخش 40.14</span></a></td>
+<td style="text-align: left;"><code>ch40</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴۱</td>
+<td style="text-align: left;">نرم‌افزار کنترل: از پرونده توالی تا جدول رویداد و حالت‌های اسکن</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/41-realtime-control-software.html#sec-ch41-solutions" class="quarto-xref"><span>بخش 41.16</span></a></td>
+<td style="text-align: left;"><code>ch41</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۴۲</td>
+<td style="text-align: left;">از پرونده توالی تا داده: مفسّر Pulseq و آزمون آن</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/42-pulseq-end-to-end.html#sec-ch42-solutions" class="quarto-xref"><span>بخش 42.15</span></a></td>
+<td style="text-align: left;"><code>ch42</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴۳</td>
+<td style="text-align: left;">مسیر داده: از خوانش تا پرونده DICOM و بایگانی</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/43-data-acquisition-dicom.html#sec-ch43-solutions" class="quarto-xref"><span>بخش 43.18</span></a></td>
+<td style="text-align: left;"><code>ch43</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v6" class="level2" data-number="A.6">
+<h2 data-number="A.6" class="anchored" data-anchor-id="sec-app-a-v6"><span class="header-section-number">A.6</span> جلد ۶: بازسازی تصویر و تصویربرداری محاسباتی</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۴۴</td>
+<td style="text-align: left;">بازسازی تصویر: از نمونه‌های فضای k تا پیکسل</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/44-fourier-reconstruction.html#sec-ch44-solutions" class="quarto-xref"><span>بخش 44.16</span></a></td>
+<td style="text-align: left;"><code>ch44</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴۵</td>
+<td style="text-align: left;">آرتیفکت‌ها: از تصویر نادرست تا علت و اصلاح</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/45-artifacts-corrections.html#sec-ch45-solutions" class="quarto-xref"><span>بخش 45.16</span></a></td>
+<td style="text-align: left;"><code>ch45</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۴۶</td>
+<td style="text-align: left;">تصویر از داده ناکافی: بازسازی تکراری و جریمه</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/46-iterative-model-based-cs.html#sec-ch46-solutions" class="quarto-xref"><span>بخش 46.18</span></a></td>
+<td style="text-align: left;"><code>ch46</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴۷</td>
+<td style="text-align: left;">بازسازی با شبکه عصبی: از داده آموزش تا تصویر</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/47-deep-learning-reconstruction.html#sec-ch47-solutions" class="quarto-xref"><span>بخش 47.17</span></a></td>
+<td style="text-align: left;"><code>ch47</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۴۸</td>
+<td style="text-align: left;">بازسازی سریع برای جسم متحرک: سن تصویر، حافظه و پردازنده</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/48-realtime-hpc-recon.html#sec-ch48-solutions" class="quarto-xref"><span>بخش 48.17</span></a></td>
+<td style="text-align: left;"><code>ch48</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۴۹</td>
+<td style="text-align: left;">پس از بازسازی: کاهش نوفه، پیکسل ریزتر و اندازه‌گیری حجم از تصویر</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/49-ai-beyond-recon.html#sec-ch49-solutions" class="quarto-xref"><span>بخش 49.15</span></a></td>
+<td style="text-align: left;"><code>ch49</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v7" class="level2" data-number="A.7">
+<h2 data-number="A.7" class="anchored" data-anchor-id="sec-app-a-v7"><span class="header-section-number">A.7</span> جلد ۷: ساخت و یکپارچه‌سازی سامانه</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۵۰</td>
+<td style="text-align: left;">انتخاب ماده: از وظیفه قطعه تا آزمون قطعه تحویلی</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/50-materials-science-selection.html#sec-ch50-solutions" class="quarto-xref"><span>بخش 50.15</span></a></td>
+<td style="text-align: left;"><code>ch50</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۵۱</td>
+<td style="text-align: left;">ساخت دقیق قطعه: رواداری، ماشین‌کاری، چاپ سه‌بعدی و اندازه‌گیری</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/51-precision-machining-3dprint.html#sec-ch51-solutions" class="quarto-xref"><span>بخش 51.17</span></a></td>
+<td style="text-align: left;"><code>ch51</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۵۲</td>
+<td style="text-align: left;">برد مدار چاپی: طراحی، ساخت و راه جریان</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/52-pcb-design-fabrication.html#sec-ch52-solutions" class="quarto-xref"><span>بخش 52.16</span></a></td>
+<td style="text-align: left;"><code>ch52</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۵۳</td>
+<td style="text-align: left;">تخت بیمار و پایه آهنربا: نیرو، خمش و لرزش</td>
+<td style="text-align: left;">۷</td>
+<td style="text-align: left;"><a href="../chapters/53-mechanical-structural-design.html#sec-ch53-solutions" class="quarto-xref"><span>بخش 53.16</span></a></td>
+<td style="text-align: left;"><code>ch53</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۵۴</td>
+<td style="text-align: left;">اتاق محافظ در برابر موج رادیویی، و محل نصب دستگاه</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/54-rf-shielded-room-facility.html#sec-ch54-solutions" class="quarto-xref"><span>بخش 54.15</span></a></td>
+<td style="text-align: left;"><code>ch54</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۵۵</td>
+<td style="text-align: left;">اولین سیگنال: از بخش‌های آزموده تا تصویر فانتوم</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/55-system-integration-first-signal.html#sec-ch55-solutions" class="quarto-xref"><span>بخش 55.15</span></a></td>
+<td style="text-align: left;"><code>ch55</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۵۶</td>
+<td style="text-align: left;">مدیریت کیفیت: سابقه‌ها و ردیابی در ساخت ده آهنربا</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/56-quality-management-iso13485.html#sec-ch56-solutions" class="quarto-xref"><span>بخش 56.16</span></a></td>
+<td style="text-align: left;"><code>ch56</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v8" class="level2" data-number="A.8">
+<h2 data-number="A.8" class="anchored" data-anchor-id="sec-app-a-v8"><span class="header-section-number">A.8</span> جلد ۸: آزمون، راستی‌آزمایی و راه‌اندازی</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۵۷</td>
+<td style="text-align: left;">اندازه‌گیری و عدم قطعیت: ابزارها، فانتوم و تصمیم</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/57-test-engineering-equipment.html#sec-ch57-solutions" class="quarto-xref"><span>بخش 57.17</span></a></td>
+<td style="text-align: left;"><code>ch57</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۵۸</td>
+<td style="text-align: left;">آزمون زیرسامانه‌ها: حد پذیرش، شرط و ابزار آزمون</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/58-subsystem-test-plans.html#sec-ch58-solutions" class="quarto-xref"><span>بخش 58.16</span></a></td>
+<td style="text-align: left;"><code>ch58</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۵۹</td>
+<td style="text-align: left;">آزمون پذیرش کل دستگاه: نوفه، تفکیک، اعوجاج هندسی، شبح و یکنواختی تصویر</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/59-system-acceptance-testing.html#sec-ch59-solutions" class="quarto-xref"><span>بخش 59.16</span></a></td>
+<td style="text-align: left;"><code>ch59</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۶۰</td>
+<td style="text-align: left;">پایش کیفیت دستگاه: از پراکندگی معمول تا دیدن یک تغییر کوچک</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/60-qa-programs-phantoms.html#sec-ch60-solutions" class="quarto-xref"><span>بخش 60.16</span></a></td>
+<td style="text-align: left;"><code>ch60</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۶۱</td>
+<td style="text-align: left;">از خواسته تا مدرک: راستی‌آزمایی، صحه‌گذاری و ردیابی خواسته‌ها</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/61-verification-validation.html#sec-ch61-solutions" class="quarto-xref"><span>بخش 61.17</span></a></td>
+<td style="text-align: left;"><code>ch61</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v9" class="level2" data-number="A.9">
+<h2 data-number="A.9" class="anchored" data-anchor-id="sec-app-a-v9"><span class="header-section-number">A.9</span> جلد ۹: مهندسی ایمنی: بیمار و دستگاه</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۶۲</td>
+<td style="text-align: left;">ایمنی در طراحی: تحلیل خطر، مدیریت ریسک، اینترلاک و حالت امن</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/62-safety-by-design-risk.html#sec-ch62-solutions" class="quarto-xref"><span>بخش 62.16</span></a></td>
+<td style="text-align: left;"><code>ch62</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۶۳</td>
+<td style="text-align: left;">ایمنی بیمار: نیروی آهنربا، گرما، صدا و ایمپلنت</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/63-patient-safety-iec60601.html#sec-ch63-solutions" class="quarto-xref"><span>بخش 63.17</span></a></td>
+<td style="text-align: left;"><code>ch63</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۶۴</td>
+<td style="text-align: left;">ایمنی برقی دستگاه: برق‌گرفتگی، اتصال زمین و انرژی ذخیره‌شده</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/64-device-electrical-safety.html#sec-ch64-solutions" class="quarto-xref"><span>بخش 64.15</span></a></td>
+<td style="text-align: left;"><code>ch64</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۶۵</td>
+<td style="text-align: left;">ایمنی آهنربا و هلیوم سرد: کوئنچ، لوله تخلیه گاز و کمبود اکسیژن</td>
+<td style="text-align: left;">۱۰</td>
+<td style="text-align: left;"><a href="../chapters/65-cryogenic-magnet-safety.html#sec-ch65-solutions" class="quarto-xref"><span>بخش 65.17</span></a></td>
+<td style="text-align: left;"><code>ch65</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۶۶</td>
+<td style="text-align: left;">آمادگی برای موقعیت اضطراری: نخستین کار، شبکه کارها و تمرین اضطراری</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/66-operator-emergency-procedures.html#sec-ch66-solutions" class="quarto-xref"><span>بخش 66.16</span></a></td>
+<td style="text-align: left;"><code>ch66</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v10" class="level2" data-number="A.10">
+<h2 data-number="A.10" class="anchored" data-anchor-id="sec-app-a-v10"><span class="header-section-number">A.10</span> جلد ۱۰: سرویس، نگه‌داری و پایگاه دانش تعمیرات</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۶۷</td>
+<td style="text-align: left;">قابلیت نگه‌داری: زمان ازکارافتادگی، مرز ماژول و قطعه یدکی</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/67-lifecycle-serviceability.html#sec-ch67-solutions" class="quarto-xref"><span>بخش 67.16</span></a></td>
+<td style="text-align: left;"><code>ch67</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۶۸</td>
+<td style="text-align: left;">نگه‌داری پیشگیرانه: سن تعویض، فاصله بازدید و نگه‌داری سردساز</td>
+<td style="text-align: left;">۹</td>
+<td style="text-align: left;"><a href="../chapters/68-preventive-maintenance.html#sec-ch68-solutions" class="quarto-xref"><span>بخش 68.15</span></a></td>
+<td style="text-align: left;"><code>ch68</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۶۹</td>
+<td style="text-align: left;">پایش وضعیت و علت ریشه‌ای: از روند یک کمیت تا جلوگیری از خرابی بعدی</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/69-condition-monitoring-diagnostics.html#sec-ch69-solutions" class="quarto-xref"><span>بخش 69.16</span></a></td>
+<td style="text-align: left;"><code>ch69</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۷۰</td>
+<td style="text-align: left;">عیب‌یابی: از نشانه خرابی تا بخش خراب</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/70-fault-trees-failure-modes.html#sec-ch70-solutions" class="quarto-xref"><span>بخش 70.16</span></a></td>
+<td style="text-align: left;"><code>ch70</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۷۱</td>
+<td style="text-align: left;">تعمیر، آزمون دوباره و دفتر تعمیر</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/71-repair-procedures-knowledge-base.html#sec-ch71-solutions" class="quarto-xref"><span>بخش 71.17</span></a></td>
+<td style="text-align: left;"><code>ch71</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۷۲</td>
+<td style="text-align: left;">قطعه یدکی، سفر سرویس‌کار و پایان عمر دستگاه</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/72-spares-logistics-decommission.html#sec-ch72-solutions" class="quarto-xref"><span>بخش 72.17</span></a></td>
+<td style="text-align: left;"><code>ch72</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-app-a-v11" class="level2" data-number="A.11">
+<h2 data-number="A.11" class="anchored" data-anchor-id="sec-app-a-v11"><span class="header-section-number">A.11</span> جلد ۱۱: پزشکی، مقررات و تجاری‌سازی</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 58%">
+<col style="width: 6%">
+<col style="width: 18%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">فصل</th>
+<th style="text-align: left;">موضوع</th>
+<th style="text-align: left;">تمرین</th>
+<th style="text-align: left;">پاسخ‌ها</th>
+<th style="text-align: left;">پوشه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">۷۳</td>
+<td style="text-align: left;">بدن از دید مهندس MRI: از بافت تا تصویر</td>
+<td style="text-align: left;">۶</td>
+<td style="text-align: left;"><a href="../chapters/73-anatomy-physiology-clinical.html#sec-ch73-solutions" class="quarto-xref"><span>بخش 73.16</span></a></td>
+<td style="text-align: left;"><code>ch73</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۷۴</td>
+<td style="text-align: left;">پروتکل‌های بالینی، مبانی تفسیر تصویر و خواسته‌های رادیولوژیست از دستگاه</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/74-clinical-protocols-interpretation.html#sec-ch74-solutions" class="quarto-xref"><span>بخش 74.15</span></a></td>
+<td style="text-align: left;"><code>ch74</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۷۵</td>
+<td style="text-align: left;">مقررات دستگاه پزشکی: از کاربرد موردنظر تا گزارش پس از فروش</td>
+<td style="text-align: left;">۷</td>
+<td style="text-align: left;"><a href="../chapters/75-regulatory-pathways.html#sec-ch75-solutions" class="quarto-xref"><span>بخش 75.16</span></a></td>
+<td style="text-align: left;"><code>ch75</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">۷۶</td>
+<td style="text-align: left;">ساخت و فروش دستگاه: هزینه، قیمت، پول لازم و طرح متن‌باز</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/76-manufacturing-business-opensource.html#sec-ch76-solutions" class="quarto-xref"><span>بخش 76.15</span></a></td>
+<td style="text-align: left;"><code>ch76</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">۷۷</td>
+<td style="text-align: left;">سنجیدن ادعاهای تازه MRI: پنج نمونه از ۲۰۲۴ تا ۲۰۲۶ و انتخاب گام بعدی</td>
+<td style="text-align: left;">۸</td>
+<td style="text-align: left;"><a href="../chapters/77-frontiers-roadmaps.html#sec-ch77-solutions" class="quarto-xref"><span>بخش 77.16</span></a></td>
+<td style="text-align: left;"><code>ch77</code></td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../references.html" class="pagination-link" aria-label="منابع">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">منابع</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../appendices/B-glossary.html" class="pagination-link" aria-label="واژه‌نامه">
+        <span class="nav-page-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">واژه‌نامه</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

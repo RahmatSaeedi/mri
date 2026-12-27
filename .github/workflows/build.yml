@@ -1,12 +1,11 @@
 name: build-and-deploy
 
-# Two books, one site:
-#   first      editions/first/   the first book, a project of its own (own theme, tools, figures)
-#   companion  the root          the companion
-# Both get the same files: web edition; PDF, EPUB and Kindle EPUB of the whole book and of each volume.
-#   site       tools/build_site.py puts both behind the landing page site/index.html
-# The jobs run side by side; `site` waits for all of them. Toolchain: Quarto + TinyTeX (LuaLaTeX + babel
-# bidi=basic); see .github/actions/book-tools/action.yml.
+# Publishes the committed website _site/ to GitHub Pages: the landing page and the two books, first/ and
+# companion/, with all their files. Nothing is rendered here: that took more than an hour at every push.
+# Locally: `python tools/build_release.py` (it ends with tools/build_site.py), then commit _site/.
+# To build everything from the sources on GitHub, start full-build.yml by hand.
+#
+# One-time setting in the repository: Settings -> Pages -> Source: GitHub Actions.
 
 on:
   push:
@@ -43,137 +42,18 @@ jobs:
           git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force gitlab "HEAD:refs/heads/main"
           git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force --tags gitlab
 
-  figures:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/book-tools
-      # One real figure first: it shows a missing package in seconds.
-      - run: python tools/build_diagrams.py ch01-map
-      - run: make -C diagrams PYTHON="$(which python)"
-      - run: make -C editions/first/diagrams PYTHON="$(which python)"
-      - uses: actions/upload-artifact@v5
-        with:
-          name: figures
-          path: |
-            diagrams/*.pdf
-            diagrams/*.svg
-            editions/first/diagrams/*.pdf
-            editions/first/diagrams/*.svg
-
-  first:
-    needs: figures
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: editions/first
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/book-tools
-      - uses: actions/download-artifact@v5
-        with:
-          name: figures
-          path: .
-      - name: Render web edition, PDF and EPUB
-        run: quarto render
-      - run: python tools/build_kindle_epub.py
-      - name: Validate the EPUBs (epubcheck)
-        run: |
-          set -euo pipefail
-          python tools/verify_epub.py --epubcheck-only 2>&1 | tee report.txt
-          grep -q "all checks passed" report.txt
-      - uses: actions/upload-artifact@v5
-        with:
-          name: first
-          path: editions/first/_book
-
-  companion:
-    needs: figures
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/book-tools
-      - uses: actions/download-artifact@v5
-        with:
-          name: figures
-          path: .
-      # Quarto empties _book/ before every render: keep the web edition aside.
-      - name: Render web edition, then EPUB
-        run: |
-          set -euo pipefail
-          quarto render --to html
-          mv _book _web
-          quarto render --to epub
-          cp _book/*.epub _web/
-          rm -rf _book && mv _web _book
-      - run: python tools/build_kindle_epub.py
-      - name: Validate the EPUBs (epubcheck)
-        run: |
-          set -euo pipefail
-          python tools/verify_epub.py --epubcheck-only 2>&1 | tee report.txt
-          grep -q "all checks passed" report.txt
-      - uses: actions/upload-artifact@v5
-        with:
-          name: companion
-          path: _book
-
-  # 3,400 pages in several LaTeX passes: a job of its own, away from the 6-hour limit of a job.
-  companion-pdf:
-    needs: figures
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/book-tools
-      - uses: actions/download-artifact@v5
-        with:
-          name: figures
-          path: .
-      - run: quarto render --to pdf
-      - uses: actions/upload-artifact@v5
-        with:
-          name: companion-pdf
-          path: _book/*.pdf
-
-  volumes:
-    needs: figures
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        book: [first, companion]
-        volume: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/book-tools
-      - uses: actions/download-artifact@v5
-        with:
-          name: figures
-          path: .
-      - run: python tools/build_volume.py ${{ matrix.volume }} --book ${{ matrix.book }}
-      - name: Validate the EPUBs (epubcheck)
-        run: |
-          set -euo pipefail
-          python tools/verify_epub.py --epubcheck-only _volumes/*.epub 2>&1 | tee report.txt
-          grep -q "all checks passed" report.txt
-      - uses: actions/upload-artifact@v5
-        with:
-          name: volume-${{ matrix.book }}-${{ matrix.volume }}
-          path: |
-            _volumes/*.pdf
-            _volumes/*.epub
-
   site:
-    needs: [first, companion, companion-pdf, volumes]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.14'
-      - uses: actions/download-artifact@v5
-        with:
-          path: _parts
-      - run: cp _parts/companion-pdf/*.pdf _parts/companion/
-      - run: python tools/build_site.py --first _parts/first --companion _parts/companion --volumes _parts
+      - name: Check the committed website is complete
+        run: |
+          set -euo pipefail
+          for f in index.html privacy.html first/index.html companion/index.html \
+                   first/MRI-first-book.pdf companion/MRI-companion.pdf; do
+            test -f "_site/$f" || { echo "::error::_site/$f missing: run tools/build_release.py and commit _site/"; exit 1; }
+          done
+          echo "site files: $(find _site -type f | wc -l), size: $(du -sh _site | cut -f1)"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

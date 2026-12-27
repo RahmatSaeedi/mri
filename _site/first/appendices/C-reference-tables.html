@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Appendix C — پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع – ساخت دستگاه پیشرفتهٔ MRI: از دبیرستان تا مهندسی</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/D-tools-software.html" rel="next">
+<link href="../appendices/B-glossary.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-11f78d473773e9ffd0a66044aa1b92f8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">Appendices</a></li><li class="breadcrumb-item"><a href="../appendices/C-reference-tables.html"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="two-books-home" style="font-size:.85rem;padding:.2rem 0 .4rem"><a href="../../index.html">هر دو کتاب</a> · <a href="../../companion/index.html">کتاب همراه</a></div><div class="sidebar-title mb-0 py-0">
+      <a href="../">ساخت دستگاه پیشرفتهٔ MRI: از دبیرستان تا مهندسی</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">جلد 1 — مبانی ریاضی و فیزیک</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-calculus-vector-calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">حساب دیفرانسیل و انتگرال و حساب برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-complex-numbers-rotating-frame.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">اعداد مختلط، آنالیز مختلط و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-linear-algebra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">جبر خطی: تبدیل‌ها، تجزیهٔ ویژه و SVD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-fourier-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آنالیز فوریه و تابعی؛ نظریهٔ نمونه‌برداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-differential-equations-numerics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">معادلات دیفرانسیل و روش‌های عددی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-probability-noise-estimation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">احتمال، نوفه و تخمین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-classical-em-maxwell.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">الکترومغناطیس کلاسیک تا معادلات ماکسول</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-em-in-matter-quasistatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">میدان‌های الکترومغناطیسی در ماده، شبه‌ایستایی و جریان‌های گردابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-quantum-spin-density-matrix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">مکانیک کوانتومی اسپین: از شهود تا فرمول‌بندی ماتریس چگالی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-thermo-stat-mech-cryo-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">ترمودینامیک، مکانیک آماری و فیزیک دمای پایین</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">جلد 2 — فیزیک تشدید مغناطیسی، شکل‌گیری سیگنال و توالی‌های پالس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-nuclear-magnetism-resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">مغناطش هسته‌ای، قطبش، تشدید و چارچوب چرخان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-bloch-equations-relaxation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">معادلات بلاخ و واهلش (T1/T2/T2*)؛ بلاخ–توری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-signal-formation-kspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">شکل‌گیری سیگنال، معادلهٔ سیگنال MR و نظریهٔ فضای‑کی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-rf-excitation-pulse-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">برانگیزش رادیوفرکانس: انتخاب برش، طراحی پالس و SAR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-gradients-spatial-encoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">گرادیان‌ها و کدگذاری مکانی؛ مسیرهای فضای‑کی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-core-sequences-contrast.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">توالی‌های پایه (SE, GRE, IR, EPI, bSSFP) و سازوکارهای کنتراست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-quantitative-advanced-mri.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">MRI کمی و پیشرفته: دیفیوژن/DTI، پرفیوژن، fMRI، MRS، اثرانگشت مغناطیسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-acceleration-parallel-cs-sms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">شتاب‌دهی: تصویربرداری موازی (SENSE/GRAPPA)، چندبرشی هم‌زمان، حس‌گری فشرده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-bloch-pulseq-simulation-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی بلاخ و توالی (PyPulseq/KomaMRI)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">جلد 3 — مهندسی آهنربا، برودت‌زایی و میدان</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-magnet-requirements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">الزامات سامانهٔ آهنربا: شدت میدان، یکنواختی، پایداری و میدان پراکنده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-superconductivity-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">مهندسی ابررسانایی: NbTi/Nb3Sn، HTS و انتخاب رسانا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-superconducting-magnet-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">طراحی آهنربای ابررسانا: طرح‌های پوشش‌دار فعال و بهینه‌سازی میدان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-magnet-manufacturing-winding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">ساخت آهنربا: سیم‌پیچی، قالب‌ها، اتصالات و کلید جریان پایا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-quench-physics-protection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">فیزیک و حفاظت کوئنچ: آشکارسازی، مقاومت تخلیه و گرم‌کن‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-cryostat-cryogenics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">مهندسی کرایوستات و برودت‌زایی؛ آهنرباهای بدون هلیوم و کرایوکولر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-permanent-halbach-lowfield.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آهنربای دائمی و هالباخ؛ آهنربای مقاومتی؛ معماری میدان‑پایین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-shimming-field-monitoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">شیم‌بندی: شیم غیرفعال و فعال، پایش میدان و نقشه‌برداری B0</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-em-multiphysics-sim-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">آزمایشگاه شبیه‌سازی الکترومغناطیس/چندفیزیک (FEMM/Elmer)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">جلد 4 — الکترونیک گرادیان و رادیوفرکانس</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-gradient-coil-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">طراحی سیم‌پیچ گرادیان: روش میدان‑هدف/تابع‑جریان و پوشش فعال</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-gradient-coil-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ساخت و خنک‌کاری سیم‌پیچ گرادیان؛ نوفهٔ صوتی و نیروها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-gradient-power-amplifier.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">طراحی تقویت‌کنندهٔ توان گرادیان (IGBT/MOSFET) و حلقه‌های کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-rf-coil-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">نظریهٔ سیم‌پیچ رادیوفرکانس: تشدید، میدان B1، تقابل و SNR</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-rf-transmit-coil-ptx.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">طراحی و ساخت سیم‌پیچ فرستندهٔ RF: بردکیج، TEM و آرایه‌های pTx</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-rf-receive-arrays-lna.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">آرایه‌های گیرندهٔ RF پرچگال، واهم‌بندی و پیش‌تقویت‌کنندهٔ کم‌نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-rf-power-amplifier-tr-switch.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">طراحی تقویت‌کنندهٔ توان RF (کیلووات)، کلید T/R و بلنکینگ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-digital-receiver-chain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">زنجیرهٔ گیرندهٔ دیجیتال: تبدیل پایین، ADC و بودجهٔ نوفه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-rf-safety-sar-em-sim.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ایمنی RF، محاسبهٔ SAR و شبیه‌سازی الکترومغناطیسی سیم‌پیچ (openEMS)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">جلد 5 — کنسول، میان‌افزار و نرم‌افزار سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-console-spectrometer-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">معماری کنسول/طیف‌سنج: TX/RX، زمان‌بندی و هم‌زمانی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-fpga-firmware-realtime.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">میان‌افزار FPGA (Verilog/VHDL): توالی‌سازی بی‌درنگ و زمان‌بندی قطعی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-opensource-consoles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">کنسول‌های متن‌باز: OCRA، MaRCoS و Red Pitaya</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-realtime-control-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">نرم‌افزار کنترل بی‌درنگ: کامپایل توالی، انتزاع سخت‌افزار و RTOS</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-pulseq-end-to-end.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">چارچوب‌های توالی پالس: Pulseq/PyPulseq به‌صورت سرتاسری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-data-acquisition-dicom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">اکتساب داده، شبکه، DICOM و ذخیره‌سازی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">جلد 6 — بازسازی تصویر و تصویربرداری محاسباتی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-fourier-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">بازسازی فوریه (۲بعدی/۳بعدی) و گریدینگ غیرکارتزین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-artifacts-corrections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">آرتیفکت‌ها: حرکت، الایاسینگ، گوست و خارج‑تشدید</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/46-iterative-model-based-cs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">بازسازی تکراری و مدل‑مبنا؛ منظم‌سازی و حس‌گری فشرده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/47-deep-learning-reconstruction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">بازسازی یادگیری ژرف: شبکه‌های بازشده/تغییراتی، مدل‌های انتشار و fastMRI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/48-realtime-hpc-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">محاسبات بی‌درنگ و کارایی‑بالا: GPU/CUDA و بازسازی روی FPGA</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/49-ai-beyond-recon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">هوش مصنوعی فراتر از بازسازی: نوفه‌زدایی، اَبَرتفکیک و قطعه‌بندی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">جلد 7 — ساخت و یکپارچه‌سازی سامانه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/50-materials-science-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">علم مواد و انتخاب آن (رسانا، دی‌الکتریک، سازه‌ای، غیرمغناطیسی، زیست‌سازگار)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/51-precision-machining-3dprint.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">ماشین‌کاری دقیق، رواداری، GD&amp;T و پرینت سه‌بعدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/52-pcb-design-fabrication.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">طراحی و ساخت PCB (KiCad)، مونتاژ، حفاظ و زمین</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/53-mechanical-structural-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">طراحی مکانیکی و سازه‌ای: بور، تخت بیمار و جداسازی ارتعاش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/54-rf-shielded-room-facility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">اتاق حفاظ‌دار RF/قفس فارادی، حفاظ مغناطیسی و مکان‌یابی تأسیسات</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/55-system-integration-first-signal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">یکپارچه‌سازی سامانه: گرفتن «اولین سیگنال» و عیب‌یابی کل زنجیره</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/56-quality-management-iso13485.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">مدیریت کیفیت و ISO 13485: پروندهٔ طراحی، اعتبارسنجی فرایند و کنترل تأمین‌کننده</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">جلد 8 — آزمون، راستی‌آزمایی و راه‌اندازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/57-test-engineering-equipment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">مهندسی آزمون و تجهیزات: اسیلوسکوپ، تحلیل‌گر شبکه، دوربین میدان و فانتوم</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/58-subsystem-test-plans.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">طرح‌های آزمون زیرسامانه با معیار قبول/رد (آهنربا، گرادیان، RF، کنسول)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/59-system-acceptance-testing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">آزمون سطح‑سامانه و پذیرش: SNR/CNR، تفکیک، دقت هندسی و پایداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/60-qa-programs-phantoms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">برنامه‌های تضمین کیفیت: QA دوره‌ای، فانتوم ACR/IEC و کالیبراسیون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/61-verification-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">راستی‌آزمایی و صحه‌گذاری در برابر الزامات؛ ردیابی و مستندسازی آزمون</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">جلد 9 — مهندسی ایمنی: بیمار و دستگاه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/62-safety-by-design-risk.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">ایمنی در طراحی: تحلیل خطر، مدیریت ریسک (ISO 14971)، اینترلاک و حالت ایمن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/63-patient-safety-iec60601.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">ایمنی بیمار: IEC 60601-1/-2-33، اثرات زیستی، حدود SAR/صوتی و ایمپلنت‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/64-device-electrical-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">ایمنی برقی و دستگاه: ولتاژ بالا، زمین، حفاظت خطا، LOTO و EMC</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/65-cryogenic-magnet-safety.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">ایمنی برودتی و آهنربا: کوئنچ، واحد تخلیهٔ اضطراری (ERDU) و پایش اکسیژن</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/66-operator-emergency-procedures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">رویه‌های اپراتور و اضطراری: توقف اضطراری، پاسخ به خطا و آموزش</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">جلد 10 — سرویس، نگه‌داری و پایگاه دانش تعمیرات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/67-lifecycle-serviceability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">چرخهٔ عمر و قابلیت سرویس: طراحی برای نگه‌داری و مستندسازی سرویس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/68-preventive-maintenance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">نگه‌داری پیشگیرانه: زمان‌بندی، مدیریت هلیوم/سرد‌سر و کالیبراسیون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/69-condition-monitoring-diagnostics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">پایش وضعیت و عیب‌یابی: ثبت/تله‌متری، نگه‌داری پیش‌بینانه و تحلیل ریشه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/70-fault-trees-failure-modes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">درخت‌های خطا و حالت‌های خرابی هر زیرسامانه (علائم ← تشخیص)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/71-repair-procedures-knowledge-base.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">رویه‌های تعمیر و پایگاه دانش تعمیرات: مدخل‌های علامت←علت←درمان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/72-spares-logistics-decommission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">قطعات یدکی، تدارکات، گردش‑کار سرویس میدانی و از‑رده‑خارج‌سازی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">جلد 11 — پزشکی، مقررات و تجاری‌سازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/73-anatomy-physiology-clinical.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">آناتومی/فیزیولوژی و زمینهٔ بالینی موردنیاز مهندس MRI</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/74-clinical-protocols-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">پروتکل‌های بالینی، مبانی تفسیر تصویر و نیاز رادیولوژیست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/75-regulatory-pathways.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">مسیرهای مقرراتی: FDA 510(k)، CE/MDR، ایران (IR-FDA) و نظارت پساعرضه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/76-manufacturing-business-opensource.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">ساخت به‌مثابهٔ کسب‌وکار: زنجیرهٔ تأمین، مدل هزینه و فرصت متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/77-frontiers-roadmaps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">مرزهای دانش و نقشه‌راه: میدان‌فوق‌بالا، مدل‌های بنیادی هوش مصنوعی و آینده</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-answer-key.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">پیوست الف: کلید پاسخ‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">پیوست ب: واژه‌نامهٔ فارسی–انگلیسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-reference-tables.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-tools-software.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-reference-designs-bom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">پیوست ث: طرح‌های مرجع و فهرست قطعات (BOM)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-maintenance-repair-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">پیوست ج: زمان‌بندی نگه‌داری و قالب‌های پایگاه دانش تعمیرات</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-safety-qa-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">پیوست چ: سیاهه‌های ایمنی و فرم‌های آزمون/کیفیت</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-constants" id="toc-sec-constants" class="nav-link active" data-scroll-target="#sec-constants"><span class="header-section-number">C.1</span> ثابت‌های فیزیکی بنیادی</a></li>
+  <li><a href="#sec-c-nuclei" id="toc-sec-c-nuclei" class="nav-link" data-scroll-target="#sec-c-nuclei"><span class="header-section-number">C.2</span> نسبت ژیرومغناطیسی نوکلئون‌های مهم</a></li>
+  <li><a href="#sec-larmor-values" id="toc-sec-larmor-values" class="nav-link" data-scroll-target="#sec-larmor-values"><span class="header-section-number">C.3</span> فرکانس لارمور در شدت‌های میدان متداول</a></li>
+  <li><a href="#sec-equations" id="toc-sec-equations" class="nav-link" data-scroll-target="#sec-equations"><span class="header-section-number">C.4</span> معادلات کلیدی کتاب</a>
+  <ul class="collapse">
+  <li><a href="#مغناطش-تشدید-و-چارچوب-چرخان-فصل-۱۱" id="toc-مغناطش-تشدید-و-چارچوب-چرخان-فصل-۱۱" class="nav-link" data-scroll-target="#مغناطش-تشدید-و-چارچوب-چرخان-فصل-۱۱"><span class="header-section-number">C.4.1</span> مغناطش، تشدید و چارچوب چرخان (فصل ۱۱)</a></li>
+  <li><a href="#معادلات-بلاخ-و-واهلش-فصل-۱۲" id="toc-معادلات-بلاخ-و-واهلش-فصل-۱۲" class="nav-link" data-scroll-target="#معادلات-بلاخ-و-واهلش-فصل-۱۲"><span class="header-section-number">C.4.2</span> معادلات بلاخ و واهلش (فصل ۱۲)</a></li>
+  <li><a href="#t_2-و-ناهمگنی-میدان" id="toc-t_2-و-ناهمگنی-میدان" class="nav-link" data-scroll-target="#t_2-و-ناهمگنی-میدان"><span class="header-section-number">C.4.3</span> <span class="math inline">\(T_2^{*}\)</span> و ناهمگنی میدان</a></li>
+  <li><a href="#شکلگیری-سیگنال-و-فضایکی-فصلهای-۱۳-و-۱۵" id="toc-شکلگیری-سیگنال-و-فضایکی-فصلهای-۱۳-و-۱۵" class="nav-link" data-scroll-target="#شکلگیری-سیگنال-و-فضایکی-فصلهای-۱۳-و-۱۵"><span class="header-section-number">C.4.4</span> شکل‌گیری سیگنال و فضای‑کی (فصل‌های ۱۳ و ۱۵)</a></li>
+  <li><a href="#کدگذاری-مکانی-میدان-دید-و-تفکیک-فصل-۱۵" id="toc-کدگذاری-مکانی-میدان-دید-و-تفکیک-فصل-۱۵" class="nav-link" data-scroll-target="#کدگذاری-مکانی-میدان-دید-و-تفکیک-فصل-۱۵"><span class="header-section-number">C.4.5</span> کدگذاری مکانی، میدان دید و تفکیک (فصل ۱۵)</a></li>
+  <li><a href="#برانگیزش-rf-و-انتخاب-برش-فصل-۱۴" id="toc-برانگیزش-rf-و-انتخاب-برش-فصل-۱۴" class="nav-link" data-scroll-target="#برانگیزش-rf-و-انتخاب-برش-فصل-۱۴"><span class="header-section-number">C.4.6</span> برانگیزش <span class="ltr" dir="ltr">RF</span> و انتخاب برش (فصل ۱۴)</a></li>
+  <li><a href="#نوفه-snr-و-گیرنده-فصلهای-۶-۳۴-و-۳۶" id="toc-نوفه-snr-و-گیرنده-فصلهای-۶-۳۴-و-۳۶" class="nav-link" data-scroll-target="#نوفه-snr-و-گیرنده-فصلهای-۶-۳۴-و-۳۶"><span class="header-section-number">C.4.7</span> نوفه، <span class="ltr" dir="ltr">SNR</span> و گیرنده (فصل‌های ۶، ۳۴ و ۳۶)</a></li>
+  <li><a href="#کنتراست-و-زاویه-ارنست-فصل-۱۶" id="toc-کنتراست-و-زاویه-ارنست-فصل-۱۶" class="nav-link" data-scroll-target="#کنتراست-و-زاویه-ارنست-فصل-۱۶"><span class="header-section-number">C.4.8</span> کنتراست و زاویهٔ ارنست (فصل ۱۶)</a></li>
+  <li><a href="#کمی-و-دیفیوژن-فصل-۱۷" id="toc-کمی-و-دیفیوژن-فصل-۱۷" class="nav-link" data-scroll-target="#کمی-و-دیفیوژن-فصل-۱۷"><span class="header-section-number">C.4.9</span> کمّی و دیفیوژن (فصل ۱۷)</a></li>
+  <li><a href="#شتاب-و-تصویربرداری-موازی-فصل-۱۸" id="toc-شتاب-و-تصویربرداری-موازی-فصل-۱۸" class="nav-link" data-scroll-target="#شتاب-و-تصویربرداری-موازی-فصل-۱۸"><span class="header-section-number">C.4.10</span> شتاب و تصویربرداری موازی (فصل ۱۸)</a></li>
+  <li><a href="#ایمنی-rf-و-sar-فصل-۳۷" id="toc-ایمنی-rf-و-sar-فصل-۳۷" class="nav-link" data-scroll-target="#ایمنی-rf-و-sar-فصل-۳۷"><span class="header-section-number">C.4.11</span> ایمنی <span class="ltr" dir="ltr">RF</span> و <span class="ltr" dir="ltr">SAR</span> (فصل ۳۷)</a></li>
+  </ul></li>
+  <li><a href="#sec-tissue-values" id="toc-sec-tissue-values" class="nav-link" data-scroll-target="#sec-tissue-values"><span class="header-section-number">C.5</span> مقادیر نوعی واهلش بافت (<span class="math inline">\(T_1\)</span> و <span class="math inline">\(T_2\)</span>)</a></li>
+  <li><a href="#sec-engineering-limits" id="toc-sec-engineering-limits" class="nav-link" data-scroll-target="#sec-engineering-limits"><span class="header-section-number">C.6</span> محدودیت‌های مهندسی و ایمنی سامانه</a>
+  <ul class="collapse">
+  <li><a href="#گرادیان-شدت-بیشینه-و-نرخ-کلیدزنی" id="toc-گرادیان-شدت-بیشینه-و-نرخ-کلیدزنی" class="nav-link" data-scroll-target="#گرادیان-شدت-بیشینه-و-نرخ-کلیدزنی"><span class="header-section-number">C.6.1</span> گرادیان: شدت بیشینه و نرخ کلیدزنی</a></li>
+  <li><a href="#حدود-sar-طبق-iec-60601-2-33" id="toc-حدود-sar-طبق-iec-60601-2-33" class="nav-link" data-scroll-target="#حدود-sar-طبق-iec-60601-2-33"><span class="header-section-number">C.6.2</span> حدود <span class="ltr" dir="ltr">SAR</span> طبق <span class="ltr" dir="ltr">IEC 60601-2-33</span></a></li>
+  </ul></li>
+  <li><a href="#sec-quick" id="toc-sec-quick" class="nav-link" data-scroll-target="#sec-quick"><span class="header-section-number">C.7</span> فهرست سریع تبدیل‌ها و عددهای کلیدی</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-answer-key.html">Appendices</a></li><li class="breadcrumb-item"><a href="../appendices/C-reference-tables.html"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Appendix C — پیوست پ: معادلات، ثابت‌ها و مقادیر مرجع</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- title_en: Appendix C: Equations, constants, reference values -->
+<p>این پیوست، مرجع فشردهٔ کل کتاب است: ثابت‌های فیزیکی، مهم‌ترین معادلات هر فصل، و مقادیر مهندسیِ نوعی که در طراحی، محاسبهٔ سرانگشتی و عیب‌یابی روزمره به آن‌ها برمی‌گردید. هدف این است که هنگام کار، به‌جای ورق‌زدن فصل‌ها، یک‌جا همهٔ اعداد و روابط کلیدی در دسترس باشد. هر معادله با یک توضیح یک‌خطی و ارجاع به فصلی که در آن استخراج شده آمده است؛ برای استخراج کامل و فرضیات، به همان فصل بازگردید.</p>
+<p>هشدار واحدها: در سراسر این پیوست، <span class="math inline">\(\gamma\)</span> (با یکای <span class="math inline">\(\mathrm{rad\,s^{-1}\,T^{-1}}\)</span>) را از <span class="math inline">\(\bar\gamma=\gamma/2\pi\)</span> (با یکای <span class="math inline">\(\mathrm{Hz\,T^{-1}}\)</span>) جدا نگه دارید؛ اشتباه‌گرفتن آن دو، خطایی به‌اندازهٔ عامل <span class="math inline">\(2\pi\)</span> است (فصل ۱۱).</p>
+<section id="sec-constants" class="level2" data-number="C.1">
+<h2 data-number="C.1" class="anchored" data-anchor-id="sec-constants"><span class="header-section-number">C.1</span> ثابت‌های فیزیکی بنیادی</h2>
+<p><a href="../chapters/10-thermo-stat-mech-cryo-physics.html#tbl-constants" class="quarto-xref">Table&nbsp;<span>10.1</span></a> ثابت‌های فیزیکیِ پرکاربرد در محاسبات <span class="ltr" dir="ltr">MRI</span> را گرد می‌آورد. مقادیر بر پایهٔ <span class="ltr" dir="ltr">CODATA</span> و سامانهٔ یکاهای <span class="ltr" dir="ltr">SI</span> است.</p>
+<div id="tbl-c-constants" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-c-constants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.1: ثابت‌های فیزیکی پرکاربرد در <span class="ltr" dir="ltr">MRI</span>.
+</figcaption>
+<div aria-describedby="tbl-c-constants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th>نماد</th>
+<th>مقدار</th>
+<th>یکا</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>نسبت ژیرومغناطیسی پروتون</td>
+<td><span class="math inline">\(\gamma_{\mathrm p}\)</span></td>
+<td><span class="math inline">\(2.6752\times10^{8}\)</span></td>
+<td><span class="math inline">\(\mathrm{rad\,s^{-1}\,T^{-1}}\)</span></td>
+</tr>
+<tr class="even">
+<td>نسبت ژیرومغناطیسی پروتون (تقسیم بر <span class="math inline">\(2\pi\)</span>)</td>
+<td><span class="math inline">\(\bar\gamma_{\mathrm p}=\gamma_{\mathrm p}/2\pi\)</span></td>
+<td><span class="math inline">\(42.577\)</span></td>
+<td><span class="math inline">\(\mathrm{MHz\,T^{-1}}\)</span></td>
+</tr>
+<tr class="odd">
+<td>ثابت پلانک کاهیده</td>
+<td><span class="math inline">\(\hbar\)</span></td>
+<td><span class="math inline">\(1.0546\times10^{-34}\)</span></td>
+<td><span class="math inline">\(\mathrm{J\,s}\)</span></td>
+</tr>
+<tr class="even">
+<td>ثابت پلانک</td>
+<td><span class="math inline">\(h\)</span></td>
+<td><span class="math inline">\(6.6261\times10^{-34}\)</span></td>
+<td><span class="math inline">\(\mathrm{J\,s}\)</span></td>
+</tr>
+<tr class="odd">
+<td>ثابت بولتزمان</td>
+<td><span class="math inline">\(k_B\)</span></td>
+<td><span class="math inline">\(1.3807\times10^{-23}\)</span></td>
+<td><span class="math inline">\(\mathrm{J\,K^{-1}}\)</span></td>
+</tr>
+<tr class="even">
+<td>تراوایی مغناطیسی خلأ</td>
+<td><span class="math inline">\(\mu_0\)</span></td>
+<td><span class="math inline">\(1.2566\times10^{-6}\)</span></td>
+<td><span class="math inline">\(\mathrm{T\,m\,A^{-1}}\)</span></td>
+</tr>
+<tr class="odd">
+<td>گذردهی الکتریکی خلأ</td>
+<td><span class="math inline">\(\varepsilon_0\)</span></td>
+<td><span class="math inline">\(8.8542\times10^{-12}\)</span></td>
+<td><span class="math inline">\(\mathrm{F\,m^{-1}}\)</span></td>
+</tr>
+<tr class="even">
+<td>سرعت نور در خلأ</td>
+<td><span class="math inline">\(c_0\)</span></td>
+<td><span class="math inline">\(2.9979\times10^{8}\)</span></td>
+<td><span class="math inline">\(\mathrm{m\,s^{-1}}\)</span></td>
+</tr>
+<tr class="odd">
+<td>بار بنیادی</td>
+<td><span class="math inline">\(e\)</span></td>
+<td><span class="math inline">\(1.6022\times10^{-19}\)</span></td>
+<td><span class="math inline">\(\mathrm{C}\)</span></td>
+</tr>
+<tr class="even">
+<td>جرم پروتون</td>
+<td><span class="math inline">\(m_p\)</span></td>
+<td><span class="math inline">\(1.6726\times10^{-27}\)</span></td>
+<td><span class="math inline">\(\mathrm{kg}\)</span></td>
+</tr>
+<tr class="odd">
+<td>جرم الکترون</td>
+<td><span class="math inline">\(m_e\)</span></td>
+<td><span class="math inline">\(9.1094\times10^{-31}\)</span></td>
+<td><span class="math inline">\(\mathrm{kg}\)</span></td>
+</tr>
+<tr class="even">
+<td>مگنتون هسته‌ای</td>
+<td><span class="math inline">\(\mu_N=e\hbar/2m_p\)</span></td>
+<td><span class="math inline">\(5.0508\times10^{-27}\)</span></td>
+<td><span class="math inline">\(\mathrm{J\,T^{-1}}\)</span></td>
+</tr>
+<tr class="odd">
+<td>مگنتون بور</td>
+<td><span class="math inline">\(\mu_B=e\hbar/2m_e\)</span></td>
+<td><span class="math inline">\(9.2740\times10^{-24}\)</span></td>
+<td><span class="math inline">\(\mathrm{J\,T^{-1}}\)</span></td>
+</tr>
+<tr class="even">
+<td>عدد آووگادرو</td>
+<td><span class="math inline">\(N_A\)</span></td>
+<td><span class="math inline">\(6.0221\times10^{23}\)</span></td>
+<td><span class="math inline">\(\mathrm{mol^{-1}}\)</span></td>
+</tr>
+<tr class="odd">
+<td>عامل <span class="math inline">\(g\)</span> هسته‌ای پروتون</td>
+<td><span class="math inline">\(g_p\)</span></td>
+<td><span class="math inline">\(5.5857\)</span></td>
+<td>بی‌بُعد</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>نکتهٔ مرجع: عدد «۴۲٫۵۷ مگاهرتز بر تسلا» را از بَر داشته باشید؛ ضرب آن در شدت میدان، بی‌درنگ فرکانس لارمور (فرکانس کاری زنجیرهٔ <span class="ltr" dir="ltr">RF</span>) را می‌دهد. همچنین برای دمای بدن <span class="math inline">\(T=310\ \mathrm{K}\)</span> و دمای اتاق <span class="math inline">\(T=300\ \mathrm{K}\)</span> به‌کار می‌رود.</p>
+</section>
+<section id="sec-c-nuclei" class="level2" data-number="C.2">
+<h2 data-number="C.2" class="anchored" data-anchor-id="sec-c-nuclei"><span class="header-section-number">C.2</span> نسبت ژیرومغناطیسی نوکلئون‌های مهم</h2>
+<p><a href="#tbl-c-nuclei" class="quarto-xref">Table&nbsp;<span>C.2</span></a> نسبت ژیرومغناطیسیِ تقسیم‌بر <span class="math inline">\(2\pi\)</span> (<span class="math inline">\(\bar\gamma\)</span>)، اسپین و فراوانی طبیعیِ هسته‌های مهم در تصویربرداری و طیف‌سنجی <span class="ltr" dir="ltr">MR</span> را فهرست می‌کند (فصل ۱۱).</p>
+<div id="tbl-c-nuclei" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-c-nuclei-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.2: نسبت ژیرومغناطیسی و مشخصات هسته‌های مهم <span class="ltr" dir="ltr">MR</span>. علامت <span class="math inline">\(\bar\gamma\)</span> برای برخی هسته‌ها (مانند <span class="math inline">\({}^{129}\mathrm{Xe}\)</span>) منفی است؛ در اینجا قدرمطلق آمده است.
+</figcaption>
+<div aria-describedby="tbl-c-nuclei-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>هسته</th>
+<th>اسپین <span class="math inline">\(I\)</span></th>
+<th><span class="math inline">\(\bar\gamma\)</span> (<span class="ltr" dir="ltr">MHz/T</span>)</th>
+<th>فراوانی طبیعی (٪)</th>
+<th>کاربرد نوعی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\({}^{1}\mathrm{H}\)</span></td>
+<td><span class="math inline">\(1/2\)</span></td>
+<td><span class="math inline">\(42.577\)</span></td>
+<td><span class="math inline">\(99.98\)</span></td>
+<td>تصویربرداری بالینی</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\({}^{2}\mathrm{H}\)</span></td>
+<td><span class="math inline">\(1\)</span></td>
+<td><span class="math inline">\(6.536\)</span></td>
+<td><span class="math inline">\(0.0115\)</span></td>
+<td>ردیابی متابولیک</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\({}^{13}\mathrm{C}\)</span></td>
+<td><span class="math inline">\(1/2\)</span></td>
+<td><span class="math inline">\(10.708\)</span></td>
+<td><span class="math inline">\(1.07\)</span></td>
+<td>طیف‌سنجی، بیش‌قطبش</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\({}^{19}\mathrm{F}\)</span></td>
+<td><span class="math inline">\(1/2\)</span></td>
+<td><span class="math inline">\(40.078\)</span></td>
+<td><span class="math inline">\(100\)</span></td>
+<td>عوامل <span class="math inline">\({}^{19}\mathrm{F}\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\({}^{23}\mathrm{Na}\)</span></td>
+<td><span class="math inline">\(3/2\)</span></td>
+<td><span class="math inline">\(11.262\)</span></td>
+<td><span class="math inline">\(100\)</span></td>
+<td>تصویربرداری سدیم</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\({}^{31}\mathrm{P}\)</span></td>
+<td><span class="math inline">\(1/2\)</span></td>
+<td><span class="math inline">\(17.235\)</span></td>
+<td><span class="math inline">\(100\)</span></td>
+<td>طیف‌سنجی متابولیک</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\({}^{129}\mathrm{Xe}\)</span></td>
+<td><span class="math inline">\(1/2\)</span></td>
+<td><span class="math inline">\(11.777\)</span></td>
+<td><span class="math inline">\(26.4\)</span></td>
+<td>تصویربرداری ریه (بیش‌قطبش)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-larmor-values" class="level2" data-number="C.3">
+<h2 data-number="C.3" class="anchored" data-anchor-id="sec-larmor-values"><span class="header-section-number">C.3</span> فرکانس لارمور در شدت‌های میدان متداول</h2>
+<p>از <span class="math inline">\(f_0=\bar\gamma_{\mathrm p}\,B_0\)</span> برای پروتون (<a href="../chapters/11-nuclear-magnetism-resonance.html#sec-larmor" class="quarto-xref"><span>Section 11.3</span></a>، فصل ۱۱):</p>
+<div id="tbl-larmor" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-larmor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.3: فرکانس لارمور پروتون در شدت‌های میدان متداول. این فرکانس مستقیماً فرکانس کاریِ فرستنده، گیرنده و سیم‌پیچ‌ها را تعیین می‌کند (فصل‌های ۳۲ تا ۳۶).
+</figcaption>
+<div aria-describedby="tbl-larmor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th><span class="math inline">\(B_0\)</span></th>
+<th>کلاس سامانه</th>
+<th>فرکانس لارمور <span class="math inline">\(f_0\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(64\ \mathrm{mT}\)</span></td>
+<td>قابل‌حمل (میدان‌فوق‌پایین)</td>
+<td><span class="math inline">\(2.73\ \mathrm{MHz}\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(0.55\ \mathrm{T}\)</span></td>
+<td>میدان‌پایین بالینی نوین</td>
+<td><span class="math inline">\(23.4\ \mathrm{MHz}\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(1.5\ \mathrm{T}\)</span></td>
+<td>بالینی استاندارد</td>
+<td><span class="math inline">\(63.87\ \mathrm{MHz}\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(3\ \mathrm{T}\)</span></td>
+<td>بالینی میدان‌بالا</td>
+<td><span class="math inline">\(127.7\ \mathrm{MHz}\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(7\ \mathrm{T}\)</span></td>
+<td>پژوهشی فراگیر-بالینی</td>
+<td><span class="math inline">\(298.0\ \mathrm{MHz}\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(11.7\ \mathrm{T}\)</span></td>
+<td>پژوهشی فراقوی</td>
+<td><span class="math inline">\(498.2\ \mathrm{MHz}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-equations" class="level2" data-number="C.4">
+<h2 data-number="C.4" class="anchored" data-anchor-id="sec-equations"><span class="header-section-number">C.4</span> معادلات کلیدی کتاب</h2>
+<section id="مغناطش-تشدید-و-چارچوب-چرخان-فصل-۱۱" class="level3" data-number="C.4.1">
+<h3 data-number="C.4.1" class="anchored" data-anchor-id="مغناطش-تشدید-و-چارچوب-چرخان-فصل-۱۱"><span class="header-section-number">C.4.1</span> مغناطش، تشدید و چارچوب چرخان (فصل ۱۱)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\omega_0=\gamma B_0\)</span></td>
+<td>فرکانس لارمور (زاویه‌ای)؛ آهنگ تقدیم حول <span class="math inline">\(B_0\)</span></td>
+<td>۱۱ (<a href="../chapters/77-frontiers-roadmaps.html#eq-larmor" class="quarto-xref">Equation&nbsp;<span>77.1</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(f_0=\bar\gamma B_0\)</span></td>
+<td>فرکانس لارمور بر حسب هرتز</td>
+<td>۱۱</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\dfrac{d\boldsymbol\mu}{dt}=\gamma\,\boldsymbol\mu\times\mathbf B\)</span></td>
+<td>معادلهٔ حرکت گشتاور مغناطیسی تنها</td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#eq-mu-eom" class="quarto-xref">Equation&nbsp;<span>11.9</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\boldsymbol\mu=\gamma\,\mathbf S\)</span></td>
+<td>پیوند گشتاور مغناطیسی و تکانهٔ زاویه‌ای اسپین</td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#eq-moment-def" class="quarto-xref">Equation&nbsp;<span>11.2</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\Delta E=\gamma\hbar B_0=\hbar\omega_0\)</span></td>
+<td>شکافت زیمان میان دو تراز اسپین‌<span class="math inline">\(\tfrac12\)</span></td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#eq-zeeman-gap" class="quarto-xref">Equation&nbsp;<span>11.20</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(M_0=\dfrac{N\gamma^2\hbar^2 B_0}{4k_B T}\)</span></td>
+<td>مغناطش تعادلی برای اسپین‌<span class="math inline">\(\tfrac12\)</span> (قانون کوری)</td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#eq-M0" class="quarto-xref">Equation&nbsp;<span>11.25</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(M_0=\dfrac{N\gamma^2\hbar^2 I(I+1)B_0}{3k_B T}\)</span></td>
+<td>قانون کوری برای اسپین دلخواه <span class="math inline">\(I\)</span></td>
+<td>۱۱ (<a href="../chapters/77-frontiers-roadmaps.html#eq-curie" class="quarto-xref">Equation&nbsp;<span>77.4</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(P\approx\dfrac{\gamma\hbar B_0}{2k_B T}\)</span></td>
+<td>قطبش کسری (اختلاف کسری جمعیت دو تراز)</td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#eq-pol-fraction" class="quarto-xref">Equation&nbsp;<span>11.23</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\Delta f=\delta\,\bar\gamma B_0\)</span></td>
+<td>شکاف فرکانسیِ جابه‌جایی شیمیایی (مثلاً آب–چربی)</td>
+<td>۱۱ (<a href="../chapters/11-nuclear-magnetism-resonance.html#sec-chemshift" class="quarto-xref"><span>Section 11.3.4</span></a>)</td>
+</tr>
+</tbody>
+</table>
+<p>نکتهٔ مهندسی: <span class="math inline">\(M_0\propto B_0\)</span> و در نهایت <span class="ltr" dir="ltr">SNR</span> حتی سریع‌تر از <span class="math inline">\(B_0\)</span> رشد می‌کند؛ این ریشهٔ گرایش به میدان‌های بالاتر است (فصل ۳۲).</p>
+</section>
+<section id="معادلات-بلاخ-و-واهلش-فصل-۱۲" class="level3" data-number="C.4.2">
+<h3 data-number="C.4.2" class="anchored" data-anchor-id="معادلات-بلاخ-و-واهلش-فصل-۱۲"><span class="header-section-number">C.4.2</span> معادلات بلاخ و واهلش (فصل ۱۲)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\dfrac{d\mathbf M}{dt}=\gamma\,\mathbf M\times\mathbf B-\dfrac{M_x\hat x+M_y\hat y}{T_2}-\dfrac{(M_z-M_0)\hat z}{T_1}\)</span></td>
+<td>معادلهٔ بلاخ کامل (تقدیم + واهلش)</td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-bloch-vector" class="quarto-xref">Equation&nbsp;<span>12.2</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(M_z(t)=M_0+\big(M_z(0)-M_0\big)e^{-t/T_1}\)</span></td>
+<td>بازیافت طولی <span class="math inline">\(T_1\)</span> پس از برانگیزش</td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-t1-recovery" class="quarto-xref">Equation&nbsp;<span>12.7</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(M_\perp(t)=M_\perp(0)\,e^{-i\omega_0 t}\,e^{-t/T_2}\)</span></td>
+<td>افت عرضیِ <span class="math inline">\(T_2\)</span> همراه با تقدیم</td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-t2-decay" class="quarto-xref">Equation&nbsp;<span>12.8</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\alpha=\gamma\displaystyle\int_0^{\tau_p}B_1(t)\,dt\)</span></td>
+<td>زاویهٔ پرتاب از انتگرال پوشِ پالس <span class="ltr" dir="ltr">RF</span></td>
+<td>۱۲ (<a href="../chapters/35-rf-power-amplifier-tr-switch.html#eq-flip-angle" class="quarto-xref">Equation&nbsp;<span>35.1</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathbf B_{\mathrm{eff}}=\dfrac{\Delta\omega}{\gamma}\hat z'+B_1\hat x'\)</span></td>
+<td>میدان مؤثر در چارچوب چرخان</td>
+<td>۱۲ (<a href="../chapters/14-rf-excitation-pulse-design.html#eq-beff" class="quarto-xref">Equation&nbsp;<span>14.3</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\omega_{\mathrm{eff}}=\sqrt{\omega_1^2+\Delta\omega^2}\)</span></td>
+<td>آهنگ تقدیم مؤثر خارج از تشدید (رابی)</td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-offres-tilt" class="quarto-xref">Equation&nbsp;<span>12.13</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{TI}_{\text{null}}=T_1\ln 2\approx0.693\,T_1\)</span></td>
+<td>زمان وارونگیِ صفرکنندهٔ سیگنال در <span class="ltr" dir="ltr">IR</span></td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-ir-null" class="quarto-xref">Equation&nbsp;<span>12.18</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(M_z^-=M_0\,\dfrac{1-E_1}{1-\cos\alpha\,E_1},\ E_1=e^{-TR/T_1}\)</span></td>
+<td>مغناطش حالت پایای <span class="ltr" dir="ltr">GRE</span></td>
+<td>۱۲ (<a href="../chapters/12-bloch-equations-relaxation.html#eq-mz-steady" class="quarto-xref">Equation&nbsp;<span>12.20</span></a>)</td>
+</tr>
+</tbody>
+</table>
+<p>نرخ‌های واهلش با زمان‌ها رابطهٔ معکوس دارند: <span class="math inline">\(R_1=1/T_1\)</span> و <span class="math inline">\(R_2=1/T_2\)</span>. همواره <span class="math inline">\(T_2\le T_1\)</span> (و در عمل <span class="math inline">\(T_2\lesssim 2T_1\)</span> نیست؛ کران فیزیکی <span class="math inline">\(R_2\ge\tfrac12 R_1\)</span> است).</p>
+</section>
+<section id="t_2-و-ناهمگنی-میدان" class="level3" data-number="C.4.3">
+<h3 data-number="C.4.3" class="anchored" data-anchor-id="t_2-و-ناهمگنی-میدان"><span class="header-section-number">C.4.3</span> <span class="math inline">\(T_2^{*}\)</span> و ناهمگنی میدان</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\dfrac{1}{T_2^{*}}=\dfrac{1}{T_2}+\dfrac{1}{T_2'}\)</span></td>
+<td>افت آشکارِ سریع‌تر: واهلش ذاتی + ناهمگنی <span class="math inline">\(B_0\)</span></td>
+<td>۱۳</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\dfrac{1}{T_2'}\approx\gamma\,\Delta B_0\)</span></td>
+<td>سهم ناهمگنی میدان درون ووکسل در <span class="math inline">\(T_2^{*}\)</span></td>
+<td>۱۳</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\(T_2^{*}\)</span> همان افتی است که در <span class="ltr" dir="ltr">GRE</span> (بدون پالس بازکانونی) دیده می‌شود؛ در <span class="ltr" dir="ltr">SE</span>، پالس <span class="math inline">\(180^\circ\)</span> بخش ناهمگنیِ ایستا را بازیابی می‌کند و افت به <span class="math inline">\(T_2\)</span> بازمی‌گردد.</p>
+</section>
+<section id="شکلگیری-سیگنال-و-فضایکی-فصلهای-۱۳-و-۱۵" class="level3" data-number="C.4.4">
+<h3 data-number="C.4.4" class="anchored" data-anchor-id="شکلگیری-سیگنال-و-فضایکی-فصلهای-۱۳-و-۱۵"><span class="header-section-number">C.4.4</span> شکل‌گیری سیگنال و فضای‑کی (فصل‌های ۱۳ و ۱۵)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\mathcal E(t)=-\dfrac{d\Phi(t)}{dt}\)</span></td>
+<td>القای فارادی: منشأ <span class="ltr" dir="ltr">emf</span> در سیم‌پیچ گیرنده</td>
+<td>۱۳ (<a href="../chapters/63-patient-safety-iec60601.html#eq-faraday" class="quarto-xref">Equation&nbsp;<span>63.3</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\mathbf k(t)=\dfrac{\gamma}{2\pi}\displaystyle\int_0^t\mathbf G(\tau)\,d\tau\)</span></td>
+<td>تعریف بردار فضای‑کی (انتگرال زمانیِ گرادیان)</td>
+<td>۱۳ (<a href="../chapters/13-signal-formation-kspace.html#eq-kspace-def" class="quarto-xref">Equation&nbsp;<span>13.17</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(s(\mathbf k)=\displaystyle\int\rho(\mathbf r)\,e^{-i2\pi\mathbf k\cdot\mathbf r}\,d^3r\)</span></td>
+<td>معادلهٔ سیگنال <span class="ltr" dir="ltr">MR</span>: سیگنال = تبدیل فوریهٔ چگالی</td>
+<td>۱۳ (<a href="../chapters/13-signal-formation-kspace.html#eq-mr-signal-equation" class="quarto-xref">Equation&nbsp;<span>13.19</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\omega(\mathbf r,t)=\gamma\big(B_0+\mathbf G(t)\cdot\mathbf r\big)\)</span></td>
+<td>فرکانس لارمور موضعی در حضور گرادیان</td>
+<td>۱۵ (<a href="../chapters/15-gradients-spatial-encoding.html#eq-larmor-local" class="quarto-xref">Equation&nbsp;<span>15.3</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(|\mathcal E|\propto B_0^{2}\)</span></td>
+<td>مقیاس‌بندی دامنهٔ سیگنال خام با شدت میدان</td>
+<td>۱۳ (<a href="../chapters/13-signal-formation-kspace.html#eq-emf-b0scaling" class="quarto-xref">Equation&nbsp;<span>13.6</span></a>)</td>
+</tr>
+</tbody>
+</table>
+<p>معادلهٔ سیگنال <span class="ltr" dir="ltr">MR</span> (<span class="math inline">\(s(\mathbf k)=\mathcal F\{\rho\}\)</span>) ستون فقرات کل تصویربرداری است: نمونه‌برداری از فضای‑کی و سپس تبدیل فوریهٔ معکوس، تصویر را می‌سازد.</p>
+</section>
+<section id="کدگذاری-مکانی-میدان-دید-و-تفکیک-فصل-۱۵" class="level3" data-number="C.4.5">
+<h3 data-number="C.4.5" class="anchored" data-anchor-id="کدگذاری-مکانی-میدان-دید-و-تفکیک-فصل-۱۵"><span class="header-section-number">C.4.5</span> کدگذاری مکانی، میدان دید و تفکیک (فصل ۱۵)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\Delta k_x=\dfrac{\gamma}{2\pi}\,G_x\,\Delta t\)</span></td>
+<td>فاصلهٔ نمونه‌های فضای‑کی در راستای خواندن</td>
+<td>۱۵ (<a href="../chapters/15-gradients-spatial-encoding.html#eq-dk" class="quarto-xref">Equation&nbsp;<span>15.10</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\mathrm{FOV}_x=\dfrac{1}{\Delta k_x}\)</span></td>
+<td>میدان دید = عکس گام نمونه‌برداری فضای‑کی</td>
+<td>۱۵ (<a href="../chapters/44-fourier-reconstruction.html#eq-fov" class="quarto-xref">Equation&nbsp;<span>44.5</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\Delta x=\dfrac{1}{2k_{x,\max}}=\dfrac{\mathrm{FOV}_x}{N_x}\)</span></td>
+<td>تفکیک فضایی = عکس گسترهٔ فضای‑کی</td>
+<td>۱۵ (<a href="../chapters/44-fourier-reconstruction.html#eq-resolution" class="quarto-xref">Equation&nbsp;<span>44.6</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\Delta f_{\text{px}}=\dfrac{\gamma}{2\pi}\,G_x\,\Delta x\)</span></td>
+<td>پهنای‌باند هر پیکسل (بر حسب هرتز)</td>
+<td>۱۵ (<a href="../chapters/15-gradients-spatial-encoding.html#eq-bw-px" class="quarto-xref">Equation&nbsp;<span>15.13</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(T_{\text{scan}}\approx N_y\cdot\mathrm{TR}\cdot\mathrm{NEX}\)</span></td>
+<td>زمان اسکن دوبُعدی کارتزین</td>
+<td>۱۵ (<a href="../chapters/74-clinical-protocols-interpretation.html#eq-scan-time" class="quarto-xref">Equation&nbsp;<span>74.16</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(1\ \mathrm{mT/m}\equiv42.58\ \mathrm{Hz/mm}\)</span></td>
+<td>تبدیل سرانگشتیِ شدت گرادیان به پهنای‌باند فضایی پروتون</td>
+<td>۱۵/۲۹</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="برانگیزش-rf-و-انتخاب-برش-فصل-۱۴" class="level3" data-number="C.4.6">
+<h3 data-number="C.4.6" class="anchored" data-anchor-id="برانگیزش-rf-و-انتخاب-برش-فصل-۱۴"><span class="header-section-number">C.4.6</span> برانگیزش <span class="ltr" dir="ltr">RF</span> و انتخاب برش (فصل ۱۴)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\Delta z=\dfrac{\Delta f_{\mathrm{RF}}}{\bar\gamma\,G_z}\)</span></td>
+<td>ضخامت برش از پهنای‌باند پالس و گرادیان برش</td>
+<td>۱۴</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(M_\perp(\mathbf r)\approx i\gamma M_0\!\displaystyle\int B_1(t)e^{i\gamma G\cdot r\,t}dt\)</span></td>
+<td>تقریب زاویهٔ کوچک: پروفایل برش = تبدیل فوریهٔ پوشِ پالس</td>
+<td>۱۴</td>
+</tr>
+</tbody>
+</table>
+<p>در رژیم زاویهٔ کوچک، شکل برش تقریباً تبدیل فوریهٔ پوشِ پالس <span class="ltr" dir="ltr">RF</span> است؛ از همین‌رو پالس <span class="math inline">\(\mathrm{sinc}\)</span> پروفایل تقریباً مستطیلی می‌دهد.</p>
+</section>
+<section id="نوفه-snr-و-گیرنده-فصلهای-۶-۳۴-و-۳۶" class="level3" data-number="C.4.7">
+<h3 data-number="C.4.7" class="anchored" data-anchor-id="نوفه-snr-و-گیرنده-فصلهای-۶-۳۴-و-۳۶"><span class="header-section-number">C.4.7</span> نوفه، <span class="ltr" dir="ltr">SNR</span> و گیرنده (فصل‌های ۶، ۳۴ و ۳۶)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\langle v_n^2\rangle=4k_B T R\,\Delta f\)</span></td>
+<td>ولتاژ نوفهٔ حرارتی جانسون–نایکوئیست</td>
+<td>۶ (<a href="../chapters/10-thermo-stat-mech-cryo-physics.html#eq-johnson-voltage" class="quarto-xref">Equation&nbsp;<span>10.28</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(P_{\text{noise}}=k_B T\,\Delta f\)</span></td>
+<td>توان نوفهٔ تحویل‌دادنی مقاومت به بار تطبیق‌شده</td>
+<td>۶ (<a href="../chapters/06-probability-noise-estimation.html#eq-johnson-power" class="quarto-xref">Equation&nbsp;<span>6.20</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{SNR}\propto V_{\text{vox}}\sqrt{T_{\text{acq}}}\)</span></td>
+<td>مقیاس‌بندی <span class="ltr" dir="ltr">SNR</span> با حجم ووکسل و زمان اکتساب</td>
+<td>۱۵/۶ (<a href="../chapters/15-gradients-spatial-encoding.html#eq-snr-general" class="quarto-xref">Equation&nbsp;<span>15.14</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\mathrm{SNR}\propto\sqrt{N_{\mathrm{avg}}}\)</span></td>
+<td>بهبود <span class="ltr" dir="ltr">SNR</span> با میانگین‌گیری</td>
+<td>۶</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(F_{\text{total}}=F_1+\dfrac{F_2-1}{G_1}+\dfrac{F_3-1}{G_1G_2}+\cdots\)</span></td>
+<td>فرمول نوفهٔ فرییس برای زنجیرهٔ آبشاری</td>
+<td>۳۴ (<a href="../chapters/70-fault-trees-failure-modes.html#eq-friis" class="quarto-xref">Equation&nbsp;<span>70.16</span></a>)</td>
+</tr>
+</tbody>
+</table>
+<p>درس فرییس: نوفهٔ کل را عمدتاً طبقهٔ اول (<span class="ltr" dir="ltr">LNA</span>) تعیین می‌کند، به‌شرط بهرهٔ کافیِ آن؛ از همین‌رو <span class="ltr" dir="ltr">LNA</span> با بهرهٔ <span class="math inline">\(&gt;25\ \mathrm{dB}\)</span> بلافاصله پس از سیم‌پیچ قرار می‌گیرد.</p>
+</section>
+<section id="کنتراست-و-زاویه-ارنست-فصل-۱۶" class="level3" data-number="C.4.8">
+<h3 data-number="C.4.8" class="anchored" data-anchor-id="کنتراست-و-زاویه-ارنست-فصل-۱۶"><span class="header-section-number">C.4.8</span> کنتراست و زاویهٔ ارنست (فصل ۱۶)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(S\propto\rho\big(1-e^{-TR/T_1}\big)e^{-TE/T_2}\)</span></td>
+<td>سیگنال اکوی اسپینی (<span class="ltr" dir="ltr">SE</span>) و سه «شستی» کنتراست</td>
+<td>۱۶/۷۴ (<a href="../chapters/74-clinical-protocols-interpretation.html#eq-se-signal" class="quarto-xref">Equation&nbsp;<span>74.1</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(S_{\mathrm{SPGR}}=\rho\sin\alpha\,\dfrac{1-E_1}{1-E_1\cos\alpha}\,e^{-TE/T_2^{*}}\)</span></td>
+<td>سیگنال <span class="ltr" dir="ltr">GRE</span> خراب‌شده (<span class="ltr" dir="ltr">SPGR</span>)</td>
+<td>۱۶ (<a href="../chapters/74-clinical-protocols-interpretation.html#eq-spgr" class="quarto-xref">Equation&nbsp;<span>74.5</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\cos\alpha_E=e^{-TR/T_1}\)</span></td>
+<td>زاویهٔ ارنست: بیشینهٔ سیگنال <span class="ltr" dir="ltr">SPGR</span></td>
+<td>۱۶ (<a href="../chapters/74-clinical-protocols-interpretation.html#eq-ernst" class="quarto-xref">Equation&nbsp;<span>74.6</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\alpha_E\approx\sqrt{2\,TR/T_1}\)</span></td>
+<td>تقریب زاویهٔ کوچکِ ارنست (رادیان)، برای <span class="math inline">\(TR\ll T_1\)</span></td>
+<td>۱۶</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="کمی-و-دیفیوژن-فصل-۱۷" class="level3" data-number="C.4.9">
+<h3 data-number="C.4.9" class="anchored" data-anchor-id="کمی-و-دیفیوژن-فصل-۱۷"><span class="header-section-number">C.4.9</span> کمّی و دیفیوژن (فصل ۱۷)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\dfrac{S}{S_0}=e^{-bD}\)</span></td>
+<td>افت سیگنال دیفیوژن (استجسکال–تانر)</td>
+<td>۱۷ (<a href="../chapters/17-quantitative-advanced-mri.html#eq-stejskal-tanner" class="quarto-xref">Equation&nbsp;<span>17.3</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(b=\gamma^2 G^2\delta^2\big(\Delta-\tfrac{\delta}{3}\big)\)</span></td>
+<td>مقدار <span class="math inline">\(b\)</span> برای گرادیان دیفیوژن مستطیلی</td>
+<td>۱۷ (<a href="../chapters/77-frontiers-roadmaps.html#eq-bvalue" class="quarto-xref">Equation&nbsp;<span>77.10</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{ADC}=\dfrac{1}{b_1-b_0}\ln\dfrac{S(b_0)}{S(b_1)}\)</span></td>
+<td>ضریب دیفیوژن آشکار از دو مقدار <span class="math inline">\(b\)</span></td>
+<td>۱۷ (<a href="../chapters/17-quantitative-advanced-mri.html#eq-adc-twopoint" class="quarto-xref">Equation&nbsp;<span>17.7</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(S(b,\hat{\mathbf g})=S_0\,e^{-b\,\hat{\mathbf g}^{\mathsf T}\mathbf D\,\hat{\mathbf g}}\)</span></td>
+<td>سیگنال تانسور دیفیوژن (<span class="ltr" dir="ltr">DTI</span>)</td>
+<td>۱۷ (<a href="../chapters/17-quantitative-advanced-mri.html#eq-dti-signal" class="quarto-xref">Equation&nbsp;<span>17.9</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{MD}=\dfrac{\mathrm{tr}(\mathbf D)}{3}\)</span></td>
+<td>دیفیوژن میانگین از تانسور</td>
+<td>۱۷ (<a href="../chapters/17-quantitative-advanced-mri.html#eq-md" class="quarto-xref">Equation&nbsp;<span>17.11</span></a>)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="شتاب-و-تصویربرداری-موازی-فصل-۱۸" class="level3" data-number="C.4.10">
+<h3 data-number="C.4.10" class="anchored" data-anchor-id="شتاب-و-تصویربرداری-موازی-فصل-۱۸"><span class="header-section-number">C.4.10</span> شتاب و تصویربرداری موازی (فصل ۱۸)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{FOV}_y^{\text{eff}}=\dfrac{\mathrm{FOV}_y}{R}\)</span></td>
+<td>میدان دید کاهیده در زیرنمونه‌برداری با عامل <span class="math inline">\(R\)</span></td>
+<td>۱۸ (<a href="../chapters/18-acceleration-parallel-cs-sms.html#eq-reduced-fov" class="quarto-xref">Equation&nbsp;<span>18.4</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(R\le N_c\)</span></td>
+<td>کرانِ شدنی‌بودنِ شتاب (تعداد کانال‌های گیرنده)</td>
+<td>۱۸ (<a href="../chapters/18-acceleration-parallel-cs-sms.html#eq-feasibility" class="quarto-xref">Equation&nbsp;<span>18.6</span></a>)</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{SNR}_{\text{accel}}=\dfrac{\mathrm{SNR}_{\text{full}}}{g\,\sqrt R}\)</span></td>
+<td>بهای <span class="ltr" dir="ltr">SNR</span> شتاب: ضریب هندسی <span class="math inline">\(g\)</span> و عامل <span class="math inline">\(\sqrt R\)</span></td>
+<td>۱۸ (<a href="../chapters/18-acceleration-parallel-cs-sms.html#eq-gfactor-snr" class="quarto-xref">Equation&nbsp;<span>18.11</span></a>)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ایمنی-rf-و-sar-فصل-۳۷" class="level3" data-number="C.4.11">
+<h3 data-number="C.4.11" class="anchored" data-anchor-id="ایمنی-rf-و-sar-فصل-۳۷"><span class="header-section-number">C.4.11</span> ایمنی <span class="ltr" dir="ltr">RF</span> و <span class="ltr" dir="ltr">SAR</span> (فصل ۳۷)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>معادله</th>
+<th>توضیح یک‌خطی</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\mathrm{SAR}(\mathbf r)=\dfrac{\sigma(\mathbf r)\,|\mathbf E(\mathbf r)|^2}{2\rho_m(\mathbf r)}\)</span></td>
+<td>نرخ جذب ویژهٔ نقطه‌ای (یکا <span class="math inline">\(\mathrm{W/kg}\)</span>)</td>
+<td>۳۷ (<a href="../chapters/37-rf-safety-sar-em-sim.html#eq-sar-point" class="quarto-xref">Equation&nbsp;<span>37.8</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\mathrm{SAR}\propto B_0^2\,\alpha^2/\mathrm{TR}\)</span></td>
+<td>مقیاس‌بندی <span class="ltr" dir="ltr">SAR</span> با میدان، زاویهٔ پرتاب و چرخهٔ کاری</td>
+<td>۳۷/۶۳</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\dfrac{dT}{dt}=\dfrac{\mathrm{SAR}}{c}\)</span></td>
+<td>نرخ گرمایش آدیاباتیک بافت (بدترین حالت)</td>
+<td>۳۷</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\rho_m c\,\dfrac{\partial T}{\partial t}=\nabla\!\cdot\!(k\nabla T)+\rho_m\mathrm{SAR}+Q_m-\rho_b c_b w_b(T-T_a)\)</span></td>
+<td>معادلهٔ زیست‌گرمایی پِنِس</td>
+<td>۳۷ (<a href="../chapters/63-patient-safety-iec60601.html#eq-pennes" class="quarto-xref">Equation&nbsp;<span>63.17</span></a>)</td>
+</tr>
+</tbody>
+</table>
+<p>مقیاس‌بندیِ کلیدی: گذار از <span class="ltr" dir="ltr">1.5 T</span> به <span class="ltr" dir="ltr">3 T</span> (با همان پروتکل) <span class="ltr" dir="ltr">SAR</span> را حدود چهار برابر می‌کند (<span class="math inline">\(\propto B_0^2\)</span>) — به‌همین‌خاطر همان توالیِ مجاز در <span class="ltr" dir="ltr">1.5 T</span> ممکن است در <span class="ltr" dir="ltr">3 T</span> از حد عبور کند (فصل ۶۳).</p>
+</section>
+</section>
+<section id="sec-tissue-values" class="level2" data-number="C.5">
+<h2 data-number="C.5" class="anchored" data-anchor-id="sec-tissue-values"><span class="header-section-number">C.5</span> مقادیر نوعی واهلش بافت (<span class="math inline">\(T_1\)</span> و <span class="math inline">\(T_2\)</span>)</h2>
+<p><a href="#tbl-relax" class="quarto-xref">Table&nbsp;<span>C.4</span></a> مقادیر نوعیِ منتشرشدهٔ <span class="math inline">\(T_1\)</span> و <span class="math inline">\(T_2\)</span> بافت‌های پرکاربرد را در سه شدت میدان می‌دهد. این اعداد <strong>نمایندهٔ تقریبی</strong>اند و بسته به مرجع، دما، سن و روش اندازه‌گیری پراکندگی دارند؛ برای کار کمّی به مقادیر کالیبره‌شدهٔ خود سامانه تکیه کنید (فصل ۱۷). نکتهٔ مهم: <span class="math inline">\(T_1\)</span> با میدان به‌روشنی <strong>افزایش</strong> می‌یابد، حال‌آنکه <span class="math inline">\(T_2\)</span> تقریباً ثابت می‌ماند یا اندکی کاهش می‌یابد.</p>
+<div id="tbl-relax" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-relax-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.4: مقادیر نوعی <span class="math inline">\(T_1\)</span> و <span class="math inline">\(T_2\)</span> (بر حسب میلی‌ثانیه) در دمای بدن. ارقام تقریبی و برای محاسبهٔ سرانگشتیِ کنتراست و انتخاب <span class="ltr" dir="ltr">TR</span>/<span class="ltr" dir="ltr">TE</span>/<span class="ltr" dir="ltr">TI</span> (فصل‌های ۱۶ و ۷۴) مناسب‌اند.
+</figcaption>
+<div aria-describedby="tbl-relax-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>بافت</th>
+<th><span class="math inline">\(T_1\)</span> @ <span class="ltr" dir="ltr">1.5 T</span></th>
+<th><span class="math inline">\(T_1\)</span> @ <span class="ltr" dir="ltr">3 T</span></th>
+<th><span class="math inline">\(T_1\)</span> @ <span class="ltr" dir="ltr">7 T</span></th>
+<th><span class="math inline">\(T_2\)</span> @ <span class="ltr" dir="ltr">1.5 T</span></th>
+<th><span class="math inline">\(T_2\)</span> @ <span class="ltr" dir="ltr">3 T</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>مادهٔ سفید (<span class="ltr" dir="ltr">WM</span>)</td>
+<td><span class="math inline">\(560\)</span></td>
+<td><span class="math inline">\(830\)</span></td>
+<td><span class="math inline">\(1100\)</span></td>
+<td><span class="math inline">\(80\)</span></td>
+<td><span class="math inline">\(70\)</span></td>
+</tr>
+<tr class="even">
+<td>مادهٔ خاکستری (<span class="ltr" dir="ltr">GM</span>)</td>
+<td><span class="math inline">\(1090\)</span></td>
+<td><span class="math inline">\(1330\)</span></td>
+<td><span class="math inline">\(1900\)</span></td>
+<td><span class="math inline">\(100\)</span></td>
+<td><span class="math inline">\(90\)</span></td>
+</tr>
+<tr class="odd">
+<td>مایع مغزی-نخاعی (<span class="ltr" dir="ltr">CSF</span>)</td>
+<td><span class="math inline">\(\sim4000\)</span></td>
+<td><span class="math inline">\(\sim4000\)</span></td>
+<td><span class="math inline">\(\sim4400\)</span></td>
+<td><span class="math inline">\(\sim2000\)</span></td>
+<td><span class="math inline">\(\sim2000\)</span></td>
+</tr>
+<tr class="even">
+<td>چربی</td>
+<td><span class="math inline">\(260\)</span></td>
+<td><span class="math inline">\(370\)</span></td>
+<td><span class="math inline">\(\sim600\)</span></td>
+<td><span class="math inline">\(80\)</span></td>
+<td><span class="math inline">\(70\)</span></td>
+</tr>
+<tr class="odd">
+<td>عضلهٔ اسکلتی</td>
+<td><span class="math inline">\(1010\)</span></td>
+<td><span class="math inline">\(1420\)</span></td>
+<td><span class="math inline">\(\sim1900\)</span></td>
+<td><span class="math inline">\(45\)</span></td>
+<td><span class="math inline">\(32\)</span></td>
+</tr>
+<tr class="even">
+<td>کبد</td>
+<td><span class="math inline">\(580\)</span></td>
+<td><span class="math inline">\(810\)</span></td>
+<td>—</td>
+<td><span class="math inline">\(45\)</span></td>
+<td><span class="math inline">\(42\)</span></td>
+</tr>
+<tr class="odd">
+<td>خون شریانی</td>
+<td><span class="math inline">\(1440\)</span></td>
+<td><span class="math inline">\(1660\)</span></td>
+<td><span class="math inline">\(\sim2100\)</span></td>
+<td><span class="math inline">\(290\)</span></td>
+<td><span class="math inline">\(275\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>دو عدد پرکاربردِ بالینی که باید به‌خاطر بسپارید: شکاف آب–چربی <span class="math inline">\(\approx3.5\ \mathrm{ppm}\)</span> که در <span class="ltr" dir="ltr">1.5 T</span> برابر <span class="math inline">\(\approx224\ \mathrm{Hz}\)</span> و در <span class="ltr" dir="ltr">3 T</span> برابر <span class="math inline">\(\approx448\ \mathrm{Hz}\)</span> است (فصل ۱۱)؛ و <span class="math inline">\(\mathrm{TI}_{\text{null}}\)</span> برای سرکوب چربی در <span class="ltr" dir="ltr">STIR</span> که از <span class="math inline">\(T_1\ln2\)</span> به‌دست می‌آید (فصل‌های ۱۲ و ۱۶).</p>
+</section>
+<section id="sec-engineering-limits" class="level2" data-number="C.6">
+<h2 data-number="C.6" class="anchored" data-anchor-id="sec-engineering-limits"><span class="header-section-number">C.6</span> محدودیت‌های مهندسی و ایمنی سامانه</h2>
+<section id="گرادیان-شدت-بیشینه-و-نرخ-کلیدزنی" class="level3" data-number="C.6.1">
+<h3 data-number="C.6.1" class="anchored" data-anchor-id="گرادیان-شدت-بیشینه-و-نرخ-کلیدزنی"><span class="header-section-number">C.6.1</span> گرادیان: شدت بیشینه و نرخ کلیدزنی</h3>
+<div id="tbl-gradient" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-gradient-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.5: شدت و نرخ کلیدزنی گرادیان در سامانه‌های متداول (فصل ۲۹).
+</figcaption>
+<div aria-describedby="tbl-gradient-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>سامانه</th>
+<th><span class="math inline">\(G_{\max}\ [\mathrm{mT/m}]\)</span></th>
+<th>نرخ کلیدزنی (اسلو) <span class="math inline">\([\mathrm{T/m/s}]\)</span></th>
+<th>کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>گرادیان بدن بالینی</td>
+<td><span class="math inline">\(30\text{–}80\)</span></td>
+<td><span class="math inline">\(150\text{–}200\)</span></td>
+<td>عمومی</td>
+</tr>
+<tr class="even">
+<td><span class="ltr" dir="ltr">Connectome 1.0</span> (درجِ سر)</td>
+<td><span class="math inline">\(300\)</span></td>
+<td><span class="math inline">\(\sim200\)</span></td>
+<td>میکروساختار/دیفیوژن</td>
+</tr>
+<tr class="odd">
+<td><span class="ltr" dir="ltr">Connectome 2.0</span> (درجِ سر)</td>
+<td><span class="math inline">\(500\)</span></td>
+<td><span class="math inline">\(\sim600\)</span></td>
+<td>اتصال‌نگاری</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>نرخ کلیدزنیِ بالینی عملاً با آستانهٔ <strong>تحریک عصب محیطی</strong> (<span class="ltr" dir="ltr">Peripheral Nerve Stimulation, PNS</span>) محدود می‌شود، نه فقط با توان آمپلی‌فایر؛ از همین‌رو ارقام نرخ کلیدزنیِ بالینی در حدود <span class="math inline">\(200\ \mathrm{T/m/s}\)</span> سقف می‌خورند (فصل‌های ۲۹ و ۶۳). تبدیل سرانگشتی: <span class="math inline">\(1\ \mathrm{mT/m}\equiv42.58\ \mathrm{Hz/mm}\)</span> برای پروتون.</p>
+</section>
+<section id="حدود-sar-طبق-iec-60601-2-33" class="level3" data-number="C.6.2">
+<h3 data-number="C.6.2" class="anchored" data-anchor-id="حدود-sar-طبق-iec-60601-2-33"><span class="header-section-number">C.6.2</span> حدود <span class="ltr" dir="ltr">SAR</span> طبق <span class="ltr" dir="ltr">IEC 60601-2-33</span></h3>
+<div id="tbl-c-sar-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-c-sar-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;C.6: حدود <span class="ltr" dir="ltr">SAR</span> (میانگین لغزانِ ۶ دقیقه‌ای، دمای محیط <span class="math inline">\(\le25\,^\circ\mathrm{C}\)</span>) طبق <span class="ltr" dir="ltr">IEC 60601-2-33</span> (فصل‌های ۳۷ و ۶۳).
+</figcaption>
+<div aria-describedby="tbl-c-sar-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ناحیه و حالت</th>
+<th>عادی</th>
+<th>کنترل‌شدهٔ سطح اول</th>
+<th>کنترل‌شدهٔ سطح دوم</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>کل‌بدن (<span class="ltr" dir="ltr">whole-body</span>)</td>
+<td><span class="ltr" dir="ltr">2 W/kg</span></td>
+<td><span class="ltr" dir="ltr">4 W/kg</span></td>
+<td><span class="ltr" dir="ltr">&gt; 4 W/kg</span></td>
+</tr>
+<tr class="even">
+<td>سر (میانگین)</td>
+<td><span class="ltr" dir="ltr">3.2 W/kg</span></td>
+<td><span class="ltr" dir="ltr">3.2 W/kg</span></td>
+<td><span class="ltr" dir="ltr">&gt; 3.2 W/kg</span></td>
+</tr>
+<tr class="odd">
+<td>موضعی — تنه (<span class="ltr" dir="ltr">local, trunk</span>)</td>
+<td><span class="ltr" dir="ltr">10 W/kg</span></td>
+<td><span class="ltr" dir="ltr">10 W/kg</span></td>
+<td><span class="ltr" dir="ltr">&gt; 10 W/kg</span></td>
+</tr>
+<tr class="even">
+<td>موضعی — سر</td>
+<td><span class="ltr" dir="ltr">10 W/kg</span></td>
+<td><span class="ltr" dir="ltr">10 W/kg</span></td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>موضعی — اندام‌ها (<span class="ltr" dir="ltr">extremities</span>)</td>
+<td><span class="ltr" dir="ltr">20 W/kg</span></td>
+<td><span class="ltr" dir="ltr">20 W/kg</span></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><span class="ltr" dir="ltr">SAR</span> موضعی روی هر مکعب <span class="ltr" dir="ltr">10 g</span> بافت میانگین‌گیری می‌شود و معمولاً با شبیه‌سازی الکترومغناطیسی روی مدل‌های بدن تخمین زده می‌شود، چون قابل اندازه‌گیری مستقیم نیست (فصل ۳۷). میانگین‌گیری قله روی پنجرهٔ <span class="ltr" dir="ltr">10</span> ثانیه و میانگین کل‌بدن/سر روی پنجرهٔ <span class="ltr" dir="ltr">6</span> دقیقه گرفته می‌شود.</p>
+</section>
+</section>
+<section id="sec-quick" class="level2" data-number="C.7">
+<h2 data-number="C.7" class="anchored" data-anchor-id="sec-quick"><span class="header-section-number">C.7</span> فهرست سریع تبدیل‌ها و عددهای کلیدی</h2>
+<ul>
+<li>فرکانس لارمور پروتون: <span class="math inline">\(\bar\gamma_{\mathrm p}=42.577\ \mathrm{MHz/T}\)</span> (پرکاربردترین عدد کتاب).</li>
+<li>پهنای‌باند فضاییِ گرادیان: <span class="math inline">\(1\ \mathrm{mT/m}\equiv42.58\ \mathrm{Hz/mm}\)</span> برای پروتون.</li>
+<li>قطبش هسته‌ای در <span class="ltr" dir="ltr">3 T</span> و دمای بدن: <span class="math inline">\(P\approx1\times10^{-5}\)</span> (ده در میلیون).</li>
+<li>نسبت <span class="math inline">\(\hbar\omega_0/k_B T\)</span> در <span class="ltr" dir="ltr">3 T</span>، دمای بدن: <span class="math inline">\(\approx2\times10^{-5}\)</span>.</li>
+<li>شکاف آب–چربی: <span class="math inline">\(\approx224\ \mathrm{Hz}\)</span> در <span class="ltr" dir="ltr">1.5 T</span>؛ <span class="math inline">\(\approx448\ \mathrm{Hz}\)</span> در <span class="ltr" dir="ltr">3 T</span>.</li>
+<li>مقیاس‌بندی <span class="ltr" dir="ltr">SAR</span>: تقریباً <span class="math inline">\(\propto B_0^2\)</span> (عامل <span class="math inline">\(\approx4\)</span> از <span class="ltr" dir="ltr">1.5 T</span> به <span class="ltr" dir="ltr">3 T</span>).</li>
+<li>مقیاس‌بندی سیگنال خام (دامنهٔ <span class="ltr" dir="ltr">emf</span>): <span class="math inline">\(\propto B_0^2\)</span> (فصل ۱۳).</li>
+<li>بهبود <span class="ltr" dir="ltr">SNR</span> با میانگین‌گیری: <span class="math inline">\(\propto\sqrt{N_{\mathrm{avg}}}\)</span>.</li>
+<li>بهای <span class="ltr" dir="ltr">SNR</span> شتاب موازی: عامل <span class="math inline">\(g\sqrt R\)</span> (همواره <span class="math inline">\(g\ge1\)</span>).</li>
+<li>چگالی پروتون آب: <span class="math inline">\(N\approx6.7\times10^{28}\ \mathrm{m^{-3}}\)</span> (فصل ۱۱).</li>
+</ul>
+<p>برای استخراج کامل هر رابطه، فرضیات و گسترهٔ اعتبار، به فصلِ ارجاع‌شده در ستون آخرِ جدول‌های بالا بازگردید.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../appendices/B-glossary.html" class="pagination-link" aria-label="پیوست ب: واژه‌نامهٔ فارسی–انگلیسی">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">پیوست ب: واژه‌نامهٔ فارسی–انگلیسی</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../appendices/D-tools-software.html" class="pagination-link" aria-label="پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز">
+        <span class="nav-page-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">پیوست ت: ابزارها، نرم‌افزار و پروژه‌های متن‌باز</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

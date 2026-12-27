@@ -26,7 +26,7 @@ powershell -ExecutionPolicy Bypass -File tools\setup_windows.ps1 `
 python tools\check_env.py         # every row should be OK
 python tools\build_all.py         # builds everything into _book\ (70 min in the clean-room test)
 
-# 4. Commit your source changes (the outputs are git-ignored)
+# 4. Commit your source changes and the finished website _site/ (other outputs are git-ignored)
 git status
 git add -A
 git commit -m "Describe the change"
@@ -45,7 +45,7 @@ Everything lands in `_book/`, which git ignores.
 
 | File in `_book/` | What it is | Where it goes |
 |---|---|---|
-| `index.html` + `chapters/`, `site_libs/`, … | the website | GitHub Pages (deployed by CI on every push to `main`) |
+| `index.html` + `chapters/`, `site_libs/`, … | the website | GitHub Pages (the committed `_site/`, published by CI on every push to `main`) |
 | `ساخت-دستگاه-پیشرفتهٔ-MRI--از-دبیرستان-تا-مهندسی.pdf` | print / PDF edition (about 2,900 pages) | readers, print |
 | `ساخت-دستگاه-پیشرفتهٔ-MRI--از-دبیرستان-تا-مهندسی.epub` | the EPUB 3: MathML equations, vector figures | **Apple Books**, Google Play Books, Kobo, … |
 | `MRI-kindle.epub` | Kindle edition (equations as text/PNG, figures as PNG, wrapping code) | **Amazon KDP only** |
@@ -88,7 +88,9 @@ by `cover/volume.tex`. Every volume has its own fixed identifier (`tools/build_v
 
 `python tools/build_site.py` puts the web editions and files of both books behind the landing page
 `site/index.html` in `_site/`. GitHub Pages carries both websites and all files; GitLab Pages carries both websites and
-links to the files on GitHub Pages. Each book has its own cover and a fixed `identifier` in `_quarto.yml`: never change it,
+links to the files on GitHub Pages. `_site/` is committed (about 570 MB): GitHub renders nothing, it only publishes that
+folder, so a change of the text reaches the readers only after `build_release.py` and a commit of `_site/`. Every
+rebuilt PDF and EPUB stays in the git history, so commit `_site/` for a release, not for every small change. Each book has its own cover and a fixed `identifier` in `_quarto.yml`: never change it,
 the stores recognise a book by it.
 
 ---
@@ -145,7 +147,7 @@ already done.
 ### 3.3 Linux and macOS
 
 The same steps by hand. The CI workflow
-([`.github/workflows/build.yml`](../.github/workflows/build.yml)) is the
+([`.github/workflows/full-build.yml`](../.github/workflows/full-build.yml)) is the
 tested Linux version of this recipe; the clean-room test above was on Windows.
 
 ```bash
@@ -294,7 +296,7 @@ Options:
 
 | Path | Recreated by |
 |---|---|
-| `_book/`, `_site/` | `build_all.py`. Never un-ignore these: they total ~400 MB, and the 260 MB `.kpf` alone exceeds GitHub's 100 MB per-file limit, so the push would be rejected |
+| `_book/` | `build_all.py`. Never un-ignore it: it holds ~400 MB, and the 260 MB `.kpf` alone exceeds GitHub's 100 MB per-file limit, so the push would be rejected |
 | `.quarto/` | Quarto |
 | `.kindle-build/` | `build_kindle_epub.py` |
 | `.tools/` | `verify_epub.py --install-tools` |
@@ -316,6 +318,7 @@ Options:
 1. `python tools/build_all.py`. Its last step reports "the build left the git
    working tree as it found it".
 2. `git status` shows only the source files you meant to change.
-3. Commit and push. CI renders HTML + PDF + EPUB, builds the Kindle EPUB,
-   runs epubcheck as a gate and deploys the website. Turn this on once under
+3. Commit and push. CI publishes the committed `_site/`; it renders nothing. For a release run
+   `python tools/build_release.py` first (epubcheck and the Kindle audit are its gate). `full-build.yml`, started by
+   hand under *Actions*, builds both books from the sources and publishes nothing. Turn publishing on once under
    *Settings → Pages → Source: GitHub Actions*.
