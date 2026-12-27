@@ -75,7 +75,8 @@ python tools\build_release.py companion    # one book; also --whole, --volumes, 
 |---|---|---|
 | whole book: `.pdf`, `.epub`, `-kindle.epub`, `-kindle-cover.jpg/.tif` | `MRI-first-book…` | `MRI-companion…` |
 | each of the eleven volumes, the same five files, in `volumes\` | `MRI-first-book-volume-NN…` | `MRI-companion-volume-NN…` |
-| Windows app (`--app`) | `MRIFirstBook_….msix` | `MRICompanion_….msix` |
+
+`--app` also builds one Windows app with both books: `_release\MRIStudyGuide_….msix`.
 
 It renders in copies under `_render\`, checks every EPUB with epubcheck and every Kindle file with `kindle_audit.py`,
 and copies nothing to `_release\` when one of them fails. One volume alone: `python tools\build_volume.py 3 --book first`

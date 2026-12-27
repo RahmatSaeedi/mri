@@ -1,4 +1,4 @@
-/* The study layer of the Windows app. Colours come from app/<book>.yml (--study-accent). */
+/* The study layer of the Windows app. Colours come from app/app.yml (--study-accent). */
 @font-face { font-family: "Vazirmatn"; font-weight: 400; src: url("Vazirmatn-Regular.ttf"); }
 @font-face { font-family: "Vazirmatn"; font-weight: 700; src: url("Vazirmatn-Bold.ttf"); }
 

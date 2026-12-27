@@ -348,12 +348,11 @@ python tools/build_site.py
 python tools/build_release.py
 ```
 
-برنامه ویندوز هر کتاب (بدون نیاز به اینترنت، برای Microsoft Store) با این دستورها ساخته و آزموده می‌شود؛ راهنما:
+برنامه ویندوز با هر دو کتاب (بدون نیاز به اینترنت، برای Microsoft Store) با این دستور ساخته و آزموده می‌شود؛ راهنما:
 [`docs/WINDOWS-APP.fa.md`](docs/WINDOWS-APP.fa.md).
 
 ```bash
-python tools/build_app.py companion
-python tools/build_app.py first
+python tools/build_app.py
 ```
 
 [`.github/workflows/build.yml`](.github/workflows/build.yml) هر دو کتاب را در هر push به `main` می‌سازد و سایت را در

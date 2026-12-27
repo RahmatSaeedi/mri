@@ -124,6 +124,8 @@ has not confirmed them and may change any of them.
 - First book, layout fault corrected 2026-12-24: the foreword was counted as chapter 1, so all printed chapter numbers were one too
   high in web, PDF and EPUB. `editions/first/index.qmd` now starts with an unnumbered heading. Chapter texts untouched.
 - `tools/fix_epub.py` percent-encodes < and > in links (old Wiley DOIs), otherwise epubcheck reports RSC-020.
+- **One Windows app with both books** (author, 2026-12-26: "both books should be included in the same app"), as a UWP app without
+  `runFullTrust`; settings `app/app.yml`. It replaces the two apps of the next entry.
 - Windows app of each book for the Microsoft Store (author, 2026-12-24): taken from `J:/Claude/Farsi_Book_Workflow`; settings
   `app/companion.yml`, `app/first.yml`; guide `docs/WINDOWS-APP.md`. Never change `exe` or `identity_name` after publishing, and do not
   rename section labels: readers' notes hang on them.

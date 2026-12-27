@@ -6,14 +6,14 @@
     python tools/build_release.py first --volumes     # only its eleven volumes
     python tools/build_release.py --whole             # only the whole books
     python tools/build_release.py --reuse             # keep results already made; build what is missing
-    python tools/build_release.py --app               # also the Windows apps (Windows and .NET SDK)
+    python tools/build_release.py --app               # also the Windows app with both books
 
 Each book gets the same set:
 
     <name>.pdf  <name>.epub  <name>-kindle.epub  <name>-kindle-cover.jpg/.tif     the whole book
     volumes/<name>-volume-NN .pdf .epub -kindle.epub -kindle-cover.jpg/.tif       eleven volumes
-    <app>_<version>.msix                                                          the Windows app (--app)
 
+_release/<app>_<version>.msix is the Windows app with both books (--app; docs/WINDOWS-APP.md),
 and the landing page with both websites and all files is put together in _site/ (tools/build_site.py).
 The rendering is done in copies under _render/, never in the sources. Every EPUB must pass epubcheck, and
 every Kindle file also tools/kindle_audit.py; a file that fails is not copied. Uploading is up to you.
@@ -131,7 +131,7 @@ def main() -> int:
     only.add_argument("--whole", action="store_true", help="only the whole books")
     only.add_argument("--volumes", action="store_true", help="only the volumes")
     ap.add_argument("--reuse", action="store_true", help="keep results already made, build what is missing")
-    ap.add_argument("--app", action="store_true", help="also build the Windows apps")
+    ap.add_argument("--app", action="store_true", help="also build the Windows app; needs the websites of both books")
     ap.add_argument("--jobs", type=int, default=max(1, min(6, (os.cpu_count() or 4) // 4)),
                     help="how many volumes at the same time (default: %(default)s); whole books: two")
     args = ap.parse_args()
@@ -191,12 +191,10 @@ def main() -> int:
     say(f"{len(wanted)} files in _release/")
 
     if args.app:
-        for book in books:  # one after the other: both are compiled in app/shell/
-            if subprocess.run([PY, "tools/build_app.py", book, "--book",
-                               os.path.join(whole_dir(book, "html"), "_book")], cwd=ROOT).returncode:
-                return 1
-            for path in glob.glob(os.path.join(ROOT, "_app", book, "*.msix")):
-                shutil.copy2(path, os.path.join(RELEASE, book))
+        if subprocess.run([PY, "tools/build_app.py"], cwd=ROOT).returncode:     # sites: app/app.yml
+            return 1
+        for path in glob.glob(os.path.join(ROOT, "_app", "*.msix")):
+            shutil.copy2(path, RELEASE)
 
     if all(os.path.exists(os.path.join(whole_dir(b, "html"), "_book", "index.html")) for b in NAMES):
         return subprocess.run([PY, "tools/build_site.py", "--release", RELEASE,

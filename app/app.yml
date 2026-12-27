@@ -1,0 +1,45 @@
+# =====================================================================
+#  The Windows app (tools/build_app.py): one app with both books. EDIT THIS FILE
+#  How to publish: docs/WINDOWS-APP.md
+# =====================================================================
+
+# Shown in the Start menu and the Store: exactly a name reserved in Partner Center.
+name: "ساخت دستگاه پیشرفته ام‌آرآی"
+description: "دو کتاب در یک برنامه، بدون نیاز به اینترنت: کتاب همراه و کتاب نخست، با جست‌وجو، نشان، یادداشت و پیشرفت مطالعه"
+# One sentence on the first page of the app, above the books.
+lead: "دو کتاب درباره یک موضوع، با ۷۷ فصل و شماره‌های یکسان. اگر عددها فرق دارند، از کتاب همراه استفاده کنید."
+
+# Three numbers. Raise it for EVERY Store submission; the first may not be 0.
+# (The Store owns the fourth number, so the tool always writes 0 there.)
+version: "1.0.0"
+
+# File name of the program: Latin letters and digits only, unique per app.
+# Never change it after publishing.
+exe: MRIStudyGuide
+
+# From Partner Center: your app > Product management > Product identity. Store ID 9P2GP1WKPXCW.
+# Never change them after publishing: readers would lose their notes.
+identity_name: "RahmatSaeedi.207617DF59D17"              # Package/Identity/Name
+publisher: "CN=DD6D7A9D-9557-466C-AB8F-8848F22C32F7"        # Package/Identity/Publisher
+publisher_display_name: "Rahmat Saeedi"                    # Package/Properties/PublisherDisplayName
+
+# Colour of the icon and of the app's own buttons. For your own icon put a square
+# PNG of at least 512 px at app/icon.png; without it a plain book icon is drawn.
+background: "#0B2A17"
+accent: "#1F6B35"
+
+# The books, in the order of the first page. Never change a key after publishing: the
+# readers' notes are stored under it.
+#   project  folder with the sources (only to warn when they are newer than the website)
+#   site     the finished website of the book; its cover is cover/cover.png
+books:
+  - key: companion
+    title: "کتاب همراه: آموزش گام‌به‌گام"
+    about: "همان موضوع‌ها، از نو و برای یادگیری. هر فصل با یک مسئله آغاز می‌شود و خودآزمایی، مثال حل‌شده، تمرین با پاسخ و برنامه دارد."
+    project: "."
+    site: "_render/companion-whole-html/_book"
+  - key: first
+    title: "کتاب نخست: از دبیرستان تا مهندسی"
+    about: "رساله‌ای فشرده و دانشنامه‌ای. برای کسی که می‌خواهد همه رابطه‌ها و موضوع‌های یک زیرسامانه را کنار هم ببیند."
+    project: "editions/first"
+    site: "_render/first-whole-html/_book"

@@ -66,11 +66,41 @@ def test_settings_the_store_would_refuse(key, value):
         app.settings(dict(GOOD, **{key: value}), "x")
 
 
+TWO = {"books": [{"key": k, "title": k, "about": "x", "project": ".", "site": "_book"} for k in ("one", "two")]}
+
+
+def test_both_books_are_read():
+    assert [b["key"] for b in app.book_list(TWO)] == ["one", "two"]
+    assert "books" not in app.settings(dict(GOOD, **TWO), "x")
+
+
+@pytest.mark.parametrize("fault", [{"key": "one"}, {"key": "A b"}, {"title": ""}, {"site": None}])
+def test_a_faulty_book_is_refused(fault):
+    raw = copy.deepcopy(TWO)
+    raw["books"][1].update(fault)
+    with pytest.raises(SystemExit):
+        app.book_list(raw)
+
+
+def test_the_books_do_not_share_notes():
+    with open(os.path.join(app.APP, "web", "study.js"), encoding="utf-8") as fh:
+        assert '"study.v1." + BOOK.key' in fh.read()
+
+
 def test_manifest_escapes_names():
     text = app.manifest(app.settings(dict(GOOD, name='A & "B" <C>'), "x"))
     import xml.dom.minidom
     assert 'A & "B" <C>' in xml.dom.minidom.parseString(text).getElementsByTagName("DisplayName")[0].firstChild.data
     assert 'Version="1.2.3.0"' in text
+
+
+def test_the_app_asks_for_no_capability():
+    """Full trust would need Microsoft's approval, and the book promises to stay offline."""
+    text = app.manifest(app.settings(GOOD, "x"))
+    import xml.dom.minidom
+    names = {e.tagName for e in xml.dom.minidom.parseString(text).getElementsByTagName("*")}
+    assert not [n for n in names if "Capabilit" in n]
+    assert "FullTrust" not in text
 
 
 FINE = {"page": "a.html", "loaded": True, "blocked": [], "state": {

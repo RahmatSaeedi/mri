@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""Build the Windows app edition: an offline study guide, ready for the Microsoft Store.
+"""Build the Windows app: all books of this project in one offline study guide, for the Microsoft Store.
 
-    python tools/build_app.py companion            # _book/ (the website) -> _app/companion/
-    python tools/build_app.py first                # editions/first/_book/ -> _app/first/
-    python tools/build_app.py first --book DIR     # the website is somewhere else
-    python tools/build_app.py first --no-test      # do not open every page in the finished app
+    python tools/build_app.py            # the websites named in app/app.yml -> _app/
+    python tools/build_app.py --no-test  # do not open every page in the finished app
 
-One after the other, not at the same time: both are compiled in app/shell/.
-It needs the website (`quarto render --to html`), Windows and the .NET SDK.
-Settings: app/companion.yml, app/first.yml. Publishing: docs/WINDOWS-APP.md.
+It needs the finished website of every book (`site` in app/app.yml), and
+Windows with Developer Mode on, the .NET SDK and the Visual C++ build tools.
+Settings: app/app.yml. Publishing: docs/WINDOWS-APP.md.
 
-  _app/<book>/run/<exe>.exe           the app: start it here to try it
-  _app/<book>/<exe>_<version>.msix    the package to upload in Partner Center
-  _app/<book>/shots/                  a picture of the top of every page, from the test
+  _app/run/                    the app, unpacked; a UWP app starts only when installed
+  _app/<exe>_<version>.msix    the package to upload in Partner Center
+  _app/shots/                  a picture of the top of every page, from the test
 
-Steps: copy the website and make it work without internet (MathJax and the fonts go
-into the app); compile the window (app/shell); draw the icons; pack; then open every
+In the app, content/index.html (app/web/shelf.html) lets the reader pick a book, and
+content/<key>/ is that book. Progress, bookmarks and notes are kept book by book.
+
+Steps: copy the websites and make them work without internet (MathJax and the fonts go
+into the app); compile the window (app/shell, a sandboxed UWP app); draw the icons; pack; then open every
 page in the finished app and fail if one asks for the internet, loses an equation or
 a picture, or does not show the Persian font.
 """
@@ -32,23 +33,21 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
-from xml.sax.saxutils import escape
+from xml.sax.saxutils import escape, quoteattr
 
 import yaml
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# name on the command line -> the folder of that book's project
-PROJECTS = {"companion": ROOT, "first": os.path.join(ROOT, "editions", "first")}
-BOOK = os.path.join(ROOT, "_book")              # main() sets these four for the chosen book
-SETTINGS = os.path.join(ROOT, "app", "companion.yml")
+import booklib
+
+ROOT = booklib.ROOT
 APP = os.path.join(ROOT, "app")
 OUT = os.path.join(ROOT, "_app")
 RUN = os.path.join(OUT, "run")
-CONTENT = os.path.join(RUN, "content")
 CACHE = os.path.join(ROOT, ".tools", "mathjax")
 
 # Pinned, with the checksums the npm registry publishes. Change both together.
@@ -71,9 +70,9 @@ def fail(message: str) -> None:
 
 # ---- settings -----------------------------------------------------------------
 
-def settings(raw: dict, book_title: str) -> dict:
-    """app/<book>.yml, checked against the rules of the Store."""
-    cfg = {k: str(v or "").strip() for k, v in raw.items()}
+def settings(raw: dict, book_title: str = "") -> dict:
+    """app/app.yml, checked against the rules of the Store."""
+    cfg = {k: str(v or "").strip() for k, v in raw.items() if k != "books"}
     cfg["name"] = cfg.get("name") or book_title
     errors = []
     m = re.fullmatch(r"(\d+)\.(\d+)\.(\d+)", cfg.get("version", ""))
@@ -92,8 +91,23 @@ def settings(raw: dict, book_title: str) -> dict:
         if not re.fullmatch(r"#[0-9A-Fa-f]{6}", cfg.get(key, "")):
             errors.append(f'{key}: a colour such as "#0B1F3A"')
     if errors:
-        fail(f"{os.path.relpath(SETTINGS, ROOT)}:\n  " + "\n  ".join(errors))
+        fail("app/app.yml:\n  " + "\n  ".join(errors))
     return cfg
+
+
+def book_list(raw: dict) -> list[dict]:
+    """The books of the app: `books` in app/app.yml."""
+    books = [{k: str(v or "").strip() for k, v in b.items()} for b in raw.get("books") or []]
+    errors = [] if books else ["books: at least one"]
+    for i, b in enumerate(books, 1):
+        if not re.fullmatch(r"[a-z][a-z0-9]*", b.get("key", "")):
+            errors.append(f"books, number {i}: key: small Latin letters and digits only")
+        errors += [f"books, number {i}: {k}: is empty" for k in ("title", "about", "project", "site") if not b.get(k)]
+    if len({b.get("key") for b in books}) != len(books):
+        errors.append("books: two books have the same key")
+    if errors:
+        fail("app/app.yml:\n  " + "\n  ".join(errors))
+    return books
 
 
 def placeholders(cfg: dict) -> list[str]:
@@ -217,7 +231,23 @@ def write(path: str, text: str) -> None:
         fh.write(text)
 
 
-def build_content(book_title: str, accent: str) -> int:
+def build_shelf(cfg: dict, lead: str, books: list[dict]) -> None:
+    """The first page of the app: one card for each book."""
+    cards = [f"""<section class="book" data-key={quoteattr(b['key'])}>
+<img src="{b['key']}/cover/cover.png" alt={quoteattr('جلد ' + b['title'])}>
+<h2>{escape(b['title'])}</h2>
+<p>{escape(b['about'])}</p>
+<div class="go"><a class="main" href="{b['key']}/index.html">باز کردن کتاب</a></div>
+</section>""" for b in books]
+    page = read(os.path.join(APP, "web", "shelf.html"))
+    for mark, text in (("NAME", escape(cfg["name"])), ("LEAD", escape(lead)), ("ACCENT", cfg["accent"]),
+                       ("FONTS", f"{books[0]['key']}/study"), ("BOOKS", "\n".join(cards))):
+        page = page.replace(f"@{mark}@", text)
+    write(os.path.join(RUN, "content", "index.html"), page)
+
+
+def build_content(BOOK: str, CONTENT: str, key: str, book_title: str, accent: str) -> int:
+    """One book: its website BOOK becomes the offline folder CONTENT."""
     shutil.copytree(BOOK, CONTENT, ignore=NOT_CONTENT)
     files = sorted(os.path.relpath(f, CONTENT).replace("\\", "/")
                    for f in glob.glob(os.path.join(CONTENT, "**", "*.html"), recursive=True))
@@ -236,13 +266,13 @@ def build_content(book_title: str, accent: str) -> int:
 
     # the study layer and MathJax go in before the addresses are checked
     study = os.path.join(CONTENT, "study")
-    shutil.copytree(os.path.join(APP, "web"), study, ignore=shutil.ignore_patterns("mathjax-offline.js"))
+    shutil.copytree(os.path.join(APP, "web"), study, ignore=shutil.ignore_patterns("mathjax-offline.js", "shelf.html"))
     write(os.path.join(study, "study.css"), f":root {{ --study-accent: {accent}; }}\n"
           + read(os.path.join(APP, "web", "study.css")))
     for font in ("Vazirmatn-Regular.ttf", "Vazirmatn-Bold.ttf", "OFL.txt"):
         shutil.copy2(os.path.join(ROOT, "fonts", font), study)
     if engines:
-        add_mathjax(engines)
+        add_mathjax(engines, CONTENT)
 
     menu = []
     for href in pages["index.html"].menu:
@@ -252,7 +282,7 @@ def build_content(book_title: str, accent: str) -> int:
     order = menu + [p for p in files if p not in menu]
     index = [{"href": p, "title": pages[p].title or (pages[p].sections or [{"title": p}])[0]["title"],
               "sections": study_sections(pages[p])} for p in order]
-    data = json.dumps({"title": book_title, "pages": index}, ensure_ascii=False)
+    data = json.dumps({"key": key, "title": book_title, "pages": index}, ensure_ascii=False)
     write(os.path.join(study, "study-index.js"), f"const BOOK = {data};\n")
 
     for rel, page in pages.items():
@@ -272,9 +302,9 @@ def build_content(book_title: str, accent: str) -> int:
             elif part.fragment and target in pages and unquote(part.fragment) not in pages[target].ids:
                 problems.append(f"{rel}: {address} points to a place that does not exist")
     if problems:
-        fail("the website cannot go into an offline app yet:\n  " + "\n  ".join(sorted(set(problems))[:40]))
+        fail(f"{key}: the website cannot go into an offline app yet:\n  " + "\n  ".join(sorted(set(problems))[:40]))
     count = sum(len(p["sections"]) for p in index)
-    print(f"{len(files)} pages, {count} sections to study, equations: {', '.join(engines) or 'none'}")
+    print(f"{key}: {len(files)} pages, {count} sections to study, equations: {', '.join(engines) or 'none'}")
     return len(files)
 
 
@@ -302,10 +332,10 @@ def fetch(name: str) -> str:
     return os.path.join(folder, "package")
 
 
-def add_mathjax(engines: set[str]) -> None:
+def add_mathjax(engines: set[str], content: str) -> None:
     with ThreadPoolExecutor(2) as pool:
         mathjax, font = pool.map(fetch, ("mathjax", "font"))
-    to = os.path.join(CONTENT, "mathjax")
+    to = os.path.join(content, "mathjax")
     os.makedirs(to)
     for name in engines:
         if not os.path.exists(os.path.join(mathjax, name)):
@@ -325,13 +355,13 @@ def add_mathjax(engines: set[str]) -> None:
 # ---- icons ----------------------------------------------------------------------
 
 def icon(background: str, accent: str):
-    """app/<book>.png, or a plain open book in the app's colours. Returns a square image."""
+    """app/icon.png, or a plain open book in the app's colours. Returns a square image."""
     from PIL import Image, ImageDraw
-    own = SETTINGS[:-4] + ".png"
+    own = os.path.join(APP, "icon.png")
     if os.path.exists(own):
         image = Image.open(own).convert("RGBA")
         if image.width != image.height or image.width < 512:
-            fail(f"{os.path.relpath(own, ROOT)} is {image.width}x{image.height}: it must be square, at least 512 px")
+            fail(f"app/icon.png is {image.width}x{image.height}: it must be square, at least 512 px")
         return image
     image = Image.new("RGBA", (1024, 1024), (0, 0, 0, 0))
     draw = ImageDraw.Draw(image)
@@ -381,23 +411,37 @@ def compile_shell(cfg: dict, ico: str) -> None:
     dotnet = shutil.which("dotnet")
     if not dotnet or not run([dotnet, "--list-sdks"]).strip():
         fail("the .NET SDK is missing: winget install Microsoft.DotNet.SDK.10")
+    # the native compiler finds the Visual C++ linker through vswhere.exe
+    installer = os.path.join(os.environ.get("ProgramFiles(x86)", ""), "Microsoft Visual Studio", "Installer")
+    if not os.path.exists(os.path.join(installer, "vswhere.exe")):
+        fail("the Visual C++ build tools are missing: install Visual Studio (or its Build Tools) "
+             "with \"Desktop development with C++\"")
     # environment variables, because a name may hold characters MSBuild's command line splits on
     env = dict(os.environ, APP_NAME=cfg["name"], APP_EXE=cfg["exe"], APP_VERSION=cfg["version"] + ".0",
-               APP_ICON=ico, DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_NOLOGO="1", DOTNET_CLI_UI_LANGUAGE="en")
-    run([dotnet, "build", os.path.join(APP, "shell", "StudyGuide.csproj"), "-c", "Release", "-o", RUN], env)
-    for extra in glob.glob(os.path.join(RUN, "*.xml")) + glob.glob(os.path.join(RUN, "*Wpf.dll")):
-        os.remove(extra)                          # API documentation and an unused half of WebView2
+               APP_ICON=ico, PATH=os.environ["PATH"] + os.pathsep + installer, DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_NOLOGO="1", DOTNET_CLI_UI_LANGUAGE="en")
+    run([dotnet, "publish", os.path.join(APP, "shell", "StudyGuide.csproj"), "-c", "Release", "-o", RUN], env)
+    for extra in ("WebView2Loader.dll", cfg["exe"] + ".dll.config"):      # only classic programs use them
+        if os.path.exists(os.path.join(RUN, extra)):
+            os.remove(os.path.join(RUN, extra))
+    # Microsoft's certification kit looks for the descriptions of the libraries beside the program
+    shutil.copy2(nuget("Microsoft.Web.WebView2", "lib", "Microsoft.Web.WebView2.Core.winmd"), RUN)
+    shutil.copy2(nuget("Microsoft.UI.Xaml", "lib", "uap10.0", "Microsoft.UI.Xaml.winmd"), RUN)
+
+
+def nuget(package: str, *path: str) -> str:
+    """A file of a NuGet package that the project restored; the path may hold a *."""
+    assets = json.loads(read(os.path.join(APP, "shell", "obj", "project.assets.json")))
+    versioned = next(k for k in assets["libraries"] if k.startswith(package + "/"))
+    for folder in assets["packageFolders"]:
+        found = glob.glob(os.path.join(folder, versioned.lower(), *path))
+        if found:
+            return found[0]
+    fail(f"{path[-1]} was not found in the NuGet package {versioned}")
 
 
 def sdk_tool(name: str) -> str:
     """makeappx/makepri from the NuGet package that the project restored."""
-    assets = json.loads(read(os.path.join(APP, "shell", "obj", "project.assets.json")))
-    package = next(k for k in assets["libraries"] if k.startswith("Microsoft.Windows.SDK.BuildTools/"))
-    for folder in assets["packageFolders"]:
-        found = glob.glob(os.path.join(folder, package.lower(), "bin", "*", "x64", name))
-        if found:
-            return found[0]
-    fail(f"{name} was not found in the NuGet package {package}")
+    return nuget("Microsoft.Windows.SDK.BuildTools", "bin", "*", "x64", name)
 
 
 def manifest(cfg: dict) -> str:
@@ -459,14 +503,36 @@ def judge(results: list[dict], pages: int) -> list[str]:
     return bad
 
 
+def try_app(*args: str) -> str:
+    return run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
+                os.path.join(APP, "shell", "try-app.ps1"), *args])
+
+
 def test(cfg: dict, pages: int) -> None:
-    report = os.path.join(OUT, "test-report.json")
-    p = subprocess.run([os.path.join(RUN, cfg["exe"] + ".exe"), "--test", report, os.path.join(OUT, "shots")],
-                       timeout=60 + 30 * pages)
-    if p.returncode != 0:
-        error = report + ".error.txt"
-        fail("the app could not test itself: " + (read(error) if os.path.exists(error) else f"exit {p.returncode}"))
-    results = json.loads(read(report))
+    """Install the app for a moment under another identity, so that an installed copy
+    of the book and its notes are never touched, and let it open every page."""
+    trial = dict(cfg, identity_name=cfg["exe"][:40] + ".BuildTest", name=cfg["name"] + " (test)")
+    real = os.path.join(RUN, "AppxManifest.xml")
+    write(real, manifest(trial))
+    try:
+        family = try_app("-Folder", RUN, "-Name", trial["identity_name"], "-Argument", "--test").split()[0]
+        state = os.path.join(os.environ["LOCALAPPDATA"], "Packages", family, "LocalState", "test")
+        report, error = os.path.join(state, "report.json"), os.path.join(state, "error.txt")
+        end = time.monotonic() + 60 + 30 * pages
+        while not os.path.exists(report):
+            if os.path.exists(error):
+                fail("the app could not test itself: " + read(error))
+            if time.monotonic() > end:
+                fail("the app did not finish its test (was its window minimised or closed?)")
+            time.sleep(.2)
+        results = json.loads(read(report))
+        shutil.copy2(report, os.path.join(OUT, "test-report.json"))
+        os.makedirs(os.path.join(OUT, "shots"))
+        for shot in glob.glob(os.path.join(state, "*.png")):
+            shutil.copy2(shot, os.path.join(OUT, "shots"))
+    finally:
+        try_app("-Name", trial["identity_name"], "-Remove")
+        write(real, manifest(cfg))
     bad = judge(results, pages)
     if bad:
         fail("the finished app has faults:\n  " + "\n  ".join(bad))
@@ -475,53 +541,52 @@ def test(cfg: dict, pages: int) -> None:
 
 
 def main() -> int:
-    global BOOK, SETTINGS, OUT, RUN, CONTENT
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    booklib.utf8_console()
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("name", choices=sorted(PROJECTS), help="which of the two books")
-    ap.add_argument("--book", help="folder of the finished website (default: _book in the book's project)")
     ap.add_argument("--no-test", action="store_true", help="do not open every page in the finished app")
     args = ap.parse_args()
-    project = PROJECTS[args.name]
-    BOOK = os.path.abspath(args.book or os.path.join(project, "_book"))
-    SETTINGS = os.path.join(APP, args.name + ".yml")
-    OUT = os.path.join(ROOT, "_app", args.name)
-    RUN = os.path.join(OUT, "run")
-    CONTENT = os.path.join(RUN, "content")
     if sys.platform != "win32":
         fail("the Windows app can only be built on Windows")
-    if not os.path.exists(os.path.join(BOOK, "index.html")):
-        fail(f"no website in {BOOK}: run quarto render --to html first")
-    title = yaml.safe_load(read(os.path.join(project, "_quarto.yml")))["book"]["title"]
-    cfg = settings(yaml.safe_load(read(SETTINGS)), title)
-    built = os.path.getmtime(os.path.join(BOOK, "index.html"))
-    sources = [f for sub in ("", "chapters", "appendices") for f in
-               glob.glob(os.path.join(project, sub, "**" if sub else "", "*.qmd"), recursive=bool(sub))]
-    newer = [os.path.relpath(f, ROOT) for f in sources if os.path.getmtime(f) > built]
-    if newer:
-        print(f"WARNING: changed after the website was built, so the app has the old text: {', '.join(newer[:5])}")
+    raw = yaml.safe_load(read(os.path.join(APP, "app.yml")))
+    lead = str(raw.pop("lead", "") or "")
+    cfg, books = settings(raw), book_list(raw)
+    for b in books:
+        site, project = os.path.join(ROOT, b["site"]), os.path.join(ROOT, b["project"])
+        if not os.path.exists(os.path.join(site, "index.html")):
+            fail(f"{b['key']}: no website in {site}; build it first")
+        built = os.path.getmtime(os.path.join(site, "index.html"))
+        sources = [f for sub in ("", "chapters", "appendices") for f in
+                   glob.glob(os.path.join(project, sub, "**" if sub else "", "*.qmd"), recursive=bool(sub))]
+        newer = [os.path.relpath(f, ROOT) for f in sources if os.path.getmtime(f) > built]
+        if newer:
+            print(f"WARNING: {b['key']}: changed after its website was built, so the app has the old text: "
+                  + ", ".join(newer[:5]))
 
     if os.path.isdir(OUT):
         try:
             shutil.rmtree(OUT)
         except OSError as exc:
-            fail(f"{OUT} is in use, close the app first ({exc})")
+            fail(f"_app/ is in use, close the app first ({exc})")
     os.makedirs(os.path.join(OUT, "work"))
-    with ThreadPoolExecutor(2) as pool:           # they do not depend on each other
-        content = pool.submit(build_content, title, cfg["accent"])
+    if any(not os.path.isdir(os.path.join(CACHE, f"{n}-{MATHJAX}")) for n in PACKAGES):
+        for n in PACKAGES:                        # once, before the books ask for it at the same time
+            fetch(n)
+    with ThreadPoolExecutor(len(books) + 1) as pool:      # they do not depend on each other
+        contents = [pool.submit(build_content, os.path.join(ROOT, b["site"]), os.path.join(RUN, "content", b["key"]),
+                                b["key"], b["title"], cfg["accent"]) for b in books]
         shell = pool.submit(lambda: compile_shell(cfg, draw_assets(os.path.join(RUN, "Assets"), cfg)))
-        pages = content.result()
+        pages = sum(c.result() for c in contents) + 1     # and the page with all books
         shell.result()
+    build_shelf(cfg, lead, books)
     package = pack(cfg)
     if not args.no_test:
         test(cfg, pages)
     shutil.rmtree(os.path.join(OUT, "work"))
-    print(f"\n  try it:  _app\\{args.name}\\run\\{cfg['exe']}.exe")
+    print("\n  try it:  Add-AppxPackage -Register _app\\run\\AppxManifest.xml   (then the Start menu)")
     print(f"  upload:  {os.path.relpath(package, ROOT)}  ({os.path.getsize(package) / 2**20:.1f} MB)")
     left = placeholders(cfg)
     if left:
-        print(f"\nNOT READY FOR THE STORE: app/{args.name}.yml still has placeholders in {', '.join(left)} "
+        print(f"\nNOT READY FOR THE STORE: app/app.yml still has placeholders in {', '.join(left)} "
               "(docs/WINDOWS-APP.md, step 2)")
     return 0
 

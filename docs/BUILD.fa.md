@@ -73,7 +73,8 @@ python tools\build_release.py companion    # یک کتاب؛ گزینه‌ها: 
 |---|---|---|
 | همه کتاب: `.pdf`، `.epub`، `-kindle.epub`، `-kindle-cover.jpg/.tif` | `MRI-first-book…` | `MRI-companion…` |
 | هر یک از یازده جلد، همان پنج پرونده، در `volumes\` | `MRI-first-book-volume-NN…` | `MRI-companion-volume-NN…` |
-| برنامه ویندوز (`--app`) | `MRIFirstBook_….msix` | `MRICompanion_….msix` |
+
+گزینه `--app` یک برنامه ویندوز با هر دو کتاب هم می‌سازد: `_release\MRIStudyGuide_….msix`.
 
 این برنامه در رونوشت‌هایی زیر `_render\` کار می‌کند، هر EPUB را با epubcheck و هر نسخه کیندل را با `kindle_audit.py`
 می‌سنجد، و اگر یکی رد شود هیچ پرونده‌ای را در `_release\` نمی‌گذارد. ساختن یک جلد به‌تنهایی:

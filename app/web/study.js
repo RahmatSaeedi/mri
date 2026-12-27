@@ -1,11 +1,15 @@
 /* The study layer of the Windows app: progress, bookmarks, notes, "continue
    reading", text size, and answers that stay closed until the reader asks.
    tools/build_app.py adds it to every page, after study-index.js, which holds
-     BOOK = {title, pages: [{href, title, sections: [{id, title}]}]}.
-   Everything is kept on this computer only, in localStorage. */
+     BOOK = {key, title, pages: [{href, title, sections: [{id, title}]}]}.
+   Everything is kept on this computer only: in localStorage, and through the app's
+   window (Program.cs, class Saved) in a file, because Windows ends the app the moment
+   its window closes, before the browser part has written localStorage to the disk. */
 (function () {
   "use strict";
-  const STORE = "study.v1";                    // never rename: readers' notes live here
+  // Two books in one app may use the same label (sec-ch02-...), so each has its own
+  // store. Never rename: readers' notes live here.
+  const STORE = "study.v1." + BOOK.key;
   const root = document.documentElement;
   const base = new URL("..", document.currentScript.src);          // the book's top folder
   const here = decodeURIComponent(location.pathname.slice(base.pathname.length)) || "index.html";
@@ -13,6 +17,7 @@
   const fa = n => String(n).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
 
   // ---- what the reader did -------------------------------------------------
+  // What the app saved in its file is put back by the first page (shelf.html).
   function load() {
     let s = {};
     try { s = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { /* damaged: start again */ }
@@ -22,6 +27,12 @@
     const s = load();
     edit(s);
     localStorage.setItem(STORE, JSON.stringify(s));
+    if (window.chrome && chrome.webview) {     // the file holds the stores of all books
+      const all = {};
+      for (const key of Object.keys(localStorage))
+        if (key.startsWith("study.v1.")) all[key] = JSON.parse(localStorage.getItem(key));
+      chrome.webview.postMessage(JSON.stringify(all));
+    }
     return s;
   }
 
@@ -147,6 +158,7 @@
     panel.replaceChildren(
       el("div", { class: "study-row" },
         el("strong", { class: "study-grow" }, "راهنمای مطالعه"),
+        el("a", { href: new URL("../index.html", base).href, class: "study-btn", style: "text-decoration:none" }, "همه کتاب‌ها"),
         button("بستن", () => panel.close())),
       el("h2", {}, "اندازه متن"),
       el("div", { class: "study-row" },
@@ -187,6 +199,7 @@
     else if (first) card.append(
       el("p", {}, "این کتاب بدون اینترنت کار می‌کند. زیر هر بخش می‌توانید آن را «خوانده‌شده» علامت بزنید، نشان کنید یا یادداشت بنویسید. فهرست همه این‌ها در دکمه «راهنمای مطالعه» است."),
       go("شروع از " + first.title, new URL(first.href, base).href));
+    card.append(el("p", { style: "margin:.8rem 0 0" }, el("a", { href: new URL("../index.html", base).href }, "رفتن به صفحه همه کتاب‌ها")));
     main.prepend(card);
   }
 
@@ -228,7 +241,11 @@
         timer = 0;
         let current = null;
         for (const node of sections) if (node.getBoundingClientRect().top < innerHeight / 3) current = node;
-        if (current) change(s => { s.last = keyOf(here, current.id); });
+        if (current) change(s => {
+          s.last = keyOf(here, current.id);
+          const place = places.get(s.last);    // for "continue" on the page with all books
+          s.at = { href: place.url.slice(base.href.length), title: place.title };
+        });
       }, 400);
     }, { passive: true });
 

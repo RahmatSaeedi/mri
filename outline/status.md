@@ -122,6 +122,12 @@ States: draft (first draft, not touched), writing, review, round two, closed.
   `tools/build_app.py` again); permission to commit and push. The new CI files have never run.
 - Final builds were made in `_render/whole-html`, `_render/whole-epub`, `_render/volN-pdf`, `_render/first2` (web, PDF), `_render/first3` (EPUB).
 
+## Windows app 2026-12-26: one UWP app with both books, not committed
+
+- `python tools/build_app.py` -> `_app/MRIStudyGuide_1.0.0.msix`; Store identity in `app/app.yml`; no `runFullTrust`; x64 only; no printing.
+- `name` in `app/app.yml` is the name reserved in Partner Center (author, 2026-12-26). Needs the author: Microsoft's certification kit and upload.
+- The `.msix` files in `_release/first/` and `_release/companion/` are the old separate apps: do not upload them.
+
 ## State 2026-12-26: volumes and releases of both books, nothing committed
 
 - `python tools/build_release.py` makes everything: whole book and eleven volumes of each book (PDF, EPUB, Kindle EPUB, Kindle
